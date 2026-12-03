@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fF46-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+</defs>
+<rect width="170" height="120" fill="#fff"/>
+<!-- terreno e portao -->
+<path d="M28,86 H3 V2 H104 V86 H40" fill="none" stroke="#555" stroke-width=".45" stroke-dasharray="2 1.2"/>
+<text x="34" y="85" font-size="2.9" text-anchor="middle" fill="#555">portão</text>
+<!-- casa -->
+<rect x="14" y="10" width="74" height="60" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<path d="M14,40 H88 M50,10 V40 M58,40 V70" stroke="#000" stroke-width=".8" fill="none"/>
+<g fill="#fff"><rect x="38" y="39.3" width="6" height="1.4"/><rect x="51" y="39.3" width="5.5" height="1.4"/><rect x="30" y="69" width="8" height="2"/><rect x="87" y="50" width="2" height="7"/></g>
+<g fill="#fff" stroke="#000" stroke-width=".3"><rect x="13.2" y="21" width="1.6" height="8"/><rect x="13.2" y="52" width="1.6" height="8"/><rect x="64" y="9.2" width="8" height="1.6"/><rect x="70" y="69.2" width="8" height="1.6"/></g>
+<g fill="none" stroke="#999" stroke-width=".35">
+<path d="M38,40 V46 M44,40 A6,6 0 0 1 38,46"/><path d="M51,40 V45.5 M56.5,40 A5.5,5.5 0 0 1 51,45.5"/>
+<path d="M30,70 V62 M38,70 A8,8 0 0 0 30,62"/><path d="M88,50 H81 M88,57 A7,7 0 0 1 81,50"/>
+</g>
+<g font-size="3.2" text-anchor="middle" fill="#000"><text x="34" y="18">Quarto</text><text x="80" y="28">Quarto</text><text x="47" y="62">Sala</text><text x="70" y="47">Cozinha</text></g>
+<g stroke="#000" stroke-width=".6" fill="none" marker-end="url(#fF46-seta)">
+<path d="M41,32 V47"/><path d="M54,32 V47"/><path d="M34,60 V78"/><path d="M78,53.5 H96"/>
+<path d="M24,25 H7" stroke-dasharray="1.5 1"/><path d="M24,56 H7" stroke-dasharray="1.5 1"/><path d="M68,22 V5" stroke-dasharray="1.5 1"/><path d="M74,61 V78" stroke-dasharray="1.5 1"/>
+</g>
+<!-- ponto de encontro -->
+<circle cx="34" cy="93" r="4.3" fill="#fff" stroke="#000" stroke-width=".6"/>
+<text x="34" y="94.2" font-size="3.2" font-weight="bold" text-anchor="middle" fill="#000">193</text>
+<text x="40.5" y="92.3" font-size="3.2" font-weight="bold" fill="#000">ponto de encontro</text>
+<text x="40.5" y="96.6" font-size="2.9" fill="#000">no portão ou num poste</text>
+<g stroke="#000" stroke-width=".6" fill="none" marker-end="url(#fF46-seta)"><path d="M75,91 H83"/><path d="M75,96 H83" stroke-dasharray="1.5 1"/></g>
+<g font-size="2.9" fill="#000"><text x="85" y="92">pela porta</text><text x="85" y="97">pela janela</text></g>
+<!-- detalhe 1 -->
+<rect x="108" y="1" width="61" height="48" fill="#fff" stroke="#000" stroke-width=".4"/>
+<text x="138.5" y="6.5" font-size="3.2" font-weight="bold" text-anchor="middle" fill="#000">Com fumaça, saia agachado</text>
+<rect x="157" y="21" width="8" height="23" fill="#fff" stroke="#000" stroke-width=".45"/>
+<circle cx="158.6" cy="33" r=".6" fill="#000"/>
+<path d="M108.2,9 H168.8 V17.5 Q161,20.5 153,17.5 T138,17.5 T123,17.5 T108.2,17.5 Z" fill="#ddd"/>
+<text x="116" y="14.5" font-size="2.9" fill="#555">fumaça no alto</text>
+<line x1="108" y1="44" x2="169" y2="44" stroke="#000" stroke-width=".5"/>
+<circle cx="131" cy="29.5" r="3" fill="#000"/>
+<path d="M119,32 L128,28.5 L129.5,33 L120.5,36.5 Z" fill="#000"/>
+<path d="M121,35 L126,39.5 L123,44 M119.5,34.5 L117,39.5 L114,44 M128,31.5 L133.5,43.5" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M137.5,39 H155" stroke="#000" stroke-width=".6" fill="none" marker-end="url(#fF46-seta)"/>
+<text x="138.5" y="47.6" font-size="2.9" text-anchor="middle" fill="#000">perto do chão há menos fumaça</text>
+<!-- detalhe 2 -->
+<rect x="108" y="52" width="61" height="48" fill="#fff" stroke="#000" stroke-width=".4"/>
+<text x="138.5" y="57.5" font-size="3.2" font-weight="bold" text-anchor="middle" fill="#000">Toque a porta com as costas da mão</text>
+<rect x="124" y="61" width="4" height="35" fill="#999" stroke="#000" stroke-width=".45"/>
+<text x="116" y="80" font-size="2.9" text-anchor="middle" fill="#555">porta</text>
+<text x="116" y="84" font-size="2.9" text-anchor="middle" fill="#555">fechada</text>
+<line x1="108" y1="96" x2="169" y2="96" stroke="#000" stroke-width=".5"/>
+<path d="M128.3,76 V65 Q128.3,62.5 130,62.5 Q131.8,62.5 131.8,65 V71 L134,72 H150 V76 Z" fill="#000"/>
+<path d="M131.8,69 Q134.5,68.5 135,70.8" stroke="#000" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+<text x="140" y="65" font-size="2.9" fill="#000">costas da mão</text>
+<path d="M139.5,64.2 L132.5,65.5" stroke="#555" stroke-width=".3" fill="none"/>
+<text x="152" y="83" font-size="2.9" text-anchor="middle" fill="#000">se estiver quente:</text>
+<path d="M152,84.8 V88.6" stroke="#000" stroke-width=".5" fill="none" marker-end="url(#fF46-seta)"/>
+<text x="152" y="93" font-size="3.2" font-weight="bold" text-anchor="middle" fill="#000">use a outra saída</text>
+<!-- rodape -->
+<rect x="1" y="103" width="168" height="15" fill="#ddd"/>
+<text x="85" y="109.3" font-size="3.6" text-anchor="middle" fill="#000">Treine <tspan font-weight="bold">pelo menos 2 vezes por ano</tspan>; meta de treino: sair <tspan font-weight="bold">em menos de 2 minutos</tspan>.</text>
+<text x="85" y="114.8" font-size="3.6" font-weight="bold" text-anchor="middle" fill="#000">Uma vez fora, fique fora.</text>
+</svg>

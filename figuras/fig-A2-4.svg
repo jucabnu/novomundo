@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="112mm" viewBox="0 0 170 112">
+<defs>
+<marker id="fA24-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+<g id="fA24-jarra"><path d="M0.3 6 L21.7 6 L21 24 L1 24 Z" fill="#ddd"/><path d="M0 0 L22 0 L21 24 L1 24 Z" fill="none" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/><path d="M21.8 4 q6 0 6 7 q0 7 -6.6 7" fill="none" stroke="#000" stroke-width="0.5"/></g>
+<path id="fA24-gota" d="M0 -1.8 Q1.2 0 1.2 0.6 A1.2 1.2 0 0 1 -1.2 0.6 Q-1.2 0 0 -1.8 Z" fill="#000"/>
+<g id="fA24-num"><circle cx="5" cy="5.5" r="3" fill="#000"/></g>
+</defs>
+<rect x="0" y="0" width="170" height="112" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" stroke-linecap="round">
+<g fill="#fff" stroke="#000" stroke-width="0.35"><rect x="1" y="1" width="51.5" height="77" rx="1.5"/><rect x="54" y="1" width="37.5" height="77" rx="1.5"/><rect x="93" y="1" width="37.5" height="77" rx="1.5"/><rect x="132" y="1" width="37.5" height="77" rx="1.5"/></g>
+<g font-size="3.6" font-weight="bold" text-anchor="middle" fill="#fff"><use href="#fA24-num" x="1" y="1"/><text x="6" y="7.8">1</text><use href="#fA24-num" x="54" y="1"/><text x="59" y="7.8">2</text><use href="#fA24-num" x="93" y="1"/><text x="98" y="7.8">3</text><use href="#fA24-num" x="132" y="1"/><text x="137" y="7.8">4</text></g>
+<!-- 1 -->
+<g transform="translate(1,0)">
+<use href="#fA24-jarra" x="6" y="44"/>
+<text x="17" y="60" font-size="3.2" font-weight="bold" text-anchor="middle">1 litro</text>
+<g transform="translate(18,30) rotate(-20)" stroke="#000" stroke-width="0.5" stroke-linejoin="round">
+<rect x="-5" y="-18" width="10" height="18" rx="1.5" fill="#fff"/>
+<path d="M-5 0 L-2 3 L-1 6 L1 6 L2 3 L5 0 Z" fill="#fff"/>
+<path d="M-16 -11.5 L-7 -12.5 L-7 -4 L-16 -4 Z" fill="#ddd"/><path d="M-11 -12 V-4" fill="none" stroke-width="0.3"/>
+<rect x="-7" y="-12.5" width="13" height="8.5" rx="2.5" fill="#ddd"/>
+<path d="M-0.5 -12.5 L-0.5 -4 M2.8 -12.5 L2.8 -4" fill="none" stroke-width="0.3"/>
+</g>
+<use href="#fA24-gota" x="20" y="38.8"/><use href="#fA24-gota" x="20" y="42.3"/>
+<text x="24" y="41.5" font-size="3.6" font-weight="bold">2 gotas</text>
+<path d="M29.5 17 L20.5 19.5" fill="none" stroke="#000" stroke-width="0.3"/>
+<g font-size="2.9"><text x="30" y="14">hipoclorito</text><text x="30" y="17.5">de sódio</text><text x="30" y="21" font-weight="bold">2,5 %</text><text x="4" y="34">luva</text></g>
+</g>
+<!-- 2 -->
+<g transform="translate(54,0)">
+<use href="#fA24-jarra" x="6.5" y="44"/>
+<path d="M29 22 L15.5 57" fill="none" stroke="#000" stroke-width="0.7"/>
+<ellipse cx="15" cy="59" rx="1.4" ry="2.4" transform="rotate(21 15 59)" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M11 62 A7 2.2 0 1 0 22 60.5" fill="none" stroke="#000" stroke-width="0.4" marker-end="url(#fA24-seta)"/>
+<text x="18.75" y="74" font-size="3.6" font-weight="bold" text-anchor="middle">misture bem</text>
+</g>
+<!-- 3 -->
+<g transform="translate(93,0)">
+<circle cx="18.75" cy="40" r="15" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<path d="M18.75 40 L18.75 25 A15 15 0 0 1 18.75 55 Z" fill="#ddd"/>
+<circle cx="18.75" cy="40" r="15" fill="none" stroke="#000" stroke-width="0.6"/>
+<g stroke="#000" stroke-width="0.5"><path d="M18.75 25.5 V28.5 M18.75 54.5 V51.5 M4.25 40 H7.25 M33.25 40 H30.25"/>
+<path d="M18.75 40 V28" stroke-width="0.4"/><path d="M18.75 40 V52" stroke-width="0.7"/></g>
+<circle cx="18.75" cy="40" r="1" fill="#000"/>
+<text x="24.5" y="42" font-size="3.2" font-weight="bold">30</text>
+<text x="18.75" y="74" font-size="3.6" font-weight="bold" text-anchor="middle">espere 30 min</text>
+</g>
+<!-- 4 -->
+<g transform="translate(132,0)">
+<path d="M10.4 40 L27.1 40 L25.5 66 L12 66 Z" fill="#ddd"/>
+<path d="M10 34 L27.5 34 L25.5 66 L12 66 Z" fill="none" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+<text x="18.75" y="74" font-size="3.6" font-weight="bold" text-anchor="middle">beba em até 24 h</text>
+</g>
+<!-- tabela -->
+<text x="1" y="85.5" font-size="3.6" font-weight="bold">Gotas de hipoclorito de sódio 2,5 % = litros × 2</text>
+<g fill="none" stroke="#000" stroke-width="0.35"><rect x="1" y="88" width="168" height="20"/><path d="M1 98 H169 M31 88 V108 M54 88 V108 M77 88 V108 M100 88 V108 M123 88 V108 M146 88 V108"/></g>
+<rect x="1.2" y="88.2" width="29.6" height="19.6" fill="#ddd"/>
+<g font-size="3.4" text-anchor="middle"><text x="16" y="94.3" font-weight="bold">Água</text><text x="16" y="104.3" font-weight="bold">Gotas</text>
+<text x="42.5" y="94.3">1 L</text><text x="65.5" y="94.3">2 L</text><text x="88.5" y="94.3">4 L</text><text x="111.5" y="94.3">8 L</text><text x="134.5" y="94.3">10 L</text><text x="157.5" y="94.3">20 L</text>
+<g font-weight="bold"><text x="42.5" y="104.3">2</text><text x="65.5" y="104.3">4</text><text x="88.5" y="104.3">8</text><text x="111.5" y="104.3">16</text><text x="134.5" y="104.3">20</text><text x="157.5" y="104.3">40</text></g></g>
+</g>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<pattern id="fS16-ret" width="1.4" height="1.4" patternUnits="userSpaceOnUse"><rect width="1.4" height="1.4" fill="#fff"/><circle cx="0.7" cy="0.7" r="0.35" fill="#555"/></pattern>
+<marker id="fS16-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<path id="fS16-membro" d="M2,27 H64 Q75,27 75,34 Q75,41 64,41 H2" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<g id="fS16-maos" stroke="#000" stroke-width="0.45" stroke-linejoin="round">
+<path d="M20,4 L30,13" stroke="#999" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M14,8 L28,19" stroke="#999" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M27,15 H44 Q48,15 48,17.3 Q48,19.6 44,19.6 H27 Z" fill="#ddd"/>
+<path d="M29,10.4 H45 Q49,10.4 49,12.7 Q49,15 45,15 H29 Z" fill="#ddd"/>
+<g fill="#fff"><rect x="25" y="14.6" width="3" height="5.4" rx="0.6"/><rect x="27" y="10" width="3" height="5.4" rx="0.6"/></g>
+</g>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="2.9" fill="#000">
+<g fill="none" stroke="#000" stroke-width="0.4">
+<rect x="0.5" y="2" width="83.5" height="51" rx="1.5"/>
+<rect x="86" y="2" width="83.5" height="51" rx="1.5"/>
+<rect x="0.5" y="56" width="169" height="63.5" rx="1.5"/>
+</g>
+<g font-weight="700" font-size="3.6"><text x="3" y="7.5">1</text><text x="88.5" y="7.5">2</text><text x="3" y="61.5">3</text></g>
+
+<!-- Quadro 1 -->
+<g transform="translate(1,4)">
+<use href="#fS16-membro"/>
+<rect x="28" y="22.2" width="21" height="4.8" fill="url(#fS16-ret)" stroke="#000" stroke-width="0.45"/>
+<path d="M28,24.6 H49" stroke="#000" stroke-width="0.3" fill="none"/>
+<use href="#fS16-maos" transform="translate(0,2.4)"/>
+<g stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fS16-seta)"><path d="M54,10 V19"/><path d="M58,10 V19"/></g>
+<text x="41.5" y="47" text-anchor="middle" font-size="3.6" font-weight="700">aperte firme, sem soltar</text>
+</g>
+
+<!-- Quadro 2 -->
+<g transform="translate(86.5,4)">
+<use href="#fS16-membro"/>
+<rect x="28" y="22.2" width="21" height="4.8" fill="url(#fS16-ret)" stroke="#000" stroke-width="0.45"/>
+<rect x="25" y="17.4" width="27" height="4.8" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<path d="M25,19.8 H52" stroke="#000" stroke-width="0.3" fill="none"/>
+<use href="#fS16-maos" transform="translate(0,-2.4)"/>
+<g stroke="#000" stroke-width="0.3" fill="none"><path d="M52.5,19.8 H60"/><path d="M49.5,25 H60"/></g>
+<text x="61" y="20.8">2º pano</text>
+<text x="61" y="26">1º pano</text>
+<text x="41.5" y="47" text-anchor="middle" font-size="3.6" font-weight="700">não tire o primeiro</text>
+</g>
+
+<!-- Quadro 3 -->
+<g transform="translate(0.5,56)">
+<text x="166" y="6.5" text-anchor="end" font-size="3.6" font-weight="700">torniquete fabricado</text>
+<path d="M4,23 C30,22 70,21 86,21 Q99,20 104,25 C115,25 130,26 140,26 Q152,26 152,31.5 Q152,37 140,37 C130,37 115,38 104,38 Q99,42 86,41 C70,41 30,40 4,39" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M72,22.5 l2,3" stroke="#000" stroke-width="0.6" fill="none"/>
+<circle cx="96" cy="31" r="11" fill="none" stroke="#555" stroke-width="0.4" stroke-dasharray="1.2 0.8"/>
+<path d="M107,13 L101.5,21.5" stroke="#000" stroke-width="0.3" fill="none"/>
+<path d="M104.5,7.5 l3,3 m0,-3 l-3,3" stroke="#000" stroke-width="0.6" stroke-linecap="round" fill="none"/>
+<text x="109" y="10.5" font-weight="700">nunca sobre a junta</text>
+<text x="109" y="14.3">(cotovelo, joelho)</text>
+<rect x="49" y="19" width="7" height="23" rx="0.8" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<rect x="56" y="22.5" width="11" height="5" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<text x="61.5" y="26" text-anchor="middle" font-size="2.9" font-weight="700">14h20</text>
+<rect x="43" y="16.2" width="19" height="2.6" rx="1.3" fill="#555" stroke="#000" stroke-width="0.4" transform="rotate(-12 52.5 17.5)"/>
+<path d="M41,15.8 h3.5 v4 h-3.5" fill="none" stroke="#000" stroke-width="0.6"/>
+<path d="M58,11 A7,4 0 0 0 46,11.5" fill="none" stroke="#000" stroke-width="0.5" marker-end="url(#fS16-seta)"/>
+<g stroke="#000" stroke-width="0.3" fill="none"><path d="M45,11.5 L33,8.5"/><path d="M41,18 L33,17"/></g>
+<text x="32" y="9.5" text-anchor="end">aperte até parar</text>
+<text x="32" y="18" text-anchor="end">trave a haste</text>
+<g stroke="#000" stroke-width="0.4" fill="none"><path d="M52.5,42.5 V48"/><path d="M73,27 V48"/>
+<path d="M53.5,46.5 H72" marker-start="url(#fS16-seta)" marker-end="url(#fS16-seta)"/></g>
+<text x="62.8" y="51.5" text-anchor="middle" font-weight="700">5 a 7 cm</text>
+<text x="62.8" y="55.3" text-anchor="middle">acima do ferimento</text>
+<path d="M75.5,17 L73.8,21.8" stroke="#000" stroke-width="0.3" fill="none"/>
+<text x="76" y="16.5">ferimento</text>
+<text x="4" y="50" font-size="3.6" font-weight="700">nunca solte</text>
+<rect x="112" y="45" width="54" height="13" rx="1" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="139" y="50.5" text-anchor="middle"><tspan font-weight="700">Nunca</tspan> em picada de cobra</text>
+<text x="139" y="54.6" text-anchor="middle">(Cap. S4)</text>
+</g>
+</g>
+</svg>

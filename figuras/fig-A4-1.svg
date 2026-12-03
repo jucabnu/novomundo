@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<marker id="fA41-s" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<pattern id="fA41-ret" width="1.6" height="1.6" patternUnits="userSpaceOnUse"><rect width="1.6" height="1.6" fill="#fff"/><circle cx="0.8" cy="0.8" r="0.35" fill="#555"/></pattern>
+</defs>
+<rect width="170" height="120" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.2" fill="#000">
+<!-- lençol: zona abaixo -->
+<path d="M0,88 Q5,86.5 10,88.4 T20,89.2 T30,90 T40,90.8 T50,91.5 T60,92.3 T70,93 T80,93.8 T90,94.5 T100,95.3 T110,96 T120,96.8 T130,97.5 T140,98.3 T150,99 T160,99.8 T170,100.5 L170,120 L0,120 Z" fill="#ddd" stroke="none"/>
+<path d="M0,88 Q5,86.5 10,88.4 T20,89.2 T30,90 T40,90.8 T50,91.5 T60,92.3 T70,93 T80,93.8 T90,94.5 T100,95.3 T110,96 T120,96.8 T130,97.5 T140,98.3 T150,99 T160,99.8 T170,100.5" fill="none" stroke="#000" stroke-width="0.5"/>
+<text x="166" y="106" text-anchor="end">lençol freático — nível mais alto do ano</text>
+<!-- casa -->
+<g stroke="#000" stroke-width="0.5">
+<rect x="74" y="38" width="22" height="14" fill="#fff"/>
+<path d="M71,39 L85,29 L99,39 Z" fill="#fff"/>
+<rect x="83" y="44" width="5" height="8" fill="#999"/>
+<rect x="77" y="41" width="4" height="4" fill="#fff"/>
+</g>
+<!-- latrina (casinha) -->
+<g stroke="#000" stroke-width="0.5">
+<rect x="134" y="46" width="12" height="12" fill="#fff"/>
+<path d="M132.5,46.5 L140,41 L147.5,46.5 Z" fill="#fff"/>
+<rect x="138" y="50" width="4" height="8" fill="#999"/>
+</g>
+<!-- solo -->
+<path d="M0,39.3 L170,62.7 L170,100.5 L0,88 Z" fill="#fff" stroke="none"/>
+<path d="M0,88 Q5,86.5 10,88.4 T20,89.2 T30,90 T40,90.8 T50,91.5 T60,92.3 T70,93 T80,93.8 T90,94.5 T100,95.3 T110,96 T120,96.8 T130,97.5 T140,98.3 T150,99 T160,99.8 T170,100.5" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M0,39.3 L170,62.7" fill="none" stroke="#000" stroke-width="0.6"/>
+<!-- poço -->
+<g stroke="#000" stroke-width="0.5">
+<path d="M22,42.5 L22,92 M28,43.3 L28,92" fill="none"/>
+<rect x="22" y="87" width="6" height="5" fill="#999" stroke="none"/>
+<rect x="20" y="38.5" width="10" height="4.5" fill="#fff"/>
+<rect x="19" y="37" width="12" height="1.5" fill="#000"/>
+</g>
+<text x="25" y="34" text-anchor="middle">poço com tampa</text>
+<!-- fossa -->
+<g stroke="#000" stroke-width="0.5">
+<path d="M135,58 L135,78 L145,78 L145,59.4" fill="none"/>
+<rect x="135" y="70" width="10" height="8" fill="url(#fA41-ret)" stroke="none"/>
+</g>
+<text x="149" y="73">fossa</text>
+<text x="85" y="58" text-anchor="middle">casa</text>
+<text x="140" y="38" text-anchor="middle">latrina</text>
+<!-- cotas -->
+<g stroke="#000" stroke-width="0.35" fill="none">
+<path d="M25,33 V15 M140,34.5 V15 M85,28 V25" stroke-dasharray="1 1" stroke="#555"/>
+<path d="M26,15 H139" marker-start="url(#fA41-s)" marker-end="url(#fA41-s)"/>
+<path d="M86,25 H139" marker-start="url(#fA41-s)" marker-end="url(#fA41-s)"/>
+<path d="M146,78 H133 M146,98.2 H124" stroke-dasharray="1 1" stroke="#555"/>
+<path d="M128,79 V97.2" marker-start="url(#fA41-s)" marker-end="url(#fA41-s)"/>
+</g>
+<text x="82.5" y="12" text-anchor="middle" font-weight="bold" font-size="3.6">30 m ou mais</text>
+<text x="82.5" y="19.5" text-anchor="middle" font-size="2.9" fill="#555">OMS e Funasa: 15 m</text>
+<text x="112.5" y="23" text-anchor="middle" font-weight="bold">até 50 m</text>
+<text x="126" y="86.5" text-anchor="end" font-weight="bold">2 m ou mais</text>
+<text x="126" y="90.5" text-anchor="end" font-size="2.9" fill="#555">Sphere: 1,5 m</text>
+<!-- declive -->
+<text x="3" y="49">mais alto</text>
+<text x="167" y="57" text-anchor="end">mais baixo</text>
+<path d="M40,58 L70,62.1" stroke="#000" stroke-width="0.4" fill="none" marker-end="url(#fA41-s)"/>
+<text x="55" y="66" text-anchor="middle" font-size="2.9">terreno desce</text>
+<!-- quadro rocha -->
+<rect x="4" y="101" width="84" height="17" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M7,114 L8,106 L13,104 L18,106 L19,114 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M12,104.3 L11,108 L13,110 L12,114 M16,105.3 L15.5,108.5" fill="none" stroke="#000" stroke-width="0.35"/>
+<g font-size="2.9"><text x="22" y="106">pedra rachada ou calcário: distância maior</text>
+<text x="22" y="110">— sem número na fonte;</text>
+<text x="22" y="114">areia grossa e cascalho: risco maior</text></g>
+</g>
+</svg>

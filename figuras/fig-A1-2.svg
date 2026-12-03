@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<marker id="fA12-seta" viewBox="0 0 6 6" refX="6" refY="3" markerUnits="userSpaceOnUse" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+<marker id="fA12-pt" viewBox="0 0 6 6" refX="6" refY="3" markerUnits="userSpaceOnUse" markerWidth="2" markerHeight="2" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<g fill="#fff" stroke="#000" stroke-width="0.5"><rect x="2" y="2" width="34" height="66" rx="1.5"/><rect x="46" y="2" width="34" height="66" rx="1.5"/><rect x="90" y="2" width="34" height="66" rx="1.5"/><rect x="134" y="2" width="34" height="66" rx="1.5"/></g>
+<g font-size="3.6" font-weight="700" text-anchor="middle"><text x="19" y="9">Proteger a fonte</text><text x="63" y="9">Clarear</text><text x="107" y="9">Desinfetar</text><text x="151" y="9">Guardar tampado</text></g>
+<g stroke="#000" stroke-width="0.6" fill="none" marker-end="url(#fA12-seta)"><path d="M37 35 H45.5"/><path d="M81 35 H89.5"/><path d="M125 35 H133.5"/></g>
+<g stroke="#000" stroke-width="0.4">
+<!-- 1 proteger a fonte -->
+<path d="M2.3 50 L35.7 60.4 V67.7 H2.3 Z" fill="#ddd" stroke="none"/>
+<path d="M2.3 50 L35.7 60.4" fill="none" stroke-width="0.5"/>
+<path d="M5 50.9 V43 M17 54.6 V45 M5 44.5 L17 46.5 M5 48 L17 50.5" fill="none"/>
+<rect x="8" y="47" width="6" height="5.6" fill="#fff"/><rect x="7.3" y="45.6" width="7.4" height="1.4" fill="#555"/>
+<path d="M26 51 L30 47.5 L34 51 Z" fill="#ddd"/><rect x="27" y="51" width="6" height="8.2" fill="#fff"/><rect x="29" y="54.6" width="2" height="4.6" fill="#555"/>
+<path d="M11 38 H30" fill="none" marker-start="url(#fA12-pt)" marker-end="url(#fA12-pt)"/>
+<path d="M11 36.5 V44 M30 36.5 V46" fill="none" stroke="#999" stroke-width="0.25"/>
+<!-- 2 clarear -->
+<path d="M50 36 Q49 36 49 40 V58 Q49 60 51 60 H59 Q61 60 61 58 V40 Q61 36 60 36 Z" fill="#fff"/>
+<path d="M51 32.5 H59 V36 H51 Z" fill="#fff"/>
+<path d="M49.2 41 H60.8" fill="none" stroke="#555"/>
+<path d="M49.2 54 H60.8 V58 Q60.8 59.8 59 59.8 H51 Q49.2 59.8 49.2 58 Z" fill="#999" stroke="none"/>
+<g fill="#555" stroke="none"><circle cx="52" cy="47" r="0.4"/><circle cx="55.5" cy="50" r="0.4"/><circle cx="58" cy="46" r="0.4"/><circle cx="53.5" cy="52" r="0.4"/><circle cx="57" cy="52.5" r="0.4"/></g>
+<path d="M66 48 L67.5 60 H75.5 L77 48 Z" fill="#fff"/>
+<path d="M64.5 47.5 Q71.5 54 78.5 47.5 Q71.5 50.5 64.5 47.5 Z" fill="#ddd"/>
+<path d="M64.5 47.5 L64 51 M78.5 47.5 L79 51" fill="none" stroke="#555"/>
+<path d="M68 56 H75" fill="none" stroke="#999"/>
+<g transform="rotate(35 68 38)"><path d="M64 33 H71 V42 H64 Z" fill="#fff"/><path d="M71 35 h1.5 v4 H71" fill="none"/></g>
+<path d="M71.6 41.6 Q71.2 45 71.5 50" fill="none" stroke="#555"/>
+<!-- 3 desinfetar -->
+<path d="M96 33 Q95 31.5 96 30 M98.5 33 Q97.5 31.5 98.5 30 M101 33 Q100 31.5 101 30" fill="none" stroke="#555"/>
+<rect x="93" y="38.5" width="11" height="8" fill="#fff"/><path d="M92.2 37.8 H104.8 M91 39.5 H93 M104 39.5 H106" fill="none" stroke-width="0.6"/>
+<g fill="#fff"><circle cx="96" cy="36.4" r="0.8"/><circle cx="98.8" cy="35.8" r="0.9"/><circle cx="101.4" cy="36.5" r="0.7"/></g>
+<rect x="113.6" y="31.5" width="2.8" height="2" fill="#000"/>
+<path d="M113.5 33.5 H116.5 V35.5 L118.8 37.5 V47.5 H111.2 V37.5 L113.5 35.5 Z" fill="#fff"/>
+<rect x="111.2" y="40" width="7.6" height="4" fill="#ddd"/>
+<path d="M117 38.5 H120.5 Q122.5 38.5 122.5 40.5 V45 Q122.5 47 120.5 47 H117 Z" fill="#999"/>
+<path d="M117 41.2 H119.5 M117 43.8 H119.5" fill="none" stroke="#555"/>
+<rect x="122.5" y="39.5" width="1.2" height="6.5" fill="#555" stroke="none"/>
+<g fill="#000" stroke="none"><circle cx="95" cy="60" r="2.2"/></g>
+<path d="M95 55.8 V56.8 M95 63.2 V64.2 M90.8 60 H91.8 M98.2 60 H99.2 M92 57 L92.7 57.7 M98 57 L97.3 57.7 M92 63 L92.7 62.3 M98 63 L97.3 62.3" fill="none"/>
+<path d="M102 58 H116 Q117.5 58 117.5 59.5 V60.5 Q117.5 62 116 62 H102 Q101 62 101 61 V59 Q101 58 102 58 Z" fill="#fff"/>
+<path d="M117.5 59.2 H119.5 V60.8 H117.5" fill="#fff"/><rect x="119.5" y="58.8" width="1.6" height="2.4" fill="#000"/>
+<path d="M100 62.5 H122" fill="none" stroke="#555"/>
+<!-- 4 guardar tampado -->
+<path d="M140 34 Q140 30 144 30 H147 V27.5 H151 V30 H158 Q162 30 162 34 V60 Q162 62 160 62 H142 Q140 62 140 60 Z" fill="#fff" stroke-width="0.5"/>
+<path d="M140.2 40 H161.8 V60 Q161.8 61.8 160 61.8 H142 Q140.2 61.8 140.2 60 Z" fill="#ddd" stroke="none"/>
+<path d="M140.2 40 H161.8" fill="none" stroke="#555"/>
+<rect x="146.5" y="25" width="5" height="2.5" fill="#000"/>
+<rect x="162" y="54" width="3.4" height="1.8" fill="#fff"/><rect x="163.8" y="55.8" width="1.6" height="2.4" fill="#fff"/><path d="M164.6 54 V52" fill="none" stroke-width="0.6"/>
+<path d="M144 19.6 L148.3 24.5 M163.5 62.8 L164.5 58.6" fill="none" stroke="#555" stroke-width="0.3"/>
+</g>
+<g font-size="2.9">
+<text x="20.5" y="35.5" text-anchor="middle" font-weight="700">30 m ou mais</text>
+<text x="11" y="64.5" text-anchor="middle">poço</text><text x="30" y="65.5" text-anchor="middle">latrina</text>
+<text x="54" y="65" text-anchor="middle">decantar</text><text x="70.6" y="65" text-anchor="middle">coar no pano</text>
+<text x="98.5" y="53" text-anchor="middle">ferver</text><text x="116" y="53" text-anchor="middle">hipoclorito</text><text x="107" y="66.4" text-anchor="middle">garrafa ao sol</text>
+<text x="136" y="18.8">boca estreita</text><text x="165.5" y="66.4" text-anchor="end">torneira</text>
+</g>
+<text x="85" y="76" font-size="3.3" text-anchor="middle">Se uma barreira falhar, as outras ainda seguram.</text>
+</g>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<path id="fS31-gota" d="M0,-1.8 C1,-0.4 1.1,0.5 0,1.1 C-1.1,0.5 -1,-0.4 0,-1.8Z" fill="#fff" stroke="#000" stroke-width="0.35"/>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<rect x="4" y="3" width="162" height="11" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<text x="85" y="10" font-size="3.8" text-anchor="middle">Confusa, estranha, desmaiou ou convulsionou no calor? <tspan font-weight="bold">Ligue 192</tspan></text>
+<g stroke="#000" stroke-width="0.6">
+<rect x="4" y="80" width="54" height="28" fill="#fff"/>
+<rect x="58" y="66" width="54" height="42" fill="#fff"/>
+<rect x="112" y="52" width="54" height="56" fill="#ddd"/>
+</g>
+<g font-size="3.2">
+<text x="8" y="86.5" font-size="3.8" font-weight="bold">1. Cãibra</text>
+<text x="8" y="92">Pare, sombra,</text>
+<text x="8" y="96">água aos goles.</text>
+<text x="8" y="101">Mais de 1 hora →</text>
+<text x="8" y="105"><tspan font-weight="bold">atendimento</tspan></text>
+<text x="62" y="72.5" font-size="3.8" font-weight="bold">2. Exaustão</text>
+<text x="62" y="78">Fresco, panos frios,</text>
+<text x="62" y="82">pernas para cima.</text>
+<text x="62" y="87">Não melhorou em</text>
+<text x="62" y="91">30 min → <tspan font-weight="bold">atendimento</tspan></text>
+<text x="116" y="58.5" font-size="3.8" font-weight="bold">3. Insolação</text>
+<text x="116" y="72" font-size="8" font-weight="bold">192</text>
+<text x="116" y="78">Ligue já.</text>
+<text x="116" y="86">39 °C ou mais,</text>
+<text x="116" y="90">se houver termômetro</text>
+</g>
+<text x="4" y="115" font-size="3.2" font-style="italic">Pele seca ou úmida: a pele não decide.</text>
+</g>
+<g fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="3">
+<path d="M28,79 L30,68 L35,72 L33.5,78.5"/>
+<path d="M33,58 L37.5,66 L34.5,74.5"/>
+</g>
+<path d="M30,68 L33,58" stroke-width="4"/>
+<path d="M37,74 l2,-1 l-0.6,2 l2,-1 M37.5,77.5 l2,-0.5 l-0.8,1.6 l2,-0.6" stroke-width="0.4"/>
+<g stroke-width="3">
+<path d="M77,64 L85,56 L92,64.5"/>
+<path d="M75,51 L84,55"/></g>
+<path d="M77,63.5 L75,51" stroke-width="4"/>
+<path d="M124,49.5 L142,49.5" stroke-width="4"/>
+<path d="M142,49.5 L159,50 M128,50 L138,50.5" stroke-width="3"/>
+<path d="M130,40 L127,45 L134,41" fill="#fff" stroke-width="0.4"/>
+</g>
+<g fill="#000">
+<circle cx="35" cy="53" r="3.2"/>
+<circle cx="74.5" cy="46" r="3.2"/>
+<circle cx="120" cy="48.5" r="3.2"/>
+</g>
+<ellipse cx="134" cy="35" rx="7" ry="5.5" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M130,40.4 L134,40.4" stroke="#fff" stroke-width="1" fill="none"/>
+<text x="134" y="37.6" font-size="7" font-weight="bold" text-anchor="middle" fill="#000" font-family="'Source Sans 3', Helvetica, Arial, sans-serif">?</text>
+<use href="#fS31-gota" x="40" y="51"/>
+<use href="#fS31-gota" x="31" y="49"/>
+<use href="#fS31-gota" x="69.5" y="45"/>
+<use href="#fS31-gota" x="79.5" y="44"/>
+<use href="#fS31-gota" x="80" y="49.5"/>
+</svg>

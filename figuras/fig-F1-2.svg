@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="110mm" viewBox="0 0 170 110" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fF12-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<marker id="fF12-setag" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#555"/></marker>
+<g id="fF12-lenha" stroke="#000" stroke-width="0.45">
+<path d="M-16,-4 L16,-4 L16,4 L-16,4 Q-18,0 -16,-4 Z" fill="#fff"/>
+<ellipse cx="16" cy="0" rx="2" ry="4" fill="#fff"/>
+<ellipse cx="16" cy="0" rx="0.8" ry="1.8" fill="#fff" stroke-width="0.35"/>
+</g>
+<path id="fF12-vapor" d="M0,0 c-1.5,-2 1.5,-4 0,-6 s1.5,-4 0,-6 s1.5,-4 0,-6" fill="none" stroke="#555" stroke-width="0.35"/>
+<g id="fF12-quadro">
+<rect x="0" y="0" width="46" height="62" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<line x1="3" y1="51" x2="43" y2="51" stroke="#999" stroke-width="0.35"/>
+</g>
+<circle id="fF12-num" r="3.6" fill="#000"/>
+</defs>
+<rect width="170" height="110" fill="#fff"/>
+<use href="#fF12-quadro" x="3" y="6"/>
+<use href="#fF12-quadro" x="62" y="6"/>
+<use href="#fF12-quadro" x="121" y="6"/>
+<!-- setas 1 -> 2 -> 3 -->
+<g stroke="#000" stroke-width="0.5" fill="none">
+<path d="M51,37 L59.5,37" marker-end="url(#fF12-seta)"/>
+<path d="M110,37 L118.5,37" marker-end="url(#fF12-seta)"/>
+</g>
+<!-- numeros -->
+<use href="#fF12-num" x="9" y="12"/><use href="#fF12-num" x="68" y="12"/><use href="#fF12-num" x="127" y="12"/>
+<g font-size="4.6" font-weight="700" fill="#fff" text-anchor="middle">
+<text x="9" y="13.6">1</text><text x="68" y="13.6">2</text><text x="127" y="13.6">3</text>
+</g>
+<!-- 1 secar: vapor, sem chama -->
+<use href="#fF12-lenha" x="25" y="42"/>
+<use href="#fF12-vapor" x="17" y="36"/><use href="#fF12-vapor" x="25" y="35"/><use href="#fF12-vapor" x="33" y="36"/>
+<!-- 2 gases queimando: chama na superficie + setas de gas -->
+<use href="#fF12-lenha" x="84" y="42"/>
+<g fill="#fff" stroke="#000" stroke-width="0.45" stroke-linejoin="round">
+<path d="M71,38 C68,33 71,29 72,25 C73,29 76,31 75,38 Z"/>
+<path d="M77,38 C74,31 78,25 80,20 C81,26 86,30 82,38 Z"/>
+<path d="M85,38 C83,31 87,27 88,22 C90,28 93,32 90,38 Z"/>
+<path d="M92,38 C90,33 94,30 95,26 C96,30 99,33 97,38 Z"/>
+</g>
+<g stroke="#555" stroke-width="0.5" fill="none" marker-end="url(#fF12-setag)">
+<path d="M67.5,42 L63.5,42"/>
+<path d="M78,46.5 L76,50"/>
+<path d="M90,46.5 L92,50"/>
+<path d="M102.5,42 L106.5,42"/>
+</g>
+<!-- 3 brasa: contorno com pontinhos, sem chama e sem fumaca -->
+<use href="#fF12-lenha" x="143" y="42"/>
+<g fill="#000">
+<circle cx="130" cy="40" r="0.5"/><circle cx="133" cy="43" r="0.5"/><circle cx="136" cy="40.5" r="0.5"/><circle cx="139" cy="43.5" r="0.5"/>
+<circle cx="142" cy="40" r="0.5"/><circle cx="145" cy="42.5" r="0.5"/><circle cx="148" cy="40.2" r="0.5"/><circle cx="151" cy="43.2" r="0.5"/>
+<circle cx="154" cy="40.6" r="0.5"/><circle cx="131.5" cy="44.5" r="0.5"/><circle cx="143.5" cy="44.6" r="0.5"/><circle cx="155.5" cy="44" r="0.5"/>
+<circle cx="138" cy="39" r="0.5"/><circle cx="150" cy="38.8" r="0.5"/>
+</g>
+<!-- titulos -->
+<g font-size="4.6" font-weight="700" fill="#000" text-anchor="middle">
+<text x="26" y="63">secar</text>
+<text x="85" y="63">gases queimando</text>
+<text x="144" y="63">brasa</text>
+</g>
+<g font-size="3.4" fill="#555" text-anchor="middle">
+<text x="26" y="54.5">vapor, sem chama</text>
+<text x="85" y="54.5">chama na superfície</text>
+<text x="144" y="54.5">sem chama, sem fumaça</text>
+</g>
+<!-- aviso -->
+<path d="M144,68 L144,77" stroke="#000" stroke-width="0.45" fill="none"/>
+<rect x="60" y="77" width="107" height="27" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<path d="M73,82 L80.5,95 L65.5,95 Z" fill="#fff" stroke="#000" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M73,86 L73,91" stroke="#000" stroke-width="0.8" fill="none"/>
+<circle cx="73" cy="93" r="0.5" fill="#000"/>
+<text x="86" y="88" font-size="5" font-weight="700" fill="#000">não se vê: monóxido</text>
+<text x="86" y="96" font-size="4.2" fill="#000">nunca dentro de casa ou barraca</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fF45-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<g id="fF45-em">
+<circle cx="0" cy="-34.5" r="3.3" fill="#000"/>
+<path d="M-4,-30 Q0,-31.5 4,-30 L4.5,-15.5 L2.6,-15.5 L2,0 L.3,0 L0,-12 L-.3,0 L-2,0 L-2.6,-15.5 L-4.5,-15.5 Z" fill="#000"/>
+<path d="M-4.3,-29.5 L-5.5,-16 M4.3,-29.5 L5.5,-16" stroke="#000" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+</g>
+<g id="fF45-dt">
+<circle cx="-17.5" cy="-3.2" r="3.1" fill="#000"/>
+<path d="M-14,-6 Q-13.5,-6.4 -3,-6 L2,-5.5 L19,-4.6 L19.5,-0.2 L2,0 L-14,-.2 Q-14.7,-3 -14,-6 Z M18.4,-4.6 L19,-8 L20.4,-7.6 L20,-1 Z" fill="#000"/>
+</g>
+<path id="fF45-ch" d="M-1.5,0 q-1,-1.6 0,-3 q1,-1.2 0,-2.6 M.5,0 q-1,-2 0,-3.6 q1,-1.4 0,-3 M2.5,0 q-1,-1.6 0,-2.8 q1,-1 0,-2.2" fill="none" stroke="#000" stroke-width=".45" stroke-linecap="round"/>
+<ellipse id="fF45-pe" cx="0" cy="0" rx="1.4" ry="2.8" fill="#fff" stroke="#000" stroke-width=".4"/>
+</defs>
+<rect width="170" height="120" fill="#fff"/>
+<g fill="none" stroke="#000" stroke-width=".4">
+<rect x="1" y="1" width="55" height="53"/><rect x="57.5" y="1" width="55" height="53"/><rect x="114" y="1" width="55" height="53"/>
+<rect x="1" y="56" width="83.5" height="53"/><rect x="86" y="56" width="83" height="53"/>
+</g>
+<g stroke="#000" stroke-width=".5"><path d="M1,48 H56 M57.5,48 H112.5 M114,48 H169 M1,102 H84.5 M86,102 H169"/></g>
+<g font-size="3.4" font-weight="bold" text-anchor="middle" fill="#000">
+<text x="28.5" y="7">1. Pare</text><text x="85" y="7">2. Deite</text><text x="141.5" y="7">3. Cubra o rosto</text>
+<text x="42.8" y="62">4. Role</text><text x="127.5" y="62">5. Quem ajuda</text>
+</g>
+<!-- 1 pare -->
+<use href="#fF45-em" transform="translate(18,48)"/>
+<use href="#fF45-ch" transform="translate(25.5,33)"/>
+<path d="M14.5,48.6 H21.5" stroke="#000" stroke-width=".9" fill="none"/>
+<use href="#fF45-pe" transform="translate(40,43) rotate(15)"/><use href="#fF45-pe" transform="translate(47,36) rotate(15)"/>
+<path d="M33,44 H36.5 M33,41.5 H35.5 M40,37 H43.5 M40,34.5 H42.5" stroke="#999" stroke-width=".4" fill="none"/>
+<path d="M34,30 L52,46 M34,46 L52,30" stroke="#000" stroke-width=".7" fill="none"/>
+<!-- 2 deite -->
+<use href="#fF45-dt" transform="translate(85,48)"/>
+<use href="#fF45-ch" transform="translate(99,42.6)"/>
+<!-- 3 cubra -->
+<use href="#fF45-dt" transform="translate(141.5,48)"/>
+<use href="#fF45-ch" transform="translate(155.5,42.6)"/>
+<path d="M129.5,43 L127,39.5 L124,43.6 M131.5,43.2 L129.5,40.5 L126,44.6" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M129.5,43 L127,39.5 L124,43.6 M131.5,43.2 L129.5,40.5 L126,44.6" stroke="#000" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="141.5" y="12" font-size="3.2" text-anchor="middle" fill="#000">com as mãos</text>
+<!-- 4 role -->
+<use href="#fF45-dt" transform="translate(42.8,102)"/>
+<use href="#fF45-ch" transform="translate(56.8,96.6)"/>
+<path d="M24,91 Q42.8,80 62,91" stroke="#000" stroke-width=".6" fill="none" marker-start="url(#fF45-seta)" marker-end="url(#fF45-seta)"/>
+<g font-size="3.2" text-anchor="middle" fill="#000"><text x="42.8" y="68">de um lado para o outro</text><text x="42.8" y="73" font-weight="bold">até o fogo apagar</text></g>
+<!-- 5 quem ajuda -->
+<use href="#fF45-dt" transform="translate(130,102)"/>
+<path d="M159,90 L165.5,88 L158,74.5 L152.5,78 Z M159.5,89 L160,102 H162.5 L163,89 Z M162.5,89 L165,102 H167.2 L165.5,88 Z" fill="#000"/>
+<circle cx="151" cy="73" r="3.1" fill="#000"/>
+<path d="M154,77.5 L149,93 M156.5,77 L152.5,93.5" stroke="#000" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<path d="M116,102 L115.5,95.5 Q122,92 134,92.5 Q146,92.5 152,94 L153,102 Z" fill="#999" stroke="#000" stroke-width=".45"/>
+<text x="104" y="84" font-size="3.2" fill="#000">cobertor</text>
+<path d="M112,85 L124,92" stroke="#555" stroke-width=".35" fill="none"/>
+<text x="85" y="116" font-size="3.6" text-anchor="middle" fill="#000">Depois: Cap. S2, Parte 3, e atendimento.</text>
+</svg>

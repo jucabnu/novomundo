@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="82mm" viewBox="0 0 170 82">
+<defs>
+<marker id="fA47-s" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<pattern id="fA47-solo" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="3" fill="#fff"/><path d="M0,0 V3" stroke="#ddd" stroke-width="0.25"/></pattern>
+<pattern id="fA47-lixo" width="1.4" height="1.4" patternUnits="userSpaceOnUse"><rect width="1.4" height="1.4" fill="#ddd"/><circle cx="0.7" cy="0.7" r="0.4" fill="#555"/></pattern>
+<g id="fA47-post" stroke="#000" stroke-width="0.4"><rect x="-0.6" y="-10" width="1.2" height="10" fill="#555"/></g>
+</defs>
+<rect width="170" height="82" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.2" fill="#000">
+<!-- solo -->
+<rect x="0" y="40" width="170" height="42" fill="url(#fA47-solo)"/>
+<path d="M154,40.2 Q161,47 168,40.2 Z" fill="#ddd" stroke="none"/>
+<path d="M0,40 H34 M64,40 H107 M137,40 H153 Q161,48.5 169,40 H170" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M157,41.8 q1,-0.6 2,0 t2,0 t2,0 t2,0" fill="none" stroke="#000" stroke-width="0.3"/>
+<path d="M0,74 H170" fill="none" stroke="#555" stroke-width="0.4" stroke-dasharray="2 1.2"/>
+<text x="168" y="78.5" text-anchor="end" font-size="2.9">lençol de água</text>
+<!-- vala aberta -->
+<g stroke="#000" stroke-width="0.4">
+<rect x="34" y="40" width="30" height="22" fill="#fff" stroke="none"/>
+<rect x="34" y="56" width="30" height="6" fill="url(#fA47-lixo)"/>
+<rect x="34" y="52" width="30" height="4" fill="#999"/>
+<rect x="34" y="47" width="30" height="5" fill="url(#fA47-lixo)"/>
+<rect x="34" y="44" width="30" height="3" fill="#999"/>
+<path d="M34,40 V62 H64 V40" fill="none" stroke-width="0.5"/>
+</g>
+<text x="45" y="22" text-anchor="middle" font-size="3.6" font-weight="bold">vala aberta</text>
+<!-- rotulos camadas -->
+<g fill="none" stroke="#000" stroke-width="0.35"><path d="M33.5,45.5 L22,48.5"/><path d="M33.5,59 L22,61"/><path d="M44,38 L46,42.5"/></g>
+<text x="21" y="47" text-anchor="end" font-size="2.9">20 cm ou mais</text>
+<text x="21" y="50.5" text-anchor="end" font-size="2.9">de terra a cada</text>
+<text x="21" y="54" text-anchor="end" font-size="2.9">despejo</text>
+<text x="21" y="62" text-anchor="end" font-size="2.9">lixo</text>
+<text x="42" y="37" text-anchor="middle" font-size="2.9">borda livre</text>
+<!-- 1,5 m -->
+<path d="M58,62.8 V73.2" fill="none" stroke="#000" stroke-width="0.4" marker-start="url(#fA47-s)" marker-end="url(#fA47-s)"/>
+<rect x="66" y="64.5" width="31" height="7.5" fill="#fff"/>
+<text x="67" y="67.3" font-size="2.9">1,5 m ou mais</text>
+<text x="67" y="70.8" font-size="2.9">até o lençol</text>
+<path d="M66.5,68.5 H58.5" fill="none" stroke="#000" stroke-width="0.35"/>
+<!-- cerca -->
+<g><use href="#fA47-post" x="26" y="40"/><use href="#fA47-post" x="82" y="40"/></g>
+<g fill="none" stroke="#555" stroke-width="0.3"><path d="M20,33 H32 M20,36.5 H32 M76,33 H88 M76,36.5 H88"/></g>
+<text x="88" y="29" text-anchor="middle" font-size="2.9">cerca</text>
+<!-- pessoa de luvas e botas, fora da vala -->
+<g fill="#555"><circle cx="75" cy="21" r="2.3"/><path d="M72.6,24 H77.4 L77,32 H73 Z"/><path d="M73,31.5 H74.8 V40 H73 Z M75.2,31.5 H77 V40 H75.2 Z"/></g>
+<g fill="#000"><rect x="72.6" y="37" width="2.6" height="3"/><rect x="75" y="37" width="2.6" height="3"/></g>
+<path d="M73,25 L68.5,28.5" fill="none" stroke="#555" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="68.2" cy="28.8" r="0.9" fill="#000"/>
+<g transform="rotate(-50 66 29)" stroke="#000" stroke-width="0.4"><path d="M62,26 H70 L69,33 H63 Z" fill="#fff"/></g>
+<path d="M62.8,25.5 L61,21.5" fill="none" stroke="#000" stroke-width="0.6"/>
+<g fill="#555"><circle cx="61" cy="33" r="0.5"/><circle cx="60" cy="36" r="0.5"/><circle cx="61.5" cy="38" r="0.5"/></g>
+<text x="81" y="20" font-size="2.9">luvas e botas;</text>
+<text x="81" y="23.5" font-size="2.9">balde com tampa</text>
+<!-- vala fechada -->
+<g stroke="#000" stroke-width="0.4">
+<rect x="107" y="56" width="30" height="6" fill="url(#fA47-lixo)"/>
+<rect x="107" y="52" width="30" height="4" fill="#999"/>
+<rect x="107" y="47" width="30" height="5" fill="url(#fA47-lixo)"/>
+<path d="M107,40 V47 H137 V40 Z" fill="#999"/>
+<path d="M104,40 Q122,26 140,40 Z" fill="#999"/>
+<path d="M107,40 V62 H137 V40" fill="none" stroke-width="0.5"/>
+</g>
+<text x="122" y="16" text-anchor="middle" font-size="3.6" font-weight="bold">vala fechada</text>
+<path d="M144,33 V39.5" fill="none" stroke="#000" stroke-width="0.35" marker-start="url(#fA47-s)" marker-end="url(#fA47-s)"/>
+<path d="M139,33 H146" fill="none" stroke="#000" stroke-width="0.3" stroke-dasharray="0.8 0.6"/>
+<text x="147" y="35.5" font-size="2.9">monte de</text>
+<text x="147" y="39" font-size="2.9">50 cm ou mais</text>
+<!-- chuva escorrendo -->
+<g fill="none" stroke="#555" stroke-width="0.3"><path d="M115,20 L114,23 M120,19.5 L119,22.5 M125,20 L124,23 M130,20.5 L129,23.5"/></g>
+<g fill="none" stroke="#000" stroke-width="0.4" marker-end="url(#fA47-s)"><path d="M117,30 Q111,34 106,39"/><path d="M127,30 Q133,34 138,39"/></g>
+<text x="122" y="27.5" text-anchor="middle" font-size="2.9">chuva escorre</text>
+<!-- casas e agua com distancias -->
+<g stroke="#000" stroke-width="0.4"><path d="M2,40 V32 L7,28 L12,32 V40 Z" fill="#fff"/><rect x="5.5" y="35" width="3" height="5" fill="#999"/></g>
+<path d="M7,25 V12 M34,24 V12" fill="none" stroke="#999" stroke-width="0.3" stroke-dasharray="0.8 0.6"/>
+<path d="M7.8,13 H33.2" fill="none" stroke="#000" stroke-width="0.4" marker-start="url(#fA47-s)" marker-end="url(#fA47-s)"/>
+<text x="3" y="6" font-size="2.9">15 m ou mais das casas</text>
+<text x="3" y="9.5" font-size="2.9" fill="#555">(Funasa: 5 m)</text>
+<text x="169" y="51" text-anchor="end" font-size="2.9">fonte de água</text>
+<path d="M137,12 V24 M161,12 V30" fill="none" stroke="#999" stroke-width="0.3" stroke-dasharray="0.8 0.6"/>
+<path d="M137.8,13 H160.2" fill="none" stroke="#000" stroke-width="0.4" marker-start="url(#fA47-s)" marker-end="url(#fA47-s)"/>
+<text x="168" y="6" text-anchor="end" font-size="2.9">15 m ou mais da água</text>
+<!-- aviso -->
+<text x="122" y="70" text-anchor="middle" font-size="2.9" font-weight="bold">não queime lixo</text>
+</g>
+</svg>

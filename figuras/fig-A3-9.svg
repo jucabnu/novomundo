@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<g id="fA39-tela"><path d="M-1.6,0 h3.2 M-1.2,-0.6 v1.2 M0,-0.6 v1.2 M1.2,-0.6 v1.2" stroke="#000" stroke-width="0.3" fill="none"/></g>
+<circle id="fA39-num" r="2.7" fill="#000"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="2.9" fill="#000">
+<!-- chão do quintal -->
+<path d="M2,70 L118,70 L120,76 L2,76 Z" fill="#ddd"/>
+<line x1="2" y1="70" x2="120" y2="70" stroke="#000" stroke-width="0.5"/>
+
+<g stroke="#000" stroke-width="0.4">
+<!-- casa com laje -->
+<rect x="4" y="36" width="32" height="34" fill="#fff"/>
+<rect x="3" y="32" width="34" height="4" fill="#999"/>
+<rect x="9" y="50" width="8" height="20" fill="#ddd"/>
+<rect x="22" y="44" width="9" height="8" fill="#fff"/>
+<!-- caixa-d'água fechada -->
+<rect x="10" y="22" width="12" height="10" fill="#fff"/>
+<rect x="9" y="20.5" width="14" height="1.8" fill="#555"/>
+<path d="M10,25 H6.5 V28.5" fill="none" stroke-width="0.6"/>
+<!-- puxadinho com telhado e calha -->
+<rect x="36" y="46" width="24" height="24" fill="#fff"/>
+<path d="M35,40 L62,45 L62,46.5 L35,41.5 Z" fill="#999"/>
+<path d="M60.5,46 v2.2 h3.5 v-2.2" fill="#fff"/>
+<path d="M63,48.2 V70" fill="none" stroke-width="0.6"/>
+<rect x="44" y="54" width="9" height="8" fill="#fff"/>
+<!-- balde tampado e bacia tampada (passo 59: cobertos e secos) -->
+<path d="M66.5,62 L68,70 H74 L75.5,62 Z" fill="#fff"/>
+<rect x="65.6" y="60.4" width="10.8" height="1.8" fill="#555"/>
+<path d="M77.2,65.6 L78.6,70 H84.4 L85.8,65.6 Z" fill="#fff"/>
+<rect x="76.4" y="64" width="10.2" height="1.8" fill="#555"/>
+<!-- bebedouro e escova -->
+<path d="M88,65 L89,70 H99 L100,65 Z" fill="#fff"/>
+<rect x="90" y="61.6" width="6" height="1.8" fill="#555"/>
+<path d="M90.5,63.4 v1.2 M92,63.4 v1.2 M93.5,63.4 v1.2 M95,63.4 v1.2" fill="none" stroke-width="0.3"/>
+<line x1="96" y1="62.5" x2="102" y2="57.5" stroke-width="0.6"/>
+<path d="M87,60 q1.5,-1 3,0 M97,60 q1.5,-1 3,0" fill="none" stroke-width="0.3"/>
+<!-- cisterna tampada -->
+<path d="M104,52 V70 H119 V52" fill="#fff"/>
+<ellipse cx="111.5" cy="52" rx="7.5" ry="2" fill="#fff"/>
+<rect x="108.5" y="49.8" width="6" height="2" fill="#555"/>
+</g>
+<use href="#fA39-tela" x="6.5" y="29.2"/>
+
+<!-- números -->
+<g>
+<use href="#fA39-num" x="16" y="15"/><use href="#fA39-num" x="67" y="40"/>
+<use href="#fA39-num" x="76" y="56"/><use href="#fA39-num" x="94" y="53.5"/>
+<use href="#fA39-num" x="31" y="28"/><use href="#fA39-num" x="111.5" y="44"/>
+</g>
+<g fill="#fff" font-weight="700" text-anchor="middle" font-size="3.4">
+<text x="16" y="16.2">1</text><text x="67" y="41.2">2</text><text x="76" y="57.2">3</text>
+<text x="94" y="54.7">4</text><text x="31" y="29.2">5</text><text x="111.5" y="45.2">6</text>
+</g>
+
+<!-- quadro toda semana -->
+<rect x="123" y="6" width="45" height="56.5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="145.5" y="12.5" font-size="3.6" font-weight="700" text-anchor="middle">Toda semana</text>
+<line x1="126" y1="15" x2="165" y2="15" stroke="#000" stroke-width="0.3"/>
+<g font-weight="700"><text x="126" y="20.5">1</text><text x="126" y="29">2</text><text x="126" y="34.5">3</text><text x="126" y="43">4</text><text x="126" y="51.5">5</text><text x="126" y="57">6</text></g>
+<text x="130" y="20.5">Caixa-d'água fechada,</text>
+<text x="130" y="24.3">ladrão com tela</text>
+<text x="130" y="29">Calha desentupida</text>
+<text x="130" y="34.5">Baldes e bacias cobertos</text>
+<text x="130" y="38.3">e secos, ou longe da chuva</text>
+<text x="130" y="43">Bebedouro de bicho</text>
+<text x="130" y="46.8">lavado com escova</text>
+<text x="130" y="51.5">Laje sem poça</text>
+<text x="130" y="57">Cisterna tampada</text>
+</g>
+</svg>

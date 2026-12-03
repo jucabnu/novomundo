@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="82mm" viewBox="0 0 170 82">
+<defs>
+<marker id="fF24-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<g id="fF24-graveto"><path d="M0,0 L30,-1.5" fill="none" stroke="#000" stroke-width="0.5" stroke-linecap="round"/></g>
+</defs>
+<rect x="0" y="0" width="170" height="82" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<text x="43" y="7" font-size="4.2" font-weight="700" text-anchor="middle">nunca líquido no fogo</text>
+<text x="128" y="7" font-size="4.2" font-weight="700" text-anchor="middle">o que fazer</text>
+</g>
+<line x1="87" y1="4" x2="87" y2="68" stroke="#999" stroke-width="0.35" stroke-dasharray="1.5 1.5" fill="none"/>
+<g stroke="#000" stroke-width="0.5" stroke-linejoin="round">
+<!-- garrafa de alcool -->
+<rect x="17.5" y="20" width="5" height="3" fill="#555"/>
+<path d="M18,23 L22,23 L22,28 L26,33 L26,60 L14,60 L14,33 L18,28 Z" fill="#fff"/>
+<rect x="15.5" y="39" width="9" height="11" fill="#ddd" stroke-width="0.35"/>
+<!-- galao -->
+<path d="M32,60 L32,30 L38,24 L56,24 L56,60 Z" fill="#fff"/>
+<path d="M44,24 L44,18 L54,18 L54,24" fill="none"/>
+<rect x="46.5" y="19.8" width="5" height="2.6" fill="#fff" stroke-width="0.35"/>
+<rect x="33" y="21" width="4" height="4" fill="#555" transform="rotate(-45 35 23)"/>
+<rect x="36" y="36" width="16" height="14" fill="#ddd" stroke-width="0.35"/>
+<!-- lata de fluido -->
+<rect x="64" y="34" width="12" height="26" fill="#fff"/>
+<path d="M64,34 L67,30 L73,30 L76,34 Z" fill="#fff"/>
+<rect x="69" y="26" width="2" height="4" fill="#555"/>
+<rect x="66" y="41" width="8" height="10" fill="#ddd" stroke-width="0.35"/>
+</g>
+<!-- X grande -->
+<path d="M8,16 L80,64 M80,16 L8,64" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.4" fill="#000" text-anchor="middle">
+<text x="20" y="70">álcool</text>
+<text x="44" y="70">combustível</text>
+<text x="70" y="70">fluido de</text>
+<text x="70" y="73.6">isqueiro</text>
+</g>
+<!-- isca -->
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linecap="round">
+<path d="M96,50 C96,42 104,38 110,40 C116,38 122,43 120,50 Z" fill="#ddd"/>
+<path d="M99,48 c2,-4 5,-1 3,1 c-2,2 2,4 4,0 c2,-4 5,-2 4,1 c-1,3 3,3 4,0 c1,-3 4,-1 3,2"/>
+<path d="M101,44 c2,-3 4,-1 3,1 c-1,2 3,2 4,-1 c1,-2 4,-1 3,1"/>
+</g>
+<text x="108" y="57" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.4" text-anchor="middle" fill="#000">mais isca</text>
+<text x="127" y="47" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="5" text-anchor="middle" fill="#000">+</text>
+<!-- gravetos finos -->
+<use href="#fF24-graveto" x="133" y="38"/>
+<use href="#fF24-graveto" x="134" y="40.5"/>
+<use href="#fF24-graveto" x="132" y="43"/>
+<use href="#fF24-graveto" x="134" y="45.5"/>
+<use href="#fF24-graveto" x="133" y="48"/>
+<text x="148" y="57" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.4" text-anchor="middle" fill="#000">gravetos mais finos</text>
+<!-- seta recomece -->
+<line x1="100" y1="64" x2="158" y2="64" stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fF24-seta)"/>
+<text x="128" y="70" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.6" font-weight="700" text-anchor="middle" fill="#000">recomece pelo passo 9</text>
+<text x="85" y="79.5" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.8" font-style="italic" text-anchor="middle" fill="#000">Fogo não pega? O problema é a isca ou o graveto.</text>
+</svg>

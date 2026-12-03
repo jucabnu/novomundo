@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="118mm" viewBox="0 0 170 118">
+<defs>
+<marker id="fA15-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<g id="fA15-frasco" stroke="#000" stroke-width="0.5"><rect x="-7" y="-24" width="14" height="24" rx="2" fill="#fff"/><rect x="-2.5" y="-28" width="5" height="4" fill="#fff"/><rect x="-3.5" y="-32" width="7" height="4" rx="0.8" fill="#555"/></g>
+<path id="fA15-gota" d="M0,-1.8 Q1.3,0 1.3,0.6 A1.3,1.3 0 0 1 -1.3,0.6 Q-1.3,0 0,-1.8 Z" fill="#555"/>
+<rect id="fA15-quadro" x="0" y="0" width="55" height="57" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+</defs>
+<rect width="170" height="118" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.3" fill="#000" text-anchor="middle">
+
+<g transform="translate(0.5,0.5)"><use href="#fA15-quadro"/>
+<g stroke="#000" stroke-width="0.5"><rect x="15" y="9" width="25" height="31" rx="3" fill="#fff"/><rect x="23.5" y="5" width="8" height="4" fill="#fff"/><rect x="22.5" y="1.5" width="10" height="3.5" rx="0.8" fill="#555"/><rect x="17.5" y="14" width="20" height="19" fill="#fff" stroke-width="0.35"/></g>
+<text x="27.5" y="18.5" font-size="2.9">Hipoclorito</text><text x="27.5" y="22" font-size="2.9">de sódio</text><text x="27.5" y="26" font-size="3.3" font-weight="bold">2,5 %</text><text x="27.5" y="30.5" font-size="2.9" font-weight="bold">SUS</text>
+<text x="27.5" y="47.5" font-weight="bold">Hipoclorito de sódio</text><text x="27.5" y="51.5" font-weight="bold">2,5 % — SUS</text></g>
+
+<g transform="translate(57.5,0.5)"><use href="#fA15-quadro"/>
+<g stroke="#000" stroke-width="0.5"><path d="M14,17 V20 Q9,22 9,25 V40 H25 V25 Q25,22 20,20 V17 Z" fill="#fff"/><rect x="16.4" y="5" width="1.2" height="4" fill="#fff"/><ellipse cx="17" cy="3.6" rx="1.8" ry="2.2" fill="#555"/>
+<path d="M18.4,1.3 Q19.4,0.2 20.4,1.3 Q21.4,0.2 22.4,1.3 Q23.4,0.2 24.4,1.3 L26.6,1.5 V6 H19.2 Q18.4,6 18.4,5.2 Z" fill="#ddd"/><path d="M20.4,1.3 V3.4 M22.4,1.3 V3.4 M24.4,1.3 V3.4 M18.4,3.8 H22.6" fill="none" stroke-width="0.3"/><rect x="26.6" y="0.8" width="4" height="5.8" fill="#999"/></g>
+<use href="#fA15-gota" transform="translate(17,11.5)"/><use href="#fA15-gota" transform="translate(17,15)"/>
+<text x="17" y="33" font-weight="bold">1 L</text><text x="26" y="10" font-size="2.9" fill="#555" text-anchor="start">luva</text>
+<circle cx="41" cy="27" r="9" fill="#fff" stroke="#000" stroke-width="0.5"/><path d="M41,27 V18 A9,9 0 0 1 41,36 Z" fill="#ddd"/><circle cx="41" cy="27" r="9" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M41,27 V34.5" stroke="#000" stroke-width="0.6" fill="none"/><path d="M41,18 V20 M50,27 H48 M32,27 H34" stroke="#000" stroke-width="0.6" fill="none"/><circle cx="41" cy="27" r="0.9" fill="#000"/>
+<text x="27.5" y="47.5" font-weight="bold">2 gotas por litro · 30 min</text><text x="27.5" y="51.5" font-weight="bold">beber em até 24 h</text></g>
+
+<g transform="translate(114.5,0.5)"><use href="#fA15-quadro"/>
+<g stroke="#000" stroke-width="0.5"><rect x="13" y="3" width="29" height="19" fill="#fff"/><path d="M27.5,3 V22" fill="none"/><circle cx="25.5" cy="12.5" r="0.7" fill="#000"/><circle cx="29.5" cy="12.5" r="0.7" fill="#000"/><path d="M26,15.5 V14.5 A1.5,1.5 0 0 1 29,14.5 V15.5" fill="none" stroke-width="0.4"/><rect x="25.6" y="15.5" width="3.8" height="2.8" fill="#555" stroke-width="0.3"/><path d="M5,40 H50" fill="none"/></g>
+<path d="M8,40 l2,-2 M13,40 l2,-2 M18,40 l2,-2 M23,40 l2,-2 M28,40 l2,-2 M33,40 l2,-2 M38,40 l2,-2 M43,40 l2,-2" stroke="#555" stroke-width="0.25" fill="none" transform="translate(0,2)"/>
+<line x1="27.5" y1="23.5" x2="27.5" y2="39" stroke="#555" stroke-width="0.4" stroke-dasharray="1 0.8" marker-start="url(#fA15-seta)" marker-end="url(#fA15-seta)"/>
+<text x="27.5" y="47.5" font-weight="bold">Fora do alcance de</text><text x="27.5" y="51.5" font-weight="bold">crianças e animais</text></g>
+
+<g transform="translate(0.5,60.5)"><use href="#fA15-quadro"/>
+<path d="M18,8 Q15,8 15,5.5 Q15,2.5 19,3 Q21,0.8 25,1.8 Q28,0.6 31,2.2 Q35,1.6 36,4 Q39.5,4.5 38.5,7 Q38,9 35,8.6 Z" fill="#ddd" stroke="#555" stroke-width="0.35"/>
+<text x="27" y="6.6" font-size="2.9" font-weight="bold">gás tóxico</text>
+<use href="#fA15-frasco" transform="translate(18,38) scale(0.8)"/><use href="#fA15-frasco" transform="translate(37,38) scale(0.8)"/>
+<path d="M9,13 L46,41 M46,13 L9,41" stroke="#000" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+<text x="27.5" y="49.5" font-weight="bold">Nunca misture</text></g>
+
+<g transform="translate(57.5,60.5)"><use href="#fA15-quadro"/>
+<rect x="5" y="4" width="25" height="34" fill="#999" stroke="#000" stroke-width="0.5"/><path d="M5,29 H30" stroke="#000" stroke-width="0.5" fill="none"/>
+<use href="#fA15-frasco" transform="translate(17.5,29) scale(0.7)"/>
+<g stroke="#000" stroke-width="0.5" fill="none"><circle cx="42" cy="15" r="3.5" fill="#fff"/><path d="M42,8.5 V10 M42,20 V21.5 M35.5,15 H37 M47,15 H48.5 M37.4,10.4 l1,1 M45.6,18.6 l1,1 M46.6,10.4 l-1,1 M38.4,18.6 l-1,1"/></g>
+<path d="M35.5,8.5 L48.5,21.5 M48.5,8.5 L35.5,21.5" stroke="#000" stroke-width="1.1" stroke-linecap="round" fill="none"/>
+<g font-size="3" font-weight="bold"><text x="27.5" y="44">Lugar fresco e escuro,</text><text x="27.5" y="47.7">embalagem original fechada,</text><text x="27.5" y="51.4">longe de produtos</text><text x="27.5" y="55.1">que pegam fogo</text></g></g>
+
+<g transform="translate(114.5,60.5)"><use href="#fA15-quadro"/>
+<g stroke="#000" stroke-width="0.5"><rect x="24.5" y="4" width="6" height="3.5" rx="0.6" fill="#555"/><path d="M25,7.5 V10 Q20,13 20,18 V37 Q20,40 23,40 H32 Q35,40 35,37 V18 Q35,13 30,10 V7.5 Z" fill="#fff"/><path d="M20,24 H35 M20,30 H35" fill="none" stroke-width="0.35"/></g>
+<path d="M12,10 L43,40 M43,10 L12,40" stroke="#000" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+<text x="27.5" y="47.5" font-weight="bold">Nunca em garrafa</text><text x="27.5" y="51.5" font-weight="bold">de bebida</text></g>
+</g>
+</svg>

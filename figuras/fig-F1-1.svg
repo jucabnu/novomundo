@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fF11-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+</defs>
+<rect width="170" height="120" fill="#fff"/>
+<!-- triangulo -->
+<path d="M85,8 L125,78 L45,78 Z" fill="#fff" stroke="#000" stroke-width="0.6" stroke-linejoin="round"/>
+<g font-size="5.5" font-weight="700" fill="#000">
+<text x="60" y="41" text-anchor="end">calor</text>
+<text x="110" y="41">combustível</text>
+<text x="85" y="86" text-anchor="middle">ar</text>
+</g>
+<!-- calor: balde de agua -->
+<g stroke="#000" stroke-width="0.45" stroke-linejoin="round">
+<path d="M22,49 C22,40 40,40 40,49" fill="none"/>
+<path d="M21,49 L41,49 L38,65 L24,65 Z" fill="#fff"/>
+<path d="M21.9,54 L40.1,54 L37.9,64.6 L24.1,64.6 Z" fill="#ddd" stroke="none"/>
+<path d="M21.9,54 q2.3,-1 4.5,0 t4.5,0 t4.5,0 t4.5,0" fill="none" stroke="#555" stroke-width="0.35"/>
+</g>
+<text x="31" y="71" font-size="4" text-anchor="middle" fill="#000">resfriar</text>
+<!-- combustivel: lenha nao acesa afastada -->
+<g stroke="#000" stroke-width="0.45">
+<path d="M122,50 L146,50 L146,58 L122,58 Q120,54 122,50 Z" fill="#fff"/>
+<ellipse cx="146" cy="54" rx="2" ry="4" fill="#fff"/>
+<ellipse cx="146" cy="54" rx="0.8" ry="1.8" fill="#fff" stroke-width="0.35"/>
+<path d="M126,52.5 L136,52.5 M129,55.5 L141,55.5" fill="none" stroke="#555" stroke-width="0.35"/>
+<path d="M151,54 L165,54" fill="none" stroke-width="0.5" marker-end="url(#fF11-seta)"/>
+</g>
+<text x="143" y="66" font-size="4" text-anchor="middle" fill="#000">tirar o combustível</text>
+<!-- ar: tampa de metal sobre a panela -->
+<g stroke="#000" stroke-width="0.45" stroke-linejoin="round">
+<path d="M72,96 L98,96 L97,107 Q97,108 96,108 L74,108 Q73,108 73,107 Z" fill="#fff"/>
+<path d="M73,99 L69,99 M97,99 L101,99" fill="none" stroke-width="0.6"/>
+<path d="M70.5,96 Q85,89 99.5,96 Z" fill="#999"/>
+<rect x="83.5" y="91" width="3" height="2" rx="0.5" fill="#000"/>
+</g>
+<text x="105" y="100" font-size="4" fill="#000">abafar</text>
+<!-- rodape -->
+<text x="85" y="117" font-size="4.6" font-weight="700" text-anchor="middle" fill="#000">Apagar é tirar um dos três.</text>
+</svg>

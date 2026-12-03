@@ -1,0 +1,9 @@
+# PDFs gerados: vão anexados nas Releases, não no repositório
+pdf/
+*.pdf
+# ambiente Python
+.venv/
+__pycache__/
+*.pyc
+# sistema
+.DS_Store

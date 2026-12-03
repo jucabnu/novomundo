@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="62mm" viewBox="0 0 170 62">
+<defs>
+<pattern id="fA46-solo" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="3" fill="#fff"/><path d="M0,0 V3" stroke="#999" stroke-width="0.25"/></pattern>
+<g id="fA46-pes" fill="#555" stroke="none"><circle cx="0" cy="-19" r="2.4"/><path d="M-2.6,-16 H2.6 L2.2,-8 H-2.2 Z"/><path d="M-2.2,-8.5 H-0.3 L-0.5,0 H-2.2 Z M0.3,-8.5 H2.2 L2.2,0 H0.5 Z"/></g>
+<g id="fA46-proib" fill="none" stroke="#000" stroke-width="0.8"><circle r="6.5"/><path d="M-4.6,-4.6 L4.6,4.6"/></g>
+</defs>
+<rect width="170" height="62" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.2" fill="#000">
+<!-- solo e fossa em corte -->
+<rect x="0" y="36" width="72" height="26" fill="url(#fA46-solo)"/>
+<path d="M0,36 H6 M28,36 H72" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M6,36 V61 H28 V36" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M10,58 Q8,50 12,46 Q14,41 19,43 Q24,40 25,46 Q27,52 24,58 Z" fill="#ddd" stroke="#000" stroke-width="0.4" stroke-dasharray="0.6 0.9"/>
+<g fill="#555"><circle cx="13" cy="50" r="0.4"/><circle cx="17" cy="47" r="0.4"/><circle cx="21" cy="51" r="0.4"/><circle cx="15" cy="55" r="0.4"/><circle cx="20" cy="56" r="0.4"/><circle cx="23" cy="47.5" r="0.4"/></g>
+<rect x="30.5" y="44.2" width="22" height="7.3" fill="#fff"/>
+<text x="31" y="47" font-size="2.9">gás sem cheiro /</text>
+<text x="31" y="50.5" font-size="2.9">pouco oxigênio</text>
+<path d="M30.5,49 L24.5,50" fill="none" stroke="#000" stroke-width="0.35"/>
+<!-- pessoas fora -->
+<use href="#fA46-pes" x="38" y="36"/>
+<use href="#fA46-pes" x="54" y="36"/>
+<path d="M40,-14 L50.5,-14" transform="translate(0,36)" fill="none" stroke="#555" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M52,24 L49,28" fill="none" stroke="#555" stroke-width="1.5" stroke-linecap="round"/>
+<!-- titulos -->
+<text x="80" y="10" font-size="5.6" font-weight="bold">Não desça. Nem para socorrer.</text>
+<text x="80" y="16.5" font-size="3.8">Quem está fora fica fora.</text>
+<!-- telefone -->
+<g stroke="#000" stroke-width="0.4"><rect x="80" y="21" width="8" height="14" rx="1.2" fill="#fff"/><rect x="81.2" y="23" width="5.6" height="7" fill="#ddd"/><circle cx="84" cy="32.5" r="0.8" fill="#fff"/></g>
+<text x="92" y="27.5"><tspan font-size="5" font-weight="bold">193</tspan> — se não completar, <tspan font-weight="bold">192</tspan></text>
+<!-- icones riscados -->
+<g stroke="#000" stroke-width="0.4" fill="none">
+<path d="M84,39 V48 M87.5,39 V48 M84,41.5 H87.5 M84,44.5 H87.5" />
+<path d="M80.5,47 H91" stroke-width="0.6"/>
+<path d="M85.8,49 V51.5" marker-end="none"/>
+</g>
+<use href="#fA46-proib" x="85.8" y="44.5"/>
+<text x="95" y="45.5" font-size="2.9">não desça</text>
+<path d="M120,48.5 Q116,45 118.5,41 Q119,43 120.5,43.5 Q120,40 122.5,38.5 Q122,42 124,44 Q125,46.5 122,48.5 Z" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<use href="#fA46-proib" x="121" y="44.5"/>
+<text x="130" y="45.5" font-size="2.9">nada de fogo</text>
+<!-- nota -->
+<text x="80" y="56" font-size="2.9" fill="#555">Mais de 60 % das mortes em espaço confinado</text>
+<text x="80" y="59.5" font-size="2.9" fill="#555">foram de quem tentou socorrer.</text>
+</g>
+</svg>

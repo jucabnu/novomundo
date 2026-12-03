@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="126mm" viewBox="0 0 170 126">
+<defs>
+<marker id="fS11-seta" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+</defs>
+<rect x="0" y="0" width="170" height="126" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" text-anchor="middle">
+<!-- losangos -->
+<g fill="#fff" stroke="#000" stroke-width="0.5">
+<path d="M62 2 L92 12 L62 22 L32 12 Z"/>
+<path d="M62 29 L92 39 L62 49 L32 39 Z"/>
+<path d="M62 56 L92 66 L62 76 L32 66 Z"/>
+<path d="M62 82 L98 94 L62 106 L26 94 Z"/>
+</g>
+<g font-size="3.4" font-weight="bold">
+<text x="62" y="13.2">A cena é segura?</text>
+<text x="62" y="40.2">Responde?</text>
+<text x="62" y="67.2">Sangra muito?</text>
+<text x="62" y="93">Respira normalmente?</text>
+</g>
+<text x="62" y="97.4" font-size="2.9">(no máximo 10 segundos)</text>
+<!-- caixas de saida -->
+<g fill="#fff" stroke="#000" stroke-width="0.5">
+<rect x="110" y="4" width="56" height="16" rx="1.5"/>
+<rect x="110" y="59" width="56" height="14" rx="1.5"/>
+<rect x="110" y="87" width="56" height="14" rx="1.5"/>
+<rect x="34" y="114" width="56" height="11" rx="1.5" fill="#ddd"/>
+</g>
+<g font-size="3.4" font-weight="bold">
+<text x="138" y="10.8">Fique longe.</text>
+<text x="138" y="15.8">Ligue 193 ou 192</text>
+<text x="138" y="67.2">Aperte já (Parte 5)</text>
+<text x="138" y="95.2">De lado (Parte 2)</text>
+<text x="62" y="120.7">RCP (Parte 3)</text>
+</g>
+<!-- setas -->
+<g stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fS11-seta)">
+<path d="M92 12 H109.5"/>
+<path d="M62 22 V28.5"/>
+<path d="M62 49 V55.5"/>
+<path d="M92 66 H109.5"/>
+<path d="M62 76 V81.5"/>
+<path d="M98 94 H109.5"/>
+<path d="M62 106 V113.5"/>
+<path d="M26 94 H8 V119.5 H33.5"/>
+</g>
+<g font-size="3.1">
+<text x="101" y="10.6">não</text>
+<text x="101" y="64.6">sim</text>
+<text x="104" y="92.6">sim</text>
+<text x="67.5" y="26.4" text-anchor="start">sim</text>
+<text x="67.5" y="80" text-anchor="start">não</text>
+<text x="65" y="111.4" text-anchor="start">não, ou puxa o ar aos trancos</text>
+<text x="16" y="92.6">na dúvida</text>
+</g>
+<!-- telefone no viva-voz -->
+<path d="M92 39 H109" stroke="#000" stroke-width="0.35" stroke-dasharray="1.2 1" fill="none"/>
+<rect x="111" y="32.5" width="7" height="13" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="112.2" y="34.3" width="4.6" height="8" fill="#ddd" stroke="#000" stroke-width="0.25"/>
+<circle cx="114.5" cy="43.9" r="0.6" fill="#000"/>
+<g stroke="#000" stroke-width="0.4" fill="none" stroke-linecap="round">
+<path d="M120 36.5 A3.5 3.5 0 0 1 120 41.5"/>
+<path d="M121.8 35 A5.5 5.5 0 0 1 121.8 43"/>
+</g>
+<text x="125.5" y="40.2" font-size="3.4" font-weight="bold" text-anchor="start">192 no viva-voz</text>
+</g>
+</svg>

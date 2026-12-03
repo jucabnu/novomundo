@@ -1,0 +1,38 @@
+name: Achei um erro
+description: Um dado, passo, aviso ou figura que parece errado ou perigoso.
+title: "[Erro] "
+labels: ["erro"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado! Se o erro puder machucar alguém (dose, tempo, distância, aviso faltando), diga isso no começo.
+  - type: input
+    id: onde
+    attributes:
+      label: Onde está
+      description: Capítulo e passo, seção ou figura. Ex.: "A2, passo 12" ou "Fig. S1.3".
+    validations:
+      required: true
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que está errado
+      description: Copie o trecho e explique o problema.
+    validations:
+      required: true
+  - type: textarea
+    id: fonte
+    attributes:
+      label: Fonte que mostra o certo
+      description: Título, instituição, data e link, se tiver. Sem fonte também pode abrir; a gente procura.
+  - type: dropdown
+    id: risco
+    attributes:
+      label: Esse erro pode machucar alguém?
+      options:
+        - Não sei
+        - Sim
+        - Não, é erro de texto ou de forma
+    validations:
+      required: true

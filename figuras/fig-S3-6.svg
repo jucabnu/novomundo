@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="114mm" viewBox="0 0 170 114">
+<defs>
+<marker id="fS36-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="3.5" markerHeight="3.5" orient="auto">
+<path d="M0,0 L6,3 L0,6 Z" fill="#000"/>
+</marker>
+<g id="fS36-x" fill="none" stroke-linecap="round">
+<path d="M-14,-13 L14,13 M-14,13 L14,-13" stroke="#fff" stroke-width="2.4"/>
+<path d="M-14,-13 L14,13 M-14,13 L14,-13" stroke="#000" stroke-width="1.1"/>
+</g>
+<path id="fS36-fumo" d="M0,0 q-1,-1.5 0,-3 q1,-1.5 0,-3" fill="none" stroke="#555" stroke-width="0.4"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<g fill="#fff" stroke="#999" stroke-width="0.35">
+<rect x="1" y="1" width="82" height="103" rx="2"/>
+<rect x="86" y="1" width="83" height="103" rx="2"/>
+</g>
+<!-- (a) errado -->
+<path d="M5,4.5 L9,8.5 M5,8.5 L9,4.5" fill="none" stroke="#000" stroke-width="0.9" stroke-linecap="round"/>
+<text x="11" y="8.4" font-size="3.6" font-weight="700">(a) Errado</text>
+<g transform="translate(22,26)">
+<path d="M-15,-12 L-15,10 L15,10" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M-5,4 L-7,10 M5,4 L7,10" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M-8,0 L8,0 Q6,6 0,6 Q-6,6 -8,0 Z" fill="#555"/>
+<g fill="#000"><circle cx="-4" cy="-1" r="1.6"/><circle cx="0" cy="-1.6" r="1.8"/><circle cx="4" cy="-1" r="1.6"/></g>
+<use href="#fS36-fumo" x="-2" y="-4"/><use href="#fS36-fumo" x="2" y="-5"/>
+<use href="#fS36-x"/>
+</g>
+<g transform="translate(22,58)">
+<rect x="-12" y="-12" width="24" height="22" rx="1" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<g fill="#fff" stroke="#000" stroke-width="0.4"><circle cx="-7" cy="-8.5" r="1.2"/><circle cx="-2.5" cy="-8.5" r="1.2"/><circle cx="2" cy="-8.5" r="1.2"/></g>
+<rect x="-9" y="-5" width="18" height="13" fill="#555"/>
+<path d="M-9,8 L9,8 L12,13 L-12,13 Z" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<use href="#fS36-x"/>
+</g>
+<g transform="translate(22,89)">
+<path d="M-16,11 L-16,-4 L0,-13 L16,-4 L16,11" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M-10,11 L-10,-3 L10,-3 L10,11 M-10,-1 L10,-1" fill="none" stroke="#000" stroke-width="0.45"/>
+<rect x="-6" y="3" width="12" height="7" rx="0.8" fill="#555"/>
+<path d="M-6,3 L-6,1 L6,1 L6,3" fill="none" stroke="#000" stroke-width="0.5"/>
+<g fill="#000"><circle cx="-4" cy="10.5" r="1.2"/><circle cx="4" cy="10.5" r="1.2"/></g>
+<use href="#fS36-x"/>
+</g>
+<g font-size="3.2">
+<text x="42" y="24">braseiro de carvão</text>
+<text x="42" y="28.5">dentro de casa</text>
+<text x="42" y="56">forno a gás</text>
+<text x="42" y="60.5">com a porta aberta</text>
+<text x="42" y="85">gerador na garagem,</text>
+<text x="42" y="89.5">mesmo com a porta</text>
+<text x="42" y="94">aberta</text>
+</g>
+<!-- (b) certo -->
+<path d="M90,6.8 L92,8.8 L96,4.2" fill="none" stroke="#000" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="98" y="8.4" font-size="3.6" font-weight="700">(b) Certo</text>
+<g fill="none" stroke="#000" stroke-width="0.6">
+<path d="M90,28 L166,28"/>
+<path d="M92,28 L92,36 M92,54 L92,98 M166,28 L166,98 M88,98 L167,98"/>
+</g>
+<text x="96" y="25" font-size="3" fill="#555">lado de fora</text>
+<path d="M92,36 L92,54" fill="none" stroke="#999" stroke-width="0.6"/>
+<path d="M92,36 L97,53" fill="none" stroke="#000" stroke-width="0.6"/>
+<g fill="none" stroke="#000" stroke-width="0.45" marker-end="url(#fS36-seta)">
+<path d="M96,41 L108,41"/>
+<path d="M99,47 L111,47"/>
+</g>
+<text x="101" y="37" font-size="3">ar entra</text>
+<text x="99" y="57" font-size="3">janela entreaberta</text>
+<rect x="92.5" y="68" width="5" height="6" rx="0.6" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<circle cx="95" cy="71" r="1" fill="#000"/>
+<g font-size="3">
+<text x="100" y="69">detector de monóxido</text>
+<text x="100" y="73">a pilha, perto da cama</text>
+</g>
+<rect x="94" y="88" width="30" height="5" rx="1" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<rect x="95" y="85" width="7" height="3" rx="1" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M95,93 L95,98 M123,93 L123,98" fill="none" stroke="#000" stroke-width="0.5"/>
+<rect x="133" y="78" width="22" height="20" rx="1" fill="#555"/>
+<rect x="137" y="84" width="10" height="8" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<rect x="141" y="14" width="4" height="64" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="131" y="81" font-size="3" text-anchor="end">fogão a lenha</text>
+<text x="139" y="20" font-size="3" text-anchor="end">chaminé para fora</text>
+<use href="#fS36-fumo" x="142" y="13"/><use href="#fS36-fumo" x="144.5" y="12"/>
+<path d="M148,12 L154,6" fill="none" stroke="#000" stroke-width="0.45" marker-end="url(#fS36-seta)"/>
+<text x="156" y="9" font-size="3">fumaça</text>
+<text x="156" y="12.5" font-size="3">sai</text>
+<!-- rodape -->
+<text x="2" y="110.5" font-size="3.4">Dor de cabeça, tontura, enjoo ou confusão perto de chama ou braseiro: <tspan font-weight="700">ligue 192</tspan>.</text>
+</g>
+</svg>

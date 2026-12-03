@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="125mm" viewBox="0 0 170 125">
+<defs>
+<pattern id="fS24-hach" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.6" height="1.6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="1.6" stroke="#000" stroke-width="0.5"/></pattern>
+<g id="fS24-corpo">
+<path d="M109,25 Q120,22 131,25 L130,53 L110,53 Z"/>
+<polyline points="110,27 104,44 101,60" fill="none"/>
+<polyline points="130,27 136,44 139,60" fill="none"/>
+<polyline points="114,52 113,72 113,91" fill="none"/>
+<polyline points="126,52 127,72 127,91" fill="none"/>
+<line x1="120" y1="18" x2="120" y2="25"/>
+</g>
+</defs>
+<rect width="170" height="125" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.2" fill="#000">
+<!-- mao -->
+<path d="M31,74 L31,58 L24,50 Q20,45 23,42 Q26,40 29,44 L30,46 L30,15 Q30,11 33,11 Q35,11 35.5,10 Q36,7 38,7 Q40,7 40.5,9 Q41,9 42.5,9.5 Q45,10 45,13 L45,15 Q47,15 47,18 L46.5,44 Q46,58 44,62 L44,74" fill="#ddd" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+<g stroke="#555" stroke-width="0.35" fill="none"><line x1="35.5" y1="10.5" x2="35.5" y2="36"/><line x1="40.5" y1="9" x2="40.5" y2="36"/><line x1="45" y1="15" x2="45" y2="36"/></g>
+<g text-anchor="middle"><text x="38" y="82">a mão da própria pessoa</text><text x="38" y="87" font-weight="700">≈ 1 % do corpo</text><text x="38" y="96" font-weight="700">bolhas em mais de 10 mãos: 192</text></g>
+<line x1="76" y1="4" x2="76" y2="98" stroke="#999" stroke-width="0.35"/>
+<!-- corpo: contorno e preenchimento -->
+<use href="#fS24-corpo" fill="#000" stroke="#000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#fS24-corpo" fill="#fff" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M109,25 Q120,22 131,25 L130,53 L110,53 Z" fill="#fff" stroke="none"/>
+<g fill="#fff" stroke="#000" stroke-width="0.5"><ellipse cx="120" cy="13" rx="5.5" ry="6.5"/><ellipse cx="100.5" cy="64" rx="2.6" ry="4"/><ellipse cx="139.5" cy="64" rx="2.6" ry="4"/><ellipse cx="112" cy="93.5" rx="3.6" ry="2.2"/><ellipse cx="128" cy="93.5" rx="3.6" ry="2.2"/></g>
+<!-- faixa que da a volta -->
+<line x1="108.3" y1="31.8" x2="106.2" y2="37.8" stroke="#555" stroke-width="6.4"/>
+<!-- areas graves -->
+<g fill="url(#fS24-hach)" stroke="#000" stroke-width="0.35">
+<ellipse cx="120" cy="13" rx="5.5" ry="6.5"/>
+<rect x="117.5" y="19.5" width="5" height="4.5"/>
+<ellipse cx="100.5" cy="64" rx="2.6" ry="4"/>
+<ellipse cx="139.5" cy="64" rx="2.6" ry="4"/>
+<ellipse cx="112" cy="93.5" rx="3.6" ry="2.2"/>
+<ellipse cx="128" cy="93.5" rx="3.6" ry="2.2"/>
+<rect x="115" y="50" width="10" height="5"/>
+<circle cx="104" cy="44" r="2.6"/><circle cx="136" cy="44" r="2.6"/>
+<circle cx="113" cy="72" r="3"/><circle cx="127" cy="72" r="3"/>
+</g>
+<!-- legenda -->
+<rect x="80" y="5" width="5" height="5" fill="url(#fS24-hach)" stroke="#000" stroke-width="0.35"/>
+<text x="87" y="9.2" font-weight="700" font-size="3.6">grave: 192</text>
+<!-- rotulos -->
+<g stroke="#000" stroke-width="0.25" fill="none">
+<polyline points="125.5,12 150,12"/><polyline points="122.5,22 150,22"/>
+<polyline points="138.6,44 150,44"/><polyline points="130,72 150,72"/>
+<polyline points="142.1,64 150,64"/><polyline points="125,52.5 150,52.5"/>
+<polyline points="131.6,93.5 150,93.5"/><polyline points="103,35 97,35"/>
+</g>
+<text x="151" y="13">rosto</text><text x="151" y="23">pescoço</text>
+<text x="151" y="43">dobra do</text><text x="151" y="47.4">cotovelo</text><text x="151" y="71">dobra do</text><text x="151" y="75.4">joelho</text>
+<text x="151" y="53.6">genitais</text><text x="151" y="65">mãos</text><text x="151" y="94.6">pés</text>
+<text x="96" y="34" text-anchor="end" font-weight="700">dá a volta:</text><text x="96" y="38.4" text-anchor="end" font-weight="700">192</text>
+<!-- rodape -->
+<rect x="2" y="102" width="166" height="21" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="8" y="109.5" font-weight="700">Menos de 3 anos ou mais de 65 anos: 192</text>
+<circle cx="11" cy="116.3" r="3" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<text x="17" y="117.4">Criança: maior que uma bolinha de pingue-pongue → <tspan font-weight="700">atendimento</tspan></text>
+</g>
+</svg>

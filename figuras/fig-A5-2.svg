@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<marker id="fA52-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="2.6" markerHeight="2.6" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<g id="fA52-f">
+<rect x="-5" y="-17" width="2.3" height="10" rx="1.1"/><rect x="-2.5" y="-18.5" width="2.3" height="11.5" rx="1.1"/><rect x="0" y="-18" width="2.3" height="11" rx="1.1"/><rect x="2.5" y="-15.5" width="2.3" height="8.5" rx="1.1"/>
+<rect x="-1.2" y="-7.5" width="2.4" height="7.5" rx="1.2" transform="translate(-4.3,-2.5) rotate(-50)"/>
+<rect x="-5.2" y="-9" width="10.2" height="9.5" rx="2"/>
+</g>
+<g id="fA52-mao" fill="#fff" stroke="#000" stroke-width="0.4"><use href="#fA52-f"/></g>
+<g id="fA52-maoC" fill="#ddd" stroke="#000" stroke-width="0.4"><use href="#fA52-f"/></g>
+<rect id="fA52-q" x="0" y="0" width="32.6" height="52" rx="2" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<g id="fA52-agua" fill="none" stroke="#555" stroke-width="0.4"><path d="M13,4 Q12,8 13,12 M16.3,4 Q15.3,8 16.3,12 M19.6,4 Q18.6,8 19.6,12"/></g>
+<g id="fA52-giro" fill="none" stroke="#000" stroke-width="0.45"><path d="M5,0 A5,5 0 1,1 0,-5" marker-end="url(#fA52-seta)"/></g>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3" text-anchor="middle" fill="#000">
+<!-- 0 -->
+<g transform="translate(0.3,0.5)"><use href="#fA52-q"/><use href="#fA52-agua"/>
+<use href="#fA52-mao" transform="translate(11.5,37) scale(0.9)"/><use href="#fA52-mao" transform="translate(21.1,37) scale(-0.9,0.9)"/>
+<text x="16.3" y="45">Molhar.</text></g>
+<!-- 1 -->
+<g transform="translate(34.3,0.5)"><use href="#fA52-q"/>
+<use href="#fA52-mao" transform="translate(14,38) scale(1.2)"/>
+<g fill="#fff" stroke="#000" stroke-width="0.35"><circle cx="11" cy="28" r="1.6"/><circle cx="14.5" cy="30" r="1.3"/><circle cx="17" cy="27" r="1.5"/><circle cx="13" cy="25" r="1"/><circle cx="12" cy="19" r="1"/><circle cx="16" cy="21" r="1.2"/></g>
+<rect x="21" y="10" width="8" height="5" rx="1.5" fill="#999" stroke="#000" stroke-width="0.4"/>
+<text x="16.3" y="45">Sabão cobrindo</text><text x="16.3" y="48.6">a mão.</text></g>
+<!-- 2 -->
+<g transform="translate(68.7,0.5)"><use href="#fA52-q"/>
+<use href="#fA52-maoC" transform="translate(15.5,37) scale(1.2)"/><use href="#fA52-mao" transform="translate(17.5,38.5) scale(-1.2,1.2)"/>
+<path d="M8,9 L25,9" fill="none" stroke="#000" stroke-width="0.45" marker-start="url(#fA52-seta)" marker-end="url(#fA52-seta)"/>
+<text x="16.3" y="45">Palma com palma.</text></g>
+<!-- 3 -->
+<g transform="translate(103,0.5)"><use href="#fA52-q"/>
+<use href="#fA52-maoC" transform="translate(13.5,35) scale(1.1)"/><use href="#fA52-mao" transform="translate(14.8,32) scale(1.1) rotate(8)"/>
+<path d="M9,8 L26,8" fill="none" stroke="#000" stroke-width="0.45" marker-start="url(#fA52-seta)" marker-end="url(#fA52-seta)"/>
+<text x="16.3" y="42.5">Palma sobre as costas</text><text x="16.3" y="46">da outra, dedos</text><text x="16.3" y="49.5">entrelaçados; troque.</text></g>
+<!-- 4 -->
+<g transform="translate(137.4,0.5)"><use href="#fA52-q"/>
+<use href="#fA52-maoC" transform="translate(17.6,33) scale(1.2)"/><use href="#fA52-mao" transform="translate(16.1,37.5) scale(-1.2,1.2)"/>
+<path d="M7,7.5 L26,7.5" fill="none" stroke="#000" stroke-width="0.45" marker-start="url(#fA52-seta)" marker-end="url(#fA52-seta)"/>
+<text x="16.3" y="45">Palma com palma,</text><text x="16.3" y="48.6">dedos entrelaçados.</text></g>
+<!-- 5 -->
+<g transform="translate(0.3,54.5)"><use href="#fA52-q"/>
+<g stroke="#000" stroke-width="0.45"><rect x="5" y="17" width="14" height="9" rx="3.5" fill="#fff"/><path d="M8.5,26 L8.5,21 M12,26 L12,21 M15.5,26 L15.5,21" fill="none" stroke-width="0.3"/>
+<rect x="13.6" y="23.5" width="14" height="9" rx="3.5" fill="#ddd"/><path d="M17.1,23.5 L17.1,28.5 M20.6,23.5 L20.6,28.5 M24.1,23.5 L24.1,28.5" fill="none" stroke-width="0.3"/></g>
+<path d="M8,10 L25,10" fill="none" stroke="#000" stroke-width="0.45" marker-start="url(#fA52-seta)" marker-end="url(#fA52-seta)"/>
+<text x="16.3" y="42.5">Costas dos dedos na</text><text x="16.3" y="46">palma oposta, dedos</text><text x="16.3" y="49.5">encaixados.</text></g>
+<!-- 6 -->
+<g transform="translate(34.3,54.5)"><use href="#fA52-q"/>
+<use href="#fA52-maoC" transform="translate(18,38) scale(1.15)"/>
+<rect x="5.5" y="25" width="9" height="8" rx="3" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<use href="#fA52-giro" transform="translate(10,29) scale(1.3)"/>
+<text x="16.3" y="42.5">Polegar girando</text><text x="16.3" y="46">dentro da mão</text><text x="16.3" y="49.5">fechada; troque.</text></g>
+<!-- 7 -->
+<g transform="translate(68.7,54.5)"><use href="#fA52-q"/>
+<use href="#fA52-mao" transform="translate(16.3,37) scale(1.2)"/>
+<g fill="#999" stroke="#000" stroke-width="0.3"><circle cx="15.2" cy="31.5" r="1"/><circle cx="17.2" cy="31" r="1"/><circle cx="16.4" cy="33" r="1"/><circle cx="14.6" cy="33.4" r="0.9"/><circle cx="18" cy="32.8" r="0.9"/></g>
+<use href="#fA52-giro" transform="translate(16.3,32.2) scale(1.1)"/>
+<text x="16.3" y="42.5">Pontas dos dedos</text><text x="16.3" y="46">girando na palma;</text><text x="16.3" y="49.5">troque.</text></g>
+<!-- 8 -->
+<g transform="translate(103,54.5)"><use href="#fA52-q"/><use href="#fA52-agua"/>
+<use href="#fA52-maoC" transform="translate(15.5,38) scale(1.1)"/><use href="#fA52-mao" transform="translate(17.3,39) scale(-1.1,1.1)"/>
+<text x="16.3" y="45">Enxaguar.</text></g>
+<!-- 9 -->
+<g transform="translate(137.4,54.5)"><use href="#fA52-q"/>
+<use href="#fA52-mao" transform="translate(11.5,35) scale(0.9)"/><use href="#fA52-mao" transform="translate(21.1,35) scale(-0.9,0.9)"/>
+<path d="M4,22 L28.6,22 L27,37 L5.6,37 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<path d="M5,26 L27.9,26 M5.3,33 L27.3,33" fill="none" stroke="#999" stroke-width="0.4"/>
+<text x="16.3" y="45">Secar com toalha.</text></g>
+<!-- numeros -->
+<g font-size="3.4" font-weight="bold">
+<g fill="#fff" stroke="#000" stroke-width="0.45"><circle cx="4.6" cy="5" r="3"/><circle cx="38.6" cy="5" r="3"/><circle cx="73" cy="5" r="3"/><circle cx="107.3" cy="5" r="3"/><circle cx="141.7" cy="5" r="3"/><circle cx="4.6" cy="59" r="3"/><circle cx="38.6" cy="59" r="3"/><circle cx="73" cy="59" r="3"/><circle cx="107.3" cy="59" r="3"/><circle cx="141.7" cy="59" r="3"/></g>
+<text x="4.6" y="6.2">0</text><text x="38.6" y="6.2">1</text><text x="73" y="6.2">2</text><text x="107.3" y="6.2">3</text><text x="141.7" y="6.2">4</text>
+<text x="4.6" y="60.2">5</text><text x="38.6" y="60.2">6</text><text x="73" y="60.2">7</text><text x="107.3" y="60.2">8</text><text x="141.7" y="60.2">9</text></g>
+<!-- rodape -->
+<rect x="0.3" y="110" width="169.4" height="9" rx="2" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<text x="85" y="115.7" font-size="3.6">esfregar: pelo menos 20 s · tudo: 40 a 60 s</text>
+</g>
+</svg>

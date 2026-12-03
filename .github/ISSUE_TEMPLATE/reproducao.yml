@@ -1,0 +1,47 @@
+name: Reproduzi um projeto
+description: Você construiu, montou ou testou algo da cartilha. Conte como foi, mesmo que não tenha dado certo.
+title: "[Reprodução] "
+labels: ["reprodução"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Uma reprodução bem registrada é o que permite trocar o selo de um capítulo de **Documentado** para **Testado**.
+        Se o capítulo tiver um kit de reprodução (pasta `reproducao/`), siga a ficha dele.
+  - type: input
+    id: cap
+    attributes:
+      label: Capítulo e versão
+      description: Ex.: "E3, v0.3".
+    validations:
+      required: true
+  - type: textarea
+    id: materiais
+    attributes:
+      label: Materiais e ferramentas que você usou
+      description: Inclua marca, modelo e medidas quando importar, e o que você trocou em relação ao texto.
+    validations:
+      required: true
+  - type: textarea
+    id: como
+    attributes:
+      label: O que você fez
+      description: Passo a passo, do jeito que fez de verdade.
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Medidas e resultado
+      description: Números medidos, com o instrumento usado. Diga o que funcionou e o que não funcionou.
+    validations:
+      required: true
+  - type: textarea
+    id: problemas
+    attributes:
+      label: Problemas, riscos ou trechos confusos do texto
+  - type: textarea
+    id: fotos
+    attributes:
+      label: Fotos ou vídeos
+      description: Arraste para cá. Não mostre rosto de criança nem dado pessoal.

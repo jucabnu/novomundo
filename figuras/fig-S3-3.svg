@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<marker id="fS33-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L6,3 L0,6Z" fill="#000"/></marker>
+<g id="fS33-casa" stroke="#000" stroke-width="0.5" stroke-linejoin="round">
+<rect x="0" y="0" width="24" height="22" fill="#fff"/>
+<path d="M-2,0 L12,-10 L26,0Z" fill="#ddd"/>
+<path d="M-3,22 L28,22" fill="none"/>
+</g>
+<path id="fS33-gota" d="M0,-1.5 C0.8,-0.3 0.9,0.4 0,0.9 C-0.9,0.4 -0.8,-0.3 0,-1.5Z" fill="#fff" stroke="#000" stroke-width="0.3"/>
+</defs>
+<rect x="0" y="0" width="170" height="80" fill="#fff"/>
+<g fill="none" stroke="#000" stroke-width="0.5">
+<rect x="4" y="3" width="44" height="63"/>
+<rect x="51" y="3" width="44" height="63"/>
+<rect x="98" y="3" width="68" height="63"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" text-anchor="middle">
+<text x="26" y="9" font-size="3.6" font-weight="bold">Noite e começo</text>
+<text x="26" y="13" font-size="3.6" font-weight="bold">da manhã</text>
+<text x="73" y="9" font-size="3.6" font-weight="bold">Dia</text>
+<text x="132" y="9" font-size="3.6" font-weight="bold">Certo e errado</text>
+<g font-size="3.1">
+<text x="26" y="58">abra as janelas</text>
+<text x="73" y="55">até cerca de 32 °C</text>
+<text x="73" y="58.8">dentro de casa;</text>
+<text x="73" y="62.6">acima disso, molhe a pele</text>
+<text x="113" y="60">pano fino molhado</text>
+<text x="149" y="56.5">nunca deixe criança</text>
+<text x="149" y="60">ou animal no carro,</text>
+<text x="149" y="63.5">por tempo nenhum</text>
+</g>
+<g font-size="3.2" font-weight="bold">
+<text x="113" y="19.5">certo</text>
+<text x="149" y="19.5">errado</text>
+</g>
+</g>
+<!-- quadro 1: noite -->
+<path d="M41,13 A4.5,4.5 0 1 0 45,20 A3.6,3.6 0 1 1 41,13Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<use href="#fS33-casa" x="14" y="28"/>
+<g stroke="#000" stroke-width="0.4">
+<rect x="16.5" y="32" width="7" height="8" fill="#fff"/>
+<rect x="28.5" y="32" width="7" height="8" fill="#fff"/>
+<path d="M16.5,32 L14,33.5 L14,41.5 L16.5,40Z M23.5,32 L26,33.5 L26,41.5 L23.5,40Z M28.5,32 L26.5,33.2 M35.5,32 L38,33.5 L38,41.5 L35.5,40Z" fill="#ddd"/>
+</g>
+<g fill="none" stroke="#000" stroke-width="0.5" marker-end="url(#fS33-seta)">
+<path d="M5.5,30 Q10,32 18.5,35"/>
+<path d="M5.5,44 Q12,41 18.5,38"/>
+<path d="M46.5,30 Q42,32 33.5,35"/>
+</g>
+<!-- quadro 2: dia -->
+<circle cx="87" cy="17" r="3.2" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M87,11.5 V9.5 M87,22.5 V24.5 M81.5,17 H79.5 M92.5,17 H94 M83.1,13.1 L81.7,11.7 M90.9,13.1 L92.3,11.7 M83.1,20.9 L81.7,22.3 M90.9,20.9 L92.3,22.3" fill="none" stroke="#000" stroke-width="0.5"/>
+<use href="#fS33-casa" x="55" y="28"/>
+<g stroke="#000" stroke-width="0.4">
+<rect x="57.5" y="32" width="7" height="8" fill="#999"/>
+<rect x="69.5" y="32" width="7" height="8" fill="#999"/>
+<path d="M59.2,32 V40 M61,32 V40 M62.8,32 V40 M71.2,32 V40 M73,32 V40 M74.8,32 V40" fill="none" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g stroke="#000" stroke-width="0.4">
+<path d="M88,44 V49.5 M85,50 H91" fill="none" stroke-width="0.6"/>
+<circle cx="88" cy="40" r="4" fill="#fff"/>
+<path d="M88,40 Q85,36.5 88,36.5Z M88,40 Q91.5,41 89.8,43.2Z M88,40 Q84.5,41.5 85.8,43.2Z" fill="#555"/>
+</g>
+<!-- quadro 3: carrinho certo -->
+<path d="M101,18 L103,20.5 L107.5,15" fill="none" stroke="#000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<g stroke="#000" stroke-width="0.5">
+<path d="M124,40 L130,31" fill="none" stroke-width="0.7"/>
+<path d="M102,40 H125 Q124,47 119,48 H107 Q102,47 102,40Z" fill="#fff"/>
+<circle cx="107" cy="51" r="3" fill="#fff"/>
+<circle cx="120" cy="51" r="3" fill="#fff"/>
+<path d="M101,42 Q100,30 113,28 Q126,30 125,42 Q122,40.5 119,42 Q116,40.5 113,42 Q110,40.5 107,42 Q104,40.5 101,42Z" fill="#ddd"/>
+</g>
+<use href="#fS33-gota" x="108" y="25"/>
+<use href="#fS33-gota" x="115" y="24"/>
+<use href="#fS33-gota" x="121" y="26.5"/>
+<use href="#fS33-gota" x="104" y="45"/>
+<!-- quadro 3: carro errado -->
+<g stroke="#000" stroke-width="0.5">
+<path d="M133,50 V43 L139,41.5 L144,34 H156 L161,41.5 L165,43 V50Z" fill="#fff"/>
+<path d="M145.5,36 H155 L158.5,41 H141.5Z" fill="#fff" stroke-width="0.4"/>
+<path d="M149,41 V37 Q149,36.2 150,36.2 H151 V39 H154 V41Z" fill="#999" stroke-width="0.3"/>
+<circle cx="139.5" cy="50" r="3" fill="#555"/>
+<circle cx="158.5" cy="50" r="3" fill="#555"/>
+</g>
+<path d="M140,33 L158,52 M158,33 L140,52" fill="none" stroke="#000" stroke-width="1.4" stroke-linecap="round"/>
+<!-- faixa -->
+<rect x="4" y="69" width="162" height="8" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<text x="85" y="74.4" font-size="3.6" text-anchor="middle" fill="#000" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">Esforço pesado: <tspan font-weight="bold">evite das 10h às 16h</tspan></text>
+</svg>

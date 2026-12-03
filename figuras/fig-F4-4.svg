@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fF44-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<clipPath id="fF44-clip"><circle cx="0" cy="0" r="6.8"/></clipPath>
+<g id="fF44-pessoa">
+<circle cx="0.5" cy="-37" r="3.3" fill="#000"/>
+<path d="M-3,-32.5 Q0,-34 3,-32.5 L3.5,-17 L2.5,-17 L3,0 L0.6,0 L0,-14 L-0.6,0 L-3,0 L-2.5,-17 L-3.5,-17 Z" fill="#000"/>
+</g>
+<g id="fF44-porta">
+<rect x="2" y="44" width="8" height="34" fill="#fff" stroke="#000" stroke-width=".45"/>
+<circle cx="8.6" cy="61" r=".6" fill="#000"/>
+<text x="6" y="42.3" font-size="2.9" text-anchor="middle" fill="#000">saída</text>
+<line x1="0" y1="78" x2="32" y2="78" stroke="#000" stroke-width=".5"/>
+</g>
+<g id="fF44-ext">
+<rect x="-3" y="3" width="6" height="16" rx="1.6" fill="#ddd" stroke="#000" stroke-width=".45"/>
+<rect x="-1" y=".5" width="2" height="2.6" fill="#555"/>
+<path d="M-1,.8 H-4.5 M1,.3 L-4,-.8" stroke="#000" stroke-width=".7" fill="none" stroke-linecap="round"/>
+</g>
+<path id="fF44-mang" d="M1,2 Q4.6,3 4.6,8 V15" fill="none" stroke="#000" stroke-width=".6"/>
+<g id="fF44-cab">
+<path d="M-3.5,5 Q-3.5,2.5 -1.5,2.5 H1.5 Q3.5,2.5 3.5,5 V8 H-3.5 Z" fill="#ddd" stroke="#000" stroke-width=".3"/>
+<rect x="-1.4" y="-1.5" width="2.8" height="4" fill="#555"/>
+<path d="M1,-1.6 L-6,-3.2 M-1.4,.6 H-6" stroke="#000" stroke-width=".8" fill="none" stroke-linecap="round"/>
+<path d="M1.4,1 Q3.6,1.3 3.9,4.5" fill="none" stroke="#000" stroke-width=".4"/>
+</g>
+<path id="fF44-chama" d="M-3,0 q-1.5,-3 0,-5 q1.5,-2 0,-5 M0,0 q-1.5,-3.5 0,-6 q1.5,-2.5 0,-5.5 M3,0 q-1.5,-3 0,-5 q1.5,-2 0,-4" fill="none" stroke="#000" stroke-width=".5" stroke-linecap="round"/>
+</defs>
+<rect width="170" height="120" fill="#fff"/>
+<g fill="none" stroke="#000" stroke-width=".4">
+<rect x="1" y="1" width="32" height="82"/><rect x="34" y="1" width="32" height="82"/><rect x="67" y="1" width="32" height="82"/><rect x="100" y="1" width="69" height="82"/>
+</g>
+<g font-size="3.2" font-weight="bold" text-anchor="middle" fill="#000">
+<text x="17" y="6.8">1. Em pé</text><text x="50" y="6.8">2. Tire o pino</text><text x="83" y="6.8">3. Aperte a alavanca</text><text x="134.5" y="6.8">4. Mire no fogo</text>
+</g>
+<!-- quadro 1 -->
+<use href="#fF44-porta" x="1"/>
+<use href="#fF44-pessoa" transform="translate(18,78)"/>
+<path d="M18,47 L19.5,58" stroke="#000" stroke-width="2" stroke-linecap="round" fill="none"/>
+<use href="#fF44-ext" transform="translate(23.5,58)"/><use href="#fF44-mang" transform="translate(23.5,58)"/>
+<path d="M30,74 V62" stroke="#000" stroke-width=".4" fill="none" marker-end="url(#fF44-seta)"/>
+<!-- quadro 2 -->
+<use href="#fF44-porta" x="34"/>
+<use href="#fF44-pessoa" transform="translate(51,78)"/>
+<path d="M51,47 L52.5,58 M51.5,47 L57,57" stroke="#000" stroke-width="2" stroke-linecap="round" fill="none"/>
+<use href="#fF44-ext" transform="translate(56.5,58)"/><use href="#fF44-mang" transform="translate(56.5,58)"/>
+<line x1="57.5" y1="30" x2="56.8" y2="56.5" stroke="#555" stroke-width=".3"/>
+<g transform="translate(57.5,22.5)"><circle r="7" fill="#fff" stroke="#000" stroke-width=".4"/>
+<g clip-path="url(#fF44-clip)"><g transform="translate(-.5,1.5) scale(1.5)"><use href="#fF44-cab"/>
+<path d="M1.4,-.3 H2.6" stroke="#000" stroke-width=".35" fill="none"/><circle cx="3.4" cy="-.3" r=".8" fill="none" stroke="#000" stroke-width=".35"/></g></g></g>
+<path d="M62.5,24 H65.5" stroke="#000" stroke-width=".4" fill="none" marker-end="url(#fF44-seta)"/>
+<!-- quadro 3 -->
+<use href="#fF44-porta" x="67"/>
+<use href="#fF44-pessoa" transform="translate(84,78)"/>
+<path d="M84,47 L85.5,58 M84.5,47 L88.5,56.5" stroke="#000" stroke-width="2" stroke-linecap="round" fill="none"/>
+<use href="#fF44-ext" transform="translate(89.5,58)"/><use href="#fF44-mang" transform="translate(89.5,58)"/>
+<line x1="90.5" y1="30" x2="89.8" y2="56.5" stroke="#555" stroke-width=".3"/>
+<g transform="translate(90.5,22.5)"><circle r="7" fill="#fff" stroke="#000" stroke-width=".4"/>
+<g clip-path="url(#fF44-clip)"><g transform="translate(-.5,1.5) scale(1.5)"><use href="#fF44-cab"/></g></g>
+<path d="M-3,-6 V-2.8" stroke="#000" stroke-width=".5" fill="none" marker-end="url(#fF44-seta)"/></g>
+<!-- quadro 4 -->
+<use href="#fF44-porta" x="100"/>
+<use href="#fF44-pessoa" transform="translate(115,78)"/>
+<path d="M115,47 L116.5,58 M115.5,47 L122,51" stroke="#000" stroke-width="2" stroke-linecap="round" fill="none"/>
+<use href="#fF44-ext" transform="translate(120.5,58)"/>
+<path d="M121.5,60 Q125,60 124.5,55 Q124,51.5 122.5,51" fill="none" stroke="#000" stroke-width=".6"/>
+<path d="M122,51 L126,51.8" stroke="#000" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M127,52 L130,52.6 M127,51 L130,50.4" stroke="#555" stroke-width=".4" stroke-dasharray="1 .8" fill="none"/>
+<line x1="100" y1="78" x2="128" y2="78" stroke="#000" stroke-width=".5"/>
+<g fill="#fff" stroke="#000" stroke-width=".35"><rect x="130.5" y="10" width="37" height="34"/><rect x="130.5" y="46" width="37" height="35"/></g>
+<g font-size="2.9" text-anchor="middle" fill="#000">
+<text x="149" y="14.5">a) madeira, papel, pano</text><text x="149" y="41.5" font-weight="bold">jato na base</text>
+<text x="149" y="50.5">b) líquido inflamável</text><text x="149" y="78.5" font-weight="bold">jato por cima, envolvendo</text>
+</g>
+<g fill="#999" stroke="#000" stroke-width=".35"><rect x="148" y="34" width="14" height="2.4" rx="1.2" transform="rotate(-8 155 35.2)"/><rect x="148" y="34" width="14" height="2.4" rx="1.2" transform="rotate(8 155 35.2)"/></g>
+<use href="#fF44-chama" transform="translate(155,33.5)"/>
+<path d="M133,35.5 H147" stroke="#000" stroke-width=".5" stroke-dasharray="1.2 .8" fill="none" marker-end="url(#fF44-seta)"/>
+<path d="M149,67 V71.5 H165 V67" fill="#fff" stroke="#000" stroke-width=".5"/>
+<rect x="149.3" y="68.3" width="15.4" height="3" fill="#999"/>
+<use href="#fF44-chama" transform="translate(153,68)"/><use href="#fF44-chama" transform="translate(160.5,68)"/>
+<path d="M133,61 Q150,45 166,61" stroke="#000" stroke-width=".5" stroke-dasharray="1.2 .8" fill="none" marker-end="url(#fF44-seta)"/>
+<text x="139.5" y="71" font-size="2.9" text-anchor="middle" fill="#555">na base</text>
+<path d="M134.5,67.5 L144.5,72 M134.5,72 L144.5,67.5" stroke="#000" stroke-width=".5" fill="none"/>
+<!-- classes -->
+<rect x="1" y="86" width="168" height="15" fill="#fff" stroke="#000" stroke-width=".4"/>
+<g stroke="#999" stroke-width=".3"><line x1="66" y1="88" x2="66" y2="99"/><line x1="118" y1="88" x2="118" y2="99"/></g>
+<g fill="#000" font-size="3.2">
+<text x="4" y="96" font-size="6" font-weight="bold">A</text><text x="11" y="92.6">madeira, papel, pano</text><text x="11" y="97.4"><tspan font-weight="bold">nunca</tspan> em aparelho elétrico</text>
+<text x="69" y="96" font-size="6" font-weight="bold">BC</text><text x="79" y="95">líquido e elétrico</text>
+<text x="121" y="96" font-size="6" font-weight="bold">ABC</text><text x="135" y="95">os três</text>
+</g>
+<rect x="1" y="104" width="168" height="12" fill="#ddd"/>
+<text x="85" y="111.4" font-size="4" text-anchor="middle" fill="#000">Só para fogo pequeno, no começo. Não apagou? <tspan font-weight="bold">Saia e ligue 193</tspan></text>
+</svg>

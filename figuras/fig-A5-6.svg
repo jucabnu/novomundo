@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+  <defs>
+    <g id="fA56-cabeca">
+      <circle r="8" fill="#fff" stroke="#000" stroke-width="0.5"/>
+      <path d="M-6 -5 Q-2 -9.5 2 -7.5 Q5 -8.5 6.5 -4.5" fill="none" stroke="#000" stroke-width="0.5"/>
+    </g>
+    <g id="fA56-prega" stroke="#000" stroke-width="0.5">
+      <path d="M-14 6 H-4 Q0 -2 4 6 H14" fill="none"/>
+      <path d="M-14 6 V8 H14 V6" fill="#ddd" stroke="none"/>
+      <path d="M-10.5 -8 Q0 -15 10.5 -8" fill="none" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M-10.5 -8 Q0 -15 10.5 -8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M-9.5 -8 L-3.8 0.5 M9.5 -8 L3.8 0.5" fill="none" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M-9.5 -8 L-3.8 0.5 M9.5 -8 L3.8 0.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="170" height="120" fill="#fff"/>
+  <g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.2" fill="#000">
+    <!-- colunas -->
+    <g fill="#fff" stroke="#000" stroke-width="0.5">
+      <rect x="24" y="3" width="47" height="98"/>
+      <rect x="73" y="3" width="47" height="98"/>
+      <rect x="122" y="3" width="47" height="98" stroke-width="0.9"/>
+    </g>
+    <rect x="73" y="3" width="47" height="7" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+    <rect x="122" y="3" width="47" height="7" fill="#000" stroke="#000" stroke-width="0.9"/>
+    <g font-size="3.6" font-weight="700" text-anchor="middle">
+      <text x="47.5" y="7.8">A — sem desidratação</text>
+      <text x="96.5" y="7.8">B — com desidratação</text>
+      <text x="145.5" y="7.8" fill="#fff">C — grave</text>
+    </g>
+    <!-- rostos -->
+    <g transform="translate(47.5 21)">
+      <use href="#fA56-cabeca"/>
+      <circle cx="-3" cy="-0.5" r="0.9" fill="#000"/>
+      <circle cx="3" cy="-0.5" r="0.9" fill="#000"/>
+      <path d="M-3 3 Q0 5.5 3 3" fill="none" stroke="#000" stroke-width="0.5"/>
+    </g>
+    <g transform="translate(96.5 21)" fill="none" stroke="#000" stroke-width="0.5">
+      <use href="#fA56-cabeca"/>
+      <circle cx="-3" cy="-0.5" r="0.8" fill="#000"/>
+      <circle cx="3" cy="-0.5" r="0.8" fill="#000"/>
+      <path d="M-4.5 1 Q-3 2.2 -1.5 1 M1.5 1 Q3 2.2 4.5 1"/>
+      <path d="M-4.5 -3 L-1.5 -2.2 M4.5 -3 L1.5 -2.2"/>
+      <path d="M-2.5 4.5 Q0 3 2.5 4.5"/>
+    </g>
+    <g transform="translate(145.5 21) rotate(12)" fill="none" stroke="#000" stroke-width="0.5">
+      <use href="#fA56-cabeca"/>
+      <path d="M-4.3 -0.3 H-1.7 M1.7 -0.3 H4.3"/>
+      <path d="M-4.5 1.2 Q-3 2.6 -1.5 1.2 M1.5 1.2 Q3 2.6 4.5 1.2"/>
+      <ellipse cx="0" cy="4.3" rx="1.2" ry="0.9" fill="#fff"/>
+    </g>
+    <!-- linhas dos sinais -->
+    <g stroke="#999" stroke-width="0.3">
+      <line x1="2" y1="31" x2="169" y2="31"/>
+      <line x1="2" y1="37.5" x2="169" y2="37.5"/>
+      <line x1="2" y1="44" x2="169" y2="44"/>
+      <line x1="2" y1="50.5" x2="169" y2="50.5"/>
+      <line x1="2" y1="57" x2="169" y2="57"/>
+      <line x1="2" y1="63.5" x2="169" y2="63.5"/>
+      <line x1="2" y1="70" x2="169" y2="70"/>
+    </g>
+    <g font-weight="700">
+      <text x="2" y="35.4">Estado</text>
+      <text x="2" y="41.9">Olhos</text>
+      <text x="2" y="48.4">Lágrima</text>
+      <text x="2" y="54.9">Boca</text>
+      <text x="2" y="61.4">Sede</text>
+      <text x="2" y="67.9">Pulso</text>
+      <text x="2" y="81">Prega da</text>
+      <text x="2" y="85">barriga</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="47.5" y="35.4">alerta</text>
+      <text x="47.5" y="41.9">normais</text>
+      <text x="47.5" y="48.4">sim</text>
+      <text x="47.5" y="54.9">úmida</text>
+      <text x="47.5" y="61.4">sem sede</text>
+      <text x="47.5" y="67.9">cheio</text>
+      <text x="96.5" y="35.4">irritada</text>
+      <text x="96.5" y="41.9">fundos</text>
+      <text x="96.5" y="48.4">não</text>
+      <text x="96.5" y="54.9">seca</text>
+      <text x="96.5" y="61.4">bebe com vontade</text>
+      <text x="96.5" y="67.9">cheio</text>
+      <text x="145.5" y="35.4" font-weight="700">“apagada” *</text>
+      <text x="145.5" y="41.9">fundos</text>
+      <text x="145.5" y="48.4">não</text>
+      <text x="145.5" y="54.9">muito seca</text>
+      <text x="145.5" y="61.4" font-weight="700">não consegue beber *</text>
+      <text x="145.5" y="67.9" font-weight="700">fraco *</text>
+    </g>
+    <!-- prega da barriga -->
+    <use href="#fA56-prega" x="47.5" y="84"/>
+    <use href="#fA56-prega" x="96.5" y="84"/>
+    <use href="#fA56-prega" x="145.5" y="84"/>
+    <g text-anchor="middle">
+      <text x="47.5" y="96.4">volta na hora</text>
+      <text x="96.5" y="96.4">volta devagar</text>
+      <text x="145.5" y="95.4" font-weight="700">volta muito devagar</text>
+      <text x="145.5" y="98.8" font-weight="700">(mais de 2 s)</text>
+    </g>
+    <text x="2" y="96" font-size="2.9">* decide o</text>
+    <text x="2" y="99.4" font-size="2.9">grupo C</text>
+    <!-- rodape -->
+    <rect x="2" y="104" width="167" height="12" fill="#ddd" stroke="#000" stroke-width="0.6"/>
+    <text x="85.5" y="111.3" font-size="3.6" font-weight="700" text-anchor="middle">B ou C: serviço de saúde. C: ligue 192. Na dúvida, fique com o pior.</text>
+  </g>
+</svg>

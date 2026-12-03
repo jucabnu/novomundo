@@ -1,0 +1,26 @@
+name: Tenho uma fonte melhor
+description: Uma fonte oficial ou técnica que confirma, corrige ou completa um capítulo.
+title: "[Fonte] "
+labels: ["fonte"]
+body:
+  - type: input
+    id: onde
+    attributes:
+      label: Para qual capítulo ou trecho
+      description: Ex.: "F3, distância da fogueira" ou "S4, sinais de alarme da dengue".
+    validations:
+      required: true
+  - type: textarea
+    id: fonte
+    attributes:
+      label: A fonte
+      description: Instituição ou autor, título, data, link e, se for PDF longo, a página.
+    validations:
+      required: true
+  - type: textarea
+    id: diz
+    attributes:
+      label: O que ela diz
+      description: Resuma com suas palavras o dado ou a orientação, e diga se concorda ou não com o texto atual.
+    validations:
+      required: true

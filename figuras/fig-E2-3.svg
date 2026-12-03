@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="118mm" viewBox="0 0 170 118">
+  <defs>
+    <marker id="f1b3-seta" viewBox="0 0 6 6" refX="6" refY="3" markerWidth="1.8" markerHeight="1.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#000"/>
+    </marker>
+    <pattern id="f1b3-corte" width="1.4" height="1.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect x="0" y="0" width="1.4" height="1.4" fill="#fff"/>
+      <line x1="0" y1="0" x2="0" y2="1.4" stroke="#000" stroke-width="0.25"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="170" height="118" fill="#fff"/>
+  <g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="2.9" fill="#000">
+    <text x="2" y="5" font-size="3.6"><tspan font-weight="bold">(a)</tspan> Dois ímãs, um de cada lado do arame</text>
+    <text x="9.2" y="9">passo 11</text>
+    <text x="88" y="5" font-size="3.6"><tspan font-weight="bold">(b)</tspan> Quatro ímãs, dois de cada lado</text>
+    <text x="95.2" y="9">passo 12</text>
+
+    <path d="M8.5,55 A34.5,34.5 0 1 0 77.5,55 A34.5,34.5 0 1 0 8.5,55 Z M12,55 A31,31 0 1 1 74,55 A31,31 0 1 1 12,55 Z" fill="#ddd" fill-rule="evenodd" stroke="#000" stroke-width="0.35"/>
+    <path d="M12,55 A31,31 0 1 0 74,55 A31,31 0 1 0 12,55 Z M14,55 A29,29 0 1 1 72,55 A29,29 0 1 1 14,55 Z" fill="url(#f1b3-corte)" fill-rule="evenodd" stroke="#000" stroke-width="0.45"/>
+    <rect x="8.399999999999999" y="53.5" width="5.700000000000003" height="3" fill="#fff" stroke="none"/>
+    <rect x="71.9" y="53.5" width="5.699999999999989" height="3" fill="#fff" stroke="none"/>
+    <rect x="2" y="54" width="82" height="2" fill="#555" stroke="#000" stroke-width="0.35"/>
+    <rect x="29.05" y="47.0" width="27.9" height="7.0" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+    <rect x="29.05" y="56" width="27.9" height="7.0" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+    <path d="M4.4,53.2 L5.6,53.2 L7.2,87 L2.8,87 Z" fill="#fff" stroke="#000" stroke-width="0.4"/>
+    <line x1="5" y1="53.4" x2="5" y2="74" stroke="#000" stroke-width="0.25"/>
+    <path d="M92.5,55 A34.5,34.5 0 1 0 161.5,55 A34.5,34.5 0 1 0 92.5,55 Z M96,55 A31,31 0 1 1 158,55 A31,31 0 1 1 96,55 Z" fill="#ddd" fill-rule="evenodd" stroke="#000" stroke-width="0.35"/>
+    <path d="M96,55 A31,31 0 1 0 158,55 A31,31 0 1 0 96,55 Z M98,55 A29,29 0 1 1 156,55 A29,29 0 1 1 98,55 Z" fill="url(#f1b3-corte)" fill-rule="evenodd" stroke="#000" stroke-width="0.45"/>
+    <rect x="92.4" y="53.5" width="5.699999999999989" height="3" fill="#fff" stroke="none"/>
+    <rect x="155.9" y="53.5" width="5.699999999999989" height="3" fill="#fff" stroke="none"/>
+    <rect x="86" y="54" width="82" height="2" fill="#555" stroke="#000" stroke-width="0.35"/>
+    <rect x="113.05" y="47.0" width="27.9" height="7.0" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+    <rect x="113.05" y="56" width="27.9" height="7.0" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+    <rect x="113.05" y="40.0" width="27.9" height="7.0" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+    <rect x="113.05" y="63.0" width="27.9" height="7.0" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+    <path d="M88.4,53.2 L89.6,53.2 L91.2,87 L86.8,87 Z" fill="#fff" stroke="#000" stroke-width="0.4"/>
+    <line x1="89" y1="53.4" x2="89" y2="74" stroke="#000" stroke-width="0.25"/>
+
+    <!-- rótulos (a) -->
+    <text x="43" y="50.8" text-anchor="middle">1º disco</text>
+    <text x="43" y="60.6" text-anchor="middle">2º disco</text>
+    <g stroke="#000" stroke-width="0.25" fill="none">
+      <line x1="29.05" y1="46.4" x2="29.05" y2="42.6"/>
+      <line x1="56.95" y1="46.4" x2="56.95" y2="42.6"/>
+      <line x1="29.05" y1="43.4" x2="56.95" y2="43.4" marker-start="url(#f1b3-seta)" marker-end="url(#f1b3-seta)"/>
+      <line x1="57.5" y1="56" x2="60" y2="56"/>
+      <line x1="57.5" y1="63" x2="60" y2="63"/>
+      <line x1="59.2" y1="56" x2="59.2" y2="63" marker-start="url(#f1b3-seta)" marker-end="url(#f1b3-seta)"/>
+      <line x1="16" y1="16.4" x2="21.9" y2="33.8"/>
+      <line x1="68" y1="16.2" x2="66.2" y2="31.9"/>
+      <line x1="24.4" y1="95.4" x2="34" y2="56.3" marker-end="url(#f1b3-seta)"/>
+    </g>
+    <text x="43" y="41.8" text-anchor="middle">Ø 12,7 mm</text>
+    <text x="60.1" y="60.6">3,2 mm</text>
+    <text x="2" y="14.4">parede do tubo</text>
+    <text x="2" y="17.9">(em corte)</text>
+    <text x="64" y="14.6">bobina</text>
+    <text x="78.6" y="52.4">eixo</text>
+    <text x="23" y="98.6">faces planas</text>
+    <text x="23" y="102.1">encostadas no eixo</text>
+    <text x="51" y="91.6" font-weight="bold">pedacinhos de clipe</text>
+    <text x="51" y="95.1">junto do eixo</text>
+    <text x="51" y="98.6">(passo 11.2): posição</text>
+    <text x="51" y="102.1">exata não mostrada</text>
+    <text x="51" y="105.6">na fonte</text>
+    <text x="2" y="92.6">pinça segura</text>
+    <text x="2" y="96.1">o eixo</text>
+
+    <!-- rótulos (b) -->
+    <text x="162.6" y="52.4">eixo</text>
+    <text x="86" y="92.6">pinça segura</text>
+    <text x="86" y="96.1">o eixo</text>
+
+    <text x="2" y="111.4">Vista de cima, em corte na altura dos furos. Única medida da fonte: o disco (Ø 12,7 × 3,2 mm). Sem escala.</text>
+    <text x="2" y="115.4">Folga entre ímãs e parede, diâmetro do tubo e do furo: sem medida na fonte. Os ímãs não podem encostar na parede.</text>
+  </g>
+</svg>

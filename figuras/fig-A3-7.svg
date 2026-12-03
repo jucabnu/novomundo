@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<marker id="fA37-seta" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<pattern id="fA37-solo" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="3" stroke="#999" stroke-width="0.25"/></pattern>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="2.9" fill="#000">
+<!-- faixa de aviso -->
+<rect x="0" y="0.5" width="170" height="10" fill="#000"/>
+<text x="85" y="7.3" font-size="4.6" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="0.3">NUNCA DESÇA. NUNCA USE FOGO.</text>
+
+<!-- solo -->
+<rect x="2" y="60" width="103" height="57" fill="url(#fA37-solo)"/>
+<path d="M2,60 H41 M63,60 H105" stroke="#000" stroke-width="0.5" fill="none"/>
+<!-- interior do poço -->
+<rect x="44" y="60" width="16" height="54" fill="#fff"/>
+<rect x="44" y="96" width="16" height="18" fill="#ddd"/>
+<path d="M44,96 h16 M46,100 q2,-1 4,0 t4,0 M50,105 q2,-1 4,0 t4,0" stroke="#555" stroke-width="0.3" fill="none"/>
+<text x="56" y="110" text-anchor="middle">água</text>
+<!-- parede impermeável (3 m de cima) + mureta -->
+<g fill="#555" stroke="#000" stroke-width="0.4">
+<rect x="41" y="49" width="3" height="41"/>
+<rect x="60" y="49" width="3" height="41"/>
+</g>
+<!-- parte de baixo, sem revestimento impermeável -->
+<g fill="#fff" stroke="#000" stroke-width="0.35" stroke-dasharray="1.5 1">
+<rect x="41" y="90" width="3" height="24"/>
+<rect x="60" y="90" width="3" height="24"/>
+</g>
+<line x1="41" y1="114" x2="63" y2="114" stroke="#000" stroke-width="0.4"/>
+<!-- calçadas com caimento para fora -->
+<g fill="#999" stroke="#000" stroke-width="0.4">
+<path d="M63,57.5 L83,58.8 L83,60 L63,60 Z"/>
+<path d="M41,57.5 L21,58.8 L21,60 L41,60 Z"/>
+</g>
+<!-- tampa de concreto e tampinha de inspeção -->
+<rect x="39" y="46" width="26" height="3" fill="#999" stroke="#000" stroke-width="0.4"/>
+<rect x="54" y="44.6" width="7" height="1.4" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M56.5,44.6 v-1 h2 v1" fill="none" stroke="#000" stroke-width="0.4"/>
+<!-- bomba manual -->
+<line x1="47" y1="46" x2="47" y2="106" stroke="#000" stroke-width="0.6"/>
+<rect x="45" y="34" width="4" height="12" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M45,38 h-4 v2" fill="none" stroke="#000" stroke-width="0.6"/>
+<line x1="47" y1="34" x2="58" y2="30" stroke="#000" stroke-width="0.6"/>
+
+<!-- balde e corda riscados -->
+<g fill="none" stroke="#000" stroke-width="0.4">
+<line x1="11" y1="41" x2="11" y2="47"/>
+<path d="M7,47 L15,47 L14,54 L8,54 Z" fill="#fff"/>
+<path d="M6.5,47 q4.5,-4 9,0"/>
+<path d="M4,41.5 L18,55.5 M18,41.5 L4,55.5" stroke-width="1"/>
+</g>
+<text x="2" y="38.5">balde e corda: não</text>
+
+<!-- rótulos com chamada -->
+<g stroke="#000" stroke-width="0.3" fill="none">
+<path d="M26,29.6 L44.6,35.5"/>
+<path d="M60,44.2 L69,39.6"/>
+<path d="M65,47.5 L69,46.5"/>
+</g>
+<text x="2" y="30.5">bomba manual</text>
+<text x="70" y="40">tampinha de inspeção</text>
+<text x="70" y="47.2">tampa de concreto</text>
+
+<!-- cota: parede impermeável 3 m -->
+<g stroke="#000" stroke-width="0.3">
+<line x1="40.5" y1="60" x2="33" y2="60"/>
+<line x1="40.5" y1="90" x2="33" y2="90"/>
+<line x1="35" y1="60.5" x2="35" y2="89.5" marker-start="url(#fA37-seta)" marker-end="url(#fA37-seta)"/>
+</g>
+<rect x="5" y="69" width="28" height="13" fill="#fff"/>
+<g text-anchor="end"><text x="33" y="72">parede</text><text x="33" y="75.8">impermeável:</text><text x="33" y="79.6">3 m de cima</text></g>
+
+<!-- cota: mureta 50 a 80 cm -->
+<g stroke="#000" stroke-width="0.3">
+<line x1="65.5" y1="49" x2="90" y2="49"/>
+<line x1="84" y1="60" x2="90" y2="60"/>
+<line x1="88" y1="49.5" x2="88" y2="59.5" marker-start="url(#fA37-seta)" marker-end="url(#fA37-seta)"/>
+</g>
+<text x="90" y="53.5">mureta:</text><text x="90" y="57.3">50 a 80 cm</text>
+
+<!-- cota: calçada 1 m -->
+<g stroke="#000" stroke-width="0.3">
+<line x1="63" y1="64" x2="63" y2="70"/>
+<line x1="83" y1="61" x2="83" y2="70"/>
+<line x1="63.5" y1="68" x2="82.5" y2="68" marker-start="url(#fA37-seta)" marker-end="url(#fA37-seta)"/>
+</g>
+<rect x="64" y="70.5" width="38" height="8" fill="#fff"/>
+<text x="65" y="73.5">calçada: 1 m</text>
+<text x="65" y="77.3">caimento para fora →</text>
+
+<!-- quadro de distâncias -->
+<rect x="109" y="14" width="59" height="103" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="138.5" y="19.5" font-size="3.6" font-weight="700" text-anchor="middle">Distâncias</text>
+<text x="138.5" y="23.3" text-anchor="middle" fill="#555">visto de cima, sem escala</text>
+<text x="139" y="28" text-anchor="middle">cerca: 15 m, quando der</text>
+<circle cx="139" cy="42" r="11" fill="none" stroke="#000" stroke-width="0.4" stroke-dasharray="1.5 1"/>
+<circle cx="139" cy="42" r="3.5" fill="#999" stroke="#000" stroke-width="0.4"/>
+<text x="144" y="43" >poço</text>
+<g stroke="#000" stroke-width="0.35" stroke-dasharray="1 1" fill="none">
+<line x1="136.5" y1="45" x2="127" y2="66"/>
+<line x1="141.5" y1="45" x2="156" y2="86"/>
+</g>
+<!-- latrina -->
+<path d="M123,69 l4,-3 l4,3 v6 h-8 Z" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="112" y="79.5">latrina:</text><text x="112" y="83.3">30 m ou mais</text>
+<!-- chiqueiro/estábulo/esgoto -->
+<rect x="151" y="86" width="10" height="6" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M151,89 h10 M154.3,86 v6 M157.6,86 v6" stroke="#000" stroke-width="0.25"/>
+<g text-anchor="end"><text x="166" y="96.5">chiqueiro, estábulo,</text><text x="166" y="100.3">esgoto: 100 m</text></g>
+<!-- terreno desce -->
+<text x="111" y="34.5">mais alto</text>
+<line x1="116" y1="36" x2="116" y2="61" stroke="#000" stroke-width="0.6" marker-end="url(#fA37-seta)"/>
+<text x="111" y="66">mais baixo</text>
+<text x="138.5" y="108" text-anchor="middle">Poço mais alto que latrina,</text>
+<text x="138.5" y="111.8" text-anchor="middle">bichos e esgoto</text>
+</g>
+</svg>

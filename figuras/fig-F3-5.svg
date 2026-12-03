@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fF35-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+<g id="fF35-chao"><path d="M2 70 H13 Q24 77 35 70 H36" fill="none" stroke="#000" stroke-width="0.5"/><path d="M13 70 Q24 77 35 70 Q24 65 13 70 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/></g>
+<g id="fF35-brasa" fill="#000"><circle cx="19" cy="70" r="0.5"/><circle cx="22" cy="68.8" r="0.5"/><circle cx="25" cy="70.5" r="0.5"/><circle cx="28" cy="69" r="0.5"/><circle cx="30" cy="71" r="0.5"/><circle cx="24" cy="72.3" r="0.5"/></g>
+<g id="fF35-pessoa" fill="#555"><circle cx="7" cy="29" r="3.2"/><rect x="4.5" y="33" width="5" height="18" rx="2"/><path d="M5.5 50 L4.5 70 M8.5 50 L10 70" fill="none" stroke="#555" stroke-width="2.2" stroke-linecap="round"/></g>
+<g id="fF35-afoga">
+<use href="#fF35-chao"/><use href="#fF35-brasa"/><use href="#fF35-pessoa"/>
+<path d="M8.5 36 L17 42" fill="none" stroke="#555" stroke-width="1.8" stroke-linecap="round"/>
+<g transform="translate(19.5 42) rotate(120)"><path d="M-3.5 -4 L3.5 -4 L2.8 4 L-2.8 4 Z" fill="#fff" stroke="#000" stroke-width="0.5"/><path d="M-3.5 -4 Q0 -8 3.5 -4" fill="none" stroke="#000" stroke-width="0.4"/></g>
+<path d="M23.5 44 Q25 54 24.5 66 M25 45 Q26.5 55 26.5 66" fill="none" stroke="#555" stroke-width="0.4" stroke-dasharray="1.5 1"/>
+<path d="M29.5 65 C28.5 62 30.5 60 29.5 57 M32.5 66 C31.5 63 33.5 61 32.5 58" fill="none" stroke="#999" stroke-width="0.4"/>
+</g>
+<rect id="fF35-quadro" width="38" height="84" rx="1.5" fill="none" stroke="#999" stroke-width="0.4"/>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<!-- 1 afogue -->
+<g transform="translate(3 2)"><use href="#fF35-quadro"/><use href="#fF35-afoga"/>
+<text x="3" y="8" font-size="4.2" font-weight="bold" fill="#000">1</text>
+<text x="19" y="77.5" font-size="3.8" font-weight="bold" text-anchor="middle" fill="#000">Afogue</text>
+<text x="19" y="81.8" font-size="3.2" text-anchor="middle" fill="#000">até parar o chiado</text></g>
+<!-- 2 mexa -->
+<g transform="translate(45 2)"><use href="#fF35-quadro"/><use href="#fF35-chao"/><use href="#fF35-pessoa"/>
+<g fill="#000"><circle cx="16" cy="70.5" r="0.5"/><circle cx="20" cy="71.5" r="0.5"/><circle cx="33" cy="70.5" r="0.5"/><circle cx="31" cy="72" r="0.5"/></g>
+<path d="M8.5 36 L13 43 M8.5 40 L15 46" fill="none" stroke="#555" stroke-width="1.8" stroke-linecap="round"/>
+<g transform="translate(26.5 68) rotate(-8)"><rect x="-4" y="-1.4" width="8" height="2.8" rx="1" fill="#999" stroke="#000" stroke-width="0.4"/></g>
+<path d="M12 40 L22.5 64.5" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M20 64.5 L25 62.5 L26.5 65 L22 67 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M27 63.5 Q30 62.5 31.5 64.5 M28 61.5 Q31.5 60.5 33 63" fill="none" stroke="#000" stroke-width="0.35"/>
+<text x="3" y="8" font-size="4.2" font-weight="bold" fill="#000">2</text>
+<text x="19" y="77.5" font-size="3.8" font-weight="bold" text-anchor="middle" fill="#000">Mexa</text>
+<text x="19" y="81.8" font-size="3.2" text-anchor="middle" fill="#000">raspe os tições</text></g>
+<!-- 3 afogue de novo -->
+<g transform="translate(87 2)"><use href="#fF35-quadro"/><use href="#fF35-afoga"/>
+<text x="3" y="8" font-size="4.2" font-weight="bold" fill="#000">3</text>
+<text x="19" y="77.5" font-size="3.8" font-weight="bold" text-anchor="middle" fill="#000">Afogue de novo</text></g>
+<!-- 4 sinta -->
+<g transform="translate(129 2)"><use href="#fF35-quadro"/><use href="#fF35-chao"/>
+<path d="M2 44 H17 C21 42.5 27 42 31.5 43.5 C33.5 44.5 33.5 47 31.5 47.5 C27 48.5 21 49 17 49 H2 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M22 44 V42.8 M25 43.5 V42.3 M28 43.8 V42.8" fill="none" stroke="#000" stroke-width="0.35"/>
+<path d="M24 51 V64.5" fill="none" stroke="#000" stroke-width="0.45" marker-start="url(#fF35-seta)" marker-end="url(#fF35-seta)"/>
+<text x="26" y="58.5" font-size="3.4" font-weight="bold" fill="#000">sem</text>
+<text x="26" y="62" font-size="3.4" font-weight="bold" fill="#000">tocar</text>
+<text x="4" y="40" font-size="3.2" fill="#000">costas da mão</text>
+<text x="3" y="8" font-size="4.2" font-weight="bold" fill="#000">4</text>
+<text x="19" y="77.5" font-size="3.8" font-weight="bold" text-anchor="middle" fill="#000">Sinta</text>
+<text x="19" y="81.8" font-size="3.2" text-anchor="middle" fill="#000">calor? volte ao 1</text></g>
+<text x="85" y="96" font-size="4.2" text-anchor="middle" fill="#000">Quente demais para pôr a mão? Quente demais para ir embora.</text>
+<rect x="12" y="101" width="146" height="12" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<text x="85" y="108.5" font-size="3.8" text-anchor="middle" fill="#000">Sem água: terra ou areia <tspan font-weight="bold">mexendo</tspan> entre as brasas, nunca só por cima.</text>
+</svg>

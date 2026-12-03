@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="116mm" viewBox="0 0 170 116">
+<defs>
+<marker id="fF33-seta" viewBox="0 0 6 6" refX="6" refY="3" markerUnits="userSpaceOnUse" markerWidth="2.4" markerHeight="2.4" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#555"/></marker>
+<g id="fF33-base">
+<rect x="0" y="0" width="80" height="46" rx="1" fill="#fff" stroke="#999" stroke-width="0.4"/>
+<line x1="4" y1="40" x2="76" y2="40" stroke="#000" stroke-width="0.5"/>
+<path d="M4 40 L76 40 L76 43 L4 43 Z" fill="#ddd" stroke="none"/>
+<path d="M36 40 Q35 37.4 37.4 37 Q38.4 35.2 40.6 36 Q43 35.4 43.8 37.4 Q45.4 38.4 44 40 Z" fill="#ddd" stroke="#000" stroke-width="0.35"/>
+<path d="M37.6 38.6 Q39 37.2 40.4 38.4 Q41.8 37 43 38.4" fill="none" stroke="#000" stroke-width="0.25"/>
+<path d="M8 38.8 Q17 38.8 24.5 37.4" fill="none" stroke="#555" stroke-width="0.45" marker-end="url(#fF33-seta)"/>
+<path d="M72 38.8 Q63 38.8 55.5 37.4" fill="none" stroke="#555" stroke-width="0.45" marker-end="url(#fF33-seta)"/>
+<text x="10" y="36" font-size="3" fill="#555">ar</text>
+<text x="67" y="36" font-size="3" fill="#555">ar</text>
+</g>
+</defs>
+<rect width="170" height="116" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3">
+<text x="85" y="6" font-size="3.8" font-weight="700" text-anchor="middle">para cozinhar</text>
+<text x="85" y="63.5" font-size="3.8" font-weight="700" text-anchor="middle">para durar</text>
+<g stroke="#000" stroke-width="0.3"><path d="M3 4.8 L66 4.8 M104 4.8 L167 4.8 M3 62.3 L71 62.3 M99 62.3 L167 62.3" fill="none"/></g>
+
+<!-- 1 cone -->
+<g transform="translate(3 9)">
+<use href="#fF33-base"/>
+<text x="3" y="5">1. <tspan font-weight="700">Cone</tspan> (tenda)</text>
+<path d="M26 40 L40 12 M31 40 L40 12 M49 40 L40 12 M54 40 L40 12 M35 40 L40.5 12 M45 40 L39.5 12" fill="none" stroke="#000" stroke-width="0.7" stroke-linecap="round"/>
+<line x1="44" y1="38" x2="52" y2="31" stroke="#000" stroke-width="0.3"/>
+<text x="53" y="30.5" font-size="3">isca no centro</text>
+</g>
+
+<!-- 2 escorada -->
+<g transform="translate(87 9)">
+<use href="#fF33-base"/>
+<text x="3" y="5">2. <tspan font-weight="700">Escorada</tspan> (alpendre)</text>
+<path d="M22 43 L56 15" fill="none" stroke="#000" stroke-width="1" stroke-linecap="round"/>
+<path d="M30 40 L32.5 34.4 M35 40 L37.4 30.4 M40 40 L42.3 26.4 M45 40 L47.2 22.3 M50 40 L52 18.3" fill="none" stroke="#000" stroke-width="0.6" stroke-linecap="round"/>
+<text x="3" y="12" font-size="3">graveto comprido</text>
+<text x="3" y="15.8" font-size="3">fincado no chão</text>
+<line x1="14" y1="17" x2="24" y2="38" stroke="#000" stroke-width="0.3"/>
+</g>
+
+<!-- 3 cruzada -->
+<g transform="translate(3 66.5)">
+<use href="#fF33-base"/>
+<text x="3" y="5">3. <tspan font-weight="700">Cruzada</tspan> em X</text>
+<path d="M24 40 L56 22 M56 40 L24 22 M28 40 L52 26 M52 40 L28 26" fill="none" stroke="#000" stroke-width="0.8" stroke-linecap="round"/>
+</g>
+
+<!-- 4 casinha -->
+<g transform="translate(87 66.5)">
+<use href="#fF33-base"/>
+<text x="3" y="5">4. <tspan font-weight="700">Casinha</tspan></text>
+<g fill="#fff" stroke="#000" stroke-width="0.45">
+<circle cx="27" cy="38.4" r="1.6"/><circle cx="53" cy="38.4" r="1.6"/>
+<rect x="24" y="33.6" width="32" height="3.2" rx="1.2"/>
+<circle cx="27" cy="30.4" r="1.6"/><circle cx="53" cy="30.4" r="1.6"/>
+<rect x="24" y="25.6" width="32" height="3.2" rx="1.2"/>
+</g>
+<g fill="#000"><circle cx="29" cy="24.6" r="0.6"/><circle cx="32" cy="24.6" r="0.6"/><circle cx="35" cy="24.6" r="0.6"/><circle cx="38" cy="24.6" r="0.6"/><circle cx="41" cy="24.6" r="0.6"/><circle cx="44" cy="24.6" r="0.6"/><circle cx="47" cy="24.6" r="0.6"/><circle cx="50" cy="24.6" r="0.6"/></g>
+<line x1="51" y1="23.5" x2="58" y2="17" stroke="#000" stroke-width="0.3"/>
+<text x="58.5" y="16.5" font-size="3">gravetos</text>
+<text x="58.5" y="20.2" font-size="3">finos</text>
+<text x="3" y="12" font-size="3">camadas em quadrado,</text>
+<text x="3" y="15.8" font-size="3">uma atravessada</text>
+<text x="3" y="19.6" font-size="3">sobre a outra</text>
+</g>
+</g>
+</svg>

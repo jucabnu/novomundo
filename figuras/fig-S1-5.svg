@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="86mm" viewBox="0 0 170 86">
+<defs>
+<g id="fS15-adulto" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<line x1="4" y1="76" x2="58" y2="76" stroke="#999" stroke-width="0.4"/>
+<g stroke="#999"><line x1="12" y1="54" x2="14" y2="27" stroke-width="11"/><line x1="12" y1="56" x2="46" y2="56" stroke-width="9"/><line x1="46" y1="56" x2="47" y2="74" stroke-width="7"/></g>
+<circle cx="15" cy="17" r="5.5" fill="#999"/>
+<path d="M15,28 L20,44 L52,56" stroke="#fff" stroke-width="4.6"/>
+<path d="M15,28 L20,44 L52,56" stroke="#999" stroke-width="3.4"/>
+</g>
+<g id="fS15-bebe" fill="#fff" stroke="#000" stroke-width="0.5">
+<ellipse cx="21" cy="39.5" rx="5" ry="2.4" transform="rotate(20.6 21 39.5)"/>
+<ellipse cx="42" cy="50.5" rx="3" ry="1.4" transform="rotate(70 42 50.5)"/>
+<ellipse cx="33" cy="44" rx="10.5" ry="4.6" transform="rotate(20.6 33 44)"/>
+<circle cx="50" cy="51.5" r="4.2"/>
+<circle cx="52.5" cy="56" r="2" fill="#999" stroke="#fff"/>
+</g>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="2.9" fill="#000">
+<g fill="none" stroke="#000" stroke-width="0.4">
+<rect x="0.5" y="2" width="68" height="83" rx="1.5"/>
+<rect x="70.5" y="2" width="99" height="83" rx="1.5"/>
+</g>
+<g font-weight="700" font-size="3.6"><text x="3" y="7.5">1</text><text x="73" y="7.5">2</text></g>
+
+<!-- Quadro 1: tapas -->
+<g transform="translate(2,2)">
+<text x="34" y="7" text-anchor="middle" font-size="3.6" font-weight="700">até 5 tapas</text>
+<use href="#fS15-adulto"/>
+<use href="#fS15-bebe"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M16,27 L27,22 L38,39.5" stroke="#fff" stroke-width="4.6"/>
+<path d="M16,27 L27,22 L38,39.5" stroke="#999" stroke-width="3.4"/>
+<g stroke="#000" stroke-width="0.35"><path d="M35,37 l-1.8,-0.8"/><path d="M41.5,36.5 l1.5,-1.3"/><path d="M42.5,39.5 l2,-0.2"/></g>
+</g>
+<ellipse cx="39" cy="40.8" rx="2.5" ry="1.4" transform="rotate(20 39 40.8)" fill="#999" stroke="#fff" stroke-width="0.5"/>
+<text x="47" y="31">entre as</text>
+<text x="47" y="34.8">escápulas</text>
+<text x="34" y="81" text-anchor="middle">de bruços, cabeça mais baixa que o peito</text>
+</g>
+
+<!-- Quadro 2: apertões no peito -->
+<g transform="translate(70.5,2)">
+<text x="49.5" y="7" text-anchor="middle" font-size="3.6" font-weight="700">até 5 apertões no peito</text>
+<g transform="translate(103,0) scale(-1,1)">
+<use href="#fS15-adulto"/>
+<use href="#fS15-bebe"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M16,27 L28,21 L41,40" stroke="#fff" stroke-width="4.6"/>
+<path d="M16,27 L28,21 L41,40" stroke="#999" stroke-width="3.4"/>
+</g>
+<ellipse cx="41.8" cy="41.4" rx="0.9" ry="2" transform="rotate(-20 41.8 41.4)" fill="#000"/>
+</g>
+<text x="58" y="81" text-anchor="middle">barriga para cima, cabeça mais baixa</text>
+<!-- vista de cima -->
+<g fill="#fff" stroke="#000" stroke-width="0.5">
+<rect x="7.5" y="44" width="4" height="11" rx="2"/>
+<rect x="14.5" y="44" width="4" height="11" rx="2"/>
+<rect x="2.5" y="23" width="3.5" height="12" rx="1.7" transform="rotate(12 4 23)"/>
+<rect x="20" y="23" width="3.5" height="12" rx="1.7" transform="rotate(-12 22 23)"/>
+<rect x="6" y="21" width="14" height="25" rx="5"/>
+<circle cx="13" cy="15.5" r="4.8"/>
+</g>
+<g fill="#000"><circle cx="10" cy="27" r="0.6"/><circle cx="16" cy="27" r="0.6"/>
+<ellipse cx="12" cy="30.6" rx="1" ry="1.8"/><ellipse cx="14" cy="30.6" rx="1" ry="1.8"/></g>
+<path d="M3.5,27 H22.5" stroke="#000" stroke-width="0.35" stroke-dasharray="1 0.8" fill="none"/>
+<path d="M10.5,35.5 l5,5 M15.5,35.5 l-5,5" stroke="#000" stroke-width="0.8" stroke-linecap="round" fill="none"/>
+<text x="22" y="39.2" font-weight="700">nunca na barriga</text>
+<path d="M23,27 h2" stroke="#000" stroke-width="0.3" fill="none"/>
+<text x="25.5" y="28">linha dos</text>
+<text x="25.5" y="31.6">mamilos</text>
+<text x="3" y="62">dois dedos logo</text>
+<text x="3" y="65.8">abaixo da linha</text>
+<text x="3" y="69.6">dos mamilos</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<marker id="fA44-s" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<pattern id="fA44-ret" width="1.2" height="1.2" patternUnits="userSpaceOnUse"><rect width="1.2" height="1.2" fill="#999"/><circle cx="0.6" cy="0.6" r="0.4" fill="#000"/></pattern>
+</defs>
+<rect width="170" height="120" fill="#fff"/>
+<path d="M112,4 V116" fill="none" stroke="#999" stroke-width="0.35"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="2.9" fill="#000">
+
+<!-- (a) em uso -->
+<text x="2" y="7" font-size="3.6" font-weight="bold">(a) Em uso</text>
+<path d="M2,50 H22 L24,52.5 L26,50 H76 L78,52.5 L80,50 V102 H2 Z" fill="#ddd" stroke="none"/>
+<path d="M2,50 H22 L24,52.5 L26,50 H76 L78,52.5 L80,50" fill="none" stroke="#000" stroke-width="0.5"/>
+<rect x="40" y="50" width="22" height="50" fill="#fff" stroke="none"/>
+<rect x="40" y="80" width="22" height="20" fill="url(#fA44-ret)"/>
+<path d="M40,58 V100 H62 V58" fill="none" stroke="#000" stroke-width="0.5"/>
+<rect x="38" y="46" width="2" height="12" fill="#999" stroke="#000" stroke-width="0.4"/>
+<rect x="62" y="46" width="2" height="12" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M28,50 Q31,46 35,46 H38 V50 Z M64,46 H67 Q71,46 74,50 H64 Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M35,43 H49 V46 H35 Z M53,43 H67 V46 H53 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="47.6" y="41.8" width="6.8" height="1.2" fill="#555" stroke="#000" stroke-width="0.3"/>
+<path d="M37,43 V18 L51,14 L65,18 V43" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="51" y="22" text-anchor="middle" fill="#555">casinha</text>
+<path d="M54,37 H59.5 L59,43 H54.5 Z" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<rect x="60.3" y="40.5" width="2.4" height="2.5" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<g fill="none" stroke="#000" stroke-width="0.4">
+<path d="M33,44 Q29,44.5 25.5,48.5 M69,44 Q73,44.5 76.5,48.5" stroke-dasharray="1 0.7" marker-end="url(#fA44-s)"/>
+<path d="M40,56 H62" stroke-dasharray="1.2 0.8" stroke-width="0.5"/>
+<path d="M40.5,72 H61.5" stroke-width="0.6" marker-start="url(#fA44-s)" marker-end="url(#fA44-s)"/>
+</g>
+<g fill="none" stroke="#000" stroke-width="0.35">
+<path d="M33,50.5 V99.5 M65.8,46.2 V49.8 M65.8,50.2 V57.8 M40.5,105 H61.5" marker-start="url(#fA44-s)" marker-end="url(#fA44-s)"/>
+<path d="M40,100 H31 M40,101 V106 M62,101 V106 M64,58 H67.5" stroke="#555" stroke-width="0.25"/>
+<path d="M20,38 L36,44 M19,45.5 L30,48 M11,56 L23.5,52 M59.5,37.5 L83,24 M66.5,48 L83,42.5 M66.5,54 L83,54 M62,72 L83,79" stroke="#555" stroke-width="0.25"/>
+</g>
+<text x="2" y="36">laje com furo</text><text x="2" y="39.5">e tampa</text>
+<text x="2" y="46.5">terra socada</text>
+<text x="2" y="57">valeta</text>
+<g text-anchor="end"><text x="31" y="74">cerca de</text><text x="31" y="77.5" font-weight="bold">2,50 m</text><text x="31" y="81" fill="#555">OMS: 2 a 3 m</text></g>
+<g text-anchor="middle"><text x="51" y="60">fechar aqui:</text><text x="51" y="63.5">cerca de 0,5 m</text><text x="51" y="67">abaixo da laje</text>
+<text x="51" y="109.5" font-weight="bold">boca: 90 cm (redonda)</text><text x="51" y="113" font-weight="bold">ou 80 cm (quadrada)</text>
+<rect x="44" y="87" width="14" height="4.4" fill="#fff"/><text x="51" y="90.3" font-weight="bold">conteúdo</text></g>
+<text x="84" y="20">balde com caneca:</text><text x="84" y="23.5">terra, cinza</text><text x="84" y="27">ou serragem</text>
+<text x="84" y="38">base da laje:</text><text x="84" y="41.5">cerca de 20 cm</text><text x="84" y="45">acima do chão</text>
+<text x="84" y="53">revestimento:</text><text x="84" y="56.5" font-weight="bold">40 cm ou mais</text>
+<path d="M84,80.5 L86.5,76 L89,80.5 Z M86.5,77.6 V79" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="90" y="78" font-weight="bold">diâmetro: nunca</text><text x="90" y="81.5" font-weight="bold">mais de 1,5 m</text>
+<rect x="78" y="87" width="32" height="29" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="82" y="91" width="24" height="10" fill="#ddd"/>
+<rect x="89" y="91" width="10" height="10" fill="#fff"/>
+<rect x="88" y="91" width="1" height="10" fill="#999" stroke="#000" stroke-width="0.3"/>
+<rect x="99" y="91" width="1" height="10" fill="#999" stroke="#000" stroke-width="0.3"/>
+<path d="M82,91 H88 M100,91 H106" fill="none" stroke="#000" stroke-width="0.4"/>
+<text x="80" y="105.5">solo solto: parede toda</text><text x="80" y="109">revestida, fundo sem</text><text x="80" y="112.5">revestimento</text>
+
+<!-- (b) fechada -->
+<g transform="translate(114,0)">
+<text x="2" y="7" font-size="3.6" font-weight="bold">(b) Fechada</text>
+<text x="2" y="14" font-weight="bold">antes de encher,</text><text x="2" y="17.5" font-weight="bold">tire a laje</text><text x="2" y="21" fill="#555">(luvas e botas)</text>
+<rect x="2" y="50" width="52" height="52" fill="#ddd"/>
+<rect x="17" y="56" width="22" height="44" fill="url(#fA44-ret)"/>
+<rect x="17" y="50" width="22" height="6" fill="#999"/>
+<path d="M9,50 Q28,45 47,50 Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M2,50 H9 M47,50 H54 M17,56 V100 H39 V56" fill="none" stroke="#000" stroke-width="0.5"/>
+<rect x="15" y="50" width="2" height="8" fill="#999" stroke="#000" stroke-width="0.4"/>
+<rect x="39" y="50" width="2" height="8" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M17,56 H39" fill="none" stroke="#000" stroke-width="0.4" stroke-dasharray="1.2 0.8"/>
+<g fill="none" stroke="#000" stroke-width="0.4"><path d="M28,47.5 V34 M28,41 Q24,38 23,35 M28,38 Q32,35 33,32"/><path d="M28,47.5 L26,51 M28,47.5 L28.5,52.5 M28,47.5 L30.5,50.5" stroke-width="0.3"/></g>
+<path d="M23,35 Q24.5,33 26,36 Z M33,32 Q31,31 30.5,34 Z" fill="#555" stroke="#000" stroke-width="0.3"/>
+<path d="M12,50.2 V55.8" fill="none" stroke="#000" stroke-width="0.35" marker-start="url(#fA44-s)" marker-end="url(#fA44-s)"/>
+<text x="10.5" y="54.5" text-anchor="end" font-weight="bold">0,5 m</text>
+<text x="35" y="33">muda</text>
+<path d="M10,45.5 L20,52" fill="none" stroke="#555" stroke-width="0.25"/>
+<text x="2" y="36.5">monte de</text><text x="2" y="40">terra de</text><text x="2" y="43.5">cobertura</text>
+<rect x="21" y="77" width="14" height="4.4" fill="#fff"/><text x="28" y="80.3" text-anchor="middle" font-weight="bold">conteúdo</text>
+<path d="M14,105.5 l3,3 m0,-3 l-3,3" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="19" y="108.5" font-weight="bold">nunca plantar</text>
+<text x="19" y="112" font-weight="bold">direto nas fezes</text>
+</g>
+</g>
+</svg>

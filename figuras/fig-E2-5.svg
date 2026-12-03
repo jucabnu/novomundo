@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="84mm" viewBox="0 0 170 84">
+  <defs>
+    <marker id="f1b5-seta" viewBox="0 0 6 6" refX="6" refY="3" markerWidth="1.8" markerHeight="1.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#000"/>
+    </marker>
+    <marker id="f1b5-luz" viewBox="0 0 6 6" refX="6" refY="3" markerWidth="1.4" markerHeight="1.4" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#000"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="170" height="84" fill="#fff"/>
+  <g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="2.9" fill="#000">
+
+    <!-- ESQUERDA: LEDs torcidos, virados ao contrário -->
+    <!-- LED vermelho (em cima, pernas para baixo) -->
+    <path d="M30,16 L30,8 A4,4 0 0 1 38,8 L38,16 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+    <rect x="29.2" y="16" width="9.6" height="1.8" fill="#fff" stroke="#000" stroke-width="0.4"/>
+    <!-- LED amarelo (embaixo, de cabeça para baixo, pernas para cima) -->
+    <path d="M30,66 L30,74 A4,4 0 0 0 38,74 L38,66 Z" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+    <rect x="29.2" y="64.2" width="9.6" height="1.8" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+    <!-- pernas retas: anodo (+) com traço mais grosso -->
+    <line x1="31.6" y1="17.8" x2="31.6" y2="34" stroke="#000" stroke-width="0.7"/>
+    <line x1="36.4" y1="17.8" x2="36.4" y2="34" stroke="#000" stroke-width="0.4"/>
+    <line x1="31.6" y1="48" x2="31.6" y2="64.2" stroke="#000" stroke-width="0.4"/>
+    <line x1="36.4" y1="48" x2="36.4" y2="64.2" stroke="#000" stroke-width="0.7"/>
+    <!-- trechos torcidos -->
+    <polyline points="31.60,34.00 32.05,34.23 32.38,34.47 32.50,34.70 32.38,34.93 32.05,35.17 31.60,35.40 31.15,35.63 30.82,35.87 30.70,36.10 30.82,36.33 31.15,36.57 31.60,36.80 32.05,37.03 32.38,37.27 32.50,37.50 32.38,37.73 32.05,37.97 31.60,38.20 31.15,38.43 30.82,38.67 30.70,38.90 30.82,39.13 31.15,39.37 31.60,39.60 32.05,39.83 32.38,40.07 32.50,40.30 32.38,40.53 32.05,40.77 31.60,41.00 31.15,41.23 30.82,41.47 30.70,41.70 30.82,41.93 31.15,42.17 31.60,42.40 32.05,42.63 32.38,42.87 32.50,43.10 32.38,43.33 32.05,43.57 31.60,43.80 31.15,44.03 30.82,44.27 30.70,44.50 30.82,44.73 31.15,44.97 31.60,45.20 32.05,45.43 32.38,45.67 32.50,45.90 32.38,46.13 32.05,46.37 31.60,46.60 31.15,46.83 30.82,47.07 30.70,47.30 30.82,47.53 31.15,47.77 31.60,48.00" fill="none" stroke="#000" stroke-width="0.6"/>
+    <polyline points="31.60,34.00 31.15,34.23 30.82,34.47 30.70,34.70 30.82,34.93 31.15,35.17 31.60,35.40 32.05,35.63 32.38,35.87 32.50,36.10 32.38,36.33 32.05,36.57 31.60,36.80 31.15,37.03 30.82,37.27 30.70,37.50 30.82,37.73 31.15,37.97 31.60,38.20 32.05,38.43 32.38,38.67 32.50,38.90 32.38,39.13 32.05,39.37 31.60,39.60 31.15,39.83 30.82,40.07 30.70,40.30 30.82,40.53 31.15,40.77 31.60,41.00 32.05,41.23 32.38,41.47 32.50,41.70 32.38,41.93 32.05,42.17 31.60,42.40 31.15,42.63 30.82,42.87 30.70,43.10 30.82,43.33 31.15,43.57 31.60,43.80 32.05,44.03 32.38,44.27 32.50,44.50 32.38,44.73 32.05,44.97 31.60,45.20 31.15,45.43 30.82,45.67 30.70,45.90 30.82,46.13 31.15,46.37 31.60,46.60 32.05,46.83 32.38,47.07 32.50,47.30 32.38,47.53 32.05,47.77 31.60,48.00" fill="none" stroke="#000" stroke-width="0.4"/>
+    <polyline points="36.40,34.00 36.85,34.23 37.18,34.47 37.30,34.70 37.18,34.93 36.85,35.17 36.40,35.40 35.95,35.63 35.62,35.87 35.50,36.10 35.62,36.33 35.95,36.57 36.40,36.80 36.85,37.03 37.18,37.27 37.30,37.50 37.18,37.73 36.85,37.97 36.40,38.20 35.95,38.43 35.62,38.67 35.50,38.90 35.62,39.13 35.95,39.37 36.40,39.60 36.85,39.83 37.18,40.07 37.30,40.30 37.18,40.53 36.85,40.77 36.40,41.00 35.95,41.23 35.62,41.47 35.50,41.70 35.62,41.93 35.95,42.17 36.40,42.40 36.85,42.63 37.18,42.87 37.30,43.10 37.18,43.33 36.85,43.57 36.40,43.80 35.95,44.03 35.62,44.27 35.50,44.50 35.62,44.73 35.95,44.97 36.40,45.20 36.85,45.43 37.18,45.67 37.30,45.90 37.18,46.13 36.85,46.37 36.40,46.60 35.95,46.83 35.62,47.07 35.50,47.30 35.62,47.53 35.95,47.77 36.40,48.00" fill="none" stroke="#000" stroke-width="0.4"/>
+    <polyline points="36.40,34.00 35.95,34.23 35.62,34.47 35.50,34.70 35.62,34.93 35.95,35.17 36.40,35.40 36.85,35.63 37.18,35.87 37.30,36.10 37.18,36.33 36.85,36.57 36.40,36.80 35.95,37.03 35.62,37.27 35.50,37.50 35.62,37.73 35.95,37.97 36.40,38.20 36.85,38.43 37.18,38.67 37.30,38.90 37.18,39.13 36.85,39.37 36.40,39.60 35.95,39.83 35.62,40.07 35.50,40.30 35.62,40.53 35.95,40.77 36.40,41.00 36.85,41.23 37.18,41.47 37.30,41.70 37.18,41.93 36.85,42.17 36.40,42.40 35.95,42.63 35.62,42.87 35.50,43.10 35.62,43.33 35.95,43.57 36.40,43.80 36.85,44.03 37.18,44.27 37.30,44.50 37.18,44.73 36.85,44.97 36.40,45.20 35.95,45.43 35.62,45.67 35.50,45.90 35.62,46.13 35.95,46.37 36.40,46.60 36.85,46.83 37.18,47.07 37.30,47.30 37.18,47.53 36.85,47.77 36.40,48.00" fill="none" stroke="#000" stroke-width="0.6"/>
+    <!-- pontas da bobina -->
+    <path d="M3,43 L30.400000000000002,43" fill="none" stroke="#000" stroke-width="0.35"/>
+    <path d="M37.6,43 L65,43" fill="none" stroke="#000" stroke-width="0.35"/>
+    <text x="3" y="37">ponta lixada</text>
+    <text x="3" y="40.5">da bobina</text>
+    <text x="65" y="37" text-anchor="end">ponta lixada</text>
+    <text x="65" y="40.5" text-anchor="end">da bobina</text>
+    <!-- rótulos das pernas -->
+    <g stroke="#000" stroke-width="0.25" fill="none">
+      <line x1="31.0" y1="26" x2="26.6" y2="25.4"/>
+      <line x1="37.0" y1="26" x2="40.4" y2="25.4"/>
+      <line x1="31.0" y1="57" x2="26.6" y2="56.4"/>
+      <line x1="37.0" y1="57" x2="40.4" y2="56.4"/>
+    </g>
+    <text x="26" y="24.6" text-anchor="end">anodo (+),</text>
+    <text x="26" y="28.1" text-anchor="end">perna longa</text>
+    <text x="41" y="24.6">catodo (−),</text>
+    <text x="41" y="28.1">perna curta</text>
+    <text x="26" y="55.6" text-anchor="end">catodo (−),</text>
+    <text x="26" y="59.1" text-anchor="end">perna curta</text>
+    <text x="41" y="55.6">anodo (+),</text>
+    <text x="41" y="59.1">perna longa</text>
+    <text x="40.5" y="9.6" font-weight="bold">LED vermelho</text>
+    <text x="40.5" y="74.6" font-weight="bold">LED amarelo</text>
+    <text x="39.8" y="48.8">pernas torcidas</text>
+
+    <line x1="74" y1="4" x2="74" y2="80" stroke="#999" stroke-width="0.25"/>
+
+    <!-- DIREITA: esquema -->
+    <g fill="none" stroke="#000" stroke-width="0.45">
+      <path d="M92,28 A3.75,3.75 0 0 1 92,35.5 A3.75,3.75 0 0 1 92,43 A3.75,3.75 0 0 1 92,50.5 A3.75,3.75 0 0 1 92,58"/>
+      <polyline points="92,28 92,18 146,18 146,40"/>
+      <polyline points="92,58 92,68 146,68 146,47"/>
+      <polyline points="118,18 118,39"/>
+      <polyline points="118,46.5 118,68"/>
+    </g>
+    <circle cx="118" cy="18" r="0.7" fill="#000"/>
+    <circle cx="118" cy="68" r="0.7" fill="#000"/>
+    <!-- LED vermelho: conduz de cima para baixo -->
+    <path d="M114,39 L122,39 L118,46 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+    <line x1="114" y1="46.4" x2="122" y2="46.4" stroke="#000" stroke-width="0.6"/>
+    <!-- LED amarelo: conduz de baixo para cima -->
+    <path d="M142,47 L150,47 L146,40 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+    <line x1="142" y1="39.6" x2="150" y2="39.6" stroke="#000" stroke-width="0.6"/>
+    <!-- luz emitida -->
+    <g stroke="#000" stroke-width="0.3" fill="none">
+      <line x1="122.6" y1="41.2" x2="126.4" y2="38.4" marker-end="url(#f1b5-luz)"/>
+      <line x1="122.6" y1="44.2" x2="126.4" y2="41.4" marker-end="url(#f1b5-luz)"/>
+      <line x1="150.6" y1="42.4" x2="154.4" y2="39.6" marker-end="url(#f1b5-luz)"/>
+      <line x1="150.6" y1="45.4" x2="154.4" y2="42.6" marker-end="url(#f1b5-luz)"/>
+    </g>
+    <!-- sentido em que cada um conduz -->
+    <g stroke="#000" stroke-width="0.45" fill="none">
+      <line x1="112.4" y1="37" x2="112.4" y2="49" marker-end="url(#f1b5-seta)"/>
+      <line x1="140.4" y1="49" x2="140.4" y2="37" marker-end="url(#f1b5-seta)"/>
+    </g>
+    <text x="111" y="42.4" text-anchor="end">conduz</text>
+    <text x="111" y="45.9" text-anchor="end">assim</text>
+    <text x="139" y="47.4" text-anchor="end">conduz</text>
+    <text x="139" y="50.9" text-anchor="end">assim</text>
+    <text x="123.4" y="53">LED</text>
+    <text x="123.4" y="56.5">vermelho</text>
+    <text x="151.4" y="53">LED</text>
+    <text x="151.4" y="56.5">amarelo</text>
+    <text x="87" y="42.4" text-anchor="end">bobina</text>
+    <text x="80" y="77.4" font-weight="bold">Sem resistor: só com este gerador.</text>
+    <text x="80" y="81">Com pilha, bateria ou fonte, o LED precisa de resistor em série.</text>
+  </g>
+</svg>

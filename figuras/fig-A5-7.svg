@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+  <defs>
+    <marker id="fA57-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#000"/>
+    </marker>
+  </defs>
+  <rect width="170" height="80" fill="#fff"/>
+  <g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.2" fill="#000">
+    <!-- quadros -->
+    <g fill="#fff" stroke="#000" stroke-width="0.5">
+      <rect x="2" y="3" width="52" height="74" rx="1.5"/>
+      <rect x="59" y="3" width="52" height="74" rx="1.5"/>
+      <rect x="116" y="3" width="52" height="74" rx="1.5" stroke-width="0.9"/>
+    </g>
+    <g stroke="#000" stroke-width="0.6" fill="none" marker-end="url(#fA57-seta)">
+      <line x1="54.6" y1="40" x2="58.4" y2="40"/>
+    </g>
+    <!-- selos -->
+    <rect x="12" y="6" width="32" height="7" rx="3.5" fill="#000"/>
+    <rect x="65" y="6" width="40" height="7" rx="3.5" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+    <rect x="128" y="6" width="28" height="7" rx="3.5" fill="#fff" stroke="#000" stroke-width="0.9"/>
+    <g font-size="3.6" font-weight="700" text-anchor="middle">
+      <text x="28" y="10.8" fill="#fff">PRIMEIRO</text>
+      <text x="85" y="10.8">SÓ SEM ENVELOPE</text>
+      <text x="142" y="10.8">NUNCA</text>
+    </g>
+    <!-- 1: envelope e jarra -->
+    <g stroke="#000" stroke-width="0.5">
+      <rect x="6" y="28" width="18" height="24" fill="#fff"/>
+      <path d="M6 28 L15 35 L24 28" fill="none"/>
+      <path d="M31 22 H47 L46 56 H32 Z M47 26 Q52 27 51 33 Q50 40 46.5 41" fill="#fff"/>
+      <path d="M31.6 30 H46.6 L46 56 H32 Z" fill="#ddd"/>
+      <line x1="30" y1="30" x2="48.5" y2="30" stroke-dasharray="1.2 0.8"/>
+    </g>
+    <text x="15" y="46" font-size="3.8" font-weight="700" text-anchor="middle">SRO</text>
+    <g font-size="2.9" text-anchor="middle">
+      <text x="28" y="65">volume do seu rótulo —</text>
+      <text x="28" y="69" font-weight="700">nunca menos</text>
+    </g>
+    <path d="M30 30 H28.5 V59" stroke="#555" stroke-width="0.3" fill="none"/>
+    <!-- 2: colher-medida e copo -->
+    <g stroke="#000" stroke-width="0.5" fill="#fff">
+      <path d="M66 38 H82" stroke-width="1.8"/>
+      <path d="M66 38 H82" stroke="#fff" stroke-width="0.8"/>
+      <path d="M61 36 A3 3 0 0 0 67 36 Z"/>
+      <path d="M79 35 A6 6 0 0 0 91 35 Z"/>
+      <path d="M93 24 H107 L105.5 56 H94.5 Z"/>
+      <path d="M93.4 32 H106.6 L105.5 56 H94.5 Z" fill="#ddd"/>
+      <line x1="92" y1="32" x2="108" y2="32" stroke-dasharray="1.2 0.8"/>
+    </g>
+    <g font-size="2.9" text-anchor="middle">
+      <text x="64" y="31.6" font-weight="700">sal</text>
+      <text x="85" y="31.6" font-weight="700">açúcar</text>
+      <text x="64" y="45">rasa</text>
+      <text x="85" y="45">rasa</text>
+      <text x="100" y="30.4" font-size="3.2" font-weight="700">200 mL</text>
+    </g>
+        <!-- 3: colher de cozinha, pitada, tampinha -->
+    <g stroke="#000" stroke-width="0.5" fill="#fff">
+      <ellipse cx="124.5" cy="29" rx="4" ry="5.5"/>
+      <path d="M124.5 34.5 V52" stroke-width="1.8"/>
+      <path d="M124.5 34.5 V52" stroke="#fff" stroke-width="0.8"/>
+      <path d="M137 22 L141 37 M147 22 L143 37" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M137 22 L141 37 M147 22 L143 37" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+      <rect x="153" y="38" width="11" height="5" rx="0.8"/>
+      <path d="M155 38 V43 M157.5 38 V43 M160 38 V43 M162.5 38 V43" fill="none" stroke-width="0.3"/>
+    </g>
+    <g fill="#000">
+      <circle cx="141.5" cy="40" r="0.4"/>
+      <circle cx="142.8" cy="41.4" r="0.4"/>
+      <circle cx="141.8" cy="42.8" r="0.4"/>
+      <circle cx="143.2" cy="44" r="0.4"/>
+    </g>
+    <g font-size="2.9" text-anchor="middle">
+      <text x="125" y="60">colher</text>
+      <text x="125" y="63.6">de cozinha</text>
+      <text x="142" y="60">pitada</text>
+      <text x="158.5" y="60">tampinha</text>
+    </g>
+    <path d="M121 19 L164 52 M164 19 L121 52" stroke="#000" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

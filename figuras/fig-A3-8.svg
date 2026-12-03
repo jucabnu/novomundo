@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="115mm" viewBox="0 0 170 115">
+<defs>
+<marker id="fA38-seta" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<pattern id="fA38-solo" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="3" stroke="#999" stroke-width="0.25"/></pattern>
+<g id="fA38-tela"><path d="M-1.6,0 h3.2 M-1.2,-0.6 v1.2 M0,-0.6 v1.2 M1.2,-0.6 v1.2" stroke="#000" stroke-width="0.3" fill="none"/></g>
+<path id="fA38-tufo" d="M0,0 l-0.8,-1.8 M0,0 l0,-2.2 M0,0 l0.8,-1.8" stroke="#000" stroke-width="0.3" fill="none"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="2.9" fill="#000">
+<!-- solo e encosta -->
+<path d="M2,22 L96,82 V98 H120 V92 H168 V113 H2 Z" fill="url(#fA38-solo)"/>
+<path d="M2,22 L96,82 M120,92 H168" stroke="#000" stroke-width="0.5" fill="none"/>
+
+<!-- árvores longe -->
+<g stroke="#000" stroke-width="0.4">
+<line x1="5" y1="23.9" x2="5" y2="18"/>
+<circle cx="5" cy="13.5" r="5" fill="#ddd"/>
+<line x1="13" y1="29" x2="13" y2="23"/>
+<circle cx="13" cy="18.5" r="5" fill="#ddd"/>
+</g>
+<text x="27" y="12">árvores só mais longe</text>
+
+<!-- enxurrada e valeta -->
+<path d="M16,28 L24.5,33.5" stroke="#000" stroke-width="0.5" stroke-dasharray="1.5 1" fill="none" marker-end="url(#fA38-seta)"/>
+<path d="M24.5,36.4 L28,42 L32,41.1 Z" fill="#fff"/>
+<path d="M24.5,36.4 L28,42 L32,41.1" fill="none" stroke="#000" stroke-width="0.5"/>
+<text x="32" y="28">valeta atravessada desvia</text>
+<text x="32" y="31.8">a enxurrada</text>
+
+<!-- cerca -->
+<g stroke="#000" stroke-width="0.4" fill="none">
+<path d="M42,47.5 v-7 M46,50 v-7 M50,52.6 v-7"/>
+<path d="M41,42 L51,48.4 M41,44.7 L51,51.1"/>
+</g>
+<text x="53" y="44.5">cerca</text>
+
+<!-- cota 30 m ao longo da encosta -->
+<line x1="48" y1="59" x2="93" y2="88" stroke="#000" stroke-width="0.3" marker-start="url(#fA38-seta)" marker-end="url(#fA38-seta)"/>
+<path d="M46,50 L47.3,58.5 M96,82 L94,88" stroke="#000" stroke-width="0.25" fill="none"/>
+<text x="0" y="0" text-anchor="middle" transform="translate(70,71.2) rotate(32.5)" stroke="#fff" stroke-width="1.2" paint-order="stroke">até 30 m morro acima</text>
+
+<!-- grama logo atrás da caixa -->
+<g fill="none">
+<use href="#fA38-tufo" x="76" y="69.4"/><use href="#fA38-tufo" x="80" y="71.9"/><use href="#fA38-tufo" x="84" y="74.5"/>
+<use href="#fA38-tufo" x="88" y="77"/><use href="#fA38-tufo" x="92" y="79.6"/>
+</g>
+<text x="72" y="64.5">só grama</text>
+
+<!-- caixa de proteção -->
+<rect x="96" y="70" width="24" height="28" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="98" y="81" width="20" height="15" fill="#ddd"/>
+<line x1="98" y1="81" x2="118" y2="81" stroke="#555" stroke-width="0.3"/>
+<rect x="94.5" y="67.5" width="27" height="2.5" fill="#999" stroke="#000" stroke-width="0.4"/>
+<!-- cadeado -->
+<path d="M113.4,71 v-1 a1.1,1.1 0 0 1 2.2,0 v1" fill="none" stroke="#000" stroke-width="0.35"/>
+<rect x="112.8" y="71" width="3.4" height="2.6" fill="#000"/>
+<!-- água da nascente entrando -->
+<line x1="78" y1="90" x2="95" y2="90" stroke="#000" stroke-width="0.5" marker-end="url(#fA38-seta)"/>
+<text x="62" y="94.5" stroke="#fff" stroke-width="1.2" paint-order="stroke">água da nascente</text>
+
+<!-- respiro -->
+<path d="M103,67.5 V61 a2.5,2.5 0 0 1 5,0 V63.5" fill="none" stroke="#000" stroke-width="0.6"/>
+<use href="#fA38-tela" x="108" y="64.2"/>
+<text x="111" y="57.5">respiro com tela,</text>
+<text x="111" y="61.3">virado para baixo</text>
+
+<!-- ladrão -->
+<path d="M120,75 H126 V79.5" fill="none" stroke="#000" stroke-width="0.6"/>
+<use href="#fA38-tela" x="126" y="80.2"/>
+<text x="128.5" y="77">ladrão com tela, para baixo</text>
+
+<!-- caixa: rótulo -->
+<line x1="121.5" y1="68.5" x2="137" y2="67" stroke="#000" stroke-width="0.3"/>
+<text x="138" y="66.5">caixa coberta</text>
+<text x="138" y="70.3">e trancada</text>
+
+<!-- cano de saída -->
+<line x1="120" y1="86" x2="138" y2="86" stroke="#000" stroke-width="0.8"/>
+<text x="141" y="83">cano de saída</text>
+<text x="141" y="86.8">acima do chão</text>
+
+<!-- calçada -->
+<path d="M120,89 L152,90.8 L152,92 L120,92 Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<text x="122" y="99" stroke="#fff" stroke-width="1.2" paint-order="stroke">calçada com caimento para longe →</text>
+</g>
+</svg>

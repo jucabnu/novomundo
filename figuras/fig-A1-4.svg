@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="64mm" viewBox="0 0 170 64">
+<defs>
+<marker id="fA14-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<pattern id="fA14-ret1" width="2" height="2" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#fff"/><circle cx="1" cy="1" r="0.3" fill="#555"/></pattern>
+<pattern id="fA14-ret2" width="1.2" height="1.2" patternUnits="userSpaceOnUse"><rect width="1.2" height="1.2" fill="#fff"/><circle cx="0.6" cy="0.6" r="0.35" fill="#555"/></pattern>
+<path id="fA14-agua" d="M-4.6,2 L-3.9,11 L3.9,11 L4.6,2 Z"/>
+<path id="fA14-copo" d="M-5.2,0 L-4.2,11.5 L4.2,11.5 L5.2,0" fill="none" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+</defs>
+<rect width="170" height="64" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3" fill="#000" text-anchor="middle">
+<g transform="translate(20,6)"><use href="#fA14-agua" fill="#fff"/><path d="M-4.6,2 H4.6" stroke="#555" stroke-width="0.3"/><use href="#fA14-copo"/></g>
+<g transform="translate(58,6)"><use href="#fA14-agua" fill="url(#fA14-ret1)"/><use href="#fA14-copo"/></g>
+<g transform="translate(96,6)"><use href="#fA14-agua" fill="url(#fA14-ret2)"/><use href="#fA14-copo"/></g>
+<g transform="translate(145,6)"><use href="#fA14-agua" fill="#999"/><use href="#fA14-copo"/></g>
+<line x1="8" y1="26" x2="163" y2="26" stroke="#000" stroke-width="0.6" marker-end="url(#fA14-seta)"/>
+<g stroke="#000" stroke-width="0.6" fill="none"><path d="M20,23 V29 M58,23 V29 M96,23 V29 M145,23 V29"/></g>
+<rect x="117" y="24" width="4" height="4" fill="#fff"/>
+<path d="M116,28.5 L118,23.5 M120,28.5 L122,23.5" stroke="#000" stroke-width="0.4" fill="none"/>
+<text x="163" y="22" text-anchor="end" font-size="2.9" fill="#555">mais turva</text>
+<text x="20" y="33.5"><tspan font-weight="bold">1 NTU</tspan><tspan x="20" dy="3.6">cristalina</tspan></text>
+<text x="58" y="33.5"><tspan font-weight="bold">4 NTU</tspan><tspan x="58" dy="3.6">o olho começa a ver</tspan></text>
+<text x="96" y="33.5"><tspan font-weight="bold">5</tspan><tspan x="96" dy="3.6">limite da norma</tspan></text>
+<text x="145" y="33.5"><tspan font-weight="bold">30 NTU</tspan><tspan x="145" dy="3.6">teste do jornal</tspan><tspan x="145" dy="3.6">(só para desinfecção pelo sol)</tspan></text>
+<path d="M58,42 Q58,45 62,45 H73 Q77,45 77,48 Q77,45 81,45 H92 Q96,45 96,42" fill="none" stroke="#000" stroke-width="0.4"/>
+<text x="77" y="51.5" font-style="italic">olhar não diz se a água passa na norma</text>
+<rect x="8" y="54.5" width="155" height="7" rx="1" fill="#ddd" stroke="#555" stroke-width="0.35"/>
+<g fill="none" stroke="#999" stroke-width="0.3" stroke-dasharray="0.6 0.5">
+<circle cx="14" cy="58" r="1.2"/><ellipse cx="34" cy="58" rx="2" ry="0.9"/><circle cx="136" cy="58" r="1.2"/><ellipse cx="156" cy="58" rx="2" ry="0.9"/>
+</g>
+<text x="85.5" y="59.1" font-size="3.3"><tspan font-weight="bold">Micróbios:</tspan> invisíveis em qualquer ponto</text>
+</g>
+</svg>

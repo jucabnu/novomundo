@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="84mm" viewBox="0 0 170 84">
+<defs>
+<g id="fS34-enrolado">
+<circle cx="0" cy="0" r="3.5" fill="#555"/>
+<path d="M-4,3 Q-7.5,4.5 -8,11 L-8,16 L8,16 L8,11 Q7.5,4.5 4,3 Q0,1.5 -4,3 Z" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<path d="M-2.5,3.5 L1,16" fill="none" stroke="#000" stroke-width="0.35"/>
+</g>
+<g id="fS34-tremor" fill="none" stroke="#000" stroke-width="0.4" stroke-linecap="round">
+<path d="M-11,3 q-1.5,1.5 0,3 q1.5,1.5 0,3 q-1.5,1.5 0,3"/>
+<path d="M-13.5,5 q-1.2,1.2 0,2.5 q1.2,1.2 0,2.5"/>
+<path d="M11,3 q1.5,1.5 0,3 q-1.5,1.5 0,3 q1.5,1.5 0,3"/>
+<path d="M13.5,5 q1.2,1.2 0,2.5 q-1.2,1.2 0,2.5"/>
+</g>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<g fill="#fff" stroke="#999" stroke-width="0.35">
+<rect x="1" y="1" width="168" height="23" rx="2"/>
+<rect x="1" y="26" width="168" height="23" rx="2"/>
+<rect x="1" y="51" width="168" height="23" rx="2"/>
+</g>
+<!-- 1 -->
+<use href="#fS34-enrolado" x="22" y="6"/>
+<use href="#fS34-tremor" x="22" y="6"/>
+<circle cx="6" cy="6" r="3" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<text x="6" y="7.3" font-size="3.6" font-weight="700" text-anchor="middle">1</text>
+<text x="42" y="13.8" font-size="3.8" font-weight="700">Tremendo, com frio</text>
+<rect x="116" y="5" width="50" height="15" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="141" y="11.2" font-size="3.6" text-anchor="middle">aqueça e</text>
+<text x="141" y="16.6" font-size="4.2" font-weight="700" text-anchor="middle">ligue 192</text>
+<!-- 2 -->
+<use href="#fS34-enrolado" x="22" y="31"/>
+<circle cx="6" cy="31" r="3" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<text x="6" y="32.3" font-size="3.6" font-weight="700" text-anchor="middle">2</text>
+<text x="42" y="36.5" font-size="3.8" font-weight="700">Parou de tremer sem se aquecer,</text>
+<text x="42" y="41.5" font-size="3.8" font-weight="700">confusa, sonolenta</text>
+<rect x="116" y="30" width="50" height="15" rx="1.5" fill="#000"/>
+<text x="141" y="39.4" font-size="5" font-weight="700" fill="#fff" text-anchor="middle">192 na hora</text>
+<!-- 3 -->
+<circle cx="6" cy="56" r="3" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<text x="6" y="57.3" font-size="3.6" font-weight="700" text-anchor="middle">3</text>
+<circle cx="13" cy="66" r="3.5" fill="#555"/>
+<path d="M16,70 L16,65 Q19,61.5 25,62.5 Q33,62 36,65.5 L36,70 Z" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<path d="M5,70.3 L38,70.3" fill="none" stroke="#000" stroke-width="0.5"/>
+<text x="42" y="61.5" font-size="3.8" font-weight="700">Difícil de acordar</text>
+<text x="42" y="66.5" font-size="3.8" font-weight="700">ou desacordada</text>
+<rect x="116" y="55" width="50" height="16" rx="1.5" fill="#000"/>
+<text x="141" y="62" font-size="5" font-weight="700" fill="#fff" text-anchor="middle">192</text>
+<text x="141" y="67.8" font-size="3.2" fill="#fff" text-anchor="middle">não respira: RCP (Cap. S1)</text>
+<!-- rodape -->
+<text x="2" y="79" font-size="3.2"><tspan font-weight="700">Hipotermia: abaixo de 35 °C</tspan></text>
+<text x="2" y="83" font-size="3.2">Molhado e parado esfria mesmo sem frio forte.</text>
+</g>
+</svg>

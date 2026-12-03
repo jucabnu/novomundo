@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<g id="fA54-h" fill="#fff"><path d="M-6.5,7 L-6.5,-5 Q-6.5,-8.5 -3.5,-8.5 Q-0.5,-8.5 -0.5,-5 L-0.5,7 Z"/><path d="M-6.5,0 Q-9.5,-2 -9,-4.5 Q-8.3,-5.6 -7.2,-4.6 L-6.5,-3.5"/><path d="M-4.5,-8.3 L-4.5,-4.5 M-2.5,-8.3 L-2.5,-4.5" fill="none" stroke-width="0.3"/></g>
+<g id="fA54-agua"><path d="M-3,0 L-3,4 M0,0 L0,4 M3,0 L3,4" fill="none" stroke="#555" stroke-width="0.4" stroke-dasharray="1.1 0.7"/><g fill="#555" stroke="none"><path d="M-3,4.6 Q-3.7,5.8 -3,6.2 Q-2.3,5.8 -3,4.6 Z"/><path d="M0,4.6 Q-0.7,5.8 0,6.2 Q0.7,5.8 0,4.6 Z"/><path d="M3,4.6 Q2.3,5.8 3,6.2 Q3.7,5.8 3,4.6 Z"/></g></g>
+<rect id="fA54-faixa" x="0.3" y="0.5" width="169.4" height="23" rx="2" fill="#fff" stroke="#000" stroke-width="0.45"/>
+</defs>
+<g stroke="#000" stroke-width="0.4" stroke-linejoin="round">
+<use href="#fA54-faixa"/><use href="#fA54-faixa" y="24"/><use href="#fA54-faixa" y="48"/><use href="#fA54-faixa" y="72"/><use href="#fA54-faixa" y="96"/>
+<g fill="#fff" stroke-width="0.45"><circle cx="7.5" cy="12" r="4"/><circle cx="7.5" cy="36" r="4"/><circle cx="7.5" cy="60" r="4"/><circle cx="7.5" cy="84" r="4"/><circle cx="7.5" cy="108" r="4"/></g>
+<!-- 1 limpeza -->
+<g transform="translate(92,14) scale(0.85)"><use href="#fA54-h"/><use href="#fA54-h" transform="translate(-1,0) scale(-1,1)"/>
+<g fill="#fff" stroke-width="0.35"><circle cx="0" cy="-10.5" r="1.3"/><circle cx="3" cy="-11.2" r="0.9"/><circle cx="-3" cy="-11.6" r="0.8"/></g></g>
+<use href="#fA54-agua" x="140" y="1.5"/>
+<rect x="128" y="9" width="24" height="10" rx="1.5" fill="#ddd"/><circle cx="148.5" cy="14" r="1.3" fill="#fff"/>
+<g fill="#fff" stroke-width="0.3"><circle cx="135" cy="12" r="1"/><circle cx="138" cy="14.5" r="1.2"/><circle cx="141" cy="12.3" r="0.8"/></g>
+<!-- 2 cru longe do cozido -->
+<rect x="74" y="29" width="17" height="11" rx="1.2" fill="#fff"/><path d="M77,38 Q75.5,33 80,31.5 Q86,30 88,34 Q88.5,38 85,38.5 Z" fill="#999"/>
+<rect x="100" y="29" width="17" height="11" rx="1.2" fill="#fff"/><g fill="#ddd"><circle cx="105" cy="34.5" r="2.4"/><circle cx="110" cy="33" r="2"/><circle cx="112" cy="36.5" r="1.8"/></g>
+<path d="M92.5,34.5 L98.5,34.5" fill="none" stroke-width="0.35" stroke-dasharray="1 0.8"/>
+<path d="M134,31 L150,31 L150,43 Q150,45 148,45 L136,45 Q134,45 134,43 Z" fill="#fff"/><rect x="133" y="27.5" width="18" height="3.5" rx="0.8" fill="#555"/>
+<!-- 3 cozinhar bem -->
+<path d="M82,57 L102,57 L102,66 Q102,68 100,68 L84,68 Q82,68 82,66 Z" fill="#fff"/><path d="M82,59.5 L79.5,59.5 M102,59.5 L104.5,59.5" fill="none" stroke-width="0.6"/>
+<g fill="#fff" stroke-width="0.35"><circle cx="86" cy="57" r="1.3"/><circle cx="90.5" cy="56.6" r="1.6"/><circle cx="95" cy="57" r="1.2"/><circle cx="98.5" cy="56.8" r="1.4"/></g>
+<g fill="none" stroke="#555" stroke-width="0.4"><path d="M87,53 Q86,51.5 87,50 Q88,48.5 87,47 M92,53 Q91,51.5 92,50 Q93,48.5 92,47 M97,53 Q96,51.5 97,50 Q98,48.5 97,47"/></g>
+<path d="M133,58 Q131,52 137,51 Q143,50.5 145,55 L141,57.5 Q137,59 133,58 Z" fill="#ddd"/>
+<ellipse cx="143" cy="56.3" rx="2.3" ry="1.6" transform="rotate(-35 143 56.3)" fill="#fff"/>
+<path d="M144,57.5 L150,61" fill="none" stroke-width="1.6" stroke="#000"/><path d="M144,57.5 L150,61" fill="none" stroke-width="0.9" stroke="#fff"/>
+<circle cx="150.6" cy="60.4" r="0.9" fill="#fff"/><circle cx="150" cy="61.8" r="0.9" fill="#fff"/>
+<!-- 4 temperatura segura -->
+<circle cx="92" cy="78.5" r="4" fill="#fff"/><path d="M92,78.5 L92,75.7 M92,78.5 L94,79.7" fill="none" stroke-width="0.5"/>
+<ellipse cx="92" cy="88" rx="10" ry="1.8" fill="#fff"/><path d="M85.5,87.6 Q92,82.6 98.5,87.6 Z" fill="#ddd"/>
+<g transform="translate(130,82)"><circle r="2.6" fill="#fff"/><path d="M0,-3.8 L0,-5.4 M0,3.8 L0,5.4 M-3.8,0 L-5.4,0 M3.8,0 L5.4,0 M2.7,2.7 L3.8,3.8 M-2.7,2.7 L-3.8,3.8 M2.7,-2.7 L3.8,-3.8 M-2.7,-2.7 L-3.8,-3.8" fill="none"/></g>
+<!-- 5 agua e alimento seguros -->
+<use href="#fA54-agua" x="92" y="97.3"/>
+<g fill="#ddd"><circle cx="88" cy="107.5" r="2.6"/><circle cx="93" cy="106.5" r="2.4"/><ellipse cx="97.5" cy="108" rx="2.2" ry="1.8"/></g>
+<path d="M82,108.5 L102,108.5 Q100,116 92,116 Q84,116 82,108.5 Z" fill="#fff"/>
+<path d="M131,100 L151,100 L151,118 L131,118 Z" fill="#fff"/><path d="M131,100 L134,97.5 L154,97.5 L151,100 M151,118 L154,115.5 L154,97.5" fill="#ddd"/>
+<rect x="133" y="109" width="16" height="7" fill="#fff" stroke-width="0.35"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<g font-size="4" font-weight="bold" text-anchor="middle"><text x="7.5" y="13.4">1</text><text x="7.5" y="37.4">2</text><text x="7.5" y="61.4">3</text><text x="7.5" y="85.4">4</text><text x="7.5" y="109.4">5</text></g>
+<g font-size="3.8" font-weight="bold"><text x="15" y="13.3">Limpeza</text><text x="15" y="37.3">Cru longe do cozido</text><text x="15" y="61.3">Cozinhar bem</text><text x="15" y="85.3">Temperatura segura</text><text x="15" y="109.3">Água e alimento seguros</text></g>
+<g font-size="3" text-anchor="middle"><text x="82.5" y="44">cru</text><text x="108.5" y="44">cozido</text>
+<text x="141" y="68">sem rosa por dentro</text>
+<text x="101" y="79.8" font-size="3.6" font-weight="bold">2 h</text>
+<text x="92" y="93.4">fora da geladeira</text>
+<text x="141" y="113.6" font-size="2.9">validade</text></g>
+<text x="136.5" y="83.1" font-size="3.2">acima de 32 °C: 1 h</text>
+</g>
+</svg>

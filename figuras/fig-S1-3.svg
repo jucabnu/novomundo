@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="118mm" viewBox="0 0 170 118">
+<defs>
+<marker id="fS13-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+</defs>
+<rect x="0" y="0" width="170" height="118" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.1" fill="#000">
+<g fill="#fff" stroke="#000" stroke-width="0.4">
+<rect x="2" y="2" width="108" height="114" rx="1.5"/>
+<rect x="114" y="2" width="54" height="70" rx="1.5"/>
+<rect x="114" y="76" width="54" height="40" rx="1.5"/>
+</g>
+<g font-size="3.6" font-weight="bold">
+<text x="5" y="8">(a) Adulto</text>
+<text x="117" y="8">(b) Placas do DEA</text>
+<text x="117" y="82">(c) Bebê</text>
+</g>
+<text x="133" y="82" font-size="2.9">(boneco de treino)</text>
+
+<!-- (a) cena de lado -->
+<line x1="6" y1="60" x2="106" y2="60" stroke="#000" stroke-width="0.5"/>
+<g fill="#999" stroke="#000" stroke-width="0.4" stroke-linejoin="round">
+<path d="M46 56 L70 56.5 L70 60 L46 60 Z"/>
+<path d="M45 58 L46.5 37 L54 39 L52 58 Z"/>
+<path d="M46.5 37 L32 22 L39 18 L54 39 Z"/>
+<circle cx="32.5" cy="14.5" r="4.5"/>
+</g>
+<g fill="#555">
+<circle cx="16" cy="54" r="4.5"/>
+<rect x="20" y="50" width="37" height="9.6" rx="3"/>
+<rect x="55" y="53" width="45" height="6.6" rx="3"/>
+</g>
+<path d="M35.5 20 L35.5 47.5" stroke="#000" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+<path d="M35.5 20 L35.5 47.5" stroke="#999" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<ellipse cx="35.5" cy="48.6" rx="3.8" ry="1.6" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M27 38 V48.5" stroke="#000" stroke-width="0.6" fill="none" marker-end="url(#fS13-seta)"/>
+<text x="25" y="44.5" font-weight="bold" text-anchor="end">5 a 6 cm</text>
+<text x="56" y="66.5" font-weight="bold" text-anchor="middle">100 a 120 por minuto; deixe o peito voltar</text>
+<circle cx="35.5" cy="49" r="5.5" fill="none" stroke="#000" stroke-width="0.35" stroke-dasharray="1 0.8"/>
+
+<!-- (a) detalhe -->
+<rect x="6" y="71" width="100" height="42" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.35" stroke-dasharray="1.5 1"/>
+<text x="9" y="76" font-size="2.9" fill="#555">detalhe</text>
+<path d="M22 76 Q28 74 34 76 L42 78 L44 86 L40 111 L16 111 L12 86 L14 78 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="26.5" y="79" width="3" height="10" rx="1" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<rect x="26.5" y="89" width="3" height="11" rx="1" fill="#555" stroke="#000" stroke-width="0.4"/>
+<ellipse cx="28" cy="94.5" rx="5" ry="6.5" fill="none" stroke="#000" stroke-width="0.35" stroke-dasharray="1 0.8"/>
+<line x1="33" y1="94.5" x2="46" y2="93" stroke="#000" stroke-width="0.35"/>
+<text x="47" y="92.2" font-size="2.9">metade de baixo</text>
+<text x="47" y="95.8" font-size="2.9">do osso do peito</text>
+<text x="88" y="77" font-size="2.9" text-anchor="middle">dedos entrelaçados</text>
+<path d="M81 91 L76 85 M95 91 L100 85" stroke="#000" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+<path d="M81 91 L76 85 M95 91 L100 85" stroke="#999" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M81.5 89 V80 M83.4 89 V79.3 M85.2 89 V79 M87.1 89 V78.8 M88.9 89 V78.8 M90.8 89 V79 M92.6 89 V79.3 M94.5 89 V80" stroke="#000" stroke-width="2.1" stroke-linecap="round" fill="none"/>
+<path d="M81.5 89 V80 M85.2 89 V79 M88.9 89 V78.8 M92.6 89 V79.3" stroke="#999" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+<path d="M83.4 89 V79.3 M87.1 89 V78.8 M90.8 89 V79 M94.5 89 V80" stroke="#555" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+<rect x="80" y="87" width="16" height="17" rx="4" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M80.2 99 H95.8 V100 Q95.8 104 92 104 H84 Q80.2 104 80.2 100 Z" fill="#555"/>
+<text x="88" y="109" font-size="2.9" text-anchor="middle">calcanhar da mão</text>
+
+<!-- (b) DEA -->
+<path d="M130 13 L130 16 L119 18 L117 30 L121 30 L123 54 L145 54 L147 30 L151 30 L149 18 L138 16 L138 13" fill="#fff" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M134 19 L122 18.5 M134 19 L146 18.5 M134 19 V40" stroke="#000" stroke-width="0.35" fill="none"/>
+<g fill="#ddd" stroke="#000" stroke-width="0.45">
+<rect x="124" y="21" width="8" height="10" rx="1"/>
+<rect x="141.5" y="31" width="7" height="10" rx="1" transform="rotate(-8 145 36)"/>
+</g>
+<rect x="152" y="40" width="14" height="13" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M160 42.5 L156.5 47 L159 47 L157.5 51 L162 45.8 L159.5 45.8 L161 42.5 Z" fill="#000"/>
+<path d="M128 31 C128 49 140 50 152 49 M148.5 38 C151 39 152 41 152.5 43" stroke="#555" stroke-width="0.35" fill="none"/>
+<g font-size="2.9" text-anchor="middle" fill="#555">
+<text x="125" y="58.5">direito</text>
+<text x="143" y="58.5">esquerdo</text>
+</g>
+<path d="M118 61 H160 Q162 61 162 63 V68 Q162 70 160 70 H118 Q116 70 116 68 V63 Q116 61 118 61 Z M150 61 L159 54.5 L155 61" fill="#fff" stroke="#000" stroke-width="0.4" stroke-linejoin="round"/>
+<line x1="150.3" y1="61" x2="154.7" y2="61" stroke="#fff" stroke-width="0.6"/>
+<text x="139" y="64.8" font-size="2.9" font-weight="bold" text-anchor="middle">Ninguém encosta durante</text>
+<text x="139" y="68.5" font-size="2.9" font-weight="bold" text-anchor="middle">a análise e o choque</text>
+
+<!-- (c) bebe -->
+<g fill="#fff" stroke="#000" stroke-width="0.5">
+<path d="M150 95 L160 93 M150 105 L160 107 M134.5 92.5 L132.5 88 M134.5 107.5 L132.5 110" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M150 95 L160 93 M150 105 L160 107 M134.5 92.5 L132.5 88 M134.5 107.5 L132.5 110" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="125" cy="100" r="6.5"/>
+<rect x="131" y="91.5" width="21" height="17" rx="5"/>
+</g>
+<line x1="137" y1="92" x2="137" y2="108" stroke="#000" stroke-width="0.35" stroke-dasharray="1 0.8"/>
+<circle cx="137" cy="95.5" r="0.6" fill="#000"/>
+<circle cx="137" cy="104.5" r="0.6" fill="#000"/>
+<g fill="#999" stroke="#000" stroke-width="0.4">
+<rect x="138.4" y="86" width="2.4" height="15" rx="1.2"/>
+<rect x="141.2" y="86" width="2.4" height="15" rx="1.2"/>
+</g>
+<text x="141" y="114.6" font-size="2.9" font-weight="bold" text-anchor="middle">cerca de 4 cm; nunca mais de 6 cm</text>
+</g>
+</svg>

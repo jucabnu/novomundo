@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="116mm" viewBox="0 0 170 116">
+<defs>
+<marker id="fF42-seta" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0.5 L6,3 L0,5.5 Z" fill="#000"/></marker>
+<marker id="fF42-setac" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0,0.5 L6,3 L0,5.5 Z" fill="#555"/></marker>
+<pattern id="fF42-hach" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#fff"/><path d="M0,0 V2" stroke="#555" stroke-width="0.5"/></pattern>
+<path id="fF42-cham" d="M-4,0 q-1.5,-3 0,-6 q1.5,-3 0,-6 M0,0 q-1.5,-3 0,-6 q1.5,-3 0,-6 M4,0 q-1.5,-3 0,-6 q1.5,-3 0,-6" stroke="#000" stroke-width="0.45" fill="none"/>
+<g id="fF42-pan"><rect x="0" y="0" width="30" height="18" rx="1.5" fill="#999" stroke="#000" stroke-width="0.5"/><path d="M-2,1.5 H32 M-3.5,4 H0 M30,4 H33.5" stroke="#000" stroke-width="0.6" fill="none"/></g>
+</defs>
+<rect width="170" height="116" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<path d="M85,10 V96" stroke="#999" stroke-width="0.35" stroke-dasharray="1.5 1.5" fill="none"/>
+<text x="43" y="14" font-size="4" font-weight="bold" text-anchor="middle">três pedras</text>
+<text x="127" y="14" font-size="4" font-weight="bold" text-anchor="middle">fogo protegido</text>
+<!-- ESQUERDA -->
+<path d="M6,70 H80 M107,70 H164" stroke="#000" stroke-width="0.5" fill="none"/>
+<use href="#fF42-pan" x="28" y="40"/>
+<rect x="27" y="58" width="8" height="12" rx="2.5" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<rect x="40.5" y="58" width="5" height="9" rx="2" fill="#999" stroke="#000" stroke-width="0.4"/>
+<rect x="51" y="58" width="8" height="12" rx="2.5" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M37.7,70 q-1.5,-3 0,-5.5 q1.5,-2.8 0,-5.5 M48.3,70 q-1.5,-3 0,-5.5 q1.5,-2.8 0,-5.5" stroke="#000" stroke-width="0.45" fill="none"/>
+<g stroke="#555" stroke-width="0.45" fill="none" marker-end="url(#fF42-setac)">
+<path d="M27,62 q-4,-3 -8,-1 q-4,2 -8,-1"/>
+<path d="M27,67 q-4,-2 -8,0 q-4,2 -8,0"/>
+<path d="M59,62 q4,-3 8,-1 q4,2 8,-1"/>
+<path d="M59,67 q4,-2 8,0 q4,2 8,0"/>
+<path d="M27,50 q-4,-2 -6,-6 q-2,-4 -6,-6"/>
+<path d="M59,50 q4,-2 6,-6 q2,-4 6,-6"/>
+</g>
+<text x="43" y="82" font-size="3.4" text-anchor="middle">só cerca de <tspan font-weight="bold">15 %</tspan></text>
+<text x="43" y="86.5" font-size="3.4" text-anchor="middle">chega à panela</text>
+<!-- DIREITA -->
+<rect x="108" y="46" width="5" height="14" fill="url(#fF42-hach)" stroke="#000" stroke-width="0.4"/>
+<rect x="108" y="68" width="5" height="2" fill="url(#fF42-hach)" stroke="#000" stroke-width="0.4"/>
+<rect x="141" y="46" width="5" height="24" fill="url(#fF42-hach)" stroke="#000" stroke-width="0.4"/>
+<path d="M113,70 H141" stroke="#000" stroke-width="0.4" fill="none"/>
+<rect x="114" y="44" width="3" height="2" fill="#000"/>
+<rect x="137" y="44" width="3" height="2" fill="#000"/>
+<use href="#fF42-pan" x="112" y="26"/>
+<path d="M109.5,30 V46 M144.5,30 V46" stroke="#000" stroke-width="0.6" fill="none"/>
+<g stroke="#555" stroke-width="0.4" fill="none" marker-end="url(#fF42-setac)">
+<path d="M111,44 V33"/><path d="M143,44 V33"/>
+</g>
+<!-- grelha, lenha, cinza -->
+<path d="M100,64 H125" stroke="#000" stroke-width="0.5" fill="none"/>
+<path d="M104,64 V65.2 M108,64 V65.2 M112,64 V65.2 M116,64 V65.2 M120,64 V65.2" stroke="#000" stroke-width="0.4" fill="none"/>
+<rect x="92" y="62.4" width="30" height="1.6" rx="0.8" fill="#ddd" stroke="#000" stroke-width="0.35"/>
+<rect x="95" y="60.8" width="26" height="1.6" rx="0.8" fill="#ddd" stroke="#000" stroke-width="0.35"/>
+<circle cx="116" cy="68.6" r="0.4" fill="#555"/><circle cx="119" cy="69" r="0.4" fill="#555"/><circle cx="122" cy="68.6" r="0.4" fill="#555"/><circle cx="125" cy="69" r="0.4" fill="#555"/>
+<use href="#fF42-cham" x="128" y="60"/>
+<path d="M95,66.6 H112" stroke="#000" stroke-width="0.45" fill="none" marker-end="url(#fF42-seta)"/>
+<!-- rótulos direita -->
+<g font-size="3.1">
+<text x="149" y="33">saia</text><text x="149" y="36.6">de metal</text>
+<path d="M148.5,34 H145.2" stroke="#555" stroke-width="0.3" fill="none"/>
+<text x="149" y="55">paredes</text>
+<path d="M148.5,54 H146.4" stroke="#555" stroke-width="0.3" fill="none"/>
+<text x="89" y="53">lenha</text><text x="89" y="56.6">de lado</text>
+<path d="M94,57.6 L97,60.6" stroke="#555" stroke-width="0.3" fill="none"/>
+<text x="101" y="75" text-anchor="middle">entrada de ar</text>
+<text x="128" y="75" text-anchor="middle">grelha</text>
+<path d="M126,72.4 L123,64.6" stroke="#555" stroke-width="0.3" fill="none"/>
+</g>
+<text x="127" y="82" font-size="3.4" text-anchor="middle">cerca de <tspan font-weight="bold">35 %</tspan> chega à panela;</text>
+<text x="127" y="86.5" font-size="3.4" text-anchor="middle">quase <tspan font-weight="bold">60 %</tspan> menos lenha</text>
+<text x="127" y="91" font-size="3.4" text-anchor="middle">(fogão do tipo foguete)</text>
+<!-- rodapé -->
+<path d="M4,100 H166" stroke="#999" stroke-width="0.35" fill="none"/>
+<text x="85" y="107" font-size="3.6" text-anchor="middle">Base firme: empurre a panela vazia, não pode balançar</text>
+</g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<pattern id="fA13-h" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.2" height="1.2" fill="#fff"/><path d="M0 0 V1.2" stroke="#000" stroke-width="0.25" fill="none"/></pattern>
+<path id="fA13-u" d="M1.8 0 H3.4 V1.2 L4.8 2.4 V7 H0.4 V2.4 L1.8 1.2 Z"/>
+<g id="fA13-linha"><use href="#fA13-u"/><use href="#fA13-u" x="6"/><use href="#fA13-u" x="12"/><use href="#fA13-u" x="18"/><use href="#fA13-u" x="24"/></g>
+<path id="fA13-gota" d="M0 0 C-0.8 1.2 -0.8 2 0 2 C0.8 2 0.8 1.2 0 0Z" fill="#999" stroke="#000" stroke-width="0.25"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<g stroke="#000" stroke-width="0.35">
+<use href="#fA13-u" x="4" y="3" fill="#fff"/>
+<!-- sobreviver -->
+<g fill="url(#fA13-h)"><use href="#fA13-u" x="13" y="39"/><use href="#fA13-u" x="19" y="39"/></g>
+<rect x="25.4" y="43.7" width="4.4" height="2.3" fill="url(#fA13-h)" stroke="none"/>
+<use href="#fA13-u" x="25" y="39" fill="none" stroke-dasharray="0.8 0.5"/>
+<!-- beber -->
+<use href="#fA13-linha" x="63" y="39" fill="#999"/>
+<rect x="63.4" y="33.9" width="4.4" height="2.1" fill="#999" stroke="none"/>
+<use href="#fA13-u" x="63" y="29" fill="none"/>
+<!-- 20 L -->
+<g fill="#555"><use href="#fA13-linha" x="123" y="39"/><use href="#fA13-linha" x="123" y="31"/><use href="#fA13-linha" x="123" y="23"/><use href="#fA13-linha" x="123" y="15"/></g>
+<path d="M10 46.5 H33 M60 46.5 H96 M120 46.5 H156" fill="none" stroke-width="0.5"/>
+</g>
+<text x="10.5" y="8.6" font-size="3">= 1 litro</text>
+<g font-size="3.2" text-anchor="middle">
+<text x="21.5" y="51.5"><tspan font-weight="700">Sobreviver:</tspan> 2,5 a 3 L</text>
+<text x="78" y="51.5"><tspan font-weight="700">Só para beber:</tspan> 5,3 L</text>
+<text x="138" y="51.5"><tspan x="138" font-weight="700">Beber, cozinhar, lavar alimentos,</tspan><tspan x="138" dy="3.7" font-weight="700">mãos e rosto</tspan> (sem banho e roupa): <tspan font-weight="700">20 L</tspan></text>
+</g>
+<text x="167" y="60.6" font-size="2.9" fill="#555" text-anchor="end">Em surto de diarreia, 20 L provavelmente não bastam.</text>
+<!-- faixa -->
+<rect x="2" y="65" width="166" height="13" rx="1.5" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<g stroke="#000" stroke-width="0.35">
+<g transform="translate(6 66.5)"><path d="M2 1 L3 9 H7 L8 1 Z" fill="#fff"/><path d="M2.4 4 H7.6 L7 9 H3 Z" fill="#999"/></g>
+<g transform="translate(18 66.5)"><rect x="1.5" y="3.5" width="7" height="5.5" fill="#fff"/><path d="M1 3.5 H9 M0.2 4.5 H1.5 M8.5 4.5 H9.8" fill="none"/></g>
+<g transform="translate(30 66.5)"><circle cx="5" cy="6.6" r="2.6" fill="#fff"/><path d="M5 4 Q5.6 2.8 6.8 2.8" fill="none"/><path d="M3 0 V2.5" fill="none" stroke="#555"/><use href="#fA13-gota" x="2" y="3.2"/><use href="#fA13-gota" x="8.4" y="5.8"/></g>
+<g transform="translate(42 66.5)"><path d="M2 4 L2.8 9.5 H7.2 L8 4 Z" fill="#fff"/><path d="M5 0 V3.5" fill="none" stroke="#555"/><use href="#fA13-gota" x="3.4" y="1.2"/><use href="#fA13-gota" x="9" y="6"/></g>
+</g>
+<text x="57" y="72.8" font-size="3.4" font-weight="700">Trate toda a água que vai para a boca ou para a comida.</text>
+</g>
+</svg>

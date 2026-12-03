@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="122mm" viewBox="0 0 170 122">
+<defs>
+<marker id="fS45-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+<rect id="fS45-qa" x="0.3" y="0.3" width="53.4" height="55.4" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect id="fS45-qb" x="0.3" y="0.3" width="82.4" height="51.4" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" text-anchor="middle" fill="#000" font-size="3.2">
+<!-- 1 -->
+<g>
+<use href="#fS45-qa"/>
+<path d="M10 8 L44 8" fill="none" stroke="#000" stroke-width="0.6" marker-end="url(#fS45-seta)"/>
+<path d="M4 40 L50 40" fill="none" stroke="#999" stroke-width="0.4"/>
+<g fill="#555"><circle cx="22" cy="13.5" r="2.6"/><circle cx="31.5" cy="14" r="2.6"/></g>
+<path d="M22 17 L22 28 L19 40 M22 28 L25.5 40 M22 19.5 L29 21 M31 17.5 L30.5 28 L28 40 M30.5 28 L34 39 M31 19.5 L23 18" fill="none" stroke="#555" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="27" y="47.5"><tspan font-weight="bold">1.</tspan> Afaste a pessoa</text><text x="27" y="51.5">do animal</text>
+</g>
+<!-- 2 -->
+<g transform="translate(58 0)">
+<use href="#fS45-qa"/>
+<g stroke="#000" stroke-width="0.5"><rect x="4" y="11" width="21" height="7" rx="2" fill="#ddd"/><ellipse cx="29" cy="14.5" rx="5.5" ry="4" fill="#ddd"/>
+<rect x="9" y="3" width="10" height="2.4" fill="#999"/><circle cx="14" cy="4.2" r="2.2" fill="#fff"/><circle cx="44" cy="8" r="2" fill="none" stroke-width="0.8"/>
+<path d="M8 27 L8 36 Q8 40 13 40 L24 40 Q26 36 21 35 L14 33 L14 27 Z" fill="#ddd"/><path d="M36 28 L40 28 L40 33 L47 35 Q50 36 49 40 L36 40 Z" fill="#555"/></g>
+<g fill="none" stroke="#000" stroke-width="0.5" marker-end="url(#fS45-seta)"><path d="M15 10 L15 7.6"/><path d="M34 12 L41 9"/><path d="M26 33 L34 33"/></g>
+<text x="27" y="47.5"><tspan font-weight="bold">2.</tspan> Tire anel, relógio</text><text x="27" y="51.5">e calçado apertado</text>
+</g>
+<!-- 3 -->
+<g transform="translate(116 0)">
+<use href="#fS45-qa"/>
+<path d="M4 40 L50 40" fill="none" stroke="#999" stroke-width="0.4"/>
+<path d="M14 22 L46 33 M14 25 L46 39" fill="none" stroke="#999" stroke-width="0.4" stroke-dasharray="1.2 1"/>
+<rect x="7" y="17" width="7" height="13" rx="1" fill="#555" stroke="#000" stroke-width="0.4"/><rect x="8" y="19" width="5" height="8.5" fill="#fff"/>
+<path d="M34 38 q2.5 -3 5 0 t5 0 t5 -1" fill="none" stroke="#555" stroke-width="1.8" stroke-linecap="round"/>
+<text x="27" y="47.5"><tspan font-weight="bold">3.</tspan> Foto de longe ou anote;</text><text x="27" y="51.5">nunca pegue o animal</text>
+</g>
+<!-- 4 -->
+<g transform="translate(0 60)">
+<use href="#fS45-qb"/>
+<path d="M4 36 L79 36" fill="none" stroke="#999" stroke-width="0.4"/>
+<g fill="#555"><circle cx="9" cy="8" r="2.6"/><circle cx="74" cy="8" r="2.6"/><circle cx="20" cy="18.5" r="2.4"/><circle cx="50" cy="18.6" r="1.8"/></g>
+<path d="M9 11.5 L9 23 L7 36 M9 23 L11 36 M9 14 L13 22 M74 11.5 L74 23 L72 36 M74 23 L76 36 M74 14 L70 22" fill="none" stroke="#555" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="13" y="21.5" width="57" height="2" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<path d="M23 19.5 L40 19.5 L55 19.5 M40 19.5 L54 14.5" fill="none" stroke="#555" stroke-width="2.4" stroke-linecap="round"/>
+<text x="41.5" y="43"><tspan font-weight="bold">4.</tspan> Deitada, membro picado elevado e parado;</text><text x="41.5" y="47.5">levada de maca ou carro, sem andar</text>
+</g>
+<!-- 5 -->
+<g transform="translate(87 60)">
+<use href="#fS45-qb"/>
+<rect x="40" y="22" width="3" height="14" fill="#999" stroke="#000" stroke-width="0.4"/>
+<rect x="11" y="5" width="61" height="17" rx="1" fill="#fff" stroke="#000" stroke-width="0.7"/>
+<text x="41.5" y="12.5" font-size="4.2" font-weight="bold">HOSPITAL COM</text><text x="41.5" y="18.5" font-size="4.2" font-weight="bold">SORO ANTIVENENO</text>
+<path d="M4 36 L79 36" fill="none" stroke="#999" stroke-width="0.4"/>
+<text x="41.5" y="43"><tspan font-weight="bold">5.</tspan> Vá direto ao hospital com soro.</text><text x="41.5" y="47.5">Sem transporte: <tspan font-weight="bold">192</tspan> (SAMU) ou <tspan font-weight="bold">193</tspan> (Bombeiros)</text>
+</g>
+<text x="85" y="119" font-size="3.6" font-weight="bold">Nada disso pode atrasar a saída.</text>
+</g>
+</svg>

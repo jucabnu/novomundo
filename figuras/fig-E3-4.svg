@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="84mm" viewBox="0 0 170 84">
+<defs><marker id="f1c4-seta" viewBox="0 0 4 4" refX="3.6" refY="2" markerWidth="2.2" markerHeight="2.2" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L4,2 L0,4 Z" fill="#000"/></marker></defs>
+<rect x="0" y="0" width="170" height="84" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<path d="M26,12 a2,2 0 0 1 0,4 a2,2 0 0 1 0,4 a2,2 0 0 1 0,4 a2,2 0 0 1 0,4" fill="none" stroke="#000" stroke-width="0.5"/>
+<text x="21" y="21.1" font-size="3.4" text-anchor="end" font-weight="bold" fill="#000">Bobina A</text>
+<line fill="none" x1="26" y1="12" x2="48" y2="12" stroke="#000" stroke-width="0.4"/>
+<line fill="none" x1="26" y1="28" x2="48" y2="28" stroke="#000" stroke-width="0.4"/>
+<text x="37" y="10.6" font-size="2.9" text-anchor="middle" font-weight="normal" fill="#000">A1</text>
+<text x="37" y="31.6" font-size="2.9" text-anchor="middle" font-weight="normal" fill="#000">A2</text>
+<rect x="48" y="7" width="28" height="26" rx="1" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="50" y="13.1" font-size="3.4" text-anchor="start" font-weight="normal" fill="#000">~</text>
+<text x="50" y="29.1" font-size="3.4" text-anchor="start" font-weight="normal" fill="#000">~</text>
+<text x="74" y="13.2" font-size="3.6" text-anchor="end" font-weight="bold" fill="#000">+</text>
+<text x="74" y="29.2" font-size="3.6" text-anchor="end" font-weight="bold" fill="#000">−</text>
+<text x="62" y="19.4" font-size="3.4" text-anchor="middle" font-weight="bold" fill="#000">Ponte 1</text>
+<text x="62" y="23.6" font-size="2.9" text-anchor="middle" font-weight="normal" fill="#000">D1 a D4</text>
+<line fill="none" x1="76" y1="12" x2="100" y2="12" stroke="#000" stroke-width="0.7"/>
+<text x="82" y="10.6" font-size="3.2" text-anchor="middle" font-weight="bold" fill="#000">+1</text>
+<rect x="100" y="10.3" width="12" height="3.4" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="106" y="9" font-size="2.9" text-anchor="middle" font-weight="normal" fill="#000">resistor</text>
+<line fill="none" x1="112" y1="12" x2="134" y2="12" stroke="#000" stroke-width="0.4"/>
+<circle cx="123" cy="12" r="1.2" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="123" y="16.6" font-size="2.9" text-anchor="middle" font-weight="normal" fill="#000">borne livre</text>
+<path d="M134,9 L140,12 L134,15 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<line fill="none" x1="140" y1="9" x2="140" y2="15" stroke="#000" stroke-width="0.6"/>
+<line fill="none" x1="136.2" y1="8.6" x2="138.8" y2="5.7" stroke="#000" stroke-width="0.3" marker-end="url(#f1c4-seta)"/>
+<line fill="none" x1="139" y1="8.6" x2="141.6" y2="5.7" stroke="#000" stroke-width="0.3" marker-end="url(#f1c4-seta)"/>
+<text x="144" y="8.4" font-size="3.2" text-anchor="start" font-weight="bold" fill="#000">LED vermelho</text>
+<polyline points="140,12 160,12 160,28 76,28" fill="none" stroke="#000" stroke-width="0.4"/>
+<text x="82" y="31.8" font-size="3.2" text-anchor="middle" font-weight="bold" fill="#000">−1</text>
+<path d="M26,56 a2,2 0 0 1 0,4 a2,2 0 0 1 0,4 a2,2 0 0 1 0,4 a2,2 0 0 1 0,4" fill="none" stroke="#000" stroke-width="0.5"/>
+<text x="21" y="65.1" font-size="3.4" text-anchor="end" font-weight="bold" fill="#000">Bobina B</text>
+<text x="21" y="69.2" font-size="2.9" text-anchor="end" font-weight="normal" fill="#000">(opcional)</text>
+<line fill="none" x1="26" y1="56" x2="48" y2="56" stroke="#000" stroke-width="0.4"/>
+<line fill="none" x1="26" y1="72" x2="48" y2="72" stroke="#000" stroke-width="0.4"/>
+<text x="37" y="54.6" font-size="2.9" text-anchor="middle" font-weight="normal" fill="#000">B1</text>
+<text x="37" y="75.6" font-size="2.9" text-anchor="middle" font-weight="normal" fill="#000">B2</text>
+<rect x="48" y="51" width="28" height="26" rx="1" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="50" y="57.1" font-size="3.4" text-anchor="start" font-weight="normal" fill="#000">~</text>
+<text x="50" y="73.1" font-size="3.4" text-anchor="start" font-weight="normal" fill="#000">~</text>
+<text x="74" y="57.2" font-size="3.6" text-anchor="end" font-weight="bold" fill="#000">+</text>
+<text x="74" y="73.2" font-size="3.6" text-anchor="end" font-weight="bold" fill="#000">−</text>
+<text x="62" y="63.4" font-size="3.4" text-anchor="middle" font-weight="bold" fill="#000">Ponte 2</text>
+<text x="62" y="67.6" font-size="2.9" text-anchor="middle" font-weight="normal" fill="#000">D5 a D8</text>
+<line fill="none" x1="76" y1="56" x2="100" y2="56" stroke="#000" stroke-width="0.7"/>
+<text x="82" y="54.6" font-size="3.2" text-anchor="middle" font-weight="bold" fill="#000">+2</text>
+<rect x="100" y="54.3" width="12" height="3.4" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="106" y="53" font-size="2.9" text-anchor="middle" font-weight="normal" fill="#000">resistor</text>
+<line fill="none" x1="112" y1="56" x2="134" y2="56" stroke="#000" stroke-width="0.4"/>
+<circle cx="123" cy="56" r="1.2" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="123" y="60.6" font-size="2.9" text-anchor="middle" font-weight="normal" fill="#000">borne livre</text>
+<path d="M134,53 L140,56 L134,59 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<line fill="none" x1="140" y1="53" x2="140" y2="59" stroke="#000" stroke-width="0.6"/>
+<line fill="none" x1="136.2" y1="52.6" x2="138.8" y2="49.7" stroke="#000" stroke-width="0.3" marker-end="url(#f1c4-seta)"/>
+<line fill="none" x1="139" y1="52.6" x2="141.6" y2="49.7" stroke="#000" stroke-width="0.3" marker-end="url(#f1c4-seta)"/>
+<text x="144" y="52.4" font-size="3.2" text-anchor="start" font-weight="bold" fill="#000">LED vermelho</text>
+<polyline points="140,56 160,56 160,72 76,72" fill="none" stroke="#000" stroke-width="0.4"/>
+<text x="82" y="75.8" font-size="3.2" text-anchor="middle" font-weight="bold" fill="#000">−2</text>
+<line fill="none" x1="83" y1="38.5" x2="89" y2="44.5" stroke="#000" stroke-width="0.9"/>
+<line fill="none" x1="89" y1="38.5" x2="83" y2="44.5" stroke="#000" stroke-width="0.9"/>
+<text x="94" y="39.4" font-size="3.4" text-anchor="start" font-weight="bold" fill="#000">não ligue uma ponte na outra, de nenhum jeito</text>
+<text x="94" y="43.2" font-size="2.9" text-anchor="start" font-weight="normal" fill="#000">nenhum borne de uma ponte no da outra</text>
+<text x="94" y="46.8" font-size="2.9" text-anchor="start" font-weight="normal" fill="#000">cada ponte só com o seu resistor e o seu LED</text>
+</g></svg>

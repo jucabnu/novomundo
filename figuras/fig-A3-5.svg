@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="86mm" viewBox="0 0 170 86">
+<defs>
+<marker id="fA35-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+<g id="fA35-x" fill="none" stroke="#000" stroke-width="0.9" stroke-linecap="round">
+<circle cx="0" cy="0" r="3.2" fill="#fff" stroke-width="0.4"/>
+<path d="M-1.6 -1.6 L1.6 1.6 M1.6 -1.6 L-1.6 1.6"/>
+</g>
+<g id="fA35-bacia">
+<path d="M3 51 h18 l-2 8 h-14 Z" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M3.8 53 h16.4 l-1.5 6 h-13.4 Z" fill="#ddd" stroke="none"/>
+</g>
+<g id="fA35-relogio" fill="none" stroke="#000">
+<circle cx="0" cy="0" r="4.5" fill="#fff" stroke-width="0.5"/>
+<path d="M0 0 V-3.2 M0 0 L2.2 1.2" stroke-width="0.5" stroke-linecap="round"/>
+<path d="M0 -4.5 v0.8 M4.5 0 h-0.8 M0 4.5 v-0.8 M-4.5 0 h0.8" stroke-width="0.35"/>
+</g>
+</defs>
+<rect x="0" y="0" width="170" height="86" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<!-- cena principal -->
+<path d="M10 44 H160" stroke="#000" stroke-width="0.5" fill="none"/>
+<path d="M42 36 h42 v2 h-42 Z M44 38 h2 v6 h-2 Z M80 38 h2 v6 h-2 Z" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<rect x="56" y="4.5" width="10" height="3.5" rx="0.6" fill="#555" stroke="#000" stroke-width="0.4"/>
+<rect x="47" y="8" width="30" height="28" rx="2.5" fill="#999" stroke="#000" stroke-width="0.5"/>
+<rect x="49" y="15" width="26" height="10" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="62" y="19.3" font-size="2.9" font-weight="bold" text-anchor="middle">ÁGUA DE BEBER</text>
+<text x="62" y="23.3" font-size="2.9" text-anchor="middle">data: ___</text>
+<path d="M77 31 h4 v-1.5 h2 v4 h-2 v-1 h-1 v2.5 h-1.5 v-2.5 h-1.5 Z" fill="#555" stroke="#000" stroke-width="0.3"/>
+<text x="38" y="7.5" font-size="2.9" text-anchor="end">tampa</text>
+<path d="M38.5 6.5 L54.5 6.3" stroke="#000" stroke-width="0.3" fill="none" marker-end="url(#fA35-seta)"/>
+<text x="96" y="30" font-size="2.9">torneira</text>
+<path d="M95.5 29.5 L85 31.3" stroke="#000" stroke-width="0.3" fill="none" marker-end="url(#fA35-seta)"/>
+<text x="38" y="30" font-size="2.9" text-anchor="end">galão opaco</text>
+<text x="38" y="40.5" font-size="2.9" text-anchor="end">acima do chão</text>
+<!-- concha -->
+<rect x="118" y="4" width="26" height="2" fill="#ddd" stroke="#000" stroke-width="0.35"/>
+<path d="M131 6 v2.5 a1.2 1.2 0 1 1 -2.4 0" fill="none" stroke="#000" stroke-width="0.4"/>
+<path d="M129.8 8.6 V30" stroke="#000" stroke-width="0.8" fill="none"/>
+<path d="M124.8 30 h10 a5 4.5 0 0 1 -10 0 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="131" y="40.5" font-size="2.9" text-anchor="middle">concha de cabo longo, pendurada</text>
+<!-- quatro erros -->
+<g stroke-width="0.35">
+<rect x="1" y="47" width="40" height="20.5" rx="1.2" fill="#fff" stroke="#000"/>
+<rect x="43" y="47" width="40" height="20.5" rx="1.2" fill="#fff" stroke="#000"/>
+<rect x="85" y="47" width="40" height="20.5" rx="1.2" fill="#fff" stroke="#000"/>
+<rect x="127" y="47" width="42" height="20.5" rx="1.2" fill="#fff" stroke="#000"/>
+</g>
+<g transform="translate(9,0)">
+<use href="#fA35-bacia"/>
+<g stroke="#555" stroke-linecap="round" fill="none"><path d="M24 48 L18 52.5" stroke-width="3.2"/><path d="M14.1 54.4 L12.3 56.8 M14.9 55 L13.1 57.4 M15.7 55.6 L13.9 58 M16.5 56.2 L14.7 58.6 M17.8 54.2 L19.2 56.4" stroke-width="0.9"/></g>
+<ellipse cx="16.3" cy="54.2" rx="2.4" ry="1.9" transform="rotate(-37 16.3 54.2)" fill="#555"/>
+</g>
+<use href="#fA35-x" x="36" y="52"/>
+<text x="21" y="64.5" font-size="2.9" text-anchor="middle">mão dentro da água</text>
+<g transform="translate(51,0)">
+<use href="#fA35-bacia"/>
+<path d="M11 50 l5 -1.5 l2 6.5 l-5 1.5 Z" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M17 51 a1.5 1.5 0 0 1 1 3" fill="none" stroke="#000" stroke-width="0.4"/>
+</g>
+<use href="#fA35-x" x="78" y="52"/>
+<text x="63" y="64.5" font-size="2.9" text-anchor="middle">copo dentro da água</text>
+<path d="M98 49 h8 l3 3 v8 h-11 Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M100 50.5 h4 v1.5 h-4 Z" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<path d="M107 50 l2 -1.5 l1.2 1.2 l-1.2 1.8" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<use href="#fA35-x" x="120" y="52"/>
+<text x="105" y="63.2" font-size="2.9" text-anchor="middle">galão de combustível ou</text>
+<text x="105" y="66.4" font-size="2.9" text-anchor="middle">veneno reaproveitado</text>
+<path d="M131 49.5 h21 v11 h-21 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M131 51.5 h21 M131 58.5 h21" stroke="#555" stroke-width="0.3" fill="none"/>
+<text x="141.5" y="56" font-size="2.9" text-anchor="middle">água clorada</text>
+<use href="#fA35-x" x="162" y="52"/>
+<text x="148" y="64.5" font-size="2.9" text-anchor="middle">recipiente de metal</text>
+<!-- rodape -->
+<rect x="1" y="70" width="168" height="15" rx="1.5" fill="#ddd" stroke="#000" stroke-width="0.35"/>
+<use href="#fA35-relogio" x="12" y="77.5"/>
+<text x="19" y="78.6" font-size="3.2"><tspan font-weight="bold">Água clorada:</tspan> até 24 h</text>
+<use href="#fA35-relogio" x="82" y="77.5"/>
+<text x="89" y="78.6" font-size="3.2"><tspan font-weight="bold">Estoque fechado:</tspan> trocar a cada 6 meses</text>
+</g>
+</svg>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="82mm" viewBox="0 0 170 82">
+  <defs>
+    <marker id="f1b2-seta" viewBox="0 0 6 6" refX="6" refY="3" markerWidth="1.8" markerHeight="1.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#000"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="170" height="82" fill="#fff"/>
+  <g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="2.9" fill="#000">
+
+    <!-- TUBO, vista lateral -->
+    <rect x="36.5" y="4" width="27" height="6" rx="0.8" fill="#fff" stroke="#000" stroke-width="0.5"/>
+    <g stroke="#555" stroke-width="0.25">
+      <line x1="40" y1="4.6" x2="40" y2="9.4"/><line x1="44" y1="4.6" x2="44" y2="9.4"/>
+      <line x1="48" y1="4.6" x2="48" y2="9.4"/><line x1="52" y1="4.6" x2="52" y2="9.4"/>
+      <line x1="56" y1="4.6" x2="56" y2="9.4"/><line x1="60" y1="4.6" x2="60" y2="9.4"/>
+    </g>
+    <path d="M38,10 L38,62 L50,77 L62,62 L62,10 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+    <g stroke="#000" stroke-width="0.35">
+      <line x1="58.5" y1="42" x2="62" y2="42"/><line x1="58.5" y1="50" x2="62" y2="50"/>
+      <line x1="58.5" y1="58" x2="62" y2="58"/>
+    </g>
+
+    <!-- BOBINA: faixa de fio na altura dos furos -->
+    <rect x="36.5" y="15" width="27" height="14" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+    <g stroke="#555" stroke-width="0.25">
+      <line x1="36.5" y1="16.2" x2="63.5" y2="16.8"/><line x1="36.5" y1="17.6" x2="63.5" y2="18.2"/>
+      <line x1="36.5" y1="19" x2="63.5" y2="19.6"/><line x1="36.5" y1="20.4" x2="63.5" y2="21"/>
+      <line x1="36.5" y1="21.8" x2="63.5" y2="22.4"/><line x1="36.5" y1="23.2" x2="63.5" y2="23.8"/>
+      <line x1="36.5" y1="24.6" x2="63.5" y2="25.2"/><line x1="36.5" y1="26" x2="63.5" y2="26.6"/>
+      <line x1="36.5" y1="27.4" x2="63.5" y2="28"/>
+    </g>
+    <!-- fita crepe em volta da base da bobina (6) -->
+    <rect x="36" y="28.2" width="28" height="3.6" fill="#999" stroke="#000" stroke-width="0.4"/>
+
+    <!-- pedacinhos de clipe espetados nos furos (3) -->
+    <line x1="26" y1="22" x2="36.5" y2="22" stroke="#000" stroke-width="0.6"/>
+    <line x1="63.5" y1="22" x2="74" y2="22" stroke="#000" stroke-width="0.6"/>
+
+    <!-- começo do fio: sobe da fita (1) até a bobina; sobra solta -->
+    <path d="M47,31.8 L47,38.5 C47,42 42,44 35,47" fill="none" stroke="#000" stroke-width="0.35"/>
+    <rect x="43.5" y="34.5" width="8" height="3.6" fill="#999" stroke="#000" stroke-width="0.4"/>
+
+    <!-- fim do fio: sobra (4), corte (5) e carretel -->
+    <path d="M63.5,17 C70,16 76,13 86,9.2" fill="none" stroke="#000" stroke-width="0.35"/>
+    <line x1="90.6" y1="8.95" x2="97" y2="8.6" stroke="#000" stroke-width="0.35"/>
+    <!-- tesoura: ponto do corte (5) -->
+    <g stroke="#000" stroke-width="0.4" fill="none">
+      <line x1="88.3" y1="4.8" x2="87.3" y2="8.2"/><line x1="88.3" y1="4.8" x2="89.3" y2="8.2"/>
+      <line x1="88.3" y1="4.8" x2="86.8" y2="2.4"/><line x1="88.3" y1="4.8" x2="89.8" y2="2.4"/>
+    </g>
+    <circle cx="86.3" cy="1.6" r="0.95" fill="#fff" stroke="#000" stroke-width="0.4"/>
+    <circle cx="90.3" cy="1.6" r="0.95" fill="#fff" stroke="#000" stroke-width="0.4"/>
+    <circle cx="88.3" cy="4.8" r="0.35" fill="#000"/>
+    <rect x="97" y="2" width="2" height="16" fill="#fff" stroke="#000" stroke-width="0.4"/>
+    <rect x="109" y="2" width="2" height="16" fill="#fff" stroke="#000" stroke-width="0.4"/>
+    <rect x="99" y="4" width="10" height="12" fill="#ddd" stroke="#000" stroke-width="0.35"/>
+    <g stroke="#555" stroke-width="0.25">
+      <line x1="99" y1="6" x2="109" y2="6"/><line x1="99" y1="8" x2="109" y2="8"/>
+      <line x1="99" y1="10" x2="109" y2="10"/><line x1="99" y1="12" x2="109" y2="12"/>
+      <line x1="99" y1="14" x2="109" y2="14"/>
+    </g>
+    <text x="104" y="22" text-anchor="middle">carretel</text>
+
+    <!-- SETAS NUMERADAS -->
+    <g stroke="#000" stroke-width="0.3" fill="none">
+      <line x1="22.6" y1="39.4" x2="43" y2="36.4" marker-end="url(#f1b2-seta)"/>
+      <line x1="22.4" y1="11.6" x2="36" y2="17.4" marker-end="url(#f1b2-seta)"/>
+      <line x1="17.6" y1="28.6" x2="27.5" y2="22.6" marker-end="url(#f1b2-seta)"/>
+      <line x1="75.6" y1="8.2" x2="73" y2="14.2" marker-end="url(#f1b2-seta)"/>
+      <line x1="88.4" y1="20.4" x2="88.8" y2="12" marker-end="url(#f1b2-seta)"/>
+      <line x1="76.2" y1="35" x2="64.4" y2="31" marker-end="url(#f1b2-seta)"/>
+    </g>
+    <g stroke="#000" stroke-width="0.35" fill="#fff">
+      <circle cx="20.5" cy="39.8" r="2.2"/>
+      <circle cx="20.4" cy="10.8" r="2.2"/>
+      <circle cx="15.8" cy="29.8" r="2.2"/>
+      <circle cx="76.4" cy="6" r="2.2"/>
+      <circle cx="88.3" cy="22.6" r="2.2"/>
+      <circle cx="78.4" cy="35.6" r="2.2"/>
+    </g>
+    <g font-weight="bold" text-anchor="middle">
+      <text x="20.5" y="40.85">1</text>
+      <text x="20.4" y="11.85">2</text>
+      <text x="15.8" y="30.85">3</text>
+      <text x="76.4" y="7.05">4</text>
+      <text x="88.3" y="23.65">5</text>
+      <text x="78.4" y="36.65">6</text>
+    </g>
+
+    <!-- LEGENDA NUMERADA -->
+    <g stroke="#000" stroke-width="0.35" fill="#fff">
+      <circle cx="122" cy="8.9" r="2"/><circle cx="122" cy="21.4" r="2"/>
+      <circle cx="122" cy="30.4" r="2"/><circle cx="122" cy="42.9" r="2"/>
+      <circle cx="122" cy="48.4" r="2"/><circle cx="122" cy="57.4" r="2"/>
+    </g>
+    <g font-weight="bold" text-anchor="middle">
+      <text x="122" y="9.95">1</text><text x="122" y="22.45">2</text>
+      <text x="122" y="31.45">3</text><text x="122" y="43.95">4</text>
+      <text x="122" y="49.45">5</text><text x="122" y="58.45">6</text>
+    </g>
+    <text x="125.5" y="10">Começo do fio preso com fita</text>
+    <text x="125.5" y="13.5">crepe, um pouco abaixo dos</text>
+    <text x="125.5" y="17">furos, com sobra (passo 4).</text>
+    <text x="125.5" y="22.5">Fio enrolado em volta do tubo,</text>
+    <text x="125.5" y="26">na altura dos furos (passo 5).</text>
+    <text x="125.5" y="31.5">Pedacinhos de clipe espetados</text>
+    <text x="125.5" y="35">nos furos; o fio passa por fora</text>
+    <text x="125.5" y="38.5">deles (passos 3 e 5).</text>
+    <text x="125.5" y="44">Sobra solta no fim (passo 6).</text>
+    <text x="125.5" y="49.5">Fio cortado do carretel</text>
+    <text x="125.5" y="53">(passo 6).</text>
+    <text x="125.5" y="58.5">Fita crepe em volta da base</text>
+    <text x="125.5" y="62">da bobina (passo 6).</text>
+    <text x="125.5" y="72" font-style="italic">Vista lateral, sem escala.</text>
+  </g>
+</svg>

@@ -115,7 +115,7 @@ Leia esta seção **inteira** antes de começar qualquer montagem. Os Caps. E2 e
 > 1. **O gerador, o motor e o circuito nunca vão na tomada**, nem "só para testar". Ferramenta elétrica de furar, quando um capítulo a aceitar, segue as regras da seção 4.4.
 > 2. **Não reaproveite a fonte nem o cabo de força** do aparelho velho de onde saiu alguma peça.
 > 3. **Nunca ligue o gerador à fiação da casa.**
-> 4. **Não meça a tomada com o multímetro.** Este manual não ensina isso, nem trata de categoria de multímetro para rede.
+> 4. **Não meça a tomada com o multímetro.** Esta cartilha não ensina isso, nem trata de categoria de multímetro para rede.
 
 O perigo elétrico sério está na rede da casa, e esta parte não trabalha com ela. Toda pessoa queimada por **choque elétrico** deve ir a uma unidade de saúde, **mesmo que a queimadura pareça pequena** [SAMU-SP, 2022].
 
@@ -151,7 +151,7 @@ O perigo elétrico sério está na rede da casa, e esta parte não trabalha com 
 
 **Ímã que se solta.** Num giro rápido, um ímã mal preso pode **sair voando**, e isso é um perigo [Science Buddies, 2023]. Cada capítulo diz como o ímã fica preso no gerador dele. Se o ímã se mexer do lugar, pare.
 
-**Não mexa no ímã com ferramenta.** O fabricante avisa que furar ou esmerilhar ímã de neodímio solta um pó **altamente inflamável** [Dura Magnetics, s.d.]. Este manual não ensina a furar, lixar nem cortar ímã: não faça.
+**Não mexa no ímã com ferramenta.** O fabricante avisa que furar ou esmerilhar ímã de neodímio solta um pó **altamente inflamável** [Dura Magnetics, s.d.]. Esta cartilha não ensina a furar, lixar nem cortar ímã: não faça.
 
 **Óculos de segurança.** A norma de segurança do trabalho dos EUA exige proteção para os olhos sempre que houver risco de **partículas lançadas**, e, nesse caso, com **proteção lateral** [OSHA, 1910.133]. Óculos de grau comuns não bastam: quem usa óculos de grau precisa de protetor com grau ou de um protetor que vá **por cima** dos óculos [OSHA, 1910.133]. **Nesta parte, use óculos de segurança com proteção lateral sempre que manusear ímãs ou girar um gerador.**
 
@@ -218,7 +218,7 @@ Sujeira e mau contato também distorcem a leitura [Fluke, 2020].
 2. Encoste a ponta **preta no negativo** e a **vermelha no positivo** [Fluke, 2020].
 3. Leia o visor.
 
-**O sinal de menos.** Com as pontas trocadas, o multímetro digital mostra um **"−"** antes do número [Fluke, 2020]. Isso revela qual fio é o positivo: se aparecer o "−", é o da ponta preta. Este manual trata só do multímetro digital.
+**O sinal de menos.** Com as pontas trocadas, o multímetro digital mostra um **"−"** antes do número [Fluke, 2020]. Isso revela qual fio é o positivo: se aparecer o "−", é o da ponta preta. Esta cartilha trata só do multímetro digital.
 
 Ao terminar, retire primeiro a ponta vermelha [Fluke, 2020].
 
@@ -337,7 +337,7 @@ O estudo mais útil que encontramos foi feito na Universidade Técnica de Delft,
 - a potência **máxima, por pouco tempo**, foi de 126 W em média;
 - os autores **estimam** que **31 W** seriam sustentáveis por 95 % da população.
 
-**Cuidados:** a amostra é de **homens jovens**, e a extensão para "a população" é dos autores. São **watts do braço** (mecânicos), medidos na manivela, não eletricidade. **Nenhuma fonte que lemos mediu quanto um gerador caseiro como os desta parte converte em eletricidade**, por isso este manual não promete número de potência elétrica. Um LED vermelho consome cerca de 0,02 W (seção 6.3); nenhuma fonte diz onde, entre isso e os 31 a 54 W do braço, ficam os geradores desta parte.
+**Cuidados:** a amostra é de **homens jovens**, e a extensão para "a população" é dos autores. São **watts do braço** (mecânicos), medidos na manivela, não eletricidade. **Nenhuma fonte que lemos mediu quanto um gerador caseiro como os desta parte converte em eletricidade**, por isso esta cartilha não promete número de potência elétrica. Um LED vermelho consome cerca de 0,02 W (seção 6.3); nenhuma fonte diz onde, entre isso e os 31 a 54 W do braço, ficam os geradores desta parte.
 
 ---
 
@@ -442,18 +442,18 @@ O CIATox é o **Centro de Informação e Assistência Toxicológica**. Anote ant
 
 **Da medição:**
 
-- O multímetro comum **mede mal** a saída CA de um gerador manual, por dois motivos com fonte: onda irregular [Fluke, 2019] e frequência muito baixa [Cornell, 2015]. Este manual ainda **não documenta** a faixa de frequência que a escala CA de multímetros baratos aceita.
+- O multímetro comum **mede mal** a saída CA de um gerador manual, por dois motivos com fonte: onda irregular [Fluke, 2019] e frequência muito baixa [Cornell, 2015]. Esta cartilha ainda **não documenta** a faixa de frequência que a escala CA de multímetros baratos aceita.
 - A conta de comprimento do fio pela resistência (seção 5.2) vale para fio **AWG 32 a 20 °C**. Em outra temperatura, ou em outra bitola, o número muda.
 - A **conferência de potência** (seção 6.3) usa uma tensão que o multímetro comum pode medir abaixo do real. O manual não documenta uma margem que cubra esse erro; o critério de parar pelo calor continua valendo.
 - A contagem de rpm à mão depende de quem conta. O manual não tem fonte para dizer **quanto tempo** cronometrar nem **quantas repetições** fazer.
-- Este manual não ensina a medir **corrente** com o multímetro.
+- Esta cartilha não ensina a medir **corrente** com o multímetro.
 
 **Da segurança:**
 
 - **Idade mínima** para uma criança participar: não encontramos fonte. Siga a regra de supervisão por adulto (seção 4.2).
 - **Distância segura entre um marca-passo e os discos do Cap. E2 ou o motor do Cap. E3:** não documentada. A tabela do órgão suíço não traz essas peças (seção 4.3).
 - **Equivalência brasileira dos óculos de segurança** (Certificado de Aprovação, NR-6): não lida. A regra da seção 4.4 vem da norma dos EUA.
-- O 0800 do Disque-Intoxicação foi conferido numa nota do Ministério da Justiça, não numa página da Anvisa. Este manual **não afirma** horário nem cobertura nacional para esse número; use também o CIATox do seu estado.
+- O 0800 do Disque-Intoxicação foi conferido numa nota do Ministério da Justiça, não numa página da Anvisa. Esta cartilha **não afirma** horário nem cobertura nacional para esse número; use também o CIATox do seu estado.
 - O número 193 foi conferido em fonte estadual (Paraná) e no manual do SAMU de São Paulo; não achamos página federal.
 
 ---

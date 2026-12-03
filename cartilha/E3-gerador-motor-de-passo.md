@@ -19,7 +19,7 @@ Neste capítulo você vai:
 - montar um **retificador**, o circuito que transforma a corrente que vai e volta numa corrente que vai num sentido só;
 - acender um LED com a eletricidade que o motor produz;
 - medir a tensão que sai, contar a rotação e calcular a potência;
-- saber exatamente **o que este manual ainda não documenta** sobre este gerador.
+- saber exatamente **o que esta cartilha ainda não documenta** sobre este gerador.
 
 Este gerador é de **baixa tensão**. O gerador, o motor e o circuito nunca vão na tomada (seção 8).
 
@@ -48,7 +48,7 @@ Um ímã em movimento perto de uma bobina produz tensão nas pontas do fio (ver 
 
 ### 3.2 O que é um motor de passo
 
-**Motor de passo** é o motor que anda "aos pulinhos", um ângulo fixo de cada vez. Aparelhos velhos, como impressoras e scanners, às vezes têm um: um site de divulgação examinou um motor de passo tirado de impressora [REUK, s.d.b]. Este manual não documenta quais aparelhos têm motor de passo nem onde ele fica; o motor é reconhecido pelo teste da seção 9 (número de fios e "trancos").
+**Motor de passo** é o motor que anda "aos pulinhos", um ângulo fixo de cada vez. Aparelhos velhos, como impressoras e scanners, às vezes têm um: um site de divulgação examinou um motor de passo tirado de impressora [REUK, s.d.b]. Esta cartilha não documenta quais aparelhos têm motor de passo nem onde ele fica; o motor é reconhecido pelo teste da seção 9 (número de fios e "trancos").
 
 Por dentro, o que interessa para gerar eletricidade:
 
@@ -89,7 +89,7 @@ Não há fonte que classifique a dificuldade deste projeto. Em vez de uma nota, 
 - **usar o multímetro** em resistência e em tensão contínua (ver Cap. E1, seções 5.2 e 5.3);
 - **desmontar** um aparelho velho com chave de fenda;
 - **ligar quatro diodos do lado certo**, conferindo um por um;
-- **resolver sozinho, ou com ajuda, a fixação da manivela no eixo**, porque este manual ainda não documenta como fazer isso (seção 9, Parte 3, e seção 15).
+- **resolver sozinho, ou com ajuda, a fixação da manivela no eixo**, porque esta cartilha ainda não documenta como fazer isso (seção 9, Parte 3, e seção 15).
 
 O circuito não exige solda: tudo se liga numa barra de conectores.
 
@@ -113,7 +113,7 @@ O circuito não exige solda: tudo se liga numa barra de conectores.
 
 Cada ponte usa **4 diodos**; para as duas bobinas, **8**. Para começar por uma bobina só, bastam 4.
 
-**O requisito:** a **tensão reversa máxima** do diodo precisa ficar **acima** da tensão que a bobina produz. Como este manual não tem medição de quanto um motor de passo reaproveitado gera à mão (seção 15), o capítulo usa, entre os dois diodos documentados, o que aguenta mais tensão ao contrário.
+**O requisito:** a **tensão reversa máxima** do diodo precisa ficar **acima** da tensão que a bobina produz. Como esta cartilha não tem medição de quanto um motor de passo reaproveitado gera à mão (seção 15), o capítulo usa, entre os dois diodos documentados, o que aguenta mais tensão ao contrário.
 
 | Diodo | Tensão reversa máxima | Queda de tensão por diodo | Uso |
 |---|---|---|---|
@@ -133,7 +133,7 @@ Cada ponte usa **4 diodos**; para as duas bobinas, **8**. Para começar por uma 
 | 1 | Resistor de carga | **Escolha depois de medir**, pelo critério da seção 11.2. Serve para medir a potência. |
 | 1 | Barra de conectores com parafuso | 5 bornes por ponte (seção 9, passo 13). |
 | — | Fio flexível fino | Para ligar a ponte ao LED. |
-| 1 | Base firme (tábua) e fixação do motor e da manivela | Só os requisitos da seção 9, Parte 3. **Este manual ainda não documenta como fazer** (seção 15). |
+| 1 | Base firme (tábua) e fixação do motor e da manivela | Só os requisitos da seção 9, Parte 3. **Esta cartilha ainda não documenta como fazer** (seção 15). |
 
 Não há capacitor neste capítulo. Fontes de divulgação usam um na saída [REUK, s.d.a], mas não achamos fonte confiável para escolher o valor (seção 15).
 
@@ -160,15 +160,15 @@ Este é o **resumo**. Cada aviso também aparece **dentro do passo perigoso**, a
 
 **Tomada e aparelho velho**
 - **O gerador, o motor e o circuito nunca vão na tomada**, nem "só para testar". Não reaproveite cabo de força nem fonte do aparelho. Não ligue o gerador à fiação da casa (ver Cap. E1, seção 4.1).
-- Desmonte com o aparelho **fora da tomada**. **Não abra a fonte de alimentação** nem mexa nas placas perto dela. **Não force nem quebre o vidro do scanner** nem a lâmpada em tubo. **Tire os cartuchos antes e não os abra.** Este manual não documenta esses riscos (seção 15).
+- Desmonte com o aparelho **fora da tomada**. **Não abra a fonte de alimentação** nem mexa nas placas perto dela. **Não force nem quebre o vidro do scanner** nem a lâmpada em tubo. **Tire os cartuchos antes e não os abra.** Esta cartilha não documenta esses riscos (seção 15).
 - Se for desmontar um aparelho, este capítulo só trata de **impressora jato de tinta e scanner**. Não use outros aparelhos (por exemplo, impressora a laser).
 
 **Peças girando**
 - O motor e a base ficam **presos** com grampo ou morsa, não na mão [OSHA, 2002].
-- **Roupa folgada, mangas, pulseiras, colares e anéis** podem ser puxados por partes que giram [OSHA, 2002]: tire ou prenda. Prenda também o cabelo comprido (requisito deste manual; a fonte não fala de cabelo).
+- **Roupa folgada, mangas, pulseiras, colares e anéis** podem ser puxados por partes que giram [OSHA, 2002]: tire ou prenda. Prenda também o cabelo comprido (requisito desta cartilha; a fonte não fala de cabelo).
 - Outras pessoas, principalmente crianças, a uma **distância segura** [OSHA, 2002].
 - **A manivela precisa ficar firme no eixo.** Se balançar ou escorregar, **pare**.
-- **Não gire com furadeira nem com outro motor.** A tensão cresce com a rotação [Hein/Texas Instruments, 2015], e este manual não sabe até onde ela vai (seção 15).
+- **Não gire com furadeira nem com outro motor.** A tensão cresce com a rotação [Hein/Texas Instruments, 2015], e esta cartilha não sabe até onde ela vai (seção 15).
 
 **Ímã, multímetro e componentes**
 - O motor tem ímã no rotor. **Não abra o motor.** Quem usa marca-passo ou CDI não monta nem gira este gerador sem antes falar com o cardiologista; não há distância segura documentada para motores (ver Cap. E1, seção 4.3).
@@ -213,7 +213,7 @@ Este é o **resumo**. Cada aviso também aparece **dentro do passo perigoso**, a
 
 ### Parte 3 — Base, fixação do motor e manivela
 
-**Este manual ainda não documenta como prender o motor nem como fixar uma manivela no eixo.** Nenhuma fonte que lemos descreve isso para um motor reaproveitado, por isso não damos projeto, cotas nem peças, só os **requisitos**. Se não souber cumpri-los, peça ajuda a quem tenha experiência em mecânica. Até lá, os passos 11 a 19 podem ser feitos **girando o eixo com os dedos**.
+**Esta cartilha ainda não documenta como prender o motor nem como fixar uma manivela no eixo.** Nenhuma fonte que lemos descreve isso para um motor reaproveitado, por isso não damos projeto, cotas nem peças, só os **requisitos**. Se não souber cumpri-los, peça ajuda a quem tenha experiência em mecânica. Até lá, os passos 11 a 19 podem ser feitos **girando o eixo com os dedos**.
 
 > **⚠ Antes dos passos 8 a 10.** Óculos no rosto. Sem mangas soltas, pulseiras, anéis e colares [OSHA, 2002]; cabelo preso (seção 8). Ninguém perto das partes que giram, principalmente crianças. Nunca gire com furadeira ou outro motor (seção 8).
 
@@ -245,7 +245,7 @@ Este é o **resumo**. Cada aviso também aparece **dentro do passo perigoso**, a
 
     **Ponte pronta:** fios A1 e A2 nos dois terminais "~"; a saída é o "+" e o "−" marcados no corpo [Vishay, 2020b].
 
-14. **Confira a ponte diodo por diodo**, contra o passo 13 e a Fig. E3.3, principalmente o lado da faixa. Este manual ainda não documenta como conferir a ponte com o multímetro (seção 15.2).
+14. **Confira a ponte diodo por diodo**, contra o passo 13 e a Fig. E3.3, principalmente o lado da faixa. Esta cartilha ainda não documenta como conferir a ponte com o multímetro (seção 15.2).
 
 15. **Bobina B (opcional):** monte uma **segunda ponte igual** (D5 a D8; bornes "+2", "−2", "B1", "B2"), **separada da primeira**, com o seu próprio LED e resistor. **Não ligue a saída de uma ponte na outra** (seção 3.3; Fig. E3.4).
 
@@ -257,7 +257,7 @@ Este é o **resumo**. Cada aviso também aparece **dentro do passo perigoso**, a
     - Multímetro em **tensão contínua** (ver Cap. E1, seção 5.3); preta no **COM** e no borne "−1"; vermelha no **VΩ** e no "+1" [Fluke, 2020].
     - Gire **aumentando a velocidade aos poucos**, até o ritmo mais rápido que você mantém com a manivela firme. **Anote o maior valor.**
     - **Sinal de menos** no visor: pontas trocadas [Fluke, 2020]. Não é defeito; inverta. Isso confirma qual borne é o positivo.
-    - **Limite da leitura:** sem capacitor, a saída da ponte não é lisa como a de uma pilha, e este manual não tem fonte que diga quanto a leitura fica abaixo do pico verdadeiro (seção 15). Use o número para **comparar** as suas medições e para a conta do passo 17.
+    - **Limite da leitura:** sem capacitor, a saída da ponte não é lisa como a de uma pilha, e esta cartilha não tem fonte que diga quanto a leitura fica abaixo do pico verdadeiro (seção 15). Use o número para **comparar** as suas medições e para a conta do passo 17.
     - Com a ponte 2, repita e anote separado.
 
 17. **Calcule o resistor do LED** pela regra do fabricante [Broadcom, 2010]:
@@ -368,7 +368,7 @@ Nada foi testado pela equipe. Onde a fonte não dá a causa, a tabela só diz o 
 
 ## 14. Variações
 
-- **Motor DC comum com engrenagens** (projeto da Wentworth, seção 3.4). Engrenagens precisam de proteção que impeça o contato, nunca retirada durante o uso [OSHA, 2002]. **Este manual não ensina a montar engrenagens.**
+- **Motor DC comum com engrenagens** (projeto da Wentworth, seção 3.4). Engrenagens precisam de proteção que impeça o contato, nunca retirada durante o uso [OSHA, 2002]. **Esta cartilha não ensina a montar engrenagens.**
 - **Juntar as duas bobinas numa saída só.** Não documentado (seção 15). Mantenha as pontes separadas.
 - **Carregar bateria, celular ou pilha.** Fica para o capítulo de baterias. Nunca ligue bateria, celular ou pilha direto neste gerador.
 
@@ -380,7 +380,7 @@ Nada foi testado pela equipe. Onde a fonte não dá a causa, a tabela só diz o 
 
 Uma pessoa sustenta de 31 a 54 W **mecânicos** numa manivela (ver Cap. E1, seção 7) [Jansen & Slob, 2003]. **Nenhuma fonte que lemos mediu quanto disso um motor de passo girado à mão entrega em eletricidade.**
 
-### 15.2 O que este manual ainda não documenta
+### 15.2 O que esta cartilha ainda não documenta
 
 **Construção**
 - Como **prender o motor** na base e como **fixar a manivela no eixo**: não há projeto, cotas nem peças com fonte. Só os requisitos da seção 9, Parte 3.
@@ -400,7 +400,7 @@ Uma pessoa sustenta de 31 a 54 W **mecânicos** numa manivela (ver Cap. E1, seç
 **Segurança**
 - Distância segura entre um **motor de passo** e um **marca-passo** ou CDI.
 - Se a fonte de alimentação de impressoras e scanners **guarda carga** depois de desligada, o que há dentro da **lâmpada de scanner**, e os riscos do **vidro** do scanner e da **tinta** dos cartuchos.
-- **Cabelo comprido:** a regra de prender o cabelo (seção 8) é requisito deste manual; a fonte de ferramentas lida não fala de cabelo [OSHA, 2002].
+- **Cabelo comprido:** a regra de prender o cabelo (seção 8) é requisito desta cartilha; a fonte de ferramentas lida não fala de cabelo [OSHA, 2002].
 - O que acontece com as peças em **rotação alta** (furadeira, motor). Por isso a proibição de girar com eles.
 
 ---

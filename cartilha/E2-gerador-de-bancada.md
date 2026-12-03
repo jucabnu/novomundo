@@ -122,7 +122,7 @@ Quantidades por gerador da lista da Cornell [Cornell, 2015], salvo outra fonte i
 | **Multímetro digital** | Medir a resistência da bobina | Uso dado pela fonte [Cornell, 2015]. Como usar: ver Cap. E1, seção 5. |
 | **Alicate de bico** | Dobrar a ponta do clipe | [Cornell, 2015] |
 | **Alicate de corte** | Cortar os pedacinhos de clipe | A fonte manda cortar, sem dizer com quê. |
-| **Ferramenta de furar** | Furar o tubo de lado a lado | Na fonte, o furo é feito antes, por um adulto (o professor). Ela não diz qual ferramenta nem qual broca, e este manual não ensina a furar (seção 15). |
+| **Ferramenta de furar** | Furar o tubo de lado a lado | Na fonte, o furo é feito antes, por um adulto (o professor). Ela não diz qual ferramenta nem qual broca, e esta cartilha não ensina a furar (seção 15). |
 | **Morsa ou grampo** | Prender o tubo ao furar | Com ferramenta elétrica, prenda a peça para ter as duas mãos livres [OSHA, 2002]. |
 | **Percevejo e tesoura** | Furar e recortar o cata-vento | [Cornell, 2015]. Use antes de os ímãs irem à bancada (passo 9). |
 
@@ -143,13 +143,13 @@ Resumo. **Cada aviso se repete no passo em que o perigo aparece** (seção 9). R
 - **Dedos presos.** Use **sempre a pinça ou um clipe** ao pôr os ímãs [Cornell, 2015]. Ímãs fortes prendem a pele e, conforme o tamanho, podem quebrar um dedo [Dura Magnetics, s.d.].
 - **Lascas.** Se dois ímãs batem um no outro, podem lascar ou beliscar a pele que estiver entre eles [Science Buddies, 2023]; a pancada pode estilhaçá-los [BAG, 2025]. **Óculos** sempre que manusear os ímãs.
 - **Separar ímãs:** deslize um de cada vez para o lado, nunca puxe de frente [Cornell, 2015; Science Buddies, 2023].
-- **Não mexa no ímã com ferramenta:** o fabricante avisa que furar ou esmerilhar o ímã solta pó altamente inflamável [Dura Magnetics, s.d.]. Este manual não ensina a furar, lixar nem cortar ímã.
+- **Não mexa no ímã com ferramenta:** o fabricante avisa que furar ou esmerilhar o ímã solta pó altamente inflamável [Dura Magnetics, s.d.]. Esta cartilha não ensina a furar, lixar nem cortar ímã.
 - **Marca-passo e CDI:** ímãs a **pelo menos 10 cm** do aparelho [BAG, 2025]. Quem usa um desses aparelhos não manuseia os ímãs nem sopra este gerador sem antes falar com o cardiologista; a distância para estes discos não está documentada (ver Cap. E1, seção 4.3). Cartões de crédito também longe [Science Buddies, 2023].
 
 ### 8.2 Outras peças
 
 - **Esmalte do fio:** tire com **lixa** [Cornell, 2015]. **Não queime**: queimar ou soldar fio esmaltado solta fumaça e pó perigosos, e o esmalte de poliuretano aquecido pode liberar isocianato, que pode causar asma [Roadrunner, 2010].
-- **Furar o tubo:** na fonte, quem fura é o professor, antes da aula [Cornell, 2015]. Este manual não ensina a furar. Com ferramenta elétrica: prenda o tubo em morsa ou grampo, tire da tomada antes de trocar a broca e mantenha outras pessoas afastadas [OSHA, 2002]. **Fure com o tubo vazio, sem ímãs por perto.**
+- **Furar o tubo:** na fonte, quem fura é o professor, antes da aula [Cornell, 2015]. Esta cartilha não ensina a furar. Com ferramenta elétrica: prenda o tubo em morsa ou grampo, tire da tomada antes de trocar a broca e mantenha outras pessoas afastadas [OSHA, 2002]. **Fure com o tubo vazio, sem ímãs por perto.**
 - **Partes que giram:** roupa folgada, pulseiras e colares podem ser puxados [OSHA, 2002].
 
 ### 8.3 Quando PARAR
@@ -178,7 +178,7 @@ Sequência da Cornell [Cornell, 2015], com os avisos no passo perigoso. A única
 
 ### Parte 1 — Preparar o tubo
 
-> **⚠ Antes do passo 1.** Ímãs guardados, longe da bancada, até o passo 11. **Na fonte, o furo é feito antes, por um adulto (o professor)** [Cornell, 2015], e este manual não ensina a furar: se você nunca usou furadeira, peça a quem já usa. Com ferramenta elétrica: **óculos**, tubo preso em morsa ou grampo, pessoas afastadas, tirar da tomada para trocar a broca [OSHA, 2002].
+> **⚠ Antes do passo 1.** Ímãs guardados, longe da bancada, até o passo 11. **Na fonte, o furo é feito antes, por um adulto (o professor)** [Cornell, 2015], e esta cartilha não ensina a furar: se você nunca usou furadeira, peça a quem já usa. Com ferramenta elétrica: **óculos**, tubo preso em morsa ou grampo, pessoas afastadas, tirar da tomada para trocar a broca [OSHA, 2002].
 
 1. **Fure o tubo de lado a lado na marca de 40 mL**, um furo de frente para o outro: é a passagem do eixo [Cornell, 2015].
    - **Requisito** (a fonte não dá o diâmetro): o clipe endireitado passa pelos dois furos e **gira solto**, sem folga que o deixe sair do lugar.
@@ -360,7 +360,7 @@ Sugeridas pela Cornell, sem resultado publicado [Cornell, 2015]:
 Fora deste capítulo:
 
 - **Motor de passo reaproveitado**, girado por manivela: Cap. E3.
-- **Bobina num prego com ímã girando ao lado**, da Open University [Open University, 2024]: não informa a orientação dos polos nem resultados medidos, e por isso este manual não a ensina.
+- **Bobina num prego com ímã girando ao lado**, da Open University [Open University, 2024]: não informa a orientação dos polos nem resultados medidos, e por isso esta cartilha não a ensina.
 - **Gerador ligado a bateria ou carregador USB:** capítulo de baterias.
 
 ---
@@ -375,7 +375,7 @@ Fora deste capítulo:
 - O LED só acende enquanto o cata-vento gira; o gerador não guarda energia.
 - **LED sem resistor:** a fonte faz assim [Cornell, 2015], ao contrário da regra geral [Broadcom, 2010]. Não temos fonte que explique por que funciona aqui; a exceção vale só para este gerador.
 
-**O que este manual ainda não documenta**
+**O que esta cartilha ainda não documenta**
 
 - **Número de espiras**: a fonte especifica o fio por comprimento, não por voltas.
 - **Diâmetro externo do tubo, diâmetro do furo e folga** ímã–parede (viraram requisitos).

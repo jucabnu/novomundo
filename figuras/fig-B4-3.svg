@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<g id="fB43-casa" stroke="#000" stroke-width="0.5"><rect x="-13" y="-18" width="26" height="18" fill="#fff"/><path d="M-16 -18 L0 -29 L16 -18 Z" fill="#ddd"/><rect x="-3" y="-10" width="6" height="10" fill="#ddd"/><rect x="-10.5" y="-14" width="5" height="5" fill="#fff"/><rect x="5.5" y="-14" width="5" height="5" fill="#fff"/></g>
+<g id="fB43-faixa"><rect x="-22" y="0" width="44" height="6" rx="0.8" fill="#000"/><text x="0" y="4.3" font-size="3.4" font-weight="700" text-anchor="middle" fill="#fff">NÃO ENTRE · 199</text></g>
+<path id="fB43-chao" d="M-24 0 H24" stroke="#000" stroke-width="0.5" fill="none"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<g stroke="#000" stroke-width="0.5" fill="#fff">
+<rect x="3" y="2" width="52" height="51" rx="1.5"/><rect x="59" y="2" width="52" height="51" rx="1.5"/><rect x="115" y="2" width="52" height="51" rx="1.5"/>
+<rect x="30" y="57" width="52" height="51" rx="1.5"/><rect x="88" y="57" width="52" height="51" rx="1.5"/>
+</g>
+<g font-size="3.4" font-weight="700" text-anchor="middle">
+<text x="29" y="8.5">rachadura nova</text><text x="85" y="8.5">parede inclinada</text><text x="141" y="8.5">terra sobre a casa</text>
+<text x="56" y="63.5">fio ou árvore caída</text><text x="114" y="63.5">sem sinal</text>
+</g>
+<!-- 1 rachadura -->
+<use href="#fB43-casa" x="29" y="42"/><use href="#fB43-chao" x="29" y="42"/>
+<path d="M21 24 L24 28 L20.5 31 L24 35 L21.5 38.5 L23 42" stroke="#000" stroke-width="0.8" fill="none"/>
+<use href="#fB43-faixa" x="29" y="44.5"/>
+<!-- 2 parede inclinada -->
+<use href="#fB43-casa" transform="translate(85 42) skewX(-13)"/><use href="#fB43-chao" x="85" y="42"/>
+<path d="M72 42 V14" stroke="#555" stroke-width="0.4" stroke-dasharray="1.2 1" fill="none"/>
+<use href="#fB43-faixa" x="85" y="44.5"/>
+<!-- 3 terra sobre a casa -->
+<use href="#fB43-casa" x="141" y="42"/>
+<path d="M135 42 Q137 33 145 29 Q151 25 156 16 L165 13 V42 Z" fill="#999" stroke="#000" stroke-width="0.5"/>
+<g fill="#555"><circle cx="146" cy="36" r="1.2"/><circle cx="152" cy="31" r="1"/><circle cx="158" cy="37" r="1.4"/><circle cx="160" cy="24" r="1"/><circle cx="141" cy="39.5" r="0.8"/></g>
+<use href="#fB43-chao" x="141" y="42"/>
+<use href="#fB43-faixa" x="141" y="44.5"/>
+<!-- 4 fio ou arvore caida -->
+<use href="#fB43-casa" x="56" y="97"/><use href="#fB43-chao" x="56" y="97"/>
+<path d="M33 96 L52 72" stroke="#000" stroke-width="2.2" fill="none"/>
+<rect x="31" y="94" width="4" height="3" fill="#555"/>
+<g fill="#ddd" stroke="#000" stroke-width="0.5"><circle cx="54" cy="69.5" r="3.5"/><circle cx="59" cy="71" r="3"/><circle cx="50" cy="69" r="2.5"/></g>
+<path d="M78 97 V68 M75 70 H81" stroke="#000" stroke-width="0.9" fill="none"/>
+<path d="M76 70.5 Q72 76 71 80 Q72.5 88 74 97" stroke="#000" stroke-width="0.5" fill="none"/>
+<path d="M75.5 92 L77.5 93.5 L75.5 94.5 L77.5 96" stroke="#000" stroke-width="0.4" fill="none"/>
+<use href="#fB43-faixa" x="56" y="99.5"/>
+<!-- 5 liberada -->
+<use href="#fB43-casa" x="114" y="97"/><use href="#fB43-chao" x="114" y="97"/>
+<circle cx="132" cy="71" r="3" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M132 65.5 V67 M132 75 V76.5 M126.5 71 H128 M136 71 H137.5 M128.1 67.1 L129.2 68.2 M134.8 73.8 L135.9 74.9 M128.1 74.9 L129.2 73.8 M134.8 68.2 L135.9 67.1" stroke="#000" stroke-width="0.5" fill="none"/>
+<rect x="92" y="99.5" width="44" height="6" rx="0.8" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="114" y="103.8" font-size="3.2" font-weight="700" text-anchor="middle">liberada pela Defesa Civil</text>
+<!-- rodape -->
+<text x="85" y="115" font-size="3.4" text-anchor="middle">Rachadura que você não sabe se é antiga conta como nova.</text>
+</g>
+</svg>

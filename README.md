@@ -2,9 +2,9 @@
 
 **Cartilha de autonomia, sobrevivência e reconstrução.** Em português, preta e branca, pronta para imprimir em A4 e livre para circular.
 
-Ela ensina o que mantém as pessoas vivas e de pé quando os serviços param: tornar a água segura para beber, agir numa emergência de saúde, acender e usar o fogo com segurança, e produzir e medir energia. Cada capítulo explica o porquê antes do passo a passo, traz os avisos antes do passo perigoso e diz com todas as letras o que não sabemos.
+Ela ensina o que mantém as pessoas vivas e de pé quando os serviços param: tornar a água segura para beber, agir numa emergência de saúde, acender e usar o fogo com segurança, proteger a casa e improvisar abrigo, e produzir e medir energia. Cada capítulo explica o porquê antes do passo a passo, traz os avisos antes do passo perigoso e diz com todas as letras o que não sabemos.
 
-> **Edição preliminar v0.3.** Todo o conteúdo tem o selo **Documentado**: vem de fontes publicadas e lidas (órgãos de saúde, Corpos de Bombeiros, universidades, normas), mas **ninguém da equipe construiu nem testou os projetos**.
+> **Edição preliminar v0.4.** Todo o conteúdo tem o selo **Documentado**: vem de fontes publicadas e lidas (órgãos de saúde, Corpos de Bombeiros, universidades, normas), mas **ninguém da equipe construiu nem testou os projetos**.
 > - **A Parte de Saúde não foi revisada por um profissional de saúde.** Ela não substitui um curso de primeiros socorros nem o atendimento. Em emergência, ligue **192** primeiro.
 > - **A Parte de Fogo não foi revisada por um bombeiro.** Em incêndio, saia e ligue **193**.
 
@@ -19,9 +19,10 @@ O PDF de cada versão fica em **[Releases](../../releases)**.
 | 1. Água, saneamento e higiene | A1 a A5 | v0.2 |
 | 2. Saúde e primeiros socorros | S1 a S4 | v0.1, sem revisão profissional |
 | 3. Fogo e calor | F1 a F4 | v0.1, sem revisão de bombeiro |
-| 4. Energia e eletricidade | E1 a E3 | v0.3 |
+| 4. Abrigo e moradia | B1 a B4 | v0.1 |
+| 5. Energia e eletricidade | E1 a E3 | v0.3 |
 
-As próximas partes estão em [`editorial/PLANO-PARTES.md`](editorial/PLANO-PARTES.md): abrigo, alimento, comunicação (inclusive rádio) e outras.
+As próximas partes estão em [`editorial/PLANO-PARTES.md`](editorial/PLANO-PARTES.md): alimento, comunicação (inclusive rádio) e outras.
 
 ## Os selos
 
@@ -43,7 +44,7 @@ Toda mudança precisa de fonte. É a regra que mais protege quem vai seguir a ca
 ## Como está organizado
 
 ```
-cartilha/      os capítulos em Markdown (00-apresentacao, A1..A5, S1..S4, F1..F4, E1..E3)
+cartilha/      os capítulos em Markdown (00-apresentacao, A1..A5, S1..S4, F1..F4, B1..B4, E1..E3)
 figuras/       as figuras em SVG (fig-A2-3.svg = Fig. A2.3)
 editorial/     índices, especificação das figuras e decisões do editor de cada parte
 reproducao/    kits para quem quer construir e medir um projeto
@@ -69,6 +70,6 @@ O PDF sai em `pdf/`.
 - **Texto e figuras:** [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE). Copie, imprima, traduza, adapte e distribua, inclusive para fins comerciais, citando a fonte.
 - **Código em `ferramentas/`:** [MIT](ferramentas/LICENSE).
 
-**Como citar:** Juliano H. S. Vieira. *O Novo Mundo: cartilha de autonomia, sobrevivência e reconstrução*. Edição preliminar v0.3, 2026. CC BY 4.0.
+**Como citar:** Juliano H. S. Vieira. *O Novo Mundo: cartilha de autonomia, sobrevivência e reconstrução*. Edição preliminar v0.4, 2026. CC BY 4.0.
 
 Editor: **Juliano H. S. Vieira | @JHVSys**

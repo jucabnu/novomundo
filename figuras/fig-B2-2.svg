@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="78mm" viewBox="0 0 170 78">
+<defs>
+<g id="fB22-p"><circle cx="0" cy="-15.5" r="2" fill="#555"/><path d="M-2.8,-12.6 H2.8 L3.3,-5.5 H1.8 L1.6,0 H-1.6 L-1.8,-5.5 H-3.3 Z" fill="#555"/></g>
+</defs>
+<rect width="170" height="78" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.4" fill="#000" text-anchor="middle">
+<g stroke="#000" stroke-width="0.5" fill="#ddd">
+<rect x="12" y="12" width="35" height="28"/>
+<rect x="57" y="12" width="42" height="28"/>
+<rect x="109" y="12" width="49" height="28"/>
+</g>
+<g>
+<use href="#fB22-p" x="20.5" y="35"/><use href="#fB22-p" x="29.5" y="35"/><use href="#fB22-p" x="38.5" y="35"/>
+<use href="#fB22-p" x="64.5" y="35"/><use href="#fB22-p" x="73.5" y="35"/><use href="#fB22-p" x="82.5" y="35"/><use href="#fB22-p" x="91.5" y="35"/>
+<use href="#fB22-p" x="115.5" y="35"/><use href="#fB22-p" x="124.5" y="35"/><use href="#fB22-p" x="133.5" y="35"/><use href="#fB22-p" x="142.5" y="35"/><use href="#fB22-p" x="151.5" y="35"/>
+</g>
+<g font-weight="bold" font-size="3.8">
+<text x="29.5" y="8.5">lona 5 × 4 m</text>
+<text x="78" y="8.5">lona 6 × 4 m</text>
+<text x="133.5" y="8.5">lona 7 × 4 m</text>
+</g>
+<text x="29.5" y="46">13,5 m²</text>
+<text x="78" y="46">16,5 m²</text>
+<text x="133.5" y="46">19,5 m²</text>
+<g font-weight="bold">
+<text x="29.5" y="51">3 pessoas</text>
+<text x="78" y="51">4 pessoas</text>
+<text x="133.5" y="51">5 pessoas</text>
+</g>
+<text x="133.5" y="55.5" font-size="2.9" fill="#555">conta nossa</text>
+<path d="M12,59.5 H158" stroke="#999" stroke-width="0.35" fill="none"/>
+<text x="85" y="66"><tspan font-weight="bold">3,5 m² por pessoa</tspan>; no frio, <tspan font-weight="bold">4,5 m²</tspan></text>
+<text x="85" y="72">Lona do chão e das pontas é lona a mais.</text>
+</g>
+</svg>

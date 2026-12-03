@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<pattern id="fB11-terra" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="3" fill="#ddd"/><circle cx="1" cy="1" r="0.3" fill="#999"/></pattern>
+<g id="fB11-num"><circle r="2.6" fill="#000"/></g>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<!-- terreno em corte -->
+<path d="M0 100 L30 100 L68 78.3 L70 77 L70 68 L112 68 L112 53.2 L170 20 L170 104 L0 104 Z" fill="url(#fB11-terra)" stroke="none"/>
+<path d="M0 100 L30 100 L70 77.1 M70 68 L112 68 L112 53.2 L170 20" fill="none" stroke="#000" stroke-width="0.6"/>
+<!-- 2 muro embarrigado -->
+<path d="M70.5 67.5 Q64.5 72.5 70.5 77.6" fill="none" stroke="#555" stroke-width="2"/>
+<!-- 1 piso trincado -->
+<path d="M70.5 68.2 L74.4 68.2 L75.2 70.6 L76 68.2 L80 68.2" fill="none" stroke="#000" stroke-width="1.2" stroke-linejoin="bevel"/>
+<!-- casa -->
+<rect x="80" y="52" width="20" height="16" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<path d="M78 52.5 L90 43.5 L102 52.5 Z" fill="#999" stroke="#000" stroke-width="0.6"/>
+<rect x="84" y="58" width="5" height="10" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<rect x="92" y="56" width="5" height="4.5" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<!-- 6 rachadura -->
+<path d="M90.5 52.3 L91.6 54.8 L89.9 57 L91.4 59.5 L90 62 L91.2 64.5" fill="none" stroke="#000" stroke-width="0.5"/>
+<!-- 4 mina d'agua -->
+<path d="M112 61 Q109.5 61.5 109 63.5 Q108.6 66 106 67.6" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M112 63 Q110.6 63.8 110.4 66 Q110.2 67.4 108.4 67.8" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M102.5 67.5 q1 -0.8 2 0 t2 0" fill="none" stroke="#000" stroke-width="0.4"/>
+<!-- 3 poste inclinado -->
+<path d="M22 100 L14.5 82" stroke="#000" stroke-width="1" fill="none"/>
+<path d="M11.5 83.6 L17.7 81" stroke="#000" stroke-width="0.6" fill="none"/>
+<!-- 3 arvore inclinada -->
+<path d="M150 31.4 L141.5 15" stroke="#555" stroke-width="1.4" fill="none"/>
+<ellipse cx="140" cy="11" rx="7" ry="5.5" transform="rotate(-27 140 11)" fill="#999" stroke="#000" stroke-width="0.5"/>
+<!-- 5 bloco solto -->
+<path d="M124 46.8 Q122 41.5 126 39 Q131 37.4 133 41 Q134 44.2 131.5 43.6 Z" fill="#999" stroke="#000" stroke-width="0.6"/>
+<!-- numeros + rotulos -->
+<g font-size="3.4" font-weight="700">
+<line x1="73" y1="69.5" x2="60" y2="53" stroke="#000" stroke-width="0.35"/>
+<use href="#fB11-num" x="58" y="51"/><text x="58" y="52.2" fill="#fff" text-anchor="middle">1</text>
+<text x="55" y="50.2" text-anchor="end">piso trincado</text>
+<text x="55" y="54.2" text-anchor="end" font-weight="400">no sentido da encosta</text>
+<line x1="66.5" y1="71" x2="62" y2="67.5" stroke="#000" stroke-width="0.35"/>
+<use href="#fB11-num" x="60" y="66"/><text x="60" y="67.2" fill="#fff" text-anchor="middle">2</text>
+<text x="57" y="67.2" text-anchor="end">muro embarrigado</text>
+<use href="#fB11-num" x="12" y="75"/><text x="12" y="76.2" fill="#fff" text-anchor="middle">3</text>
+<text x="16" y="74.4">poste e árvore</text>
+<text x="16" y="78.4" font-weight="400">inclinados</text>
+<use href="#fB11-num" x="132" y="8"/><text x="132" y="9.2" fill="#fff" text-anchor="middle">3</text>
+<line x1="111" y1="68.5" x2="117" y2="73" stroke="#000" stroke-width="0.35"/>
+<use href="#fB11-num" x="119" y="75"/><text x="119" y="76.2" fill="#fff" text-anchor="middle">4</text>
+<text x="123" y="74.6">mina d'água</text>
+<text x="123" y="78.6" font-weight="400">água brotando do barranco</text>
+<use href="#fB11-num" x="122" y="33"/><text x="122" y="34.2" fill="#fff" text-anchor="middle">5</text>
+<text x="119" y="32.2" text-anchor="end">bloco de pedra solto</text>
+<text x="119" y="36.2" text-anchor="end" font-weight="400">acima da casa</text>
+<line x1="90" y1="56" x2="79.5" y2="45.5" stroke="#000" stroke-width="0.35"/>
+<use href="#fB11-num" x="78" y="44"/><text x="78" y="45.2" fill="#fff" text-anchor="middle">6</text>
+<text x="75" y="45.2" text-anchor="end">rachadura na parede</text>
+</g>
+<!-- rodape -->
+<rect x="35" y="108" width="100" height="10" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="85" y="114.6" font-size="4.4" text-anchor="middle">Viu um sinal? <tspan font-weight="700">Ligue 199</tspan> e saia.</text>
+</g>
+</svg>

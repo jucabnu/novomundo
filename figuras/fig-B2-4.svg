@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="122mm" viewBox="0 0 170 122">
+<defs>
+<pattern id="fB24-terra" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="3" fill="#fff"/><path d="M0 3 L3 0" stroke="#999" stroke-width="0.3" fill="none"/></pattern>
+<pattern id="fB24-solta" width="2.5" height="2.5" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="0.35" fill="#555"/></pattern>
+<polygon id="fB24-ok" points="-5,0 -2,3.5 5,-4.5 6.5,-3 -2,6.5 -6.5,1.5" fill="#000"/>
+<g id="fB24-no" fill="#000"><rect x="-6" y="-1" width="12" height="2" transform="rotate(45)"/><rect x="-6" y="-1" width="12" height="2" transform="rotate(-45)"/></g>
+<marker id="fB24-seta" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+</defs>
+<rect x="0" y="0" width="170" height="122" fill="#fff"/>
+<g stroke="#000" stroke-width="0.4" fill="#fff">
+<rect x="1" y="1" width="54" height="59" rx="1.5"/><rect x="57" y="1" width="112" height="59" rx="1.5"/>
+<rect x="1" y="62" width="54" height="59" rx="1.5"/><rect x="57" y="62" width="112" height="59" rx="1.5"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.1" fill="#000">
+<!-- 1 prego sozinho -->
+<g transform="translate(1,1)">
+<text x="4" y="7.5" font-weight="bold">Prego sozinho</text>
+<use href="#fB24-no" transform="translate(47,7) scale(0.75)"/>
+<rect x="3" y="24" width="48" height="8" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<rect x="9" y="14" width="36" height="30" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<polygon points="27.5,28.5 31,30 30,32.5 34,35 33,38 36,41 31.5,38.5 32.5,36 28.5,33.5 29.5,31 26.5,29.5" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<polygon points="26.5,27.5 24,25 25,23 21.5,20.5 22.5,18.5 25.5,21 24.8,23.2 27.8,26.6" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<circle cx="27" cy="28" r="1.4" fill="#000"/>
+<text x="4" y="51">A lona rasga</text><text x="4" y="55">em volta do prego.</text>
+</g>
+<!-- 2 tampinha e ripa -->
+<g transform="translate(57,1)">
+<text x="4" y="7.5" font-weight="bold">Prego com tampinha ou através de ripa</text>
+<use href="#fB24-ok" transform="translate(104,6.5) scale(0.6)"/>
+<rect x="6" y="34" width="40" height="9" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M8 37 H44 M8 40 H44" stroke="#999" stroke-width="0.3" fill="none"/>
+<rect x="4" y="32.6" width="44" height="1.4" fill="#555"/>
+<path d="M20.5 28 L21 28.8 L20.5 29.6 L21 30.4 L20.5 31.2 V32.4 H31.5 V31.2 L31 30.4 L31.5 29.6 L31 28.8 L31.5 28" stroke="#000" stroke-width="0.5" fill="#fff"/>
+<path d="M26 31.6 V40.5" stroke="#000" stroke-width="0.6" fill="none"/>
+<rect x="24.4" y="30.8" width="3.2" height="0.9" fill="#000"/>
+<path d="M31.8 28.3 L34 22" stroke="#000" stroke-width="0.3" fill="none"/>
+<text x="12" y="16">tampinha: lado cortante</text><text x="12" y="20">para fora da lona</text>
+<text x="6" y="30.5">lona</text><text x="6" y="47.5">vara</text>
+<text x="26" y="55" text-anchor="middle" font-weight="bold">com tampinha</text>
+<rect x="55" y="25" width="54" height="6" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<rect x="58" y="13" width="48" height="30" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<rect x="60" y="26" width="44" height="4" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<g fill="#000"><circle cx="64" cy="28" r="1"/><circle cx="73" cy="28" r="1"/><circle cx="82" cy="28" r="1"/><circle cx="91" cy="28" r="1"/><circle cx="100" cy="28" r="1"/></g>
+<path d="M73 21 V25.5 M82 21 V25.5" stroke="#000" stroke-width="0.3" fill="none"/>
+<path d="M73.6 22.5 H81.4" stroke="#000" stroke-width="0.35" fill="none" marker-start="url(#fB24-seta)" marker-end="url(#fB24-seta)"/>
+<rect x="64" y="16" width="27" height="4" fill="#ddd"/>
+<text x="77.5" y="19.3" text-anchor="middle" font-weight="bold">no máximo 30 cm</text>
+<path d="M62 41 V45 M98 31 V45" stroke="#000" stroke-width="0.3" fill="none"/>
+<text x="60" y="48.5">lona</text><text x="96" y="48.5">ripa</text>
+<text x="82" y="55" text-anchor="middle" font-weight="bold">através de ripa</text>
+</g>
+<!-- 3 pedra -->
+<g transform="translate(1,62)">
+<text x="4" y="7.5" font-weight="bold">Pedra na dobra</text>
+<use href="#fB24-ok" transform="translate(48,6) scale(0.7)"/>
+<text x="36" y="13" text-anchor="middle">pedra lisa,</text><text x="36" y="17" text-anchor="middle" font-weight="bold">pelo menos 3 cm</text>
+<polygon points="4,18 22,18 30,24.5 30,27.5 22,40 4,40" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<circle cx="36" cy="26" r="6.2" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<circle cx="36.5" cy="26" r="4.3" fill="#ddd" stroke="#555" stroke-width="0.35" stroke-dasharray="1 0.8"/>
+<rect x="28.8" y="23" width="2.4" height="6" fill="#000"/>
+<path d="M30 29 Q32 39 45 44.5" stroke="#000" stroke-width="0.6" fill="none"/>
+<path d="M40 48 H53" stroke="#000" stroke-width="0.4" fill="none"/>
+<polygon points="45.5,42 48.5,42 48.5,49 47,51.5 45.5,49" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="7" y="30.5">lona</text>
+<text x="4" y="50">corda amarrada</text><text x="4" y="54">atrás da pedra</text>
+</g>
+<!-- 4 bordas -->
+<g transform="translate(57,62)">
+<text x="4" y="7.5" font-weight="bold">Bordas no chão</text>
+<path d="M75 12 V55" stroke="#999" stroke-width="0.35" stroke-dasharray="1.5 1" fill="none"/>
+<rect x="2" y="34" width="71" height="9" fill="url(#fB24-terra)"/>
+<rect x="77" y="34" width="33" height="9" fill="url(#fB24-terra)"/>
+<path d="M2 34 H73 M77 34 H110" stroke="#000" stroke-width="0.4" fill="none"/>
+<!-- a enterrada -->
+<path d="M19.5 34 L20.5 39.5 H27.5 L28.5 34" stroke="#000" stroke-width="0.35" fill="#fff"/>
+<path d="M6 15 L20.2 33.5 L21.3 38.6 H27" stroke="#555" stroke-width="1" fill="none"/>
+<path d="M18.5 34 Q24 29.5 29.5 34 L28.5 34 L27.6 38.9 H21.6 L20.8 35 Z" fill="url(#fB24-solta)" stroke="#000" stroke-width="0.35"/>
+<use href="#fB24-ok" transform="translate(32,19) scale(0.65)"/>
+<text x="4" y="48">borda enterrada</text><text x="4" y="52">na valeta</text>
+<!-- b enrolada -->
+<path d="M52.5 34 L53.5 39.5 H64.5 L65.5 34" stroke="#000" stroke-width="0.35" fill="#fff"/>
+<path d="M51.5 34 Q59 28 66.5 34 L65.5 34 L64.6 39.4 H53.4 Z" fill="url(#fB24-solta)" stroke="#000" stroke-width="0.35"/>
+<circle cx="59" cy="35.6" r="2.9" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M58 35.6 A1 1 0 0 1 60 35.6" stroke="#999" stroke-width="0.3" fill="none"/>
+<path d="M41 15 L55.6 33.6 A3.6 3.6 0 1 0 59.6 32" stroke="#555" stroke-width="1" fill="none"/>
+<use href="#fB24-ok" transform="translate(68,19) scale(0.65)"/>
+<text x="40" y="48">borda enrolada em</text><text x="40" y="52">pedra ou madeira</text>
+<!-- c estaca -->
+<rect x="80" y="12" width="28" height="18" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<polygon points="93.2,26.5 92,23 93.3,21 92.4,18 94.4,20.8 93.6,23 95,26.5" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<polygon points="92.5,25.5 95.5,25.5 95.5,38.5 94,41.5 92.5,38.5" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<use href="#fB24-no" transform="translate(104,6.5) scale(0.6)"/>
+<text x="79" y="48">estaca sozinha</text><text x="79" y="52">rasga a borda</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<g id="fB41-x" stroke="#000" stroke-width="0.9" fill="none"><path d="M-6 -6 L6 6 M6 -6 L-6 6"/></g>
+<path id="fB41-fralda" d="M-6 -3 H6 L4.5 1 Q2 3.5 0 3.5 Q-2 3.5 -4.5 1 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<g id="fB41-linhas" stroke="#999" stroke-width="0.35"><path d="M-2.5 -3 H2.5 M-2.5 -1 H2.5 M-2.5 1 H2.5 M-2.5 3 H1.5"/></g>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<!-- mochila aberta -->
+<g stroke="#000" stroke-width="0.5">
+<path d="M10 18 Q3 13 5 6 Q16 4 26 16 Z" fill="#fff"/>
+<path d="M17 16 Q21 9 25 16" fill="none"/>
+<rect x="14" y="11" width="7" height="9" fill="#fff" stroke-width="0.35" transform="rotate(-8 17 15)"/>
+<rect x="21" y="12" width="6" height="8" fill="#ddd" stroke-width="0.35" transform="rotate(10 24 16)"/>
+<path d="M9 22 Q9 16 15 16 H27 Q33 16 33 22 V60 Q33 64 29 64 H13 Q9 64 9 60 Z" fill="#ddd"/>
+<rect x="13" y="42" width="16" height="13" rx="1.5" fill="#fff"/>
+<path d="M13 46 H29" fill="none"/>
+<path d="M33 24 Q37 40 33 56" fill="none" stroke-width="0.6"/>
+</g>
+<text x="21" y="70" font-size="3.4" font-weight="700" text-anchor="middle">mochila</text>
+<path d="M35 38 H40" stroke="#555" stroke-width="0.4" fill="none"/>
+<path d="M40 6 V66" stroke="#999" stroke-width="0.35" stroke-dasharray="1 1" fill="none"/>
+<g font-size="3" text-anchor="middle">
+<!-- 1 documentos em saco -->
+<g stroke="#000" stroke-width="0.5">
+<rect x="45" y="7" width="22" height="17" rx="1" fill="#fff"/>
+<path d="M45 10 H67" fill="none" stroke-width="0.7"/>
+<rect x="48" y="12" width="10" height="10" fill="#ddd" stroke-width="0.35"/>
+<rect x="52" y="13" width="10" height="10" fill="#fff" stroke-width="0.35"/>
+</g>
+<text x="56" y="29">documentos e</text><text x="56" y="32.5">cópias, em saco</text><text x="56" y="36">plástico fechado</text>
+<!-- 2 lista de telefones -->
+<rect x="82" y="7" width="12" height="16" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<use href="#fB41-linhas" x="88" y="15"/>
+<text x="88" y="29">lista de</text><text x="88" y="32.5">telefones</text><text x="88" y="36">em papel</text>
+<!-- 3 remedios + lista -->
+<g stroke="#000" stroke-width="0.5">
+<rect x="111" y="11" width="8" height="12" rx="1" fill="#fff"/>
+<rect x="110" y="8" width="10" height="3.5" fill="#555"/>
+<rect x="122" y="9" width="9" height="13" fill="#fff"/>
+</g>
+<use href="#fB41-linhas" x="126.5" y="15.5"/>
+<text x="120" y="29">remédios</text><text x="120" y="32.5">com a lista</text><text x="120" y="36">escrita</text>
+<!-- 4 lanterna -->
+<g stroke="#000" stroke-width="0.5">
+<rect x="142" y="12" width="12" height="6" rx="1" fill="#ddd"/>
+<path d="M154 11 L160 9 V21 L154 19 Z" fill="#fff"/>
+<rect x="146" y="13.5" width="2.5" height="3" fill="#555"/>
+</g>
+<text x="152" y="29">lanterna</text>
+<!-- 5 agasalho -->
+<path d="M50 45 L45 48 L43 61 H47 L49 52 V62 H63 V52 L65 61 H69 L67 48 L62 45 Q56 48 50 45 Z" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<text x="56" y="68">agasalho</text>
+<!-- 6 cobertor -->
+<g stroke="#000" stroke-width="0.5" fill="#fff">
+<rect x="78" y="56" width="20" height="5" rx="1"/><rect x="78" y="51" width="20" height="5" rx="1" fill="#ddd"/><rect x="78" y="46" width="20" height="5" rx="1"/>
+</g>
+<text x="88" y="68">cobertor</text>
+<!-- 7 carregador portatil -->
+<g stroke="#000" stroke-width="0.5">
+<rect x="113" y="45" width="10" height="16" rx="1.5" fill="#ddd"/>
+<rect x="116" y="47" width="4" height="1.5" fill="#fff" stroke-width="0.3"/>
+<path d="M118 61 V63 Q118 65 121 65 H126 Q128 65 128 62 V50" fill="none"/>
+<rect x="126.8" y="47" width="2.4" height="3" fill="#000"/>
+</g>
+<text x="120" y="68">carregador</text><text x="120" y="71.5">portátil</text>
+<!-- 8 vela riscada -->
+<g stroke="#000" stroke-width="0.5">
+<rect x="149" y="49" width="6" height="12" fill="#fff"/>
+<path d="M152 49 V46" fill="none"/>
+<rect x="147" y="61" width="10" height="1.5" fill="#999"/>
+</g>
+<use href="#fB41-x" x="152" y="54"/>
+<text x="152" y="68" font-weight="700">vela: não</text>
+</g>
+<!-- tres quadrinhos -->
+<g stroke="#000" stroke-width="0.5" fill="#fff">
+<rect x="3" y="78" width="52" height="40" rx="1.5"/><rect x="59" y="78" width="52" height="40" rx="1.5"/><rect x="115" y="78" width="52" height="40" rx="1.5"/>
+</g>
+<g font-size="3.6" font-weight="700" text-anchor="middle"><text x="29" y="84">Bebê</text><text x="85" y="84">Idoso</text><text x="141" y="84">Animal</text></g>
+<g font-size="3" text-anchor="middle">
+<!-- bebe -->
+<g transform="translate(17 97) scale(1.4)"><use href="#fB41-fralda"/></g>
+<text x="17" y="111">fralda</text>
+<g stroke="#000" stroke-width="0.5">
+<rect x="35" y="91" width="12" height="12" rx="1" fill="#ddd"/>
+<rect x="34" y="89" width="14" height="2.5" rx="0.5" fill="#fff"/>
+<rect x="37" y="95" width="8" height="5" fill="#fff" stroke-width="0.3"/>
+</g>
+<text x="41" y="111">fórmula</text>
+<!-- idoso -->
+<use href="#fB41-fralda" x="70" y="97"/>
+<text x="70" y="106">fralda</text><text x="70" y="109.5">geriátrica</text>
+<g stroke="#000" stroke-width="0.5" fill="#fff">
+<circle cx="83" cy="97" r="2.8"/><circle cx="90" cy="97" r="2.8"/>
+<path d="M85.8 97 Q86.5 96 87.2 97 M80.2 97 L78.5 95.5 M92.8 97 L94.5 95.5" fill="none"/>
+</g>
+<text x="86.5" y="106">óculos</text>
+<path d="M103 112 V92 Q103 88 99 88 Q96 88 96 90.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="103" y="116">bengala</text>
+<!-- animal -->
+<circle cx="124" cy="96" r="4" fill="none" stroke="#000" stroke-width="1"/>
+<rect x="122.8" y="99.2" width="2.4" height="2" fill="#999" stroke="#000" stroke-width="0.3"/>
+<text x="124" y="106">coleira</text>
+<path d="M133 91 Q137 88 138 92 Q139 96 134 94 M136 94 Q137 100 133 103" fill="none" stroke="#000" stroke-width="0.6"/>
+<rect x="132" y="102.5" width="2" height="1.6" fill="#000"/>
+<text x="135.5" y="108">guia</text>
+<path d="M142 96 H154 L152 101 H144 Z" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<text x="148" y="106">vasilha</text>
+<rect x="156" y="90" width="8" height="11" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M158 93 H162 M158 95.5 H162 M158 98 H161" stroke="#999" stroke-width="0.35" fill="none"/>
+<text x="158" y="112">carteira de</text><text x="158" y="115.5">vacina</text>
+</g>
+</g>
+</svg>

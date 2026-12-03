@@ -373,7 +373,7 @@ Ferver água para uma família inteira envolve panela grande, fogo e líquido mu
 > **⚠ Fumaça e monóxido de carbono.** **Nunca** use carvão, fogareiro, lampião ou churrasqueira **dentro** de casa, barraca ou trailer, **nem com as janelas abertas**. Para aquecer, nada de carvão [Ministério da Saúde, guia 2025]. Gerador, só ao ar livre, a **mais de 6 metros** de portas e janelas [CDC, CO 2026; CDC, falta de energia 2026].
 
 - A fumaça de cozinhar com fogo dentro de casa mata cerca de **2,9 milhões de pessoas por ano** no mundo; a OMS recomenda combustível limpo e **melhor ventilação** [OMS, ar doméstico 2025]. Regra desta cartilha: fogo de lenha para ferver água **fora de casa**; se não der, só em lugar bem ventilado, com as crianças longe da fumaça.
-- O envenenamento por **monóxido de carbono** parece gripe: dor de cabeça, tontura, fraqueza, enjoo, vômito, dor no peito, confusão. Quem está dormindo ou bebeu pode morrer sem sentir nada [CDC, CO 2026]. **Na suspeita, ligue 192 na hora** [CDC, falta de energia 2026; Ministério da Saúde, s.d.].
+- O envenenamento por **monóxido de carbono** parece gripe: dor de cabeça, tontura, fraqueza, enjoo, vômito, dor no peito, confusão. Quem está dormindo ou bebeu pode morrer sem sentir nada [CDC, CO 2026]. Na suspeita: **192 na hora** [CDC, falta de energia 2026; Ministério da Saúde, s.d.]; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha).
 
 **Se alguém se queimar com água quente ou fogo:**
 1. Ponha a parte queimada sob **água corrente fria, não gelada**, por **cerca de 20 minutos**, se a queimadura for pequena. **Não esfrie o corpo todo**, principalmente de bebê e de idoso [OMS, queimaduras 2026].
@@ -476,7 +476,7 @@ Desenhos originais, sem copiar figuras de nenhuma fonte.
 
 **Sobre outros riscos**
 - **Resgate em poço ou fossa:** não há fonte lida sobre o que fazer de fora enquanto o socorro não chega, nem sem telefone. As fontes do 193 para esse caso são estaduais.
-- **Monóxido de carbono:** a fonte brasileira lida (Ministério da Saúde, guia 2025) só manda evitar carvão para aquecer e manter ventilação; as demais são dos Estados Unidos, e nenhuma manda levar a pessoa para fora; por isso o texto só diz "ligue 192". Ferver com lenha fora de casa é regra desta cartilha; a OMS só fala em ventilação e combustível limpo.
+- **Monóxido de carbono:** a fonte brasileira lida (Ministério da Saúde, guia 2025) só manda evitar carvão para aquecer e manter ventilação; nenhuma manda levar a pessoa para fora, o que é requisito desta cartilha.
 - **Sem serviço de saúde ao alcance:** nenhuma fonte lida orienta o que fazer com desidratação, intoxicação ou leptospirose.
 - **Soro com colher-medida:** o único estudo brasileiro lido (seção 10.3) foi feito com agentes de saúde, não com leigos [Carmo et al., 2012].
 - **Vigência da Portaria 888/2021:** não conferimos se houve alterações depois de 2021.
@@ -669,3 +669,9 @@ Conferi os números novos contra os dossiês `pesquisa/02-rodada2-*.md` e os de 
 - 9.6: limpeza da lama com hipoclorito (MS, página Leptospirose, seção Prevenção, conferida em 2026-12-02: 400 mL a 2,5 % em 20 L, 15 min, luvas e botas); leptospirose "procure já" (FAQ do MS) com remissão ao S4, Parte 4.
 - 9.8: quando ligar 192 remete ao S2, passo 16; carvão para aquecer com fonte brasileira (MS, guia 2025, p. 151); Limitações e Pendências ajustadas.
 - Para caber em 6.000 palavras: saiu do 9.7 a frase da NR-18 (1,25 m e escoramento); a NR-18 segue citada no 'Buraco aberto'. Contagem: 5.999.
+
+### Decisões do autor 2026-12-03
+
+- **Monóxido (decisão 4 da Parte de Abrigo, `editorial/B-INDICE.md`):** a seção 9.8 passou a ter a frase única dos Caps. S3, F4 (seção 8) e B3: "Na suspeita: **192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha)". A nota de Limitações ("por isso o texto só diz 'ligue 192'") foi ajustada: a retirada para o ar livre segue sem fonte e fica como requisito. Fica superado o item "Leve todos para o ar livre… fica só 'ligue 192'" do registro acima.
+- **Para caber no teto:** saiu das Limitações a frase "Ferver com lenha fora de casa é regra desta cartilha; a OMS só fala em ventilação e combustível limpo", que repetia a seção 9.8 (onde a regra já está marcada como regra desta cartilha, com a OMS). Também saiu "as demais são dos Estados Unidos" da mesma nota.
+- **Contagem:** **5.984** palavras (`contar_palavras.py`).

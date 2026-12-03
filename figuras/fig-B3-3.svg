@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<marker id="fB33-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L6 3L0 6z" fill="#000"/></marker>
+<g id="fB33-sol">
+<circle cx="0" cy="0" r="4" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M0 -6V-7.5M0 6V7.5M-6 0H-7.5M6 0H7.5M-4.2 -4.2L-5.3 -5.3M4.2 -4.2L5.3 -5.3M-4.2 4.2L-5.3 5.3M4.2 4.2L5.3 5.3" stroke="#000" stroke-width="0.4" fill="none"/>
+</g>
+<g id="fB33-parede">
+<rect x="0" y="12" width="4" height="28" fill="#555"/>
+<rect x="0" y="62" width="4" height="26" fill="#555"/>
+<rect x="1.5" y="40" width="1" height="22" fill="#fff" stroke="#000" stroke-width="0.35"/>
+</g>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<!-- esquerda: sombra por fora -->
+<text x="40" y="6" font-size="4" font-weight="bold" text-anchor="middle">Melhor: sombra por fora</text>
+<use href="#fB33-sol" transform="translate(10 16)"/>
+<use href="#fB33-parede" transform="translate(50 0)"/>
+<rect x="49" y="40" width="1.5" height="22" fill="#999"/>
+<path d="M26 49.4L50 35.4V36.6L26 50.6z" fill="#000"/>
+<path d="M26 50V88" stroke="#000" stroke-width="0.6" fill="none"/>
+<g stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fB33-seta)">
+<path d="M14 21L31 45"/>
+<path d="M17 18L39 40"/>
+</g>
+<path d="M28 51L49 62" stroke="#999" stroke-width="0.35" stroke-dasharray="1 1" fill="none"/>
+<path d="M2 88H78" stroke="#000" stroke-width="0.5" fill="none"/>
+<g font-size="3.4">
+<text x="4" y="55">pano</text>
+<text x="4" y="59">preso fora</text><path d="M18 54L28 49.5" stroke="#999" stroke-width="0.35" fill="none"/>
+<text x="25" y="70" text-anchor="end">varal ou</text>
+<text x="25" y="74" text-anchor="end">muro baixo,</text>
+<text x="25" y="78" text-anchor="end">do chão</text>
+<text x="44" y="70" text-anchor="end">sombra</text>
+<text x="44" y="74" text-anchor="end">no vidro</text>
+</g>
+<path d="M44.5 69L49 58" stroke="#999" stroke-width="0.35" fill="none"/>
+<text x="38" y="94" font-size="3.2" text-anchor="middle" fill="#555">fora</text>
+<text x="66" y="94" font-size="3.2" text-anchor="middle" fill="#555">dentro</text>
+<!-- direita: cortina por dentro -->
+<path d="M83 4V96" stroke="#999" stroke-width="0.35" fill="none"/>
+<g transform="translate(86 0)">
+<text x="28" y="6" font-size="3.8" font-weight="bold" text-anchor="middle">Ajuda: cortina por dentro</text>
+<use href="#fB33-sol" transform="translate(8 16)"/>
+<use href="#fB33-parede" transform="translate(24 0)"/>
+<path d="M31 14C32 22,30 30,31 38C32 46,30 54,31 62C32 70,30 78,31 86H34V14z" fill="#999" stroke="#000" stroke-width="0.35"/>
+<g stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fB33-seta)">
+<path d="M12 21L24 44"/>
+<path d="M10 23L24 56"/>
+</g>
+<g stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fB33-seta)">
+<path d="M36 44C38 42,40 46,42 44C44 42,46 46,50 44"/>
+<path d="M36 52C38 50,40 54,42 52C44 50,46 54,50 52"/>
+<path d="M36 60C38 58,40 62,42 60C44 58,46 62,50 60"/>
+</g>
+<path d="M2 88H54" stroke="#000" stroke-width="0.5" fill="none"/>
+<g font-size="3.4">
+<text x="44" y="30" text-anchor="middle">cortina</text>
+<text x="44" y="34" text-anchor="middle">por dentro</text>
+<text x="44" y="70" text-anchor="middle">o calor</text>
+<text x="44" y="74" text-anchor="middle">já passou</text>
+<text x="44" y="78" text-anchor="middle">pelo vidro</text>
+</g>
+<text x="12" y="94" font-size="3.2" text-anchor="middle" fill="#555">fora</text>
+<text x="44" y="94" font-size="3.2" text-anchor="middle" fill="#555">dentro</text>
+</g>
+<!-- escada riscada -->
+<path d="M143 4V96" stroke="#999" stroke-width="0.35" fill="none"/>
+<g stroke="#555" stroke-width="0.6" fill="none">
+<path d="M150 88L156 40M162 88L168 40"/>
+<path d="M151 80H163M152 72H164M153 64H165M154 56H166M155 48H167"/>
+</g>
+<g fill="#000" transform="translate(157.5 65)"><rect x="-23.9" y="-0.6" width="47.9" height="1.2" transform="rotate(61.3)"/><rect x="-23.9" y="-0.6" width="47.9" height="1.2" transform="rotate(118.7)"/></g>
+<path d="M146 88H169" stroke="#000" stroke-width="0.5" fill="none"/>
+<text x="157" y="94" font-size="3.4" font-weight="bold" text-anchor="middle">sem escada</text>
+<text x="85" y="106" font-size="3.8" font-weight="bold" text-anchor="middle">Só a sombra que se monta com os pés no chão.</text>
+<text x="85" y="112" font-size="3.8" font-weight="bold" text-anchor="middle">Em andar alto, ninguém se debruça na janela.</text>
+</g>
+</svg>

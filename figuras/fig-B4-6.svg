@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<path id="fB46-gota" d="M0 0 Q-1 1.6 0 2.4 Q1 1.6 0 0 Z" fill="#555"/>
+<g id="fB46-pessoa" fill="#000"><circle cx="0" cy="-22.4" r="2.6"/><path d="M-3 -19.2 Q0 -20 3 -19.2 L3.4 -9.6 L-3.4 -9.6 Z"/><rect x="-3" y="-10" width="2.7" height="8.8"/><rect x="0.3" y="-10" width="2.7" height="8.8"/><path d="M-3.2 -1.4 H0 L0.8 0 H-3.2 Z M0.2 -1.4 H3.4 L4.4 0 H0.2 Z"/></g>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" transform="translate(0 -8)">
+<!-- casa em corte -->
+<path d="M3 38 L63 12 L123 38 L118 38 L63 16.2 L8 38 Z" fill="#555" stroke="#000" stroke-width="0.5"/>
+<rect x="8" y="38" width="2.4" height="28" fill="#999" stroke="#000" stroke-width="0.4"/><rect x="115.6" y="38" width="2.4" height="28" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M2 66 H168" stroke="#000" stroke-width="0.6" fill="none"/>
+<!-- lona no telhado, sem ninguem -->
+<path d="M18 31.5 L44 20.2 L43.2 18.4 L17.2 29.7 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<text x="12" y="22.5" font-size="3.2" text-anchor="end">lona</text><path d="M12.5 23.2 L20 28.4" stroke="#000" stroke-width="0.35" fill="none"/>
+<text x="63" y="31" font-size="3.4" font-weight="700" text-anchor="middle">dentro</text>
+<text x="146" y="50" font-size="3.4" font-weight="700" text-anchor="middle">fora</text>
+<!-- familia -->
+<use href="#fB46-pessoa" x="22" y="66"/><use href="#fB46-pessoa" x="34" y="66"/>
+<path d="M36 46.8 L38.4 42.4 L36.6 41.6 L34.6 46 Z" fill="#000"/><rect x="36.8" y="40" width="1.8" height="3.4" rx="0.4" fill="#000"/>
+<rect x="40" y="36.5" width="12" height="7" rx="1" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="46" y="41.6" font-size="4.4" font-weight="700" text-anchor="middle">199</text>
+<!-- goteira e balde -->
+<path d="M68.6 13.8 L70 16.2 L69.2 17.4 L71 18.6" stroke="#fff" stroke-width="0.5" fill="none"/>
+<use href="#fB46-gota" x="70" y="22"/><use href="#fB46-gota" x="70" y="30"/><use href="#fB46-gota" x="70" y="38"/><use href="#fB46-gota" x="70" y="46"/><use href="#fB46-gota" x="70" y="52"/>
+<path d="M64 56 H76 L74.6 66 H65.4 Z" fill="#fff" stroke="#000" stroke-width="0.5"/><path d="M64.6 56 Q70 47.5 75.4 56" stroke="#000" stroke-width="0.4" fill="none"/>
+<path d="M65.6 59 q1.1 -0.6 2.2 0 t2.2 0 t2.2 0 t2.2 0" stroke="#555" stroke-width="0.4" fill="none"/>
+<!-- moveis sobre tijolos, cobertos -->
+<rect x="92" y="61" width="5" height="5" fill="#999" stroke="#000" stroke-width="0.4"/><rect x="103" y="61" width="5" height="5" fill="#999" stroke="#000" stroke-width="0.4"/>
+<rect x="91" y="45" width="18" height="16" fill="#fff" stroke="#000" stroke-width="0.5"/><path d="M91 50.4 H109 M91 55.7 H109 M98.5 47.7 H101.5 M98.5 53 H101.5 M98.5 58.3 H101.5" stroke="#000" stroke-width="0.4" fill="none"/>
+<path d="M89.6 62 L89.6 43.6 H110.4 V62" stroke="#555" stroke-width="0.5" stroke-dasharray="1.4 0.8" fill="none"/>
+<!-- escada fora, sem ninguem -->
+<g stroke="#000" stroke-width="0.5" fill="none"><path d="M128 66 L117 38.6 M134 66 L123 38.6 M126 61 H132 M124 56 H130 M122 51 H128 M120 46 H126 M118.4 41.6 H124.4"/></g>
+<path d="M118 41 L133 63 M133 41 L118 63" stroke="#000" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+<!-- rotulos -->
+<g font-size="3.2" text-anchor="middle"><text x="28" y="70.6">família no chão</text><text x="70" y="70.6">balde</text><text x="100" y="70.6">móveis erguidos</text><text x="100" y="74.4">e cobertos</text><text x="128" y="70.6">escada</text></g>
+<!-- rodape -->
+<g font-size="3.4" text-anchor="middle"><text x="85" y="80.6">Peça <tspan font-weight="700">lona ou telha</tspan> à Defesa Civil.</text><text x="85" y="85.2">Quem instala no alto usa proteção contra queda e trabalha com tempo seco.</text></g>
+</g>
+</svg>

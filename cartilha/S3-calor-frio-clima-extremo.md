@@ -159,7 +159,7 @@ Este é o **resumo**. Cada aviso aparece também **antes do passo perigoso** (se
 - Você vai resfriar alguém na água e a pessoa **perde a consciência, convulsiona ou não consegue manter a cabeça fora d'água**: tire da água e continue com panos molhados e abano (requisito desta cartilha).
 - A pessoa na imersão **começa a tremer forte**, já responde normalmente ou chegou a **cerca de 15 minutos** na água: tire da água e siga vigiando. A meta é 39 °C **"e não menos"** [IFRC, 2020]; sem termômetro, valem esses sinais e o limite de tempo (requisito desta cartilha).
 - A parte congelada **pode congelar de novo** antes de chegar a um lugar quente, ou o atendimento está a **menos de 2 horas**: **não reaqueça** [IFRC, 2020; CDC, geladura 2026].
-- Alguém em casa fica com **dor de cabeça, tontura, enjoo ou confusão** perto de chama ou braseiro: pode ser monóxido de carbono; **ligue 192 na hora** (Cap. A1, seção 9.8).
+- Alguém em casa fica com **dor de cabeça, tontura, enjoo ou confusão** perto de chama ou braseiro: pode ser monóxido de carbono: **192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha; Cap. A1, seção 9.8).
 
 **Quando PROCURAR AJUDA**
 
@@ -411,7 +411,7 @@ Sinais de que o cuidado está funcionando. Nada aqui substitui o serviço de sa�
 
 - **Resfriar sem termômetro** e **imersão segura em casa** (acordada, segurada, cabeça fora d'água): nenhuma fonte lida; são **requisitos desta cartilha**.
 - **Quanto beber no calor** quem tem ordem médica para beber pouco líquido: sem fonte.
-- **Na suspeita de monóxido de carbono, "levar para o ar livre"**: continua sem fonte, como no Cap. A1. A instrução segue "ligue 192".
+- **Na suspeita de monóxido de carbono, "levar para o ar livre"**: sem fonte, como no Cap. A1; fica como requisito desta cartilha, depois do 192.
 - **Edições de 2025** das diretrizes da IFRC e do Conselho Europeu de Ressuscitação: não lidas. Os números de resfriamento e de geladura vêm da edição de 2020 e precisam ser conferidos.
 - **OMS sobre frio**, **Defesa Civil nacional** e o **guia de 22 dicas do Ministério da Saúde (2023)**: não localizados.
 - **Páginas do CDC, da OPAS e do UNICEF**: a redação exata ainda será conferida.
@@ -498,3 +498,7 @@ Revisor-corretor de fatos e segurança. Números, tempos e listas conferidos con
 6. **Baixo:** 39 °C da seção 8 passa a citar também a IFRC (o CDC dá 103 °F ≈ 39,4 °C); espaço duplo no passo 17.
 
 **Não corrigido (fica para o autor ou para a v1.0):** imersão em casa (decisão 1); Parte 6 inteira ou em caixa (decisão 5); redação dos itens 🟡 (CDC, OPAS, UNICEF) e IFRC/ERC 2025 continuam por conferir. O A1/A5 podem citar o MS-GUIA25 p. 151 como fonte brasileira para "não aquecer com carvão".
+
+### Decisões do autor 2026-12-03
+
+- **Monóxido (decisão 4 da Parte de Abrigo, `editorial/B-INDICE.md`):** a seção 8 ("Quando PARAR") passou a ter a frase única dos Caps. A1 (9.8), F4 (seção 8) e B3: "**192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha)". A seção 15.2 deixou de dizer que a instrução é só "ligue 192": a retirada para o ar livre segue sem fonte e fica como requisito. Fica superado o item 2 da lista de decisões da v0.1 ("trocado por ligue 192").

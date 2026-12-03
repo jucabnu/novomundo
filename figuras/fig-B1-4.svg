@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<marker id="fB14-seta" viewBox="0 0 6 6" refX="6" refY="3" markerUnits="userSpaceOnUse" markerWidth="2.4" markerHeight="2.4" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+<rect id="fB14-cx" width="6" height="5" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<text x="2" y="6" font-size="3.6" font-weight="700">(a) Mochila aberta junto da porta</text>
+<text x="91" y="6" font-size="3.6" font-weight="700">(b) A casa antes da água</text>
+<path d="M88 2 V118" stroke="#999" stroke-width="0.35" fill="none"/>
+
+<!-- (a) porta e chao -->
+<g stroke="#000" stroke-width="0.5">
+<rect x="4" y="14" width="14" height="96" fill="#fff"/>
+<rect x="6" y="17" width="10" height="38" fill="#ddd" stroke-width="0.35"/>
+<circle cx="15.5" cy="64" r="0.9" fill="#000"/>
+<path d="M2 110 H86" fill="none"/>
+</g>
+
+<!-- itens: coluna 1 -->
+<g transform="translate(-1 0)" stroke="#000" stroke-width="0.4">
+<!-- documentos em saco -->
+<rect x="22" y="14" width="9" height="12" fill="#ddd"/>
+<path d="M22 16 H31" fill="none" stroke-width="0.6"/>
+<rect x="23.5" y="17.5" width="6" height="7.5" fill="#fff" stroke-width="0.3"/>
+<path d="M24.5 19.5 H28.5 M24.5 21 H28.5 M24.5 22.5 H27.5" fill="none" stroke-width="0.25"/>
+<!-- remedios -->
+<rect x="23" y="30" width="7" height="2" fill="#555"/>
+<rect x="23.5" y="32" width="6" height="8" fill="#fff"/>
+<path d="M26.5 34 V38 M24.5 36 H28.5" fill="none" stroke-width="0.6"/>
+<!-- garrafa -->
+<path d="M25.5 42 H27.5 V44.5 Q29.5 45.5 29.5 47.5 V55 H23.5 V47.5 Q23.5 45.5 25.5 44.5 Z" fill="#fff"/>
+<path d="M23.5 49 H29.5" fill="none" stroke="#999"/>
+<!-- comida (lata) -->
+<rect x="22.5" y="58" width="8" height="9" fill="#fff"/>
+<path d="M22.5 60.5 H30.5 M22.5 64.5 H30.5" fill="none" stroke="#555" stroke-width="0.3"/>
+</g>
+<g font-size="3">
+<text x="32" y="18">documentos em</text><text x="32" y="21.6">saco plástico</text><text x="32" y="25.2">fechado</text>
+<text x="32" y="36.3">remédios</text>
+<text x="32" y="48.5">garrafa de</text><text x="32" y="52.1">água</text>
+<text x="32" y="61.5">comida que</text><text x="32" y="65.1">não estraga</text>
+</g>
+
+<!-- itens: coluna 2 -->
+<g transform="translate(1.5 0)" stroke="#000" stroke-width="0.4">
+<!-- lanterna e pilhas -->
+<rect x="55" y="17" width="6" height="3" fill="#555"/>
+<path d="M61 16 L64 15 V22 L61 21 Z" fill="#fff"/>
+<rect x="55.5" y="22.5" width="1.6" height="4" fill="#fff" stroke-width="0.3"/>
+<rect x="58" y="22.5" width="1.6" height="4" fill="#fff" stroke-width="0.3"/>
+<!-- roupa -->
+<path d="M57 30 L55 32 L56.2 34 L57 33.4 V39 H62 V33.4 L62.8 34 L64 32 L62 30 L61 30.6 Q59.5 31.6 58 30.6 Z" fill="#ddd"/>
+<!-- radio -->
+<path d="M62 41.5 L63.5 46" fill="none"/>
+<rect x="55" y="46" width="9" height="7" rx="0.8" fill="#fff"/>
+<circle cx="58" cy="49.5" r="1.8" fill="#999"/>
+<path d="M61 48 H63 M61 49.5 H63 M61 51 H63" fill="none" stroke-width="0.3"/>
+<!-- apito -->
+<circle cx="58.5" cy="62.5" r="3" fill="#fff"/>
+<rect x="60.5" y="59.5" width="4" height="2.4" fill="#fff"/>
+<circle cx="58.5" cy="62.5" r="0.9" fill="#000"/>
+</g>
+<g font-size="3">
+<text x="67.5" y="19">lanterna e</text><text x="67.5" y="22.6">pilhas</text>
+<text x="67.5" y="35.3">muda de roupa</text>
+<text x="67.5" y="50.3">rádio a pilha</text>
+<text x="67.5" y="63.5">apito</text>
+</g>
+
+<!-- mochila aberta -->
+<g stroke="#000" stroke-width="0.5">
+<path d="M31 80 Q25 70 36 66 L46 66 Q53 68 51 80 Z" fill="#999"/>
+<path d="M28 84 Q28 80 32 80 H50 Q54 80 54 84 V108 Q54 110 52 110 H30 Q28 110 28 108 Z" fill="#ddd"/>
+<ellipse cx="41" cy="81.5" rx="11" ry="2.6" fill="#555"/>
+<path d="M28 88 Q21 92 23 100 L28 102" fill="none"/>
+<rect x="32" y="94" width="16" height="10" rx="1" fill="#fff" stroke-width="0.4"/>
+</g>
+<!-- (b) casa em corte -->
+<g stroke="#000" stroke-width="0.6">
+<path d="M90 30 L129 12 L168 30 Z" fill="#999"/>
+<path d="M92 30 V100 M166 30 V100 M88.5 100 H169.5" fill="none"/>
+<path d="M92 30 H166" fill="none" stroke-width="0.4"/>
+</g>
+<!-- armario com caixas -->
+<g stroke="#000" stroke-width="0.45">
+<rect x="95" y="58" width="16" height="42" fill="#fff"/>
+<path d="M103 58 V100" fill="none" stroke-width="0.35"/>
+<circle cx="101.8" cy="79" r="0.5" fill="#000"/><circle cx="104.2" cy="79" r="0.5" fill="#000"/>
+</g>
+<use href="#fB14-cx" x="96" y="53"/><use href="#fB14-cx" x="103" y="53"/><use href="#fB14-cx" x="99.5" y="48"/>
+<!-- prateleira com utensilios -->
+<g stroke="#000" stroke-width="0.45">
+<path d="M114 56 H134" fill="none"/>
+<path d="M116 56 V58 M132 56 V58" fill="none" stroke-width="0.35"/>
+<path d="M116 50 H123 V55 Q123 56 122 56 H117 Q116 56 116 55 Z" fill="#555"/>
+<path d="M123 51.5 H125" fill="none"/>
+</g>
+<use href="#fB14-cx" x="126.5" y="51"/>
+<g font-size="3" text-anchor="start">
+<text x="96" y="36.5">móveis e</text><text x="96" y="40.1">utensílios</text><text x="96" y="43.7">no alto</text>
+</g>
+<path d="M112 45 V39" stroke="#000" stroke-width="0.4" fill="none" marker-end="url(#fB14-seta)"/>
+<!-- cama vazia -->
+<g stroke="#000" stroke-width="0.45">
+<rect x="114" y="91" width="22" height="4" fill="#fff"/>
+<rect x="114" y="87" width="2" height="13" fill="#555"/>
+<path d="M114 95 V100 M136 95 V100" fill="none"/>
+<rect x="117" y="89" width="5" height="2" rx="0.8" fill="#ddd" stroke-width="0.3"/>
+</g>
+<g font-size="3" text-anchor="middle">
+<text x="125" y="79">nada em cima</text><text x="125" y="82.6">da cama</text>
+</g>
+<!-- quadro de energia com aviso -->
+<g stroke="#000" stroke-width="0.45">
+<rect x="153" y="35" width="10" height="14" fill="#fff"/>
+<rect x="156" y="38" width="4" height="8" fill="#ddd" stroke-width="0.3"/>
+<rect x="156.8" y="42" width="2.4" height="3" fill="#000" stroke-width="0.2"/>
+<rect x="117" y="34" width="33" height="10" fill="#fff" stroke-width="0.35"/>
+<path d="M150 39 H152.5" fill="none" stroke-width="0.35"/>
+</g>
+<g font-size="3" text-anchor="middle" font-weight="700">
+<text x="133.5" y="38.2">desligue só com tudo</text><text x="133.5" y="41.8">seco, antes da água</text>
+</g>
+<!-- registro de agua -->
+<g stroke="#000">
+<path d="M166 66 H141 V82 H138.5" fill="none" stroke="#555" stroke-width="1"/>
+<circle cx="141" cy="76" r="1.4" fill="#fff" stroke-width="0.4"/>
+<path d="M138 76 H144" fill="none" stroke-width="0.8"/>
+</g>
+<g font-size="3"><text x="145" y="73">registro de</text><text x="145" y="76.6">água fechado</text></g>
+<!-- botijao -->
+<g stroke="#000" stroke-width="0.45">
+<path d="M151 86 Q151 84 154 84 H159 Q162 84 162 86 V100 H151 Z" fill="#ddd"/>
+<rect x="155" y="81.5" width="3" height="2.5" fill="#fff"/>
+<path d="M154 81 H159" fill="none" stroke-width="0.8"/>
+</g>
+<g font-size="3" text-anchor="end"><text x="166" y="105">registro do botijão</text><text x="166" y="108.6">fechado</text></g>
+</g>
+</svg>

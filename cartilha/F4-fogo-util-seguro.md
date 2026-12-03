@@ -157,7 +157,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 
 - O fogo **saiu do lugar** (da panela, da fornalha, do círculo de pedras) e não apagou com a tampa ou com o primeiro jato do extintor: **pare de tentar**, saia e ligue **193** [CBMMG-EXT].
 - Sentiu **cheiro de gás**: pare de cozinhar, **não acenda nada**, siga a Parte 4 [CBMMG-GAS].
-- A casa enche de **fumaça** do fogão, ou alguém sente **dor de cabeça, tontura ou enjoo** perto do fogo: apague, abra tudo, saia para o ar livre e veja o Cap. A1, seção 9.8 (monóxido; ligue **192** na suspeita).
+- A casa enche de **fumaça** do fogão, ou alguém sente **dor de cabeça, tontura ou enjoo** perto do fogo: pode ser monóxido: **192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha; Cap. A1, seção 9.8).
 - **Vento** levando fagulha para telhado, mato ou roupa no varal: apague o fogo de fora (Cap. F3, Parte 6).
 - Há fumaça de **queimada** no ar: não acenda fogo aberto (Parte 1).
 
@@ -440,7 +440,7 @@ Cada item tem fonte:
 ### 15.2 Lacunas de fonte
 
 - **Medidas de fogão econômico:** os princípios da Aprovecho (2005) não abriram; não achamos publicação da Embrapa com modelo e números.
-- **Distância do fogo ao ar livre** até casa, mato, poço, fossa ou tanque: nenhuma fonte deste capítulo dá número. Esta cartilha aplica ao fogo de cozinhar no chão a mesma regra da fogueira (Cap. F3: 30 m, também de poço, fossa e tanque), que é a mais cautelosa.
+- **Distância do fogo ao ar livre** até casa, mato, poço, fossa ou tanque: nenhuma fonte deste capítulo dá número; vale a regra da fogueira (Cap. F3: 30 m), a mais cautelosa.
 - **Tempo para a cinza esfriar:** só achamos fonte municipal dos EUA; não usamos.
 - **Fonte brasileira para a sequência completa** de "pare, deite, cubra o rosto e role" e para o plano de fuga: usamos os Bombeiros da Bahia e as fontes dos EUA.
 - **Por que correr piora o fogo na roupa:** só achamos a explicação numa página antiga, que não relemos.
@@ -541,3 +541,9 @@ Revisor de fatos e segurança. Conferidos contra o dossiê todos os números (15
 - **14 (aplicada):** seção 3.1 reduzida a uma remissão ao Cap. F1, seções 3.1 a 3.5. Saiu a chave [UFMT-LENHA] dessa seção (a obra continua na seção 16). A frase sobre tampa e água já está nas seções 3.4 e na Parte 6.
 - **Contagem** (`conta.py`): **6.000** palavras (6.468 brutas), no teto de 6.000. Qualquer acréscimo futuro precisa de corte equivalente (a Parte 9 pode virar quadro, decisão 7 do v0.1).
 - Figuras não alteradas.
+
+### Decisões do autor 2026-12-03
+
+- **Monóxido (decisão 4 da Parte de Abrigo, `editorial/B-INDICE.md`):** na seção 8 ("Quando PARAR"), a ordem mudou para a frase única dos Caps. A1 (9.8), S3 e B3: "pode ser monóxido: **192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha; Cap. A1, seção 9.8)". Antes mandava apagar e sair e só depois ligar.
+- **Para caber no teto:** a seção 15.2, item "Distância do fogo ao ar livre", foi encurtada (repetia o passo 4 e a Fig. F4.1, que já trazem os 30 m do F3 e o poço, a fossa e o tanque). Nenhuma instrução saiu.
+- **Contagem:** **5.987** palavras (`contar_palavras.py`).

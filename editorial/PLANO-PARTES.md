@@ -10,7 +10,7 @@ Ordem por prioridade de vida.
    - F3 Montar e manter: local, tipos de fogueira, lenha por tamanho, apagar de verdade
    - F4 Fogo útil e seguro: fogão eficiente, cozinhar e ferver, CO em casa, queimada e incêndio (inclusive a lei)
    - Fontes: Corpos de Bombeiros, Defesa Civil, Ibama/PrevFogo, serviços florestais
-4. Abrigo: logo após Fogo, separado dele (decisão do autor, 2026-12-02)
+4. Abrigo (B1–B4): v0.1 em produção desde 2026-12-03 — B1 proteger a casa, B2 abrigo improvisado, B3 conforto térmico, B4 abrigo coletivo e reparos
 5. Alimento
 6. Depois: Energia (E1–E3, v0.2 pronta), Química, Ferramentas, Comunicação, Ciência
 

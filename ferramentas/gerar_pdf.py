@@ -43,8 +43,8 @@ CONTATO = "@JHVSys"
 import os
 # INTERNA=1 inclui partes ainda sem revisão profissional (Saúde) e marca o PDF como rascunho interno.
 INTERNA = os.environ.get("INTERNA") == "1"
-VERSAO = "v0.3-interna" if INTERNA else "v0.3"
-DATA = "2 de dezembro de 2026"
+VERSAO = "v0.4-interna" if INTERNA else "v0.4"
+DATA = "3 de dezembro de 2026"
 APRESENTACAO = RASC / "00-apresentacao.md"
 SAIDA = OUT / ("interno" if INTERNA else "") / f"O-Novo-Mundo_Cartilha_{VERSAO}.pdf"
 PARTES_SO_INTERNAS = set()  # decisão do autor 2026-12-02: Saúde sai na pública com aviso forte
@@ -75,6 +75,14 @@ PARTES = [
              ("F2", RASC / "F2-acender-fogo.md"),
              ("F3", RASC / "F3-montar-manter-apagar.md"),
              ("F4", RASC / "F4-fogo-util-seguro.md"),
+         ]),
+    dict(cod="B", nome="Abrigo e moradia",
+         resumo="Proteger a casa antes e depois de enchente, vendaval e deslizamento, montar um abrigo improvisado, manter a casa fresca ou quente sem energia, viver num abrigo coletivo e fazer reparos de emergência sem subir em nada.",
+         capitulos=[
+             ("B1", RASC / "B1-proteger-a-casa.md"),
+             ("B2", RASC / "B2-abrigo-improvisado.md"),
+             ("B3", RASC / "B3-conforto-termico.md"),
+             ("B4", RASC / "B4-abrigo-coletivo-reparos.md"),
          ]),
     dict(cod="E", nome="Energia e eletricidade",
          resumo="Entender como o movimento vira eletricidade, medir com segurança e montar dois geradores manuais de baixa tensão.",

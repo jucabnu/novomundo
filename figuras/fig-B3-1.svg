@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<marker id="fB31-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L6 3L0 6z" fill="#000"/></marker>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<text x="54" y="8" font-size="4" font-weight="bold" text-anchor="middle">Janela e porta em lados opostos</text>
+<text x="136" y="8" font-size="4" font-weight="bold" text-anchor="middle">Janela numa parede só</text>
+<text x="136" y="68" font-size="4" font-weight="bold" text-anchor="middle">Visto de lado</text>
+<text x="54" y="13" font-size="3.2" text-anchor="middle" fill="#555">casa vista de cima</text>
+</g>
+<!-- casa 1: piso -->
+<rect x="16" y="18" width="76" height="76" fill="#fff"/>
+<g fill="#555">
+<rect x="16" y="18" width="76" height="2"/>
+<rect x="16" y="92" width="76" height="2"/>
+<rect x="16" y="18" width="2" height="28"/>
+<rect x="16" y="64" width="2" height="30"/>
+<rect x="90" y="18" width="2" height="30"/>
+<rect x="90" y="64" width="2" height="30"/>
+</g>
+<!-- janela aberta (folhas para fora) -->
+<g stroke="#000" stroke-width="0.5" fill="none">
+<path d="M16 46L10 50M16 64L10 60"/>
+<path d="M18 46V64" stroke="#999" stroke-width="0.35"/>
+<!-- porta aberta -->
+<path d="M90 48L74 48"/>
+<path d="M74 48A16 16 0 0 0 90 64" stroke="#999" stroke-width="0.35" stroke-dasharray="1 1"/>
+</g>
+<!-- setas de ar -->
+<g stroke="#000" stroke-width="0.6" fill="none" marker-end="url(#fB31-seta)">
+<path d="M1 52H12"/>
+<path d="M1 58H12"/>
+<path d="M22 52C40 46,62 62,86 54"/>
+<path d="M22 58C42 64,62 50,86 60"/>
+<path d="M95 54H107"/>
+<path d="M95 60H107"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.6" fill="#000">
+<text x="5" y="45" text-anchor="middle">entra</text>
+<text x="54" y="44" text-anchor="middle">atravessa</text>
+<text x="101" y="49" text-anchor="middle">sai</text>
+<text x="17" y="101" text-anchor="middle">janela aberta</text>
+<text x="96" y="101" text-anchor="middle">porta aberta</text>
+</g>
+<g stroke="#999" stroke-width="0.35" fill="none">
+<path d="M13 97V66M95 97L94 66"/>
+</g>
+<!-- comodo 2: janela numa parede so -->
+<rect x="114" y="22" width="44" height="36" fill="#fff"/>
+<g fill="#555">
+<rect x="114" y="22" width="14" height="2"/>
+<rect x="144" y="22" width="14" height="2"/>
+<rect x="114" y="56" width="44" height="2"/>
+<rect x="114" y="22" width="2" height="36"/>
+<rect x="156" y="22" width="2" height="36"/>
+</g>
+<path d="M128 22L124 16M144 22L148 16" stroke="#000" stroke-width="0.5" fill="none"/>
+<g stroke="#000" stroke-width="0.6" fill="none" marker-end="url(#fB31-seta)">
+<path d="M133 13V30"/>
+<path d="M139 31C139 25,139 20,139 13"/>
+</g>
+<text x="136" y="45" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="4" font-weight="bold" text-anchor="middle" fill="#000">ventila pouco</text>
+<!-- corte -->
+<g stroke="#000" stroke-width="0.6" fill="none">
+<path d="M114 106V82M158 106V82M110 82L136 72L162 82"/>
+<path d="M108 106H164" stroke-width="0.5"/>
+</g>
+<g fill="#999"><rect x="108" y="106" width="56" height="1.2"/></g>
+<g stroke="#000" stroke-width="0.6" fill="none" marker-end="url(#fB31-seta)">
+<path d="M130 102C128 96,132 92,130 86C129 82,130 80,130 78"/>
+<path d="M142 102C140 96,144 92,142 86C141 82,142 80,142 78"/>
+</g>
+<text x="136" y="114" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="4" font-weight="bold" text-anchor="middle" fill="#000">o ar quente sobe</text>
+</svg>

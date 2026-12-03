@@ -100,7 +100,7 @@ CSS = r"""
 @page {
   size: A4;
   margin: 22mm 18mm 20mm 18mm;
-  @top-left { content: "O Novo Mundo · Manual de autonomia, sobrevivência e reconstrução"; font: 500 8pt "Archivo Narrow", "Arial Narrow", sans-serif; color: #555; letter-spacing: .03em; }
+  @top-left { content: "O Novo Mundo · Cartilha de autonomia, sobrevivência e reconstrução"; font: 500 8pt "Archivo Narrow", "Arial Narrow", sans-serif; color: #555; letter-spacing: .03em; }
   @top-right { content: "Edição preliminar VERSAO · Documentado"; font: 500 8pt "Archivo Narrow", "Arial Narrow", sans-serif; color: #555; }
   @bottom-center { content: counter(page); font: 600 9pt "JetBrains Mono", Menlo, monospace; color: #222; }
   @bottom-left { content: "AUTORLINHA"; font: 500 8pt "Archivo Narrow", "Arial Narrow", sans-serif; color: #333; }
@@ -302,7 +302,7 @@ def montar_html(paginas):
     capa = f"""
 <section class="capa">
   <div>
-    <div class="serie">Manual de autonomia, sobrevivência e reconstrução</div>
+    <div class="serie">Cartilha de autonomia, sobrevivência e reconstrução</div>
     <h1>O Novo Mundo</h1>
     <p class="sub">Conhecimento para reconstruir a autonomia humana.</p>
   </div>
@@ -338,7 +338,7 @@ def montar_html(paginas):
   <table class="sumario">{''.join(linhas)}</table>
   <div class="creditos">
     <p><strong>Licença.</strong> Creative Commons Atribuição 4.0 Internacional (CC BY 4.0): você pode copiar, redistribuir e adaptar, inclusive para fins comerciais, desde que cite a fonte. Texto: https://creativecommons.org/licenses/by/4.0/deed.pt-br</p>
-    <p><strong>Como citar.</strong> {AUTOR}. <em>O Novo Mundo: manual de autonomia, sobrevivência e reconstrução</em>. Edição preliminar {VERSAO}, {DATA}.</p>
+    <p><strong>Como citar.</strong> {AUTOR}. <em>O Novo Mundo: cartilha de autonomia, sobrevivência e reconstrução</em>. Edição preliminar {VERSAO}, {DATA}.</p>
     <p><strong>Fontes de terceiros.</strong> Os fatos e números citados pertencem às fontes listadas em cada capítulo, sob as licenças delas. O texto desta cartilha é original; nenhuma figura ou trecho de terceiros foi reproduzido.</p>
   </div>
 </section>"""
@@ -372,7 +372,7 @@ def montar_html(paginas):
   <p class="contato">{CONTATO}</p>
   <p class="papel">Autor e editor de <em>O Novo Mundo</em></p>
   <div class="bloco">
-    <p><strong>O Novo Mundo: manual de autonomia, sobrevivência e reconstrução.</strong> Edição preliminar {VERSAO}, {DATA}. Selo: Documentado.</p>
+    <p><strong>O Novo Mundo: cartilha de autonomia, sobrevivência e reconstrução.</strong> Edição preliminar {VERSAO}, {DATA}. Selo: Documentado.</p>
     <p><strong>Licença.</strong> Creative Commons Atribuição 4.0 Internacional (CC BY 4.0). Você pode copiar, redistribuir e adaptar, inclusive para fins comerciais, desde que cite a fonte: <em>O Novo Mundo</em>, {AUTOR} ({CONTATO}).</p>
     <p><strong>Contribua.</strong> Construiu um dos projetos, encontrou um erro ou tem uma fonte melhor? Envie para {CONTATO}. Reproduções documentadas transformam um capítulo “Documentado” em “Testado”, com crédito a quem reproduziu.</p>
   </div>

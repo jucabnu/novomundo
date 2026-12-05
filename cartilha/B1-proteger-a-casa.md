@@ -42,8 +42,7 @@ O que este capítulo **não** faz:
 
 - não ensina **obra**: muro de arrimo, contenção de encosta, reforço de telhado, mudar tomadas de altura. Isso é serviço de **profissional** (seção 15.1);
 - não ensina **resgate**: na água, no barro ou nos escombros, quem socorre é o **193** (passo 41);
-- não ensina a **montar abrigo improvisado** nem a viver em **abrigo coletivo**: Caps. B2 e B4;
-- não ensina a **limpar a lama** nem a tratar a água: Cap. A1, seção 9.6, e Cap. A2.
+- não ensina a **montar abrigo improvisado** nem a viver em **abrigo coletivo**: Caps. B2 e B4.
 
 ---
 
@@ -114,7 +113,7 @@ As fontes listam o mínimo [MMA-INUND; JOINVILLE; RS-INUND; RS-DESL]:
 
 - **documentos** pessoais e da família, dentro de **saco plástico bem fechado** [SEDEC-INUND; RS-INUND];
 - **remédios** de uso diário [MMA-INUND; JOINVILLE];
-- **água** e **alimento que não estraga** [JOINVILLE; RS-INUND];
+- **água** e **alimento que não estraga** [JOINVILLE; RS-INUND] (o que pôr: Cap. C1, Partes 1 e 2);
 - **lanterna** [MMA-INUND], com pilhas de reserva (requisito desta cartilha);
 - **uma muda de roupa** [MMA-INUND; RS-INUND];
 - **rádio a pilha**, se houver: a fonte dos Estados Unidos recomenda acompanhar as notícias por ele [READY-LAND], e o fôlder nacional manda **ouvir o rádio** [SEDEC-TORN];
@@ -527,3 +526,9 @@ Decisões da lista do `editorial/B-INDICE.md`, seção 5.
 - **5 (vala), 6 (15/30/60 cm e portas que emperram) e 9 (escala do RS): mantidos como estão**, com as notas que já existem (seção 3.3, nota do passo 4, passo 20).
 - Seção 10: Fig. B1.6 com "qualquer dano: não entre". `editorial/B-FIGURAS.md` atualizado (B1.4 e B1.6).
 - **Contagem:** **5.984** palavras (`contar_palavras.py`). Para caber: a seção 15.1 (telhado) e as remissões da seção 3.4 e da nota do passo 17 encurtadas; nenhuma instrução saiu.
+
+**Parte de Alimento (mesmo dia):**
+
+- **Seção 6.1 (mochila):** "água e alimento que não estraga" ganhou "(o que pôr: Cap. C1, Partes 1 e 2)" (remissão inversa pedida no fechamento da Parte C).
+- **Para pagar:** saiu da seção 2 o item "não ensina a limpar a lama nem a tratar a água: Cap. A1, seção 9.6, e Cap. A2", que repetia o "Antes de começar" (as duas remissões continuam lá). Nenhuma instrução ou aviso saiu.
+- **Contagem:** **5.975** (era 5.984).

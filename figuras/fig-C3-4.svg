@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<marker id="fC34-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L6 3L0 6z" fill="#000"/></marker>
+<marker id="fC34-cota" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="3.5" markerHeight="3.5" orient="auto"><path d="M0 0L6 3L0 6z" fill="#000"/></marker>
+<path id="fC34-folha" d="M0 0C1.5-2 4.5-2.2 6-0.4C4.5 1.6 1.5 1.6 0 0z"/>
+<g id="fC34-muda">
+<path d="M0 0V-12" stroke="#000" stroke-width="0.5" fill="none"/>
+<use href="#fC34-folha" transform="translate(0,-6) rotate(-25)" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<use href="#fC34-folha" transform="translate(0,-6) rotate(205)" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<use href="#fC34-folha" transform="translate(0,-11) rotate(-40)" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<use href="#fC34-folha" transform="translate(0,-11) rotate(220)" fill="#fff" stroke="#000" stroke-width="0.4"/>
+</g>
+<ellipse id="fC34-sem" rx="1.2" ry="0.8" fill="#555" stroke="#000" stroke-width="0.35"/>
+</defs>
+<rect x="0" y="0" width="170" height="80" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<text x="29" y="7" font-size="4" font-weight="bold" text-anchor="middle">1. Semeie raso</text>
+<text x="86" y="7" font-size="4" font-weight="bold" text-anchor="middle">2. Desbaste</text>
+<text x="144" y="7" font-size="4" font-weight="bold" text-anchor="middle">3. Plantas espaçadas</text>
+</g>
+<g stroke="#999" stroke-width="0.35" fill="none"><path d="M58 4V76M115 4V76"/></g>
+<!-- cova em corte -->
+<path d="M3 24H18Q20 31 26 31Q32 31 34 24H54V40H3z" fill="#ddd" stroke="none"/>
+<path d="M3 24H18Q20 31 26 31Q32 31 34 24H54" fill="none" stroke="#000" stroke-width="0.5"/>
+<use href="#fC34-sem" x="23" y="29.6"/><use href="#fC34-sem" x="26" y="30"/><use href="#fC34-sem" x="29" y="29.6"/>
+<g stroke="#000" stroke-width="0.35" fill="none">
+<path d="M36 24H50M32 30H50" stroke-dasharray="0.8 0.8"/>
+<path d="M48 24.6V29.4" marker-start="url(#fC34-cota)" marker-end="url(#fC34-cota)"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3">
+<text x="4" y="15">cova: até 3 sementes</text>
+<text x="56" y="21" font-weight="bold" text-anchor="end">até 1,5 cm</text>
+<text x="4" y="37" fill="#555" font-size="3">terra em corte</text>
+</g>
+<!-- sulco em corte -->
+<path d="M3 60H22L26 64.5L30 60H54V74H3z" fill="#ddd" stroke="none"/>
+<path d="M3 60H22L26 64.5L30 60H54" fill="none" stroke="#000" stroke-width="0.5"/>
+<use href="#fC34-sem" x="26" y="63.6"/>
+<g stroke="#000" stroke-width="0.35" fill="none">
+<path d="M32 60H50M28 64.4H50" stroke-dasharray="0.8 0.8"/>
+<path d="M48 60.4V64" marker-start="url(#fC34-cota)" marker-end="url(#fC34-cota)"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3">
+<text x="4" y="51">fileira (sulco)</text>
+<text x="56" y="57" font-weight="bold" text-anchor="end">até 1 cm</text>
+</g>
+<!-- desbaste -->
+<rect x="62" y="62" width="50" height="12" fill="#ddd"/>
+<path d="M62 62H112" stroke="#000" stroke-width="0.5" fill="none"/>
+<use href="#fC34-muda" transform="translate(68,62)"/>
+<use href="#fC34-muda" transform="translate(98,62) scale(0.6)"/>
+<use href="#fC34-muda" transform="translate(106,62)"/>
+<!-- mão em pinça -->
+<g fill="none" stroke-linecap="round">
+<path d="M94 32L85.3 52.3M85 33L82.7 52.3" stroke="#000" stroke-width="3.4"/>
+<ellipse cx="90" cy="27" rx="8.5" ry="7" fill="#000"/>
+<path d="M94 32L85.3 52.3M85 33L82.7 52.3" stroke="#fff" stroke-width="2.4"/>
+<ellipse cx="90" cy="27" rx="8" ry="6.5" fill="#fff"/><path d="M84 23.5Q90 21.5 96 23.5" stroke="#000" stroke-width="0.4"/>
+</g>
+<!-- muda fraca sendo arrancada -->
+<g transform="translate(84,57)">
+<use href="#fC34-muda" transform="scale(0.6)"/>
+<path d="M0 0V3M0 3L-1.2 4.4M0 3L1.2 4.4" stroke="#000" stroke-width="0.35" fill="none"/>
+</g>
+<path d="M84 62.5V61.6" stroke="#555" stroke-width="0.35" fill="none"/>
+<path d="M109 46V26" stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fC34-seta)"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3">
+<text x="113" y="14" text-anchor="end">tire as</text>
+<text x="113" y="18" text-anchor="end">mais fracas</text>
+<text x="64" y="16">quando tiver</text>
+<text x="64" y="20" font-weight="bold">3 a 4 folhas</text>
+</g>
+<path d="M70 21L70 47" stroke="#000" stroke-width="0.35" fill="none" marker-end="url(#fC34-seta)"/>
+<!-- jardineira -->
+<path d="M119 52H169L165 72H123z" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<path d="M120.5 56H167.5" stroke="#000" stroke-width="0.4" fill="none"/>
+<path d="M121.3 56.4H166.7L164.2 69H123.8z" fill="#ddd" stroke="none"/>
+<path d="M126 72V75M162 72V75" stroke="#000" stroke-width="0.6" fill="none"/>
+<use href="#fC34-muda" transform="translate(130,56) scale(1.1)"/>
+<use href="#fC34-muda" transform="translate(144,56) scale(1.1)"/>
+<use href="#fC34-muda" transform="translate(158,56) scale(1.1)"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3" text-anchor="middle">
+<text x="144" y="16">cada planta no espaço</text>
+<text x="144" y="20">da tabela (passo 19)</text>
+<text x="144" y="79" fill="#555" font-size="3">jardineira</text>
+</g>
+</svg>

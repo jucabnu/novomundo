@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fC23-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L6 3 L0 6z" fill="#000"/></marker>
+<g id="fC23-vidro"><rect x="-13" y="-18" width="26" height="36" rx="3" fill="#fff" stroke="#000" stroke-width="0.6"/><rect x="-14" y="-23" width="28" height="5" rx="1" fill="#999" stroke="#000" stroke-width="0.45"/></g>
+<path id="fC23-f" d="M0 0 l4 -1 l1 3 l-4 1z" fill="#999" stroke="#000" stroke-width="0.3"/>
+<g id="fC23-frutas"><use href="#fC23-f" x="-9" y="13"/><use href="#fC23-f" x="-3" y="14"/><use href="#fC23-f" x="3" y="12"/><use href="#fC23-f" x="-6" y="8"/><use href="#fC23-f" x="1" y="7"/><use href="#fC23-f" x="6" y="14"/></g>
+<g id="fC23-num"><circle r="3.2" fill="#000"/></g>
+</defs>
+<rect x="0" y="0" width="170" height="80" fill="#fff"/>
+<g font-size="3.4" fill="#000" text-anchor="middle">
+<!-- 1 sacudir -->
+<g transform="translate(26 40)"><use href="#fC23-vidro"/><use href="#fC23-frutas"/><use href="#fC23-f" x="-7" y="-4"/><use href="#fC23-f" x="4" y="-8"/><use href="#fC23-f" x="-1" y="-1"/></g>
+<g fill="none" stroke="#000" stroke-width="0.55" marker-end="url(#fC23-seta)">
+<path d="M8 52 A19 22 0 0 1 9 22"/><path d="M44 28 A19 22 0 0 1 43 58"/>
+</g>
+<use href="#fC23-num" x="6" y="9"/><text x="6" y="10.2" fill="#fff" font-weight="700">1</text>
+<text x="26" y="68" font-weight="700">sacuda todo dia,</text>
+<text x="26" y="73" font-weight="700">7 a 10 dias</text>
+<!-- 2 embacado -->
+<g transform="translate(78 40)"><use href="#fC23-vidro"/><use href="#fC23-frutas"/>
+<rect x="-12" y="-17" width="24" height="23" fill="#ddd"/>
+<g fill="#fff" stroke="#555" stroke-width="0.3"><circle cx="-8" cy="-13" r="1.1"/><circle cx="-3" cy="-10" r="0.8"/><circle cx="2" cy="-14" r="1.2"/><circle cx="7" cy="-11" r="0.9"/><circle cx="-9" cy="-6" r="0.9"/><circle cx="-4" cy="-3" r="1.2"/><circle cx="1" cy="-6" r="0.8"/><circle cx="6" cy="-4" r="1.1"/><circle cx="9" cy="1" r="0.8"/><circle cx="-7" cy="2" r="0.8"/><circle cx="2" cy="1" r="1"/></g></g>
+<use href="#fC23-num" x="58" y="9"/><text x="58" y="10.2" fill="#fff" font-weight="700">2</text>
+<text x="78" y="68">embaçou por dentro:</text>
+<text x="78" y="73" font-weight="700">volte a secar</text>
+<!-- 3 limpo -->
+<g transform="translate(122 40)"><use href="#fC23-vidro"/><use href="#fC23-frutas"/>
+<path d="M-9 -14 v12 M-6 -14 v5" fill="none" stroke="#ddd" stroke-width="1.2" stroke-linecap="round"/></g>
+<use href="#fC23-num" x="102" y="9"/><text x="102" y="10.2" fill="#fff" font-weight="700">3</text>
+<text x="122" y="68">não embaçou:</text>
+<text x="122" y="73" font-weight="700">pode guardar</text>
+<!-- saquinhos -->
+<g fill="#fff" stroke="#000" stroke-width="0.45">
+<path d="M143 40 h9 l1 16 h-11z"/><path d="M155 40 h9 l1 16 h-11z"/><path d="M149 22 h9 l1 16 h-11z"/>
+</g>
+<g fill="none" stroke="#000" stroke-width="0.6"><path d="M143 42 h9 M155 42 h9 M149 24 h9"/></g>
+<use href="#fC23-f" x="145" y="51"/><use href="#fC23-f" x="147" y="47"/><use href="#fC23-f" x="157" y="51"/><use href="#fC23-f" x="159" y="47"/><use href="#fC23-f" x="151" y="33"/><use href="#fC23-f" x="153" y="29"/>
+<text x="154" y="68">em porções</text>
+</g>
+</svg>

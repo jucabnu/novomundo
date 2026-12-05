@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="118mm" viewBox="0 0 170 118">
+<defs>
+<g id="fC11-lata"><rect x="0" y="0" width="6" height="8" rx="0.5" fill="#fff" stroke="#000" stroke-width="0.4"/><rect x="0" y="2.5" width="6" height="3" fill="#ddd" stroke="none"/><path d="M0 1H6M0 7H6" fill="none" stroke="#000" stroke-width="0.35"/></g>
+<g id="fC11-abridor"><rect x="2" y="-1.6" width="13" height="1.4" rx="0.7" fill="#fff" stroke="#000" stroke-width="0.4"/><rect x="2" y="0.6" width="13" height="1.4" rx="0.7" fill="#fff" stroke="#000" stroke-width="0.4"/><circle cx="1.5" cy="0.2" r="2" fill="#999" stroke="#000" stroke-width="0.4"/><rect x="-0.6" y="-4.4" width="4.2" height="1.3" rx="0.4" fill="#555" stroke="#000" stroke-width="0.35"/><path d="M1.5 -3.1V-1.8" fill="none" stroke="#000" stroke-width="0.4"/></g>
+<g id="fC11-pote"><rect x="0" y="0" width="12" height="3" rx="0.6" fill="#555" stroke="#000" stroke-width="0.4"/><rect x="0.5" y="3" width="11" height="20" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.45"/></g>
+<pattern id="fC11-chao" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M0 3L3 0" fill="none" stroke="#999" stroke-width="0.35"/></pattern>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<!-- divisoria -->
+<path d="M82 6V112" fill="none" stroke="#999" stroke-width="0.35" stroke-dasharray="1.5 1.5"/>
+<!-- ESQUERDA: mochila -->
+<text x="42" y="9" font-size="4.6" font-weight="700" text-anchor="middle">Mochila: 3 dias</text>
+<g font-size="3.2" text-anchor="middle">
+<text x="23" y="25">água</text><text x="33" y="18.5">lata</text><text x="43" y="25">biscoito</text><text x="54" y="18.5">fruta seca</text><text x="64" y="25">abridor</text>
+</g>
+<path d="M23 26.5V33M33 20V42M43 26.5V40M54 20V43M64 26.5V36" fill="none" stroke="#555" stroke-width="0.35"/>
+<!-- alca -->
+<!-- boca aberta -->
+<ellipse cx="42" cy="57" rx="25" ry="4.5" fill="#555" stroke="#000" stroke-width="0.45"/>
+<!-- itens saindo -->
+<g><rect x="20" y="36" width="6" height="28" rx="2" fill="#fff" stroke="#000" stroke-width="0.4"/><rect x="21.5" y="33" width="3" height="3.2" fill="#999" stroke="#000" stroke-width="0.35"/><rect x="20" y="44" width="6" height="7" fill="#ddd" stroke="none"/></g>
+<use href="#fC11-lata" transform="translate(29.5 43) scale(1.2)"/>
+<g><path d="M38 41h10v22h-10z" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M38 41l1.25 -1l1.25 1l1.25 -1l1.25 1l1.25 -1l1.25 1l1.25 -1l1.25 1" fill="none" stroke="#000" stroke-width="0.35"/><circle cx="41" cy="48" r="1.3" fill="#ddd" stroke="#000" stroke-width="0.3"/><circle cx="45" cy="48" r="1.3" fill="#ddd" stroke="#000" stroke-width="0.3"/><circle cx="43" cy="52" r="1.3" fill="#ddd" stroke="#000" stroke-width="0.3"/></g>
+<g><path d="M50 45l1 -1.2l1 1.2l1 -1.2l1 1.2l1 -1.2l1 1.2l1 -1.2v19h-8z" fill="#fff" stroke="#000" stroke-width="0.4"/><ellipse cx="52.5" cy="50" rx="1.3" ry="1" fill="#999" stroke="none"/><ellipse cx="55.5" cy="52" rx="1.3" ry="1" fill="#999" stroke="none"/><ellipse cx="53" cy="54.5" rx="1.3" ry="1" fill="#999" stroke="none"/></g>
+<use href="#fC11-abridor" transform="translate(64 39) rotate(90)"/>
+<!-- corpo da mochila -->
+<path d="M17 57Q17 61 42 61.5Q67 61 67 57L68 98Q68 104 62 104H22Q16 104 16 98Z" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="27" y="78" width="30" height="18" rx="3" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<path d="M27 84H57" fill="none" stroke="#000" stroke-width="0.4"/>
+<path d="M20 63V100M64 63V100" fill="none" stroke="#999" stroke-width="0.4"/>
+<!-- etiqueta -->
+<path d="M42 104V107.5" fill="none" stroke="#000" stroke-width="0.35"/>
+<path d="M23 107.5H61L63.5 111.5L61 115.5H23Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<text x="42" y="112.7" font-size="3.4" text-anchor="middle">mochila do Cap. B1</text>
+<!-- DIREITA: prateleira -->
+<text x="127" y="9" font-size="4.6" font-weight="700" text-anchor="middle">Prateleira de casa: 2 semanas</text>
+<rect x="88" y="105" width="78" height="4" fill="url(#fC11-chao)" stroke="none"/>
+<path d="M88 105H166" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M92 18V105M162 18V105" fill="none" stroke="#000" stroke-width="1.2"/>
+<rect x="91" y="17" width="72" height="1.6" fill="#999" stroke="#000" stroke-width="0.4"/>
+<rect x="91" y="52" width="72" height="1.6" fill="#999" stroke="#000" stroke-width="0.4"/>
+<rect x="91" y="92" width="72" height="1.6" fill="#999" stroke="#000" stroke-width="0.4"/>
+<text x="127" y="26" font-size="3.4" font-weight="700" text-anchor="middle">prontos para comer</text>
+<!-- latas -->
+<use href="#fC11-lata" transform="translate(96 40.8) scale(1.4)"/>
+<use href="#fC11-lata" transform="translate(105 40.8) scale(1.4)"/>
+<use href="#fC11-lata" transform="translate(100.5 29.6) scale(1.4)"/>
+<!-- biscoito -->
+<g><rect x="115" y="43" width="15" height="9" rx="1" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M117 43V52M128 43V52" fill="none" stroke="#000" stroke-width="0.35"/><circle cx="120.5" cy="47.5" r="1.6" fill="#ddd" stroke="#000" stroke-width="0.3"/><circle cx="124.5" cy="47.5" r="1.6" fill="#ddd" stroke="#000" stroke-width="0.3"/></g>
+<!-- caixinha de leite -->
+<g><path d="M133 39.5L135 36.5H139L141 39.5V52H133Z" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M135 36.5V35H139V36.5M133 39.5H141" fill="none" stroke="#000" stroke-width="0.35"/><rect x="133" y="43" width="8" height="4" fill="#ddd" stroke="none"/></g>
+<!-- dois abridores -->
+<use href="#fC11-abridor" transform="translate(148.5 36.5) rotate(90)"/>
+<use href="#fC11-abridor" transform="translate(156.5 36.5) rotate(90)"/>
+<!-- prateleira de baixo -->
+<text x="159.5" y="63" font-size="3.4" font-weight="700" text-anchor="end">pede água e fogo</text>
+<g font-size="3" text-anchor="middle">
+<use href="#fC11-pote" transform="translate(95 69)"/><text x="101" y="82.5">arroz</text>
+<use href="#fC11-pote" transform="translate(108 69)"/><text x="114" y="82.5">feijão</text>
+<use href="#fC11-pote" transform="translate(121 69)"/><text x="127" y="82.5">farinha</text>
+</g>
+<!-- panela -->
+<g><rect x="136" y="81" width="12" height="11" rx="1" fill="#fff" stroke="#000" stroke-width="0.45"/><path d="M135 80.5H149M133 83H136M148 83H151" fill="none" stroke="#000" stroke-width="0.6"/><rect x="140.5" y="78.8" width="3" height="1.4" rx="0.5" fill="#000" stroke="none"/></g>
+<!-- galao de agua -->
+<g><path d="M152 76Q152 73 155 73H158Q161 73 161 76V92H152Z" fill="#fff" stroke="#000" stroke-width="0.45"/><rect x="153" y="71" width="3" height="2" fill="#555" stroke="#000" stroke-width="0.3"/><path d="M158 73V70.5H160V73" fill="none" stroke="#000" stroke-width="0.4"/><path d="M152 82H161" fill="none" stroke="#999" stroke-width="0.35"/><rect x="152.2" y="82.2" width="8.6" height="9.6" fill="#ddd" stroke="none"/></g>
+<text x="127" y="100.5" font-size="3.2" fill="#555" text-anchor="middle">fora do chão</text>
+</g>
+</svg>

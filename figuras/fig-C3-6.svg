@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<ellipse id="fC36-sem" rx="1.3" ry="0.8" fill="#555"/>
+</defs>
+<rect x="0" y="0" width="170" height="80" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.9" font-weight="bold" text-anchor="middle">
+<text x="22" y="7">1. Seque ao sol</text>
+<text x="64" y="7">2. Teste</text>
+<text x="106" y="7">3. Pote e rótulo</text>
+<text x="149" y="7">Não</text>
+</g>
+<g stroke="#999" stroke-width="0.35" fill="none"><path d="M43 4V76M85 4V76M128 4V76"/></g>
+<!-- 1: sol e pano -->
+<circle cx="22" cy="20" r="4" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<path d="M22 13.5V11.5M22 26.5V28.5M15.5 20H13.5M28.5 20H30.5M17.4 15.4L16 14M26.6 15.4L28 14M17.4 24.6L16 26M26.6 24.6L28 26" stroke="#000" stroke-width="0.45" fill="none"/>
+<path d="M3 48H41" stroke="#000" stroke-width="0.5" fill="none"/>
+<path d="M5 48L8 42H36L39 48z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<use href="#fC36-sem" x="12" y="45"/><use href="#fC36-sem" x="16" y="43.6"/><use href="#fC36-sem" x="19" y="46"/><use href="#fC36-sem" x="23" y="44"/><use href="#fC36-sem" x="27" y="46.4"/><use href="#fC36-sem" x="30" y="43.8"/><use href="#fC36-sem" x="33" y="45.8"/><use href="#fC36-sem" x="21" y="47"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3" text-anchor="middle">
+<text x="22" y="38" font-size="3" fill="#555">pano claro</text>
+<text x="22" y="56" font-weight="bold">no mínimo 2 dias</text>
+<text x="22" y="61">revire várias vezes</text>
+<text x="22" y="66">recolha à noite</text>
+</g>
+<!-- 2: abobora dobrada -->
+<g stroke="#000" stroke-width="0.5" fill="#ddd">
+<path d="M64 36L53 24C51 22 52 19 55 20L66 32z"/>
+<path d="M64 36L75 24C77 22 76 19 73 20L62 32z"/>
+</g>
+<path d="M62.5 33.5L64 35.5L65.5 33.5M61 31.5L59.5 30M67 31.5L68.5 30M64 38.5V40.5" stroke="#000" stroke-width="0.4" fill="none"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3" text-anchor="middle">
+<text x="64" y="16" font-size="3" fill="#555">semente de abóbora</text>
+<text x="64" y="48">dobre: se</text>
+<text x="64" y="53">quebrar fácil,</text>
+<text x="64" y="59" font-weight="bold">secou</text>
+</g>
+<!-- 3: prateleira alta -->
+<path d="M88 72H126" stroke="#000" stroke-width="0.5" fill="none"/>
+<path d="M88 14V72" stroke="#999" stroke-width="0.35" fill="none"/>
+<rect x="88" y="40" width="36" height="2" fill="#555" stroke="#000" stroke-width="0.35"/>
+<path d="M90 42L96 48M90 42V48" stroke="#000" stroke-width="0.5" fill="none"/>
+<g transform="translate(-3,0)">
+<rect x="99.5" y="20" width="13" height="3.5" rx="0.6" fill="#555" stroke="#000" stroke-width="0.4"/>
+<path d="M100 23.5H112V38C112 39.1 111.1 40 110 40H102C100.9 40 100 39.1 100 38z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="101.5" y="27" width="9" height="8" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<path d="M102.8 29.2H109.2M102.8 31.2H108M102.8 33.2H107" stroke="#555" stroke-width="0.35" fill="none"/>
+<path d="M110.5 30L114 30" stroke="#000" stroke-width="0.35" fill="none"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.1">
+<text x="111.5" y="26">espécie,</text>
+<text x="111.5" y="30">variedade,</text>
+<text x="111.5" y="34">data</text>
+<text x="107" y="53" text-anchor="middle">pote limpo, seco</text>
+<text x="107" y="57" text-anchor="middle">e bem fechado</text>
+<text x="107" y="63" text-anchor="middle" font-weight="bold">prateleira alta</text>
+<text x="107" y="67.5" text-anchor="middle" font-size="3" fill="#555">fresco, seco, pouca luz</text>
+</g>
+<!-- 4: semente tratada -->
+<path d="M138 16H160L161 48H137z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M138 19.5H160" stroke="#000" stroke-width="0.35" fill="none"/>
+<g fill="#999" stroke="#000" stroke-width="0.3"><ellipse cx="144" cy="28" rx="2" ry="1.3"/><ellipse cx="152" cy="26" rx="2" ry="1.3"/><ellipse cx="148" cy="33" rx="2" ry="1.3"/><ellipse cx="155" cy="36" rx="2" ry="1.3"/><ellipse cx="143" cy="39" rx="2" ry="1.3"/></g>
+<path d="M136 18L162 46M162 18L136 46" stroke="#000" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3" text-anchor="middle">
+<text x="149" y="56">semente tratada</text>
+<text x="149" y="61" font-weight="bold">nunca vira comida</text>
+<text x="149" y="67" font-size="3" fill="#555">criança comeu: CIATox</text>
+<text x="149" y="71" font-size="3" fill="#555" font-weight="bold">0800 722 6001</text>
+</g>
+</svg>

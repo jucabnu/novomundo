@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<path id="fC25-x" d="M-10 -10L10 10M10 -10L-10 10" stroke="#000" stroke-width="1.3" fill="none"/>
+<g id="fC25-vidro">
+<rect x="-8" y="4" width="16" height="26" rx="1.8" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="-9" y="0" width="18" height="4" fill="#555" stroke="#000" stroke-width="0.4"/>
+</g>
+<marker id="fC25-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L6 3L0 6z" fill="#000"/></marker>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<text x="85" y="6" font-size="4" font-weight="bold" text-anchor="middle">Pote com estes sinais: não abra</text>
+<!-- 1 lata estufada -->
+<g transform="translate(22 12)">
+<path d="M-9 5Q0 -1 9 5V27Q0 33 -9 27z" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<path d="M-9 5Q0 11 9 5M-9 27Q0 21 9 27" stroke="#555" stroke-width="0.35" fill="none"/>
+<use href="#fC25-x" transform="translate(0 16)"/>
+</g>
+<text x="22" y="49" font-size="3.4" text-anchor="middle">lata estufada</text>
+<!-- 2 vidro embacado -->
+<g transform="translate(64 12)">
+<use href="#fC25-vidro"/>
+<rect x="-7.7" y="4.3" width="15.4" height="25.4" rx="1.5" fill="#ddd"/>
+<path d="M-5 8h3M1 7h4M-4 12h2M2 13h3M-6 17h4M0 18h2M-3 23h3M3 24h2M-5 27h2" stroke="#999" stroke-width="0.6" fill="none"/>
+<use href="#fC25-x" transform="translate(0 16)"/>
+</g>
+<text x="64" y="49" font-size="3.4" text-anchor="middle">vidro embaçado</text>
+<!-- 3 bolhas subindo -->
+<g transform="translate(106 12)">
+<use href="#fC25-vidro"/>
+<rect x="-7.7" y="7" width="15.4" height="22.7" rx="1.5" fill="#999"/>
+<g fill="#fff" stroke="#000" stroke-width="0.35">
+<circle cx="-4.5" cy="25" r="1.1"/><circle cx="-4" cy="19" r="0.9"/><circle cx="-4.8" cy="12" r="0.8"/>
+<circle cx="4.5" cy="23" r="1.1"/><circle cx="4" cy="15" r="0.9"/><circle cx="4.6" cy="10" r="0.7"/>
+</g>
+<use href="#fC25-x" transform="translate(0 16)"/>
+</g>
+<text x="106" y="49" font-size="3.4" text-anchor="middle">bolhas subindo</text>
+<!-- 4 escorrido seco -->
+<g transform="translate(148 12)">
+<use href="#fC25-vidro"/>
+<rect x="-7.7" y="7" width="15.4" height="22.7" rx="1.5" fill="#ddd"/>
+<path d="M-9 3.5H-10V9Q-10 11 -9.2 11.5Q-8.5 11 -8.5 9.5V6Q-8 5 -7.5 6V13Q-7.5 15 -6.8 15Q-6 15 -6 13V4z" fill="#000"/>
+<use href="#fC25-x" transform="translate(0 16)"/>
+</g>
+<text x="148" y="49" font-size="3.4" text-anchor="middle">escorrido seco</text>
+<text x="148" y="53" font-size="3.4" text-anchor="middle">na tampa</text>
+<path d="M4 58H166" stroke="#999" stroke-width="0.35" fill="none"/>
+<!-- dois sacos -->
+<text x="36" y="65" font-size="3.8" font-weight="bold" text-anchor="middle">De luvas, sem abrir: dois sacos</text>
+<path d="M16 74L13 114H59L56 74" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<path d="M21 78L19 110H53L51 78" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<g transform="translate(36 86) scale(0.7)">
+<use href="#fC25-vidro"/>
+<rect x="-7.7" y="7" width="15.4" height="22.7" rx="1.5" fill="#999"/>
+</g>
+<path d="M22 70Q20 80 27 91Q29.5 94 31 90.5L30 84L27 70z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M50 70Q52 80 45 91Q42.5 94 41 90.5L42 84L45 70z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M21.5 72H27.5M44.5 72H50.5" stroke="#000" stroke-width="0.4" fill="none"/>
+<g font-size="3.2">
+<text x="2" y="80">luvas</text>
+<path d="M11 79L21.5 77" stroke="#999" stroke-width="0.35" fill="none"/>
+<text x="62" y="82">pote</text>
+<text x="62" y="85.6">fechado</text>
+<path d="M61.5 84.5L42.5 96" stroke="#999" stroke-width="0.35" fill="none"/>
+<text x="62" y="98">1º saco</text>
+<path d="M61.5 97L52.5 100" stroke="#999" stroke-width="0.35" fill="none"/>
+<text x="62" y="110">2º saco</text>
+<path d="M61.5 109L57.5 108" stroke="#999" stroke-width="0.35" fill="none"/>
+</g>
+<path d="M80 62V116" stroke="#ddd" stroke-width="0.35" fill="none"/>
+<!-- colher e panela riscadas -->
+<g transform="translate(99 74)">
+<ellipse cx="-6" cy="0" rx="4.5" ry="3" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M-1.5 0H11" stroke="#000" stroke-width="1.2" fill="none"/>
+</g>
+<use href="#fC25-x" transform="translate(101 74) scale(0.7)"/>
+<g transform="translate(99 93)">
+<path d="M-8 -6H8V6Q8 8 6 8H-6Q-8 8 -8 6z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M-9 -6H9M8 -4H13" stroke="#000" stroke-width="0.8" fill="none"/>
+<use href="#fC25-x" transform="scale(0.9)"/>
+</g>
+<text x="100" y="107" font-size="3.6" font-weight="bold" text-anchor="middle">não prove,</text>
+<text x="100" y="111.5" font-size="3.6" font-weight="bold" text-anchor="middle">não ferva</text>
+<!-- quadro 192 -->
+<rect x="122" y="66" width="45" height="44" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="144.5" y="75" font-size="3.8" font-weight="bold" text-anchor="middle">Alguém passou mal?</text>
+<text x="144.5" y="88" font-size="10" font-weight="bold" text-anchor="middle">192 já,</text>
+<text x="144.5" y="97" font-size="3.4" text-anchor="middle">e guarde o pote fechado</text>
+<text x="144.5" y="101.5" font-size="3.4" text-anchor="middle">para a vigilância</text>
+</g>
+</svg>

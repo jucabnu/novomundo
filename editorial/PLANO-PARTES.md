@@ -11,7 +11,7 @@ Ordem por prioridade de vida.
    - F4 Fogo útil e seguro: fogão eficiente, cozinhar e ferver, CO em casa, queimada e incêndio (inclusive a lei)
    - Fontes: Corpos de Bombeiros, Defesa Civil, Ibama/PrevFogo, serviços florestais
 4. Abrigo (B1–B4): v0.1 em produção desde 2026-12-03 — B1 proteger a casa, B2 abrigo improvisado, B3 conforto térmico, B4 abrigo coletivo e reparos
-5. Alimento
+5. Alimento (C1–C4): v0.1 em produção desde 2026-12-03 — C1 estoque de emergência, C2 conservar sem geladeira, C3 horta em pouco espaço, C4 alimentação em crise
 6. Depois: Energia (E1–E3, v0.2 pronta), Química, Ferramentas, Comunicação, Ciência
 
 Nota editorial: a "regra dos 3" (3 h sem abrigo, 3 dias sem água, 3 semanas sem comida) é ditado popular, não entra como número na cartilha.

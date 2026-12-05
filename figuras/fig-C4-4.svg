@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="118mm" viewBox="0 0 170 118">
+<defs>
+<marker id="fC44-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<rect id="fC44-q" x="0" y="0" width="54" height="40" rx="2" fill="#fff" stroke="#999" stroke-width="0.4"/>
+<g id="fC44-rel"><rect x="-1.2" y="-7.6" width="2.4" height="1.6" fill="#000"/><circle r="6" fill="#fff" stroke="#000" stroke-width="0.6"/><path d="M0,-4.8 V-4 M4.8,0 H4 M0,4.8 V4 M-4.8,0 H-4" stroke="#000" stroke-width="0.4" fill="none"/><path d="M0,0 V-3.6 M0,0 L2.4,1.2" stroke="#000" stroke-width="0.6" fill="none" stroke-linecap="round"/></g>
+<path id="fC44-mao" d="M-4,0 V-8 Q-4,-11 -1.5,-11 H1.5 Q4,-11 4,-8 V0 Z M-4,-4 Q-7,-5 -6.5,-8 Q-5.5,-8.5 -4,-7" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path id="fC44-x" d="M-9,-9 L9,9 M9,-9 L-9,9" stroke="#000" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.3" text-anchor="middle" fill="#000">
+
+<!-- 1 maos -->
+<g transform="translate(2,2)">
+<use href="#fC44-q"/><circle cx="5" cy="5" r="3.2" fill="#000"/><text x="5" y="6.2" fill="#fff" font-weight="700">1</text>
+<path d="M18,7 H30 V10" fill="none" stroke="#000" stroke-width="1.2"/>
+<path d="M30,12 V15 M28.6,13 V16 M31.4,13 V16" stroke="#555" stroke-width="0.4" fill="none"/>
+<use href="#fC44-mao" transform="translate(25,30) rotate(15)"/>
+<use href="#fC44-mao" transform="translate(35,30) rotate(-15) scale(-1,1)"/>
+<text x="27" y="35">mãos lavadas,</text><text x="27" y="38.6">embaixo das unhas também</text>
+</g>
+
+<!-- 2 ferver -->
+<g transform="translate(58,2)">
+<use href="#fC44-q"/><circle cx="5" cy="5" r="3.2" fill="#000"/><text x="5" y="6.2" fill="#fff" font-weight="700">2</text>
+<rect x="8" y="8" width="24" height="19" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<g fill="#ddd" stroke="#555" stroke-width="0.4"><circle cx="14" cy="13" r="3.3"/><circle cx="26" cy="13" r="3.3"/><circle cx="14" cy="22" r="3.3"/><circle cx="26" cy="22" r="3.3"/></g>
+<circle cx="14" cy="13" r="4.4" fill="#555" stroke="#000" stroke-width="0.5"/>
+<path d="M14,8.6 V5.4" stroke="#000" stroke-width="1"/>
+<text x="20" y="30.4" font-size="2.9" fill="#555">frente</text>
+<use href="#fC44-rel" transform="translate(44,14)"/>
+<text x="44" y="25">5 min</text>
+<text x="27" y="35">ferver 5 min, bocas de trás</text><text x="27" y="38.6" font-weight="700">sem bebê no colo</text>
+</g>
+
+<!-- 3 po ate 15 min -->
+<g transform="translate(114,2)">
+<use href="#fC44-q"/><circle cx="5" cy="5" r="3.2" fill="#000"/><text x="5" y="6.2" fill="#fff" font-weight="700">3</text>
+<path d="M8,17 H28 V28 Q28,30 26,30 H10 Q8,30 8,28 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M8,19 H5 M28,19 H31" stroke="#000" stroke-width="0.8"/>
+<path d="M14,8 h6 v3 h-6 Z M20,9.5 h5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<g fill="#555"><circle cx="16" cy="13" r="0.4"/><circle cx="17.6" cy="14.4" r="0.4"/><circle cx="15.6" cy="15.4" r="0.4"/></g>
+<use href="#fC44-rel" transform="translate(42,14)"/>
+<text x="42" y="25">até 15 min</text>
+<text x="27" y="35">pó em até 15 min</text><text x="27" y="38.6">depois de parar de ferver</text>
+</g>
+
+<!-- 4 medida da lata -->
+<g transform="translate(2,45)">
+<use href="#fC44-q"/><circle cx="5" cy="5" r="3.2" fill="#000"/><text x="5" y="6.2" fill="#fff" font-weight="700">4</text>
+<path d="M10,9 V28 A8,2 0 0 0 26,28 V9" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<ellipse cx="18" cy="9" rx="8" ry="2" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<text x="18" y="15" font-size="2.9">fórmula</text><text x="18" y="18.2" font-size="2.9">infantil</text>
+<ellipse cx="18" cy="23.5" rx="5" ry="3" fill="#fff" stroke="#000" stroke-width="0.4" stroke-dasharray="1 0.8"/>
+<path d="M15.8,23 h3 v2 h-3 Z M18.8,23.8 h2.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<path d="M23,23.5 L35,19" stroke="#000" stroke-width="0.4" fill="none"/>
+<circle cx="42" cy="18" r="7" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M37.5,16.5 h5 v3.4 h-5 Z M42.5,17.8 h4" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<text x="27" y="35">medida da lata</text><text x="27" y="38.6">ou a do profissional</text>
+</g>
+
+<!-- 5 dorso da mao -->
+<g transform="translate(58,45)">
+<use href="#fC44-q"/><circle cx="5" cy="5" r="3.2" fill="#000"/><text x="5" y="6.2" fill="#fff" font-weight="700">5</text>
+<path d="M10,22 L33,21 Q40,21.5 42,24.5 Q40,27.5 33,28 L10,29 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M24,21.5 Q27,16.5 31,19.5 L32,21" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M33,23 H39 M33,25 H40 M33,27 H38" stroke="#999" stroke-width="0.35"/>
+<path d="M21,8 L28,7 L28.5,13 L22,14.5 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<g fill="#555"><ellipse cx="24" cy="16.5" rx="0.6" ry="0.9"/><ellipse cx="24" cy="19.3" rx="0.6" ry="0.9"/></g>
+<text x="27" y="35">gotas no dorso da mão:</text><text x="27" y="38.6" font-weight="700">morno</text>
+</g>
+
+<!-- 6 copo pequeno -->
+<g transform="translate(114,45)">
+<use href="#fC44-q"/><circle cx="5" cy="5" r="3.2" fill="#000"/><text x="5" y="6.2" fill="#fff" font-weight="700">6</text>
+<path d="M21,12 H33 L31.5,28 H22.5 Z" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<path d="M21.8,18 H32.2 L31.5,28 H22.5 Z" fill="#ddd" stroke="none"/>
+<text x="27" y="35" font-weight="700">copo pequeno</text>
+</g>
+
+<!-- riscados -->
+<g transform="translate(2,88)">
+<rect x="0" y="0" width="166" height="28" rx="2" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="22" y="13" font-size="3.6" font-weight="700">não use:</text>
+<g transform="translate(66,13)">
+<path d="M-2,-11 Q0,-13 2,-11 V-9 H-2 Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<rect x="-4" y="-9" width="8" height="2.4" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<rect x="-3.5" y="-6.6" width="7" height="15" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<use href="#fC44-x" transform="scale(0.9)"/>
+</g>
+<text x="66" y="26.6">mamadeira</text>
+<g transform="translate(118,13)">
+<path d="M-11,-8 V8 A11,2 0 0 0 11,8 V-8" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<ellipse cx="0" cy="-8" rx="11" ry="2" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<use href="#fC44-x" transform="scale(0.9)"/>
+<g font-size="3.3" font-weight="700" stroke="#fff" stroke-width="1.2" paint-order="stroke"><text x="0" y="-1">composto</text><text x="0" y="3">lácteo</text></g>
+</g>
+<text x="118" y="26.6">lata de composto lácteo</text>
+</g>
+</g>
+</svg>

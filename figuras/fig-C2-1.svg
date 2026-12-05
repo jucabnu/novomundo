@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<g id="fC21-vidro"><rect x="-6" y="-10" width="12" height="22" rx="2" fill="#fff" stroke="#000" stroke-width="0.5"/><rect x="-6.8" y="-13.5" width="13.6" height="3.5" rx="0.8" fill="#999" stroke="#000" stroke-width="0.4"/></g>
+<g id="fC21-x"><path d="M-6.5 -13 L6.5 12 M6.5 -13 L-6.5 12" fill="none" stroke="#000" stroke-width="0.9" stroke-linecap="round"/></g>
+</defs>
+<rect x="0" y="0" width="170" height="80" fill="#fff"/>
+<!-- titulos -->
+<text x="30" y="17" text-anchor="middle" font-size="4.2" font-weight="700" fill="#000">ÁCIDO</text>
+<text x="118" y="17" text-anchor="middle" font-size="4.2" font-weight="700" fill="#000">POUCO ÁCIDO: <tspan font-weight="400">conserva caseira, nunca</tspan></text>
+<!-- regua -->
+<rect x="4" y="20" width="162" height="4" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M14 20v2M24 20v2M34 20v2M44 20v2M54 20v2M72 20v2M82 20v2M92 20v2M102 20v2M112 20v2M122 20v2M132 20v2M142 20v2M152 20v2M162 20v2" fill="none" stroke="#000" stroke-width="0.35"/>
+<!-- linha pH -->
+<path d="M62 11 V78" fill="none" stroke="#000" stroke-width="0.6"/>
+<rect x="50" y="2" width="24" height="8" rx="1" fill="#000"/>
+<text x="62" y="7.6" text-anchor="middle" font-size="4.6" font-weight="700" fill="#fff">pH 4,6</text>
+<!-- lado acido: fruta -->
+<circle cx="18" cy="44" r="8" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M18 36 q0.5 -3 2 -4" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M19 35 q4 -4 7 -1 q-3 3 -7 1z" fill="#999" stroke="#000" stroke-width="0.35"/>
+<text x="18" y="64" text-anchor="middle" font-size="3.4" fill="#000">fruta</text>
+<!-- lado acido: geleia -->
+<g transform="translate(40 44)"><use href="#fC21-vidro"/><rect x="-5.5" y="-4" width="11" height="15.5" fill="#555"/><rect x="-4.5" y="0" width="9" height="5" fill="#fff" stroke="#000" stroke-width="0.3"/></g>
+<text x="40" y="64" text-anchor="middle" font-size="3.4" fill="#000">geleia</text>
+<!-- fronteira -->
+<circle cx="62" cy="36" r="5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M59.5 30.5 l2.5 1.5 l2.5 -1.5 M62 32 v-2" fill="none" stroke="#000" stroke-width="0.4"/>
+<text x="62" y="45" text-anchor="middle" font-size="3.2" fill="#000" stroke="#fff" stroke-width="1.2" paint-order="stroke">tomate</text>
+<path d="M62 47.5 q-5 3 -4 7 q1 3 4 3 q3 0 4 -3 q1 -4 -4 -7z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M62 47.5 v-1.5" fill="none" stroke="#000" stroke-width="0.5"/>
+<text x="62" y="62" text-anchor="middle" font-size="3.2" fill="#000" stroke="#fff" stroke-width="1.2" paint-order="stroke">figo</text>
+<rect x="48.5" y="66.5" width="27" height="7.5" rx="1" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<text x="62" y="71.5" text-anchor="middle" font-size="3.1" font-weight="700" fill="#000">fora desta versão</text>
+<!-- lado pouco acido: vidros -->
+<g transform="translate(82 44)"><use href="#fC21-vidro"/><path d="M-4 -3 l7 -1 l1 4 q-1 6 -6 6 q-3 -1 -3 -4z" fill="#555" stroke="#000" stroke-width="0.3"/><use href="#fC21-x"/></g>
+<g transform="translate(97 44)"><use href="#fC21-vidro"/><path d="M-4.5 1 q4 -5 7 0 l2.5 -2.5 v5 l-2.5 -2.5 q-3 5 -7 0z" fill="#999" stroke="#000" stroke-width="0.35"/><use href="#fC21-x"/></g>
+<g transform="translate(112 44)"><use href="#fC21-vidro"/><rect x="-5.5" y="-4" width="11" height="15.5" fill="#ddd"/><path d="M-5.5 -4 h11" stroke="#000" stroke-width="0.3" fill="none"/><use href="#fC21-x"/></g>
+<g transform="translate(127 44)"><use href="#fC21-vidro"/><rect x="-4" y="-7" width="3" height="17" fill="#ddd" stroke="#000" stroke-width="0.3"/><rect x="1" y="-7" width="3" height="17" fill="#ddd" stroke="#000" stroke-width="0.3"/><use href="#fC21-x"/></g>
+<g transform="translate(142 44)"><use href="#fC21-vidro"/><path d="M-1.5 -6 l3 0 l-1 15 h-1z" fill="#999" stroke="#000" stroke-width="0.3"/><path d="M0 -6 l-2 -3 M0 -6 l2 -3" fill="none" stroke="#000" stroke-width="0.35"/><use href="#fC21-x"/></g>
+<g transform="translate(157 44)"><use href="#fC21-vidro"/><circle cx="-2" cy="2" r="3" fill="#999" stroke="#000" stroke-width="0.3"/><circle cx="2.5" cy="6" r="3" fill="#999" stroke="#000" stroke-width="0.3"/><use href="#fC21-x"/></g>
+<g font-size="3.4" text-anchor="middle" fill="#000">
+<text x="82" y="64">carne</text><text x="97" y="64">peixe</text><text x="112" y="64">leite</text><text x="127" y="64">palmito</text><text x="142" y="64">legume</text><text x="157" y="64">pequi</text>
+</g>
+</svg>

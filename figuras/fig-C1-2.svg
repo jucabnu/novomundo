@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<marker id="fC12-seta" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#000" stroke="none"/></marker>
+<path id="fC12-mao" d="M0 0q1.5 -1.6 3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0" fill="none" stroke="#555" stroke-width="0.5"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<!-- rotulo ampliado (inventado) -->
+<path d="M5 13l2.5 -3l2.5 3l2.5 -3l2.5 3l2.5 -3l2.5 3l2.5 -3l2.5 3l2.5 -3l2.5 3l2.5 -3l2.5 3l2.5 -3l2.5 3l2.5 -3l2.5 3l2.5 -3l2.5 3l2.5 -3l2.5 3l2.5 -3l2.5 3l2.5 -3l2.5 3V76H5Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="11" y="18" width="40" height="3.5" fill="#999" stroke="none"/>
+<rect x="11" y="24" width="52" height="2" fill="#ddd" stroke="none"/>
+<rect x="11" y="28" width="46" height="2" fill="#ddd" stroke="none"/>
+<rect x="9" y="35" width="40" height="9" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="11.5" y="41.6" font-size="5" font-weight="700">VAL 03/2027</text>
+<text x="11.5" y="53.5" font-size="3.8">FAB 03/2026</text>
+<text x="11.5" y="64.5" font-size="3.8">LOTE</text>
+<rect x="23" y="61.6" width="20" height="3" fill="#999" stroke="none"/>
+<rect x="11" y="69" width="34" height="2" fill="#ddd" stroke="none"/>
+<!-- setas -->
+<g fill="none" stroke="#000" stroke-width="0.5" marker-end="url(#fC12-seta)">
+<path d="M76 39.5H52"/><path d="M76 52.2H46"/><path d="M76 63.2H46"/>
+</g>
+<g font-size="3.8">
+<text x="78" y="41" font-weight="700">é esta que vale</text>
+<text x="78" y="53.5">data de fabricação</text>
+<text x="78" y="64.5">número da produção</text>
+</g>
+<!-- pote com etiqueta escrita a mao -->
+<rect x="119" y="9" width="44" height="6" rx="1" fill="#555" stroke="#000" stroke-width="0.45"/>
+<path d="M118 15H164V72Q164 76 160 76H122Q118 76 118 72Z" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<path d="M120.5 18V70" fill="none" stroke="#ddd" stroke-width="1"/>
+<rect x="121" y="26" width="40" height="43" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<rect x="136" y="24" width="10" height="3.5" fill="#ddd" stroke="#999" stroke-width="0.3"/>
+<g font-size="3">
+<text x="123.5" y="33">nome do produto:</text>
+<text x="123.5" y="46">saiu da embalagem em:</text>
+<text x="123.5" y="59">validade depois de aberto:</text>
+</g>
+<use href="#fC12-mao" transform="translate(124 38.5)"/>
+<use href="#fC12-mao" transform="translate(124 51.5)"/>
+<use href="#fC12-mao" transform="translate(124 64.5)"/>
+<text x="141" y="6" font-size="3.4" fill="#555" text-anchor="middle">etiqueta escrita à mão</text>
+</g>
+</svg>

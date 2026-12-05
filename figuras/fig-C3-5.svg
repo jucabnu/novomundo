@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<marker id="fC35-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L6 3L0 6z" fill="#000"/></marker>
+<g id="fC35-luva">
+<path d="M3 -13L0.9 -0.6M-3 -13L-0.9 -0.6" stroke="#000" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+<rect x="-6" y="-24" width="12" height="13" rx="4" fill="#000"/>
+<path d="M3 -13L0.9 -0.6M-3 -13L-0.9 -0.6" stroke="#ddd" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<rect x="-5.5" y="-23.5" width="11" height="12" rx="3.5" fill="#ddd"/>
+<rect x="-6.5" y="-30" width="13" height="6" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M-4 -30V-24M-1.3 -30V-24M1.3 -30V-24M4 -30V-24" stroke="#999" stroke-width="0.35" fill="none"/>
+</g>
+<g id="fC35-lagarta" fill="#555" stroke="#000" stroke-width="0.3">
+<circle cx="0" cy="0" r="1.3"/><circle cx="2.2" cy="-0.6" r="1.3"/><circle cx="4.4" cy="-0.6" r="1.3"/><circle cx="6.6" cy="0" r="1.3"/><circle cx="8.8" cy="0.3" r="1.5"/>
+</g>
+<g id="fC35-lesma">
+<path d="M0 0C0-1.6 2-2.4 5-2.2C7-2 8.2-1.4 8.6-0.6L8.6 0z" fill="#999" stroke="#000" stroke-width="0.35"/>
+<path d="M7.6-1.6L8.8-3.6M8.2-1.2L9.8-2.8" stroke="#000" stroke-width="0.35" fill="none"/>
+</g>
+<path id="fC35-x" d="M-9-9L9 9M9-9L-9 9" stroke="#000" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.9" font-weight="bold" text-anchor="middle">
+<text x="28" y="6">Cate com a mão</text>
+<text x="114" y="6">Armadilha de pano para lesma</text>
+<text x="30" y="66">Planta doente</text>
+<text x="86" y="66">Armadilha que pega inseto</text>
+<text x="142" y="66">Nenhum veneno</text>
+</g>
+<g stroke="#999" stroke-width="0.35" fill="none"><path d="M57 3V58M3 61H167M60 64V117M113 64V117"/><path d="M114 12V56" stroke-dasharray="1 1"/></g>
+<!-- 1: lagarta -->
+<path d="M6 46C14 34 32 30 50 38C40 50 20 54 6 46z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M6 46C20 43 34 40 50 38M20 44L24 37M32 41L35 35M30 42L36 47M18 45L22 50" stroke="#000" stroke-width="0.35" fill="none"/>
+<path d="M6 46L2 50" stroke="#000" stroke-width="0.5" fill="none"/>
+<use href="#fC35-lagarta" x="34" y="44"/>
+<use href="#fC35-lagarta" transform="translate(19,31) rotate(15)"/>
+<use href="#fC35-luva" transform="translate(23.5,31.8) rotate(-20) scale(0.65)"/>
+<path d="M12 36V24" stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fC35-seta)"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3">
+<text x="30" y="20">luva</text>
+<text x="28" y="56" text-anchor="middle">tire a lagarta e ponha</text>
+<text x="28" y="60" text-anchor="middle" font-size="3" fill="#555">num saco fechado no lixo</text>
+</g>
+<!-- 2a: anoitecer -->
+<path d="M66 16A4 4 0 1 0 72 21A3.2 3.2 0 1 1 66 16z" fill="#999" stroke="#000" stroke-width="0.35"/>
+<path d="M60 44H112" stroke="#000" stroke-width="0.5" fill="none"/>
+<path d="M68 44L70 40.5H100L102 44z" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<path d="M74 42.2H96M78 41.2H92" stroke="#999" stroke-width="0.35" fill="none"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3" text-anchor="middle">
+<text x="92" y="20" font-weight="bold">ao anoitecer</text>
+<text x="85" y="50">pano ou estopa</text>
+<text x="85" y="54">molhado com leite,</text>
+<text x="85" y="58">no chão da horta</text>
+</g>
+<!-- 2b: de manha -->
+<circle cx="121" cy="17" r="2.6" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M121 12.4V11M121 21.6V23M116.4 17H115M125.6 17H127M117.7 13.7L116.7 12.7M124.3 13.7L125.3 12.7M117.7 20.3L116.7 21.3M124.3 20.3L125.3 21.3" stroke="#000" stroke-width="0.35" fill="none"/>
+<path d="M116 44H168" stroke="#000" stroke-width="0.5" fill="none"/>
+<path d="M118 44L120 40.5H138L144 33L147 35L144 44z" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<use href="#fC35-lesma" x="121" y="44"/>
+<use href="#fC35-lesma" x="131" y="44"/>
+<use href="#fC35-lesma" transform="translate(150,44) scale(-1,1)"/>
+<use href="#fC35-lesma" transform="translate(152,38) rotate(-10)"/>
+<use href="#fC35-luva" transform="translate(157,37) rotate(-8) scale(0.65)"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3" text-anchor="middle">
+<text x="140" y="20" font-weight="bold">de manhã</text>
+<text x="141" y="50">recolha as lesmas</text>
+<text x="141" y="54" font-weight="bold">só de luva</text>
+</g>
+<!-- 3: planta doente -->
+<path d="M4 104H36" stroke="#000" stroke-width="0.5" fill="none"/>
+<path d="M16 104V84" stroke="#000" stroke-width="0.5" fill="none"/>
+<g fill="#fff" stroke="#000" stroke-width="0.45">
+<path d="M16 96C12 93 7 95 5 100C9 101 14 100 16 96z"/>
+<path d="M16 92C20 88 26 90 28 95C24 97 18 96 16 92z"/>
+<path d="M16 86C13 81 8 82 6 85C8 89 13 89 16 86z"/>
+</g>
+<g fill="#555"><circle cx="10" cy="98" r="0.8"/><circle cx="12.4" cy="97" r="0.6"/><circle cx="21" cy="93" r="0.9"/><circle cx="24" cy="94" r="0.6"/><circle cx="10" cy="85.5" r="0.7"/></g>
+<path d="M30 88H39" stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fC35-seta)"/>
+<path d="M44 104C41 104 40 100 41 94C42 88 45 85 48 84L47 82H53L52 84C55 85 58 88 59 94C60 100 59 104 56 104z" fill="#999" stroke="#000" stroke-width="0.5"/>
+<path d="M46.5 81L50 83L53.5 81" stroke="#000" stroke-width="0.5" fill="none"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3" text-anchor="middle">
+<text x="17" y="76">mancha, folha</text>
+<text x="17" y="80">deformada</text>
+<text x="49" y="77" font-size="3.1">saco fechado</text>
+<text x="30" y="111" font-weight="bold">lixo fechado,</text>
+<text x="30" y="115" font-weight="bold">não no composto</text>
+</g>
+<!-- 4: armadilha -->
+<path d="M64 74H108" stroke="#000" stroke-width="0.6" fill="none"/>
+<path d="M86 74V80" stroke="#000" stroke-width="0.35" fill="none"/>
+<rect x="78" y="80" width="16" height="20" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<g fill="#000"><circle cx="81.5" cy="84" r="0.5"/><circle cx="88" cy="86" r="0.5"/><circle cx="84" cy="91" r="0.5"/><circle cx="90.5" cy="94" r="0.5"/><circle cx="82" cy="97" r="0.5"/></g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3" text-anchor="middle">
+<text x="96" y="80" text-anchor="start" font-size="3">perto</text>
+<text x="96" y="83.5" text-anchor="start" font-size="3">das plantas</text>
+<text x="86" y="116" font-weight="bold">amarela ou azul, com cola</text>
+</g>
+<!-- 5: riscados -->
+<g stroke="#000" stroke-width="0.5" fill="#fff">
+<path d="M122 84H130L131 87H121z"/>
+<path d="M121 87H131L132 104H120z"/>
+<path d="M122 84V80H131L134 81.5V83H130V84"/>
+<path d="M131 80.5L136 79.5" fill="none"/>
+</g>
+<path d="M150 104C146 96 147 84 156 76C164 84 165 96 158 104z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M154 108V82M154 94L150 90M154 98L159 93M154 88L158 84" stroke="#000" stroke-width="0.35" fill="none"/>
+<use href="#fC35-x" x="126" y="92"/>
+<use href="#fC35-x" x="155" y="92"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3" text-anchor="middle">
+<text x="126" y="111">borrifador</text>
+<text x="155" y="111">folha de fumo</text>
+<text x="142" y="116" font-size="3" fill="#555">nem comprado, nem feito em casa</text>
+</g>
+</svg>

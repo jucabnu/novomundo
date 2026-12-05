@@ -49,7 +49,7 @@ Ou seja: a água de beber é também a de cozinhar e a de lavar o corpo. E ela s
 A mesma portaria separa dois tipos de exigência:
 
 - o **padrão organoléptico** (o que os sentidos percebem: cor, gosto, cheiro), que afeta a aceitação da água, "mas que não necessariamente implicam risco à saúde" [Portaria GM/MS 888, 2021];
-- o **padrão microbiológico** (micróbios). A bactéria ***Escherichia coli*** (lê-se "esquerríquia cóli"), que vive no intestino e sai nas fezes, tem de estar **ausente em 100 mL** de água. A norma a usa como sinal de contaminação por fezes [Portaria GM/MS 888, 2021]. A OMS diz o mesmo [OMS, 2026].
+- o **padrão microbiológico** (micróbios). A bactéria ***Escherichia coli*** (lê-se "esquerríquia cóli"), que vive no intestino e sai nas fezes, tem de estar **ausente em 100 mL** de água. A norma e a OMS a usam como sinal de contaminação por fezes [Portaria GM/MS 888, 2021; OMS, 2026].
 
 **Ninguém enxerga, cheira ou prova uma *E. coli*.** Só um exame de laboratório, ou um kit de teste, mostra se ela está lá.
 
@@ -59,9 +59,9 @@ Para a OMS, micróbios (bactérias, vírus, protozoários e vermes) são **o ris
 
 ### 3.3 "Fonte boa" também não é garantia
 
-O programa da OMS e do UNICEF que mede o acesso à água no mundo (o JMP) chama de **fonte melhorada** a rede de água, o poço tubular, o poço escavado protegido, a nascente protegida e a água de chuva. Mas "melhorada" descreve **como a fonte foi construída**, não é um teste da água [JMP, s.d.].
+O programa da OMS e do UNICEF que mede o acesso à água (JMP) chama de **fonte melhorada** a rede de água, o poço tubular, o poço escavado protegido, a nascente protegida e a água de chuva. Mas "melhorada" descreve **como a fonte foi construída**, não é um teste da água [JMP, s.d.].
 
-E mesmo a água segura na fonte pode se contaminar **no caminho**: no balde, no galão, na caneca, na mão de quem pega [Sphere, 2018]. Por isso esta parte trata a fonte, o transporte e o armazenamento como partes do mesmo problema (Cap. A3).
+Mesmo a água segura na fonte pode se contaminar **no caminho**: no balde, no galão, na caneca, na mão de quem pega [Sphere, 2018]. Por isso esta parte trata a fonte, o transporte e o armazenamento como partes do mesmo problema (Cap. A3).
 
 ---
 
@@ -69,7 +69,7 @@ E mesmo a água segura na fonte pode se contaminar **no caminho**: no balde, no 
 
 ### 4.1 O caminho das fezes
 
-A maioria das doenças da água vem das **fezes** de uma pessoa ou de um animal doente, e o micróbio precisa chegar à boca de outra pessoa. Os manuais de ajuda humanitária desenham esse caminho num esquema chamado **diagrama F**, porque em inglês todas as vias começam com a letra F [Sphere, 2018]. Em português, as vias são:
+A maioria das doenças da água vem das **fezes** de uma pessoa ou de um animal doente, e o micróbio precisa chegar à boca de outra pessoa. Os manuais de ajuda humanitária desenham esse caminho num esquema chamado **diagrama F**, porque em inglês todas as vias começam com F [Sphere, 2018]. Em português, as vias são:
 
 | Via | Como o micróbio passa |
 |---|---|
@@ -337,9 +337,9 @@ Passo a passo: Cap. A2, seção 9, Parte 3B. Esta parte põe a **fervura** em pr
 
 - **Evite o contato** com a água e a lama da enchente. Se não tiver como evitar, use **botas e luvas de borracha**; na falta delas, **dois sacos plásticos** em cada pé e em cada mão [Ministério da Saúde, leptospirose, s.d.].
 - **Criança não nada nem brinca** na água da enchente [Ministério da Saúde, leptospirose, s.d.].
-- Na enchente, os canos de água costumam quebrar. Por isso a água **da torneira** também precisa ser tratada [Ministério da Saúde, leptospirose, s.d.] (Cap. A2, seção 9).
+- Os canos costumam quebrar na enchente: a água **da torneira** também precisa ser tratada [Ministério da Saúde, leptospirose, s.d.] (Cap. A2, seção 9).
 - **Lama em casa:** de luvas e botas, lave com **400 mL de hipoclorito a 2,5 % em 20 L de água** e deixe agir **15 minutos** [Ministério da Saúde, leptospirose, s.d.].
-- **Comida que tocou a água ou a lama da enchente vai para o lixo**, inclusive a embalada e a enlatada. **Nunca prove** para ver se está boa; na dúvida, jogue fora [MS, enchentes 2026]. Detalhes no Cap. A5.
+- **Comida que tocou a água ou a lama da enchente vai para o lixo**, inclusive a embalada e a enlatada. **Nunca prove** para ver se está boa; na dúvida, jogue fora [MS, enchentes 2026]. Detalhes no Cap. A5; geladeira parada: Cap. C1, Parte 7; horta alagada: Cap. C3, Parte 10.
 - **Ferida** feita na enchente ou na lama: lave logo com água tratada e sabão e procure o serviço de saúde para ver se precisa de vacina ou soro contra o tétano. Dificuldade para abrir a boca ou músculos duros nos dias seguintes: atendimento **com urgência** [MS, tétano s.d.].
 - **Poço e caixa-d'água atingidos pela enchente** precisam ser limpos e desinfetados antes de voltar a ser usados [Funasa, 2019; MS/SVS, 2016]. Ver Cap. A3, seção 9, Partes 7 e 9.
 - **Sinais de leptospirose** até 30 dias depois do contato: febre, falta de apetite, dor nos músculos (principalmente na batata da perna), dor de cabeça, enjoo e vômito. **Procure o serviço de saúde já** [MS, leptospirose FAQ 2026], conte do contato com a enchente e **não tome remédio por conta própria** [Ministério da Saúde, leptospirose, s.d.] (Cap. S4, Parte 4).
@@ -675,3 +675,9 @@ Conferi os números novos contra os dossiês `pesquisa/02-rodada2-*.md` e os de 
 - **Monóxido (decisão 4 da Parte de Abrigo, `editorial/B-INDICE.md`):** a seção 9.8 passou a ter a frase única dos Caps. S3, F4 (seção 8) e B3: "Na suspeita: **192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha)". A nota de Limitações ("por isso o texto só diz 'ligue 192'") foi ajustada: a retirada para o ar livre segue sem fonte e fica como requisito. Fica superado o item "Leve todos para o ar livre… fica só 'ligue 192'" do registro acima.
 - **Para caber no teto:** saiu das Limitações a frase "Ferver com lenha fora de casa é regra desta cartilha; a OMS só fala em ventilação e combustível limpo", que repetia a seção 9.8 (onde a regra já está marcada como regra desta cartilha, com a OMS). Também saiu "as demais são dos Estados Unidos" da mesma nota.
 - **Contagem:** **5.984** palavras (`contar_palavras.py`).
+
+**Parte de Alimento (mesmo dia):**
+
+- **Seção 9.6, comida da enchente:** "Detalhes no Cap. A5" virou "Detalhes no Cap. A5; geladeira parada: Cap. C1, Parte 7; horta alagada: Cap. C3, Parte 10" (remissão inversa pedida no fechamento da Parte C).
+- **Para pagar:** 9.6, "Na enchente, os canos de água costumam quebrar. Por isso a água da torneira" → "Os canos costumam quebrar na enchente: a água da torneira"; 3.1, "A OMS diz o mesmo" juntado à frase anterior ("A norma e a OMS a usam como sinal..."); 3.3, "no mundo (o JMP)" → "(JMP)" e "E mesmo" → "Mesmo"; 4.1, "com a letra F" → "com F". Nenhuma instrução ou aviso saiu.
+- **Contagem:** **5.984** (sem mudança).

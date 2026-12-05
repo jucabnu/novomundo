@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="115mm" viewBox="0 0 170 115">
+<defs>
+<marker id="fC45-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.3" text-anchor="middle" fill="#000">
+
+<text x="52" y="5" font-size="3.6" font-weight="700">olhe o corpo</text>
+
+<g transform="translate(0,7)">
+<!-- contorno esquematico, sem rosto -->
+<g fill="#fff" stroke="#000" stroke-width="0.5" transform="translate(7,0)">
+<rect x="27" y="26" width="5" height="30" rx="2.5"/>
+<rect x="58" y="26" width="5" height="30" rx="2.5"/>
+<rect x="34" y="55" width="10" height="28" rx="3"/>
+<rect x="46" y="55" width="10" height="28" rx="3"/>
+<path d="M35,24 H55 Q58,24 58,27 L57,59 H33 L32,27 Q32,24 35,24 Z"/>
+<rect x="42.5" y="19" width="5" height="6"/>
+<ellipse cx="45" cy="13" rx="6" ry="7.5"/>
+<ellipse cx="39" cy="84.5" rx="5.5" ry="2.2"/>
+<ellipse cx="51" cy="84.5" rx="5.5" ry="2.2"/>
+</g>
+<!-- zonas a olhar -->
+<g fill="none" stroke="#555" stroke-width="0.45" stroke-dasharray="1.2 0.9">
+<ellipse cx="52" cy="13" rx="8.5" ry="10"/>
+<ellipse cx="52" cy="63" rx="14" ry="8"/>
+<ellipse cx="52" cy="84.5" rx="15" ry="4.5"/>
+</g>
+<path d="M48,12 h3 M53,12 h3" stroke="#555" stroke-width="0.6" fill="none"/>
+
+<!-- setas e rotulos -->
+<g fill="none" stroke="#000" stroke-width="0.4" marker-end="url(#fC45-seta)">
+<path d="M28,12 H42.8"/>
+<path d="M76,7 H62 L55.5,10.8"/>
+<path d="M28,62 H37.5"/>
+<path d="M76,84.5 H67.5"/>
+</g>
+<g text-anchor="end">
+<text x="26.5" y="11">rosto:</text><text x="26.5" y="14.6" font-weight="700">inchado</text><text x="26.5" y="18.2" font-weight="700">ou pálido</text>
+<text x="26.5" y="57.4">nádegas e</text><text x="26.5" y="61">parte de dentro</text><text x="26.5" y="64.6">das coxas:</text><text x="26.5" y="68.2" font-weight="700">magreza</text><text x="26.5" y="71.8" font-weight="700">muito grande</text>
+</g>
+<g text-anchor="start">
+<text x="77.5" y="6">olhos:</text><text x="77.5" y="9.6" font-weight="700">encovados</text>
+<text x="77.5" y="83.4">os dois pés:</text><text x="77.5" y="87" font-weight="700">inchados</text>
+</g>
+
+</g>
+<line x1="105" y1="3" x2="105" y2="98" stroke="#999" stroke-width="0.35"/>
+
+<!-- adulto em silhueta com crianca no colo -->
+<text x="137" y="5" font-size="3.6" font-weight="700">veja como está</text>
+<rect x="121" y="62" width="11" height="17.3" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<line x1="110" y1="79.3" x2="166" y2="79.3" stroke="#000" stroke-width="0.5"/>
+<g fill="none" stroke="#555" stroke-linecap="round" stroke-linejoin="round">
+<path d="M127,61 L128,43" stroke-width="7.5"/>
+<path d="M127,61 L139,61 L139,78" stroke-width="5"/>
+<path d="M139,78 L142.5,78" stroke-width="3.2"/>
+</g>
+<circle cx="129.5" cy="35.5" r="4.4" fill="#555"/>
+<path d="M128.5,45 L131.5,57.5 L147,58" fill="none" stroke="#555" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="139" cy="54.6" rx="7.5" ry="2.8" fill="#999" stroke="#000" stroke-width="0.4"/>
+<circle cx="148.3" cy="53.4" r="2.7" fill="#999" stroke="#000" stroke-width="0.4"/>
+
+<text x="137" y="87">mole, parada, fria, não bebe:</text>
+<g transform="translate(130,92.5)">
+<path d="M-6,-1.6 Q-6,-3 -4.6,-3 H-2.6 L-2,0 L-3.4,0.8 Q-2.2,3.2 0.2,4.4 L1,3 L4,3.6 V5.6 Q4,7 2.6,7 Q-6,6 -6,-1.6 Z" fill="#000"/>
+</g>
+<text x="142" y="98" font-size="7.5" font-weight="700">192</text>
+
+<!-- rodape -->
+<rect x="2" y="102" width="166" height="11" rx="2" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="85" y="109" font-size="3.8">Não trate em casa: serviço de saúde <tspan font-weight="700">já</tspan>.</text>
+</g>
+</svg>

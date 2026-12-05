@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="115mm" viewBox="0 0 170 115">
+<defs>
+<path id="fC43-x" d="M-9,-9 L9,9 M9,-9 L-9,9" stroke="#000" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.4" text-anchor="middle" fill="#000">
+
+<!-- sol ao fundo -->
+<g stroke="#000" stroke-width="0.45">
+<circle cx="69" cy="12" r="4.5" fill="#fff"/>
+<path d="M69,4.5 L69,2 M69,19.5 L69,22 M61.5,12 L59,12 M76.5,12 L79,12 M63.7,6.7 L61.9,4.9 M74.3,6.7 L76.1,4.9 M63.7,17.3 L61.9,19.1 M74.3,17.3 L76.1,19.1" fill="none"/>
+</g>
+
+<!-- sombra: toldo -->
+<path d="M4,92 L56,92 L56,96 L4,96 Z" fill="#ddd" stroke="none"/>
+<g stroke="#000" stroke-width="0.5" fill="none">
+<path d="M2,32 L58,26 L58,29 L2,35 Z" fill="#999"/>
+<path d="M7,34.5 L7,92 M53,29.5 L53,92"/>
+</g>
+<line x1="0" y1="92.3" x2="80" y2="92.3" stroke="#000" stroke-width="0.5"/>
+
+<!-- mae sentada amamentando (silhueta) -->
+<rect x="22" y="79" width="12" height="13.3" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<g fill="none" stroke="#555" stroke-linecap="round" stroke-linejoin="round">
+<path d="M28,78 L29,61" stroke-width="7.5"/>
+<path d="M28,78 L39,78 L39,91" stroke-width="5"/>
+<path d="M39,91 L42.5,91" stroke-width="3.2"/>
+</g>
+<circle cx="30.5" cy="53.5" r="4.4" fill="#555"/>
+<!-- braco por baixo, bebe ao peito, sem detalhe -->
+<path d="M29.5,62 L31.5,71.5 L43,70.5" fill="none" stroke="#555" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="38.5" cy="67.4" rx="6.8" ry="3" transform="rotate(8 38.5 67.4)" fill="#999" stroke="#000" stroke-width="0.4"/>
+<circle cx="33.6" cy="65.4" r="2.6" fill="#999" stroke="#000" stroke-width="0.4"/>
+
+<text x="30" y="102.5" font-weight="bold">no calor, mais vezes no peito</text>
+
+<line x1="82" y1="6" x2="82" y2="104" stroke="#999" stroke-width="0.35"/>
+
+<!-- objetos riscados -->
+<text x="126" y="11" font-weight="bold">antes dos 6 meses, nada disso:</text>
+<g stroke="#000" stroke-width="0.5">
+
+<!-- copo de agua -->
+<g transform="translate(100,38)">
+<path d="M-5,-9 L5,-9 L4,9 L-4,9 Z" fill="#fff"/>
+<path d="M-4.6,-3 L4.6,-3 L4,9 L-4,9 Z" fill="#ddd" stroke="none"/>
+<path d="M-4.6,-3 L4.6,-3" fill="none" stroke-width="0.35"/>
+<use href="#fC43-x"/></g>
+
+<!-- xicara de cha -->
+<g transform="translate(126,38)">
+<path d="M-6,-4 L6,-4 Q6,6 0,6 Q-6,6 -6,-4 Z" fill="#fff"/>
+<path d="M6,-2 Q10,-2 9.5,1.5 Q9,4 5.2,3" fill="none"/>
+<ellipse cx="0" cy="7.4" rx="9" ry="1.4" fill="#fff"/>
+<path d="M-2,-4 L-3,-9" fill="none" stroke-width="0.35"/>
+<rect x="-4.6" y="-11.6" width="3.2" height="2.8" fill="#fff" stroke-width="0.35"/>
+<use href="#fC43-x"/></g>
+
+<!-- coco -->
+<g transform="translate(152,39)">
+<path d="M-7,1 Q-7,-8 0,-8.5 Q7,-8 7,1 Q6.5,8 0,8.5 Q-6.5,8 -7,1 Z" fill="#999"/>
+<ellipse cx="0" cy="-7" rx="2.4" ry="1" fill="#fff" stroke-width="0.35"/>
+<path d="M1,-7 L4,-13" fill="none" stroke-width="0.7"/>
+<use href="#fC43-x"/></g>
+
+<!-- mamadeira -->
+<g transform="translate(100,74)">
+<path d="M-4,-4 L4,-4 L4,9.5 Q4,10.5 3,10.5 L-3,10.5 Q-4,10.5 -4,9.5 Z" fill="#fff"/>
+<rect x="-4.6" y="-6.5" width="9.2" height="2.5" fill="#999"/>
+<path d="M-2,-6.5 Q-2.2,-10 -0.9,-10.6 Q0,-12.2 0.9,-10.6 Q2.2,-10 2,-6.5 Z" fill="#ddd"/>
+<path d="M-4,0 L-2,0 M-4,3 L-2,3 M-4,6 L-2,6" fill="none" stroke-width="0.35"/>
+<use href="#fC43-x"/></g>
+
+<!-- caixa de leite -->
+<g transform="translate(126,74)">
+<path d="M-5,-5 L5,-5 L5,10 L-5,10 Z" fill="#fff"/>
+<path d="M-5,-5 L-3,-10 L3,-10 L5,-5 M-3,-10 L-3,-11.5 L3,-11.5 L3,-10" fill="#fff"/>
+<path d="M-3.4,0 L3.4,0 M-3.4,2.5 L3.4,2.5" fill="none" stroke="#999" stroke-width="0.7"/>
+<use href="#fC43-x"/></g>
+
+<!-- pote de papinha -->
+<g transform="translate(152,75)">
+<path d="M-5.5,-3 L5.5,-3 L5.5,7 Q5.5,8.5 4,8.5 L-4,8.5 Q-5.5,8.5 -5.5,7 Z" fill="#fff"/>
+<rect x="-6" y="-6" width="12" height="3" rx="0.6" fill="#555"/>
+<path d="M-5.5,1 L5.5,1 L5.5,7 Q5.5,8.5 4,8.5 L-4,8.5 Q-5.5,8.5 -5.5,7 Z" fill="#ddd" stroke="none"/>
+<use href="#fC43-x"/></g>
+</g>
+
+<text x="100" y="54.5">copo de água</text>
+<text x="126" y="54.5">chá</text>
+<text x="152" y="54.5">água de coco</text>
+<text x="100" y="91">mamadeira</text>
+<text x="126" y="91">caixa de leite</text>
+<text x="152" y="91">papinha</text>
+
+<text x="2" y="111" text-anchor="start" font-size="3" fill="#555">Diarreia: soro de envelope, Cap. A5, Parte 5.</text>
+</g>
+</svg>

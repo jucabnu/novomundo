@@ -265,7 +265,7 @@ A OMS resume a segurança da comida em cinco chaves [OMS, 2006] (Fig. A5.4). O M
     - Vão para o lixo também potes, garrafas, vidros, caixinhas "longa vida" e alimentos ensacados que tocaram a água, **abertos ou fechados**. Mesmo que pareçam secos, a água da enchente pode ter entrado pelas tampas [Ministério da Saúde, 2026b].
     - Jogue fora **bicos de mamadeira, chupetas e tábuas de madeira** que tocaram a água, e **fórmula infantil** em caixa de papelão [CDC, 2025].
     - Panelas, pratos e talheres atingidos: lave e desinfete como os recipientes de água (Cap. A3, seção 9, Parte 6) [SES-GO, s.d.].
-    - **Geladeira sem energia:** mantenha a porta **fechada**. A comida da geladeira fica segura por até **4 horas**; a do freezer cheio, por **48 horas**; a do freezer pela metade, por **24 horas**. Passou disso, jogue fora os perecíveis [CDC, 2025; FDA, 2024].
+    - **Geladeira sem energia:** mantenha a porta **fechada**. A comida da geladeira fica segura por até **4 horas**; a do freezer cheio, por **48 horas**; a do freezer pela metade, por **24 horas**. Passou disso, jogue fora os perecíveis [CDC, 2025; FDA, 2024]. Plano para a geladeira parada: Cap. C1, Parte 7; guardar comida sem geladeira: Cap. C2.
     - *Nota: o CDC, a FDA e a Secretaria de Saúde de Goiás admitem aproveitar latas e embalagens fechadas que tocaram a enchente, depois de lavar e desinfetar por fora [CDC, 2025; FDA, 2024; SES-GO, 2014]. Esta cartilha segue a orientação mais cautelosa, do Ministério da Saúde: jogar fora.*
 
 ### Parte 4 — Diarreia em casa: observar e decidir
@@ -309,6 +309,8 @@ Para cada pergunta, veja em que grupo a pessoa fica: **A** (sem desidratação),
 1. **Envelope de SRO** do SUS ou da farmácia.
 2. **Só se não houver envelope:** soro caseiro **com a colher-medida, em 200 mL**.
 3. **Nunca:** soro com colher de cozinha, colher de café, tampinha, pitada ou punhado.
+
+> **⚠ Antes do soro.** **Criança com sinais de desnutrição** (Cap. C4, Parte 6): o soro é **decisão do serviço de saúde**; leve **já** ou ligue **192** [Ministério da Saúde, 2005].
 
 > **⚠ Antes dos passos 19 a 25.** **Bebê que só mama no peito:** continue o peito; o único outro líquido é o **SRO de envelope** [Ministério da Saúde, 2026]. **Sem envelope, leve ao serviço de saúde**; não use soro caseiro [Pastoral da Criança, s.d.b] nem os líquidos do passo 26. Lave as mãos (Parte 1) [Pastoral da Criança, s.d.]. Use **só água tratada** como no Cap. A2, seção 9, Parte 3: **filtrar ou coar não basta**, é preciso também clorar com o hipoclorito 2,5 % ou ferver [Ministério da Saúde, 2023]. Se a água foi fervida, espere esfriar [Pastoral da Criança, s.d.]. **Meça a água com exatidão.** Se não sabe o volume do seu recipiente, **não prepare**. Se o rótulo do envelope está ilegível, **não use esse envelope**: o volume errado muda a concentração (requisito desta cartilha). **Colher-medida:** mesmo com ela, 7 em cada 10 soros de um estudo saíram com sal em nível perigoso [Carmo et al., 2012]: medida **rasa** e copo de **200 mL exato**, sempre.
 
@@ -503,6 +505,9 @@ Formato: autor ou instituição; título; data; URL; chave de citação. Todas f
 - Carmo, G. M. I. et al. *Concentração de sódio e glicose em soro de reidratação oral preparado por Agentes Comunitários de Saúde*. Ciência & Saúde Coletiva, 17(2):445-452, 2012. https://www.redalyc.org/pdf/630/63020718017.pdf — [Carmo et al., 2012]
 - Carvalho, F. M. et al. *A baixa qualidade do soro caseiro em Salvador, Brasil*. Cadernos de Saúde Pública, 7(3):363-369, set. 1991. DOI 10.1590/S0102-311X1991000300006. https://www.scielo.br/j/csp/a/VBxzYJRZLh8QNLQJ9SwJMvd/abstract/?lang=en (CC BY 4.0) — [Carvalho et al., 1991]
 
+**Desnutrição**
+- Ministério da Saúde, com OPAS/OMS e SBP. *Manual de atendimento da criança com desnutrição grave em nível hospitalar*. Brasília, 2005, p. 51. https://bvsms.saude.gov.br/bvs/publicacoes/manual_desnutricao_criancas.pdf (via Cap. C4, [MS-DESNUT]; só base de fatos) — [Ministério da Saúde, 2005]
+
 **Emergência**
 - Ministério da Saúde. *SAMU 192*. s.d. https://www.gov.br/saude/pt-br/composicao/saes/samu-192 (via Cap. E1) — [Ministério da Saúde, s.d.a]
 - Números do Corpo de Bombeiros, do CIATox e do Disque-Intoxicação: ver Cap. E1, seção 9.1, e as fontes listadas lá.
@@ -676,3 +681,11 @@ No texto ao leitor, "este manual", "deste manual" e "neste manual" viraram "esta
 
 ### Ajuste vindo da Parte de Saúde (2026-12-02)
 - Monóxido de carbono: acrescentada a fonte brasileira (MS, guia 2025, p. 151: não aquecer com carvão, manter ventilação); Limitações e Pendências ajustadas. Contagem: 5.683.
+
+### Decisões do autor 2026-12-03
+
+Respostas do autor às decisões pendentes da Parte de Alimento (`editorial/C-INDICE.md`, seção 5).
+
+- **Decisão 1:** na Parte 5, entre a "ordem segura" e o aviso antes dos passos 19 a 25, novo aviso: "Antes do soro. Criança com sinais de desnutrição (Cap. C4, Parte 6): o soro é decisão do serviço de saúde; leve já ou ligue 192 [Ministério da Saúde, 2005]". Fonte nova na seção 16, bloco "Desnutrição": manual da desnutrição grave do MS, p. 51 (a mesma [MS-DESNUT] do Cap. C4).
+- **Remissão inversa (passo 16, geladeira sem energia):** "Plano para a geladeira parada: Cap. C1, Parte 7; guardar comida sem geladeira: Cap. C2." Sem repetir conteúdo.
+- **Contagem:** **5.723** (era 5.683); abaixo do teto, nada cortado.

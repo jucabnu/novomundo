@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<pattern id="fC26-grao" width="2" height="2" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#ddd"/><circle cx="1" cy="1" r="0.6" fill="#555"/></pattern>
+<path id="fC26-corpo" d="M-7 0V-24Q-7 -30 -2.5 -33V-36H2.5V-33Q7 -30 7 -24V0z"/>
+<g id="fC26-cheia">
+<use href="#fC26-corpo" fill="url(#fC26-grao)"/>
+<use href="#fC26-corpo" fill="none" stroke="#000" stroke-width="0.5"/>
+<rect x="-3" y="-40" width="6" height="4" fill="#555" stroke="#000" stroke-width="0.4"/>
+<rect x="-3.6" y="-38.6" width="7.2" height="2.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+</g>
+<path id="fC26-x" d="M-10 -10L10 10M10 -10L-10 10" stroke="#000" stroke-width="1.4" fill="none"/>
+</defs>
+<rect x="0" y="0" width="170" height="80" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<!-- 1 garrafa cheia -->
+<text x="30" y="6" font-size="3.8" font-weight="bold" text-anchor="middle">Cheia até a boca</text>
+<g transform="translate(24 66) scale(1.4)">
+<use href="#fC26-cheia"/>
+<path d="M13 -24Q15 -24 15 -21V-8Q15 -5 12 -5H8V-24z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<g fill="#999" stroke="#000" stroke-width="0.35">
+<rect x="-5" y="-22.5" width="14" height="3.2" rx="1.6"/>
+<rect x="-5.5" y="-18.8" width="14.5" height="3.2" rx="1.6"/>
+<rect x="-5.5" y="-15.1" width="14.5" height="3.2" rx="1.6"/>
+<rect x="-5" y="-11.4" width="14" height="3.2" rx="1.6"/>
+</g>
+</g>
+<g font-size="3.2">
+<path d="M28.5 13.5L40 13" stroke="#999" stroke-width="0.35" fill="none"/>
+<text x="41" y="12">fita crepe</text>
+<text x="41" y="15.6">na tampa</text>
+<text x="46" y="38">apertada,</text>
+<text x="46" y="41.6">não cede</text>
+<text x="24" y="74" text-anchor="middle">sem espaço de ar</text>
+</g>
+<path d="M60 4V76" stroke="#999" stroke-width="0.35" fill="none"/>
+<!-- 2 estrado -->
+<text x="91" y="6" font-size="3.8" font-weight="bold" text-anchor="middle">Fora do chão</text>
+<use href="#fC26-cheia" transform="translate(73 58) scale(0.9)"/>
+<use href="#fC26-cheia" transform="translate(88 58) scale(0.9)"/>
+<use href="#fC26-cheia" transform="translate(134 50.7) rotate(-90) scale(0.9)"/>
+<use href="#fC26-cheia" transform="translate(134 38.1) rotate(-90) scale(0.9)"/>
+<g fill="#fff" stroke="#000" stroke-width="0.45">
+<rect x="64" y="58" width="72" height="2.4"/>
+<rect x="66" y="60.4" width="5" height="4"/>
+<rect x="97.5" y="60.4" width="5" height="4"/>
+<rect x="129" y="60.4" width="5" height="4"/>
+<rect x="64" y="64.4" width="72" height="2.4"/>
+</g>
+<path d="M62 67H138" stroke="#000" stroke-width="0.6" fill="none"/>
+<text x="100" y="73" font-size="3.2" text-anchor="middle">estrado, em lugar seco</text>
+<path d="M141 4V76" stroke="#999" stroke-width="0.35" fill="none"/>
+<!-- 3 meio vazia -->
+<text x="155" y="6" font-size="3.8" font-weight="bold" text-anchor="middle">Meio vazia</text>
+<g transform="translate(155 60) scale(1.1)">
+<use href="#fC26-corpo" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="-6.7" y="-14" width="13.4" height="13.7" fill="url(#fC26-grao)"/>
+<path d="M-7 -14H7" stroke="#000" stroke-width="0.35" fill="none"/>
+<rect x="-3" y="-40" width="6" height="4" fill="#555" stroke="#000" stroke-width="0.4"/>
+</g>
+<use href="#fC26-x" transform="translate(155 40) scale(0.9)"/>
+<text x="155" y="68" font-size="3.2" text-anchor="middle">ar dentro:</text>
+<text x="155" y="71.6" font-size="3.2" text-anchor="middle">o caruncho</text>
+<text x="155" y="75.2" font-size="3.2" text-anchor="middle">vinga</text>
+</g>
+</svg>

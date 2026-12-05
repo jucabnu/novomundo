@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="116mm" viewBox="0 0 170 116">
+<defs>
+<marker id="fC46-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<rect id="fC46-q" x="0" y="0" width="54" height="76" rx="2" fill="#fff" stroke="#999" stroke-width="0.4"/>
+<g id="fC46-folha"><path d="M0,0 Q6,-5 14,0 Q6,5 0,0 Z" fill="#fff" stroke="#000" stroke-width="0.45"/><path d="M0,0 H12 M0,0 H-3" fill="none" stroke="#000" stroke-width="0.35"/></g>
+<g id="fC46-luva"><rect x="-4.6" y="0" width="9.2" height="4" fill="#fff" stroke="#000" stroke-width="0.45"/><path d="M-4,0 V-9 Q-4,-13 0,-13 Q4,-13 4,-9 V0 Z M-4,-4.5 Q-7.5,-5.5 -7,-9.5 Q-6,-10.5 -4,-8.5" fill="#ddd" stroke="#000" stroke-width="0.45"/><path d="M-1.3,-12.6 V-8.5 M1.3,-12.6 V-8.5" fill="none" stroke="#555" stroke-width="0.35"/></g>
+<g id="fC46-tel"><path d="M-6,-1.6 Q-6,-3 -4.6,-3 H-2.6 L-2,0 L-3.4,0.8 Q-2.2,3.2 0.2,4.4 L1,3 L4,3.6 V5.6 Q4,7 2.6,7 Q-6,6 -6,-1.6 Z" fill="#000"/></g>
+<path id="fC46-x" d="M-12,-12 L12,12 M12,-12 L-12,12" stroke="#000" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.4" text-anchor="middle" fill="#000">
+
+<!-- 1 taioba: panela tampada -->
+<g transform="translate(2,2)">
+<use href="#fC46-q"/>
+<use href="#fC46-folha" transform="translate(6,14) rotate(15)"/>
+<path d="M21,15 Q26,17 26,24" fill="none" stroke="#000" stroke-width="0.4" marker-end="url(#fC46-seta)"/>
+<path d="M34,22 q-1.5,-2.5 0,-5 q1.5,-2.5 0,-5 M39,22 q-1.5,-2.5 0,-5 q1.5,-2.5 0,-5" fill="none" stroke="#999" stroke-width="0.45"/>
+<path d="M12,34 H42 V50 Q42,54 38,54 H16 Q12,54 12,50 Z" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<path d="M12,38 H8 M42,38 H46" stroke="#000" stroke-width="1.2" fill="none"/>
+<path d="M10.5,34 Q27,26 43.5,34 Z" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<rect x="25.5" y="27.6" width="3" height="2" fill="#000"/>
+<text x="27" y="63">taioba:</text>
+<text x="27" y="67.2" font-weight="700">só cozida,</text>
+<text x="27" y="71.4" font-weight="700">só folha nova</text>
+</g>
+
+<!-- 2 ora-pro-nobis: de luva -->
+<g transform="translate(58,2)">
+<use href="#fC46-q"/>
+<path d="M18,56 Q21,34 37,12" fill="none" stroke="#000" stroke-width="0.8"/>
+<use href="#fC46-folha" transform="translate(21,38) rotate(-30)"/>
+<use href="#fC46-folha" transform="translate(23,33) rotate(200)"/>
+<use href="#fC46-folha" transform="translate(30,22) rotate(-20)"/>
+<use href="#fC46-folha" transform="translate(32,19) rotate(210)"/>
+<path d="M19.6,45 l-2,-1 M20.4,43 l2,-0.6 M24.5,30 l-2,-1 M26,28 l2,-0.2 M33.6,17 l-1.8,-1.2 M35,15.2 l2,0" fill="none" stroke="#000" stroke-width="0.4"/>
+<use href="#fC46-luva" transform="translate(18,57) rotate(8)"/>
+<use href="#fC46-luva" transform="translate(38.5,33) rotate(-40) scale(-1,1)"/>
+<text x="27" y="65.2">ora-pro-nóbis:</text>
+<text x="27" y="69.4" font-weight="700">de luva</text>
+</g>
+
+<!-- 3 nao conhece: riscada -->
+<g transform="translate(114,2)">
+<use href="#fC46-q"/>
+<path d="M14,52 H40" stroke="#000" stroke-width="0.5" fill="none"/>
+<path d="M27,52 V16" stroke="#000" stroke-width="0.6" fill="none"/>
+<use href="#fC46-folha" transform="translate(27,42) rotate(-25)"/>
+<use href="#fC46-folha" transform="translate(27,36) rotate(205)"/>
+<use href="#fC46-folha" transform="translate(27,28) rotate(-35)"/>
+<use href="#fC46-folha" transform="translate(27,22) rotate(215)"/>
+<text x="45" y="17" font-size="11" font-weight="700" stroke="#fff" stroke-width="1" paint-order="stroke">?</text>
+<use href="#fC46-x" transform="translate(27,34)"/>
+<text x="27" y="65.2">não conhece?</text>
+<text x="27" y="69.4" font-weight="700">não come</text>
+</g>
+
+<!-- telefones -->
+<g transform="translate(2,82)">
+<rect x="0" y="0" width="166" height="32" rx="2" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="83" y="7" font-weight="700">passou mal depois de comer planta? pare e ligue:</text>
+<line x1="83" y1="11" x2="83" y2="29" stroke="#999" stroke-width="0.35"/>
+<use href="#fC46-tel" transform="translate(16,15.5)"/>
+<text x="46" y="21" font-size="6.5" font-weight="700">0800 722 6001</text>
+<text x="46" y="27.4">(CIATox)</text>
+<use href="#fC46-tel" transform="translate(107,15.5)"/>
+<text x="126" y="21" font-size="6.5" font-weight="700">192</text>
+<text x="126" y="27.4">desmaio, convulsão, falta de ar</text>
+</g>
+</g>
+</svg>

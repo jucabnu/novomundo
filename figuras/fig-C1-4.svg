@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<marker id="fC14-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="2.8" markerHeight="2.8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<g id="fC14-lata" stroke="#000" stroke-width="0.45">
+<rect x="0" y="0" width="17" height="21" rx="1" fill="#fff"/>
+<path d="M0,2.2 H17 M0,18.8 H17" fill="none" stroke-width="0.35"/>
+</g>
+<g id="fC14-pote" stroke="#000" stroke-width="0.45">
+<rect x="0" y="4" width="17" height="17" rx="2.5" fill="#fff"/>
+<rect x="1.5" y="0" width="14" height="4.2" rx="0.6" fill="#999"/>
+<path d="M4,0.4 V3.8 M6.5,0.4 V3.8 M9,0.4 V3.8 M11.5,0.4 V3.8 M14,0.4 V3.8" fill="none" stroke-width="0.35"/>
+</g>
+<g id="fC14-f">
+<rect x="-5" y="-17" width="2.3" height="10" rx="1.1"/><rect x="-2.5" y="-18.5" width="2.3" height="11.5" rx="1.1"/><rect x="0" y="-18" width="2.3" height="11" rx="1.1"/><rect x="2.5" y="-15.5" width="2.3" height="8.5" rx="1.1"/>
+<rect x="-1.2" y="-7.5" width="2.4" height="7.5" rx="1.2" transform="translate(-4.3,-2.5) rotate(-50)"/>
+<rect x="-5.2" y="-9" width="10.2" height="9.5" rx="2"/>
+<rect x="-4.6" y="0" width="9" height="14" fill="#ddd"/>
+</g>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" text-anchor="middle">
+<!-- chao -->
+<path d="M0,75 H170" stroke="#000" stroke-width="0.5" fill="none"/>
+<path d="M4,78 L7,75 M14,78 L17,75 M24,78 L27,75 M34,78 L37,75 M44,78 L47,75 M54,78 L57,75 M64,78 L67,75 M74,78 L77,75 M84,78 L87,75 M94,78 L97,75 M104,78 L107,75 M114,78 L117,75 M124,78 L127,75 M134,78 L137,75 M144,78 L147,75 M154,78 L157,75 M164,78 L167,75" stroke="#999" stroke-width="0.35" fill="none"/>
+<!-- prateleira -->
+<rect x="22" y="46" width="108" height="2.4" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<rect x="24" y="48.4" width="2.4" height="26.6" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<rect x="125.6" y="48.4" width="2.4" height="26.6" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<!-- seta vence antes -->
+<path d="M120,55 H32" stroke="#000" stroke-width="0.6" fill="none" marker-end="url(#fC14-seta)"/>
+<text x="76" y="61" font-size="4" font-weight="700">vence antes, na frente</text>
+<text x="34" y="67.5" font-size="3.2" fill="#555">FRENTE</text>
+<text x="118" y="67.5" font-size="3.2" fill="#555">FUNDO</text>
+<!-- acima do chao -->
+<path d="M134,49 V74" stroke="#555" stroke-width="0.4" fill="none" marker-start="url(#fC14-seta)" marker-end="url(#fC14-seta)"/>
+<text x="136" y="56" font-size="3.2" text-anchor="start">acima</text>
+<text x="136" y="60" font-size="3.2" text-anchor="start">do chão</text>
+<!-- itens -->
+<g font-size="4.4" font-weight="700">
+<use href="#fC14-lata" x="27" y="20"/><text x="35.5" y="35.6">03/27</text>
+<use href="#fC14-pote" x="48" y="25"/><text x="56.5" y="39.6">08/27</text>
+<use href="#fC14-lata" x="68" y="25"/><text x="76.5" y="37.6">01/28</text>
+<use href="#fC14-pote" x="88" y="25"/><text x="96.5" y="39.6">06/28</text>
+<use href="#fC14-lata" x="110" y="8"/><text x="118.5" y="23.6">11/28</text>
+</g>
+<!-- mao esquerda tira -->
+<g fill="#fff" stroke="#000" stroke-width="0.4"><use href="#fC14-f" transform="translate(11,24) rotate(90)"/></g>
+<path d="M22,35 H4" stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fC14-seta)"/>
+<text x="12" y="41" font-size="3.4" font-weight="700">tira da frente</text>
+<!-- mao direita repoe -->
+<g fill="#fff" stroke="#000" stroke-width="0.4"><use href="#fC14-f" transform="translate(141,12.5) rotate(-90) scale(-1,1)"/></g>
+<path d="M118.5,30.5 V42" stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fC14-seta)"/>
+<text x="148" y="31" font-size="3.4" font-weight="700">novo repõe</text>
+<text x="148" y="35" font-size="3.4" font-weight="700">atrás</text>
+<!-- tampa de rosca -->
+<path d="M60,24.6 L64,16" stroke="#555" stroke-width="0.35" fill="none"/>
+<text x="66" y="15" font-size="3.2" text-anchor="start">pote com tampa de rosca</text>
+<!-- rato fora com X -->
+<g transform="translate(157,68)" stroke="#000" stroke-width="0.45">
+<ellipse cx="0" cy="3" rx="6" ry="3.6" fill="#999"/>
+<path d="M5,2 L10,3.5 L5.5,5.5 Z" fill="#999"/>
+<circle cx="5.5" cy="0.6" r="1.6" fill="#999"/>
+<path d="M-6,4 Q-10,7 -14,4" fill="none"/>
+<path d="M-11,-4 L11,10 M11,-4 L-11,10" stroke-width="0.9" fill="none"/>
+</g>
+</g>
+</svg>

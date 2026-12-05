@@ -260,7 +260,7 @@ Para quem já tem cisterna, caixa ou tambor recebendo chuva. **Construir** está
 
 ### Parte 5 — Recipientes de casa
 
-19. **Escolha o recipiente** pela seção 6.2. O tamanho típico de recipiente de buscar água é de **3 a 30 litros** [OMS, 2024b]; o CDC fala em **20 litros** [CDC, 2024a]. Reservatórios maiores, como os de mais de 100 litros, ficam tampados, de preferência acima do chão, com escoamento em volta [OMS, 2024b].
+19. **Escolha o recipiente** pela seção 6.2. O tamanho típico de recipiente de buscar água é de **3 a 30 litros** [OMS, 2024b]; o CDC fala em **20 litros** [CDC, 2024a]. Quanto guardar por pessoa e por dia, e o estoque de comida: Cap. C1, Parte 1 (passo 3). Reservatórios maiores, como os de mais de 100 litros, ficam tampados, de preferência acima do chão, com escoamento em volta [OMS, 2024b].
 
     > **Nota: as fontes discordam sobre a boca.** O CDC prefere **uma só abertura pequena, de 5 a 8 cm**, para ninguém enfiar mão nem objeto [CDC, 2024a]. A OMS pede abertura **grande o bastante para limpar** por dentro, e torneira sempre que possível [OMS, 2024b].
 
@@ -712,3 +712,10 @@ Conferi os números contra os dossiês `pesquisa/02-rodada2-*.md` e contra `02-I
 - **D3 (medida do telhado):** passo 9 agora manda **medir do chão, sem subir**, pela base da casa, comprimento × largura da parte do telhado que escoa para a calha. Saiu o subitem que discutia medir pela inclinação. A explicação "a chuva cai na vertical, então conta a área vista de cima" **não entrou**: nenhuma fonte lida a traz. Seção 10 (Fig. A3.3): "telhado visto de cima, medido do chão". Seção 15.2: a lacuna continua (nenhuma fonte diz inclinação × chão), agora com o registro de que medir do chão é decisão editorial. Fig. A3.3 (`figuras/fig-A3-3.svg`): título mantido; acrescentado "(meça do chão, sem subir)". Nota (corrigida em 2026-12-02): medir do chão não reduz a margem de segurança. A chuva cai na vertical, então a área que recolhe água é a projeção horizontal do telhado, que é o que se mede do chão; a medida pela inclinação superestimaria a área. Raciocínio do editor, sem fonte lida: por isso não vai para o texto ao leitor. A lacuna de fonte continua na 15.2.
 - **D7 (Fig. A3.9, ponto 3):** "Baldes e bacias virados para baixo ou cobertos" virou "Baldes e bacias cobertos e secos, ou longe da chuva", igual ao passo 59. O desenho do ponto 3 também mudou: o balde e a bacia emborcados deram lugar a um balde e uma bacia de boca para cima, com tampa.
 - Seção 4: "**medir do chão** o comprimento e a largura de um telhado".
+
+### Decisões do autor 2026-12-03
+
+Respostas do autor às decisões pendentes da Parte de Alimento (`editorial/C-INDICE.md`, seção 5).
+
+- **Decisão 4 (litros por pessoa):** o número fica no Cap. C1, passo 3. No passo 19 (Parte 5), uma frase de remissão: "Quanto guardar por pessoa e por dia, e o estoque de comida: Cap. C1, Parte 1 (passo 3)". Cobre também a remissão inversa A3 → C1 (estoque e água). Nenhum número novo neste capítulo.
+- **Contagem:** **5.860** (era 5.842); abaixo do teto, nada cortado.

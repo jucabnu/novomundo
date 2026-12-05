@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fC32-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<marker id="fC32-cota" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<pattern id="fC32-terra" width="2.4" height="2.4" patternUnits="userSpaceOnUse"><rect width="2.4" height="2.4" fill="#999"/><circle cx="1.2" cy="1.2" r="0.4" fill="#555"/></pattern>
+<pattern id="fC32-areia" width="1.6" height="1.6" patternUnits="userSpaceOnUse"><rect width="1.6" height="1.6" fill="#fff"/><circle cx="0.8" cy="0.8" r="0.3" fill="#555"/></pattern>
+<g id="fC32-muda"><path d="M0,0 V-6 M0,-4 C-2,-6 -4,-6 -5,-5 C-4,-3.5 -2,-3.5 0,-4 Z M0,-6 C2,-8 4,-8 5,-7 C4,-5.5 2,-5.5 0,-6 Z" fill="#fff" stroke="#000" stroke-width="0.45"/></g>
+</defs>
+<rect x="0" y="0" width="170" height="80" fill="#fff"/>
+<!-- 1. balde em corte -->
+<path d="M8,16 H36 L33,56 H11 Z" fill="#fff" stroke="none"/>
+<path d="M8.6,24 H35.4 L33,56 H11 Z" fill="url(#fC32-terra)" stroke="none"/>
+<path d="M8.6,24 H35.4" stroke="#000" stroke-width="0.4" fill="none"/>
+<path d="M11,22 l2,-2 M14,22.5 l2.5,-2.5 M18,22 l1.5,-2.5 M21,22.5 l2.5,-2 M25,22 l2,-2.5 M29,22.5 l2.5,-2" stroke="#555" stroke-width="0.5" fill="none"/>
+<path d="M8,16 L11,56 H14.5 M17.5,56 H20.5 M23.5,56 H26.5 M29.5,56 H33 L36,16" fill="none" stroke="#000" stroke-width="0.6"/>
+<path d="M16,58.5 v1.5 M22,58.5 v1.5 M28,58.5 v1.5" stroke="#555" stroke-width="0.4" fill="none"/>
+<use href="#fC32-muda" x="22" y="21"/>
+<path d="M40,16 V56" stroke="#000" stroke-width="0.4" marker-start="url(#fC32-cota)" marker-end="url(#fC32-cota)" fill="none"/>
+<path d="M37,16 H42 M34,56 H42" stroke="#000" stroke-width="0.3" fill="none"/>
+<text transform="translate(44,36) rotate(-90)" font-size="3.2" font-weight="bold" text-anchor="middle" fill="#000">cerca de 20 cm</text>
+<text x="3" y="11" font-size="3" fill="#000">palha</text>
+<path d="M8,12 L13,20" stroke="#000" stroke-width="0.35" marker-end="url(#fC32-seta)" fill="none"/>
+<text x="22" y="64.5" font-size="3" text-anchor="middle" fill="#000">furos no fundo</text>
+<!-- 2. prato com areia -->
+<path d="M59,32 H81 L78,54 H62 Z" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<path d="M60,34 H80" stroke="#000" stroke-width="0.4" fill="none"/>
+<use href="#fC32-muda" x="70" y="32"/>
+<path d="M53,53 H87 L85,58 H55 Z" fill="url(#fC32-areia)" stroke="#000" stroke-width="0.5"/>
+<path d="M53,53 H87" stroke="#000" stroke-width="0.5" fill="none"/>
+<text x="70" y="64.5" font-size="3" text-anchor="middle" fill="#000">prato cheio de areia</text>
+<text x="70" y="68.3" font-size="3" text-anchor="middle" fill="#000">até a borda</text>
+<path d="M90,47 L86.5,52.5" stroke="#000" stroke-width="0.35" marker-end="url(#fC32-seta)" fill="none"/>
+<text x="88" y="45" font-size="3" fill="#000">areia</text>
+<!-- 3. de boca para baixo -->
+<path d="M100,58 V54 L102.5,50 V40 Q102.5,37 105,37 Q107.5,37 107.5,40 V50 L110,54 V58 M100,22 V58" fill="none" stroke="none"/>
+<path d="M102.5,58 V55 L101,52 V36 Q101,33 104,33 H107 Q110,33 110,36 V52 L108.5,55 V58 Z" fill="#fff" stroke="#000" stroke-width="0.55"/>
+<path d="M101,40 H110 M101,46 H110" stroke="#999" stroke-width="0.4" fill="none"/>
+<path d="M118,40 H140 L143,58 H115 Z" fill="#ddd" stroke="#000" stroke-width="0.55"/>
+<path d="M118,40 H140" stroke="#000" stroke-width="0.6" fill="none"/><path d="M115.4,55 H142.6" stroke="#000" stroke-width="0.5" fill="none"/>
+<path d="M114,58 H144" stroke="#000" stroke-width="0.5" fill="none"/>
+<path d="M98,58 H113" stroke="#000" stroke-width="0.5" fill="none"/>
+<text x="121" y="64.5" font-size="3" text-anchor="middle" fill="#000">garrafa e balde vazios</text>
+<text x="121" y="68.3" font-size="3" text-anchor="middle" fill="#000">de boca para baixo</text>
+<!-- 4. pneu riscado -->
+<ellipse cx="158" cy="48" rx="10" ry="6" fill="#555" stroke="#000" stroke-width="0.5"/>
+<path d="M148,48 V53 A10,6 0 0 0 168,53 V48" fill="#555" stroke="#000" stroke-width="0.5"/>
+<ellipse cx="158" cy="48" rx="5.5" ry="3" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M155.5,48 Q157,47 158.5,48 Q160,49 161,48" stroke="#555" stroke-width="0.35" fill="none"/>
+<path d="M150,40 L166,61 M166,40 L150,61" stroke="#000" stroke-width="1" fill="none"/>
+<text x="158" y="64.5" font-size="3" text-anchor="middle" fill="#000">pneu com</text>
+<text x="158" y="68.3" font-size="3" text-anchor="middle" fill="#000">água parada</text>
+<!-- ronda -->
+<rect x="54" y="72" width="62" height="7" rx="1" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<rect x="57" y="73.3" width="4.4" height="4.4" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M57,74.6 H61.4 M58,73 V73.8 M60.4,73 V73.8" stroke="#000" stroke-width="0.35" fill="none"/>
+<text x="88.5" y="76.6" font-size="3.3" text-anchor="middle" fill="#000">ronda <tspan font-weight="bold">uma vez por semana</tspan></text>
+</svg>

@@ -34,7 +34,7 @@ O que dá para fazer com este gerador:
 - **sentir no braço** que a eletricidade custa esforço: o eixo fica mais pesado quando o circuito puxa corrente (ver Cap. E1, seção 3.3);
 - **comparar**, com números anotados, como a tensão muda quando você gira mais rápido ou mais devagar.
 
-O que **não** dá para fazer: ligar qualquer aparelho de tomada, carregar celular ou recarregar pilhas e baterias. A recarga de baterias será tratada no capítulo de baterias, não aqui.
+O que **não** dá para fazer: ligar qualquer aparelho de tomada, carregar celular ou recarregar pilhas e baterias. A recarga de baterias será tratada no capítulo de baterias, previsto, não aqui.
 
 ---
 
@@ -370,7 +370,7 @@ Nada foi testado pela equipe. Onde a fonte não dá a causa, a tabela só diz o 
 
 - **Motor DC comum com engrenagens** (projeto da Wentworth, seção 3.4). Engrenagens precisam de proteção que impeça o contato, nunca retirada durante o uso [OSHA, 2002]. **Esta cartilha não ensina a montar engrenagens.**
 - **Juntar as duas bobinas numa saída só.** Não documentado (seção 15). Mantenha as pontes separadas.
-- **Carregar bateria, celular ou pilha.** Fica para o capítulo de baterias. Nunca ligue bateria, celular ou pilha direto neste gerador.
+- **Carregar bateria, celular ou pilha.** Fica para o capítulo de baterias, previsto. Nunca ligue bateria, celular ou pilha direto neste gerador.
 
 ---
 
@@ -537,3 +537,12 @@ Arquivo sobrescrito (v0.3 ainda não publicada). Relidas nesta passada (curl, c�
 ### Decisões do autor após a v0.3 (2026-11-25)
 - **REUK aceita como fonte de divulgação**, sempre identificada assim no texto. O motor de 6 fios continua, e a reprodução deve confirmá-lo (kit de reprodução, P7).
 - **Caminho para o selo "Testado":** reprodução por voluntário, conforme `../reproducao/E3-kit-de-reproducao-v0.1.md`. A manivela e a fixação continuam como requisito até lá.
+
+### Decisões do autor 2026-12-05
+
+Decisões da lista do `editorial/R-INDICE.md`, seção 5 (ver "DECISÕES DO AUTOR (2026-12-05)" no fim daquele arquivo).
+
+Parte de Comunicação (`editorial/R-INDICE.md`, decisão 4):
+
+- Seções 2 e 15: "capítulo de baterias" virou "capítulo de baterias, previsto" (E4 no `PLANO-PARTES.md`).
+- **Contagem:** 5.199 → **5.201**.

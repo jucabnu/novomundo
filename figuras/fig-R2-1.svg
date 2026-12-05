@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<g id="fR21-casa">
+<path d="M0 14L14 2L28 14V32H0Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="5" y="17" width="7" height="7" fill="#555" stroke="#000" stroke-width="0.4"/>
+<rect x="16" y="20" width="7" height="12" fill="#555" stroke="#000" stroke-width="0.4"/>
+</g>
+</defs>
+<rect x="0" y="0" width="170" height="80" fill="#fff"/>
+<!-- chao -->
+<path d="M4 64H78M88 64H166" stroke="#000" stroke-width="0.5" fill="none"/>
+<path d="M83 4V72" stroke="#999" stroke-width="0.35" stroke-dasharray="2 1.5" fill="none"/>
+<!-- torre de celular apagada -->
+<g stroke="#999" stroke-width="0.5" fill="none">
+<path d="M24 16L16 64M24 16L32 64M22.7 24H25.3M21.3 32.5H26.7M20 40.5H28M18.7 48.5H29.3M17.3 56.5H30.7M22.7 24L28 40.5M25.3 24L20 40.5M20 40.5L30.7 56.5M28 40.5L17.3 56.5"/>
+<path d="M24 16V8"/>
+</g>
+<g fill="#fff" stroke="#999" stroke-width="0.4">
+<rect x="18" y="10" width="3" height="7"/>
+<rect x="27" y="10" width="3" height="7"/>
+</g>
+<path d="M10 12L38 60M38 12L10 60" stroke="#000" stroke-width="1.2" fill="none"/>
+<use href="#fR21-casa" x="46" y="32"/>
+<!-- emissora -->
+<g stroke="#000" stroke-width="0.5" fill="none">
+<path d="M100 8L95 64M100 8L105 64M99.3 16H100.7M98.6 24H101.4M97.9 32H102.1M97.1 40H102.9M96.4 48H103.6M95.7 56H104.3M99.3 16L101.4 24L98.6 32L102.1 40L97.1 48L103.6 56"/>
+<path d="M100 8V4"/>
+</g>
+<circle cx="100" cy="4" r="0.9" fill="#000"/>
+<g stroke="#555" stroke-width="0.5" fill="none" stroke-linecap="round">
+<path d="M107.5 11.3A8 8 0 0 1 105.7 19.7"/>
+<path d="M115 8.5A16 16 0 0 1 111.3 25.3"/>
+<path d="M122.6 5.8A24 24 0 0 1 117 31"/>
+<path d="M130.1 3.1A32 32 0 0 1 122.6 36.6"/>
+</g>
+<!-- mesa e radio -->
+<g stroke="#000" stroke-width="0.5">
+<rect x="124" y="50" width="38" height="2" fill="#ddd"/>
+<path d="M127 52V64M159 52V64" fill="none"/>
+<rect x="128" y="37" width="30" height="13" rx="1.5" fill="#fff"/>
+<path d="M133 37V33H153V37" fill="none"/>
+<path d="M155 37L149 27" fill="none"/>
+<circle cx="136" cy="43.5" r="4.3" fill="#ddd"/>
+<rect x="144" y="40" width="11" height="4" fill="#fff" stroke-width="0.4"/>
+<circle cx="151" cy="47" r="1.3" fill="#fff" stroke-width="0.4"/>
+</g>
+<g stroke="#000" stroke-width="0.35" fill="none">
+<circle cx="136" cy="43.5" r="2.6"/><circle cx="136" cy="43.5" r="0.9"/>
+<path d="M146 40V44M148 40V42M150 40V44M152 40V42"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" text-anchor="middle">
+<text x="24" y="70" font-size="3.4">torre de celular</text>
+<text x="24" y="74.2" font-size="3.4">sem energia</text>
+<text x="60" y="70" font-size="3.4">casa sem luz</text>
+<text x="100" y="70" font-size="3.4">emissora de rádio</text>
+<text x="143" y="70" font-size="3.4">rádio a pilha</text>
+<text x="124" y="78" font-size="4.2" font-weight="bold">pilha + emissora no ar</text>
+</g>
+</svg>

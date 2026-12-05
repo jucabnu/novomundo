@@ -29,7 +29,7 @@ Um PR que quebre qualquer uma delas não entra, por melhor que seja o texto.
 8. **Texto original.** Fontes servem como base de fatos. Não copie nem traduza trechos longos, tabelas ou figuras de ninguém: muitas fontes oficiais têm licença que não permite adaptação (CC BY-NC, CC BY-ND). Escreva com suas palavras e cite.
 9. **Linguagem simples**, para leigos. Explique o porquê antes do passo a passo.
 10. **Os selos não mudam sem prova.** Um capítulo só passa de "Documentado" a "Testado" com uma reprodução registrada (procedimento, materiais, medidas, fotos).
-11. **Vocabulário:** a obra é uma **cartilha**, dividida em **partes** e **capítulos**. Os códigos são estáveis: A = Água, S = Saúde, F = Fogo, B = Abrigo, C = Alimento, E = Energia. As figuras seguem o padrão `fig-A2-3.svg` = Fig. A2.3.
+11. **Vocabulário:** a obra é uma **cartilha**, dividida em **partes** e **capítulos**. Os códigos são estáveis: A = Água, S = Saúde, F = Fogo, B = Abrigo, C = Alimento, E = Energia, R = Comunicação e rádio. As figuras seguem o padrão `fig-A2-3.svg` = Fig. A2.3.
 
 ## Forma dos arquivos
 

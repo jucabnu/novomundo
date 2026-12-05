@@ -221,7 +221,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 
 7. **Guarde documentos, dinheiro e cartões fora da vista**, sempre com você [MDS-SNAS-16].
 
-8. **Leia as regras afixadas** e cumpra-as. Cada abrigo define as suas [MDS-SNAS-16]. Pergunte **por quanto tempo** a família fica e **para onde** vai depois: a coordenação deve informar [PROT-2025].
+8. **Leia as regras afixadas** e cumpra-as. Cada abrigo define as suas [MDS-SNAS-16]. Recado escrito entre vizinhos: Cap. R1, passo 32, e Cap. R4, passo 48. Pergunte **por quanto tempo** a família fica e **para onde** vai depois: a coordenação deve informar [PROT-2025].
 
 9. **Avise a coordenação** do que a família precisa: **papinha, fórmula infantil, alergia** ou dieta especial [MDS-SNAS-16], remédio que acabou [SES-RS-2026], pessoa com deficiência ou com **autismo (TEA)**, que fica melhor em área mais silenciosa [MDS-SNAS-16].
 
@@ -497,3 +497,12 @@ Decisões da lista do `editorial/B-INDICE.md`, seção 5.
 - **12 (B4, decisões 1 a 4 do v0.1):** vidro e móveis como requisito, e lona só com a IFRC: mantidos. Disque 100 pelo protocolo de 2025: suficiente. **Ligue 180 incluído no passo 17**, com a fonte oficial [MULHERES-180] (gov.br do Ministério das Mulheres, lida em 2026-12-03: ligação gratuita, 24 horas, WhatsApp (61) 9610-0180, emergência no 190). Saiu o item da seção 15.2.
 - `editorial/B-FIGURAS.md` atualizado (B4.3 e B4.4).
 - **Contagem:** **5.937** palavras (`contar_palavras.py`).
+
+### Decisões do autor 2026-12-05
+
+Decisões da lista do `editorial/R-INDICE.md`, seção 5 (ver "DECISÕES DO AUTOR (2026-12-05)" no fim daquele arquivo).
+
+Parte de Comunicação (`editorial/R-INDICE.md`, remissões inversas):
+
+- **Passo 8:** uma frase remete ao ponto de recados (Cap. R1, passo 32) e ao bilhete do Cap. R4, passo 48.
+- **Contagem:** 5.937 → **5.950**.

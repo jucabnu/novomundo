@@ -206,7 +206,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 - a ferida mostra **sinais de infecção** (passo 9) [IFRC, 2020; CDC, feridas 2017];
 - houve **qualquer ferida** e a vacina do tétano **não está em dia** ou você **não sabe** (Parte 6) [MS, tétano s.d.; IFRC, 2020];
 - foi **choque elétrico**, mesmo com marca pequena [SAMU-SP, 2022];
-- a queimadura foi por **produto químico** (e ligue também para o **Disque-Intoxicação 0800 722 6001**) [MS, queimaduras 2012];
+- a queimadura foi por **produto químico** [MS, queimaduras 2012] (e ligue também para o **Disque-Intoxicação 0800 722 6001**, Cap. A1, seção 10.1);
 - a queimadura é em **bebê, criança pequena, idoso** ou pessoa com doença como diabetes [IFRC, 2020; MS, queimaduras 2012].
 
 ---
@@ -293,7 +293,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 
 17. **Tire a roupa** e os objetos sujos de produto, sem encostar nele [OMS, queimaduras 2026; MS, queimaduras 2012]. Se o produto for **pó seco**, **escove ou tire com pano seco antes** de molhar [SAMU-SP, 2022; MS, queimaduras 2012; OMS, queimaduras 2026].
 
-18. **Lave com água corrente por pelo menos 30 minutos** [MS, queimaduras 2012], salvo se o rótulo do produto mandar outra coisa [OMS, queimaduras 2026]. Ligue para o **Disque-Intoxicação 0800 722 6001** [MS, queimaduras 2012] e procure o serviço de saúde com a embalagem ou o rótulo.
+18. **Lave com água corrente por pelo menos 30 minutos** [MS, queimaduras 2012], salvo se o rótulo do produto mandar outra coisa [OMS, queimaduras 2026]. Ligue para o **Disque-Intoxicação 0800 722 6001** (número no Cap. A1, seção 10.1) e procure o serviço de saúde com a embalagem ou o rótulo.
 
 > **Nota sobre o tempo.** A SBP diz pelo menos 20 minutos [SBP, queimaduras 2024]; a IFRC, até a dor passar [IFRC, 2020]. Esta cartilha segue os 30 minutos do Ministério da Saúde, o tempo mais longo.
 
@@ -554,3 +554,7 @@ Números, tempos, listas de sinais e o Quadro 4 do tétano conferidos contra o d
 
 ### Decisão do autor (2026-12-02)
 - Seção 13: a lista de prevenção de queimadura passou para o Cap. F4, seção 13.1 (decisão 10 da Saúde / 9 do Fogo); aqui ficou só a remissão.
+
+### Ajuste do editor (2026-12-05)
+
+- O número 0800 722 6001 não aparece na cartilha do MS sobre queimaduras [MS, queimaduras 2012], relida no fechamento da Parte de Comunicação. As duas menções passam a remeter ao Cap. A1, seção 10.1, onde o número tem fonte (Anvisa, Ministério da Justiça, SBP).

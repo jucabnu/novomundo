@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<rect x="3" y="3" width="80" height="114" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="43" y="10" font-size="4" font-weight="700" fill="#000" text-anchor="middle">Formulário de mensagem</text>
+<path d="M6 12.5 H80" fill="none" stroke="#000" stroke-width="0.5"/>
+<text x="6" y="19" font-size="3.4" font-weight="700" fill="#000" text-anchor="start">Para</text>
+<path d="M15 19.5 H80" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="16" y="23" font-size="2.9" fill="#555" text-anchor="start">nome e função</text>
+<text x="6" y="29" font-size="3.4" font-weight="700" fill="#000" text-anchor="start">De</text>
+<path d="M15 29.5 H80" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="16" y="33" font-size="2.9" fill="#555" text-anchor="start">nome e função</text>
+<text x="6" y="39.5" font-size="3.4" font-weight="700" fill="#000" text-anchor="start">Data</text>
+<path d="M14 40 H36" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="39" y="39.5" font-size="3.4" font-weight="700" fill="#000" text-anchor="start">Hora (24 h)</text>
+<path d="M58 40 H80" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="6" y="47" font-size="3.4" font-weight="700" fill="#000" text-anchor="start">Prioridade</text>
+<rect x="24" y="44.4" width="2.6" height="2.6" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="27.6" y="47" font-size="3.1" fill="#000" text-anchor="start">Emergência</text>
+<rect x="46" y="44.4" width="2.6" height="2.6" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="49.6" y="47" font-size="3.1" fill="#000" text-anchor="start">Prioridade</text>
+<rect x="24" y="49.4" width="2.6" height="2.6" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="27.6" y="52" font-size="3.1" fill="#000" text-anchor="start">Notícia da família</text>
+<rect x="56" y="49.4" width="2.6" height="2.6" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="59.6" y="52" font-size="3.1" fill="#000" text-anchor="start">Rotina</text>
+<path d="M6 55 H80" fill="none" stroke="#000" stroke-width="0.4"/>
+<text x="6" y="60.5" font-size="3.4" font-weight="700" fill="#000" text-anchor="start">Mensagem</text>
+<text x="26" y="60.5" font-size="2.9" fill="#555" text-anchor="start">curta, nesta ordem:</text>
+<text x="6" y="66.5" font-size="3.4" font-weight="700" fill="#000" text-anchor="start">1</text>
+<text x="10" y="64.1" font-size="2.9" fill="#555" text-anchor="start">quem fala</text>
+<path d="M10 67.1 H80" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="6" y="72.7" font-size="3.4" font-weight="700" fill="#000" text-anchor="start">2</text>
+<text x="10" y="70.3" font-size="2.9" fill="#555" text-anchor="start">onde (rua, número, referência)</text>
+<path d="M10 73.3 H80" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="6" y="78.9" font-size="3.4" font-weight="700" fill="#000" text-anchor="start">3</text>
+<text x="10" y="76.5" font-size="2.9" fill="#555" text-anchor="start">o que aconteceu</text>
+<path d="M10 79.5 H80" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="6" y="85.1" font-size="3.4" font-weight="700" fill="#000" text-anchor="start">4</text>
+<text x="10" y="82.7" font-size="2.9" fill="#555" text-anchor="start">quantas pessoas, como estão</text>
+<path d="M10 85.7 H80" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="6" y="91.3" font-size="3.4" font-weight="700" fill="#000" text-anchor="start">5</text>
+<text x="10" y="88.9" font-size="2.9" fill="#555" text-anchor="start">o que precisa</text>
+<path d="M10 91.9 H80" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="6" y="97.5" font-size="3.4" font-weight="700" fill="#000" text-anchor="start">6</text>
+<text x="10" y="95.1" font-size="2.9" fill="#555" text-anchor="start">como responder (canal, hora)</text>
+<path d="M10 98.1 H80" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M6 103 H80" fill="none" stroke="#000" stroke-width="0.4"/>
+<text x="6" y="108" font-size="3.4" font-weight="700" fill="#000" text-anchor="start">Resposta</text>
+<path d="M22 108.5 H80" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="6" y="114" font-size="2.9" fill="#555" text-anchor="start">quem respondeu</text>
+<path d="M28.5 114.5 H47" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="49" y="114" font-size="2.9" fill="#555" text-anchor="start">data e hora</text>
+<path d="M65.5 114.5 H80" fill="none" stroke="#999" stroke-width="0.35"/>
+<rect x="88" y="3" width="79" height="114" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="127.5" y="10" font-size="4" font-weight="700" fill="#000" text-anchor="middle">Folha de registro</text>
+<text x="91" y="17" font-size="3.4" font-weight="700" fill="#000" text-anchor="start">Data:</text>
+<path d="M101 17.5 H125" fill="none" stroke="#999" stroke-width="0.35"/>
+<rect x="90" y="20.5" width="75" height="8.5" fill="#ddd" stroke="none"/>
+<rect x="90" y="20.5" width="75" height="93.5" fill="none" stroke="#000" stroke-width="0.45"/>
+<text x="94.5" y="26.1" font-size="3" font-weight="700" fill="#000" text-anchor="middle">hora</text>
+<path d="M99 20.5 V114" fill="none" stroke="#000" stroke-width="0.35"/>
+<text x="104.5" y="24.4" font-size="3" font-weight="700" fill="#000" text-anchor="middle">de</text>
+<text x="104.5" y="27.8" font-size="3" font-weight="700" fill="#000" text-anchor="middle">quem</text>
+<path d="M110 20.5 V114" fill="none" stroke="#000" stroke-width="0.35"/>
+<text x="116.0" y="24.4" font-size="3" font-weight="700" fill="#000" text-anchor="middle">para</text>
+<text x="116.0" y="27.8" font-size="3" font-weight="700" fill="#000" text-anchor="middle">quem</text>
+<path d="M122 20.5 V114" fill="none" stroke="#000" stroke-width="0.35"/>
+<text x="127.5" y="26.1" font-size="3" font-weight="700" fill="#000" text-anchor="middle">canal</text>
+<path d="M133 20.5 V114" fill="none" stroke="#000" stroke-width="0.35"/>
+<text x="140.0" y="26.1" font-size="3" font-weight="700" fill="#000" text-anchor="middle">resumo</text>
+<path d="M147 20.5 V114" fill="none" stroke="#000" stroke-width="0.35"/>
+<text x="156.0" y="24.4" font-size="3" font-weight="700" fill="#000" text-anchor="middle">o que foi</text>
+<text x="156.0" y="27.8" font-size="3" font-weight="700" fill="#000" text-anchor="middle">feito</text>
+<path d="M90 29 H165" fill="none" stroke="#000" stroke-width="0.45"/>
+<path d="M90 35 H165" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M90 41 H165" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M90 47 H165" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M90 53 H165" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M90 59 H165" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M90 65 H165" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M90 71 H165" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M90 77 H165" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M90 83 H165" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M90 89 H165" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M90 95 H165" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M90 101 H165" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M90 107 H165" fill="none" stroke="#999" stroke-width="0.35"/>
+</g>
+</svg>

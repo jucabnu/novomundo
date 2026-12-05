@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+  <defs>
+    <marker id="fR11-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#000"/>
+    </marker>
+    <g id="fR11-carro">
+      <path d="M0,10 L0,5 L3,5 L6,1 L15,1 L18,5 L20,5 L20,10 Z" fill="#ddd" stroke="#000" stroke-width="0.45" stroke-linejoin="round"/>
+      <path d="M7,2.2 L14,2.2 L16.2,5 L5,5 Z" fill="#fff" stroke="#000" stroke-width="0.35"/>
+      <circle cx="4.5" cy="10" r="1.8" fill="#555" stroke="#000" stroke-width="0.35"/>
+      <circle cx="15.5" cy="10" r="1.8" fill="#555" stroke="#000" stroke-width="0.35"/>
+    </g>
+    <g id="fR11-env">
+      <rect x="0" y="0" width="8" height="5.5" rx="0.4" fill="#fff" stroke="#000" stroke-width="0.45"/>
+      <path d="M0.3,0.3 L4,3.2 L7.7,0.3" fill="none" stroke="#000" stroke-width="0.4"/>
+    </g>
+  </defs>
+  <rect x="0" y="0" width="170" height="80" fill="#fff"/>
+  <g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+    <!-- estrada -->
+    <rect x="4" y="38" width="110" height="30" fill="#fff" stroke="none"/>
+    <line x1="4" y1="38" x2="114" y2="38" stroke="#000" stroke-width="0.6"/>
+    <line x1="4" y1="68" x2="114" y2="68" stroke="#000" stroke-width="0.6"/>
+    <line x1="4" y1="53" x2="114" y2="53" stroke="#555" stroke-width="0.4" stroke-dasharray="3 2.5"/>
+    <use href="#fR11-carro" x="6" y="40"/>
+    <use href="#fR11-carro" x="28" y="40"/>
+    <use href="#fR11-carro" x="50" y="40"/>
+    <use href="#fR11-carro" x="72" y="40"/>
+    <use href="#fR11-carro" x="94" y="40"/>
+    <use href="#fR11-carro" x="12" y="55"/>
+    <use href="#fR11-carro" x="34" y="55"/>
+    <use href="#fR11-carro" x="56" y="55"/>
+    <use href="#fR11-carro" x="78" y="55"/>
+    <text x="59" y="75" font-size="4.2" font-weight="bold" text-anchor="middle">ligações</text>
+    <text x="59" y="79" font-size="3.1" text-anchor="middle" fill="#555">paradas no congestionamento</text>
+    <!-- envelopes por cima -->
+    <path d="M8,30 Q60,6 116,28" fill="none" stroke="#555" stroke-width="0.4" stroke-dasharray="1.5 1.5" marker-end="url(#fR11-seta)"/>
+    <use href="#fR11-env" x="18" y="21.8"/>
+    <use href="#fR11-env" x="40" y="16.3"/>
+    <use href="#fR11-env" x="64" y="14.8"/>
+    <use href="#fR11-env" x="88" y="17.8"/>
+    <text x="59" y="6" font-size="4.2" font-weight="bold" text-anchor="middle">mensagens de texto</text>
+    <text x="59" y="33" font-size="3.1" text-anchor="middle" fill="#555">passam por cima</text>
+    <!-- celular e balão -->
+    <rect x="130" y="34" width="22" height="40" rx="3" fill="#fff" stroke="#000" stroke-width="0.6"/>
+    <rect x="132.5" y="38" width="17" height="30" fill="#ddd" stroke="#000" stroke-width="0.35"/>
+    <circle cx="141" cy="71" r="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+    <path d="M122,6 L167,6 Q169,6 169,8 L169,27 Q169,29 167,29 L146,29 L141,35 L141,29 L122,29 Q120,29 120,27 L120,8 Q120,6 122,6 Z" fill="#fff" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+    <text x="144.5" y="13.5" font-size="4" text-anchor="middle">Ana. Estou bem.</text>
+    <text x="144.5" y="19.5" font-size="4" text-anchor="middle">Vou para</text>
+    <text x="144.5" y="25.5" font-size="4" text-anchor="middle">a praça.</text>
+  </g>
+</svg>

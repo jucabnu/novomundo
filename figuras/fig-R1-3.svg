@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="85mm" viewBox="0 0 170 85">
+  <defs>
+    <g id="fR13-mini">
+      <rect x="0" y="0" width="14" height="9" rx="0.8" fill="#fff" stroke="#000" stroke-width="0.4"/>
+      <line x1="2" y1="2.5" x2="12" y2="2.5" stroke="#000" stroke-width="0.5"/>
+      <line x1="2" y1="4.7" x2="12" y2="4.7" stroke="#999" stroke-width="0.35"/>
+      <line x1="2" y1="6.7" x2="10" y2="6.7" stroke="#999" stroke-width="0.35"/>
+    </g>
+    <g id="fR13-mochila">
+      <path d="M3,4 Q3,0 9,0 Q15,0 15,4 L15,20 Q15,21 14,21 L4,21 Q3,21 3,20 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+      <path d="M6,0.6 Q9,-3 12,0.6" fill="none" stroke="#000" stroke-width="0.5"/>
+      <rect x="5" y="13" width="8" height="6" rx="0.8" fill="#fff" stroke="#000" stroke-width="0.4"/>
+    </g>
+    <g id="fR13-x" stroke="#000" stroke-width="0.9" stroke-linecap="round">
+      <line x1="-3.5" y1="-3.5" x2="3.5" y2="3.5"/>
+      <line x1="-3.5" y1="3.5" x2="3.5" y2="-3.5"/>
+    </g>
+  </defs>
+  <rect x="0" y="0" width="170" height="85" fill="#fff"/>
+  <g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+    <!-- cartão -->
+    <rect x="3" y="3" width="104" height="79" rx="3" fill="#fff" stroke="#000" stroke-width="0.6"/>
+    <rect x="3" y="3" width="104" height="8.5" rx="3" fill="#ddd" stroke="#000" stroke-width="0.6"/>
+    <text x="55" y="9" font-size="3.8" font-weight="bold" text-anchor="middle">CARTÃO DE CONTATOS</text>
+    <g font-size="3.1">
+      <text x="6" y="17.5">Nomes de todos da casa e celulares</text>
+      <text x="6" y="24.5">Informação médica importante</text>
+      <text x="6" y="31.5">Endereço da casa e telefone fixo</text>
+      <text x="6" y="38.5">Escola, creche, trabalho e quem busca</text>
+      <text x="6" y="45.5">Contato fora da cidade (nome e telefone)</text>
+      <text x="6" y="52.5">Ponto de encontro perto de casa</text>
+      <text x="6" y="59.5">Ponto de encontro fora do bairro</text>
+      <text x="6" y="66.5" font-weight="bold">Emergência:</text>
+      <text x="6" y="78" font-weight="bold">CEP cadastrado no 40199:</text>
+    </g>
+    <g stroke="#999" stroke-width="0.35">
+      <line x1="61" y1="17.8" x2="104" y2="17.8"/>
+      <line x1="55" y1="24.8" x2="104" y2="24.8"/>
+      <line x1="55" y1="31.8" x2="104" y2="31.8"/>
+      <line x1="62" y1="38.8" x2="104" y2="38.8"/>
+      <line x1="65" y1="45.8" x2="104" y2="45.8"/>
+      <line x1="55" y1="52.8" x2="104" y2="52.8"/>
+      <line x1="55" y1="59.8" x2="104" y2="59.8"/>
+      <line x1="47" y1="78.3" x2="104" y2="78.3"/>
+    </g>
+    <g font-size="3.6" font-weight="bold" text-anchor="middle">
+      <rect x="27" y="62.5" width="12" height="6" rx="1" fill="#fff" stroke="#000" stroke-width="0.4"/>
+      <text x="33" y="66.9">190</text>
+      <rect x="41" y="62.5" width="12" height="6" rx="1" fill="#fff" stroke="#000" stroke-width="0.4"/>
+      <text x="47" y="66.9">192</text>
+      <rect x="55" y="62.5" width="12" height="6" rx="1" fill="#fff" stroke="#000" stroke-width="0.4"/>
+      <text x="61" y="66.9">193</text>
+      <rect x="69" y="62.5" width="12" height="6" rx="1" fill="#fff" stroke="#000" stroke-width="0.4"/>
+      <text x="75" y="66.9">199</text>
+    </g>
+    <text x="83" y="66.6" font-size="2.9" fill="#555">confirme na</text>
+    <text x="83" y="69.6" font-size="2.9" fill="#555">prefeitura</text>
+    <!-- saquinho -->
+    <rect x="115" y="6" width="22" height="18" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.45"/>
+    <line x1="115" y1="9" x2="137" y2="9" stroke="#000" stroke-width="0.6"/>
+    <line x1="115" y1="10.2" x2="137" y2="10.2" stroke="#000" stroke-width="0.35"/>
+    <use href="#fR13-mini" x="119" y="12.5"/>
+    <text x="140" y="13.5" font-size="3.2" font-weight="bold">saquinho</text>
+    <text x="140" y="17.5" font-size="3.2" font-weight="bold">plástico</text>
+    <text x="140" y="21.5" font-size="3.2" font-weight="bold">fechado</text>
+    <!-- carteira -->
+    <path d="M115,33 L137,33 L137,49 L115,49 Z" fill="#555" stroke="#000" stroke-width="0.45"/>
+    <use href="#fR13-mini" x="119" y="28.5"/>
+    <path d="M115,37 L137,37 L137,49 L115,49 Z" fill="#999" stroke="#000" stroke-width="0.45"/>
+    <circle cx="132" cy="43" r="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/>
+    <text x="140" y="42.5" font-size="3.2" font-weight="bold">na carteira</text>
+    <!-- mochila -->
+    <use href="#fR13-mochila" x="115" y="58"/>
+    <rect x="121" y="63" width="6" height="6.5" fill="#fff" stroke="#000" stroke-width="0.35" stroke-dasharray="0.8 0.6"/>
+    <text x="124" y="83" font-size="3" font-weight="bold" text-anchor="middle">dentro</text>
+    <use href="#fR13-mochila" x="140" y="58"/>
+    <rect x="151" y="72" width="8" height="5.5" rx="0.6" fill="#fff" stroke="#000" stroke-width="0.4"/>
+    <line x1="155" y1="72" x2="155" y2="68" stroke="#000" stroke-width="0.35"/>
+    <use href="#fR13-x" x="155" y="74.5"/>
+    <text x="149" y="83" font-size="3" text-anchor="middle">não preso por fora</text>
+    <text x="141" y="55" font-size="3.2" font-weight="bold" text-anchor="middle">na mochila da escola</text>
+  </g>
+</svg>

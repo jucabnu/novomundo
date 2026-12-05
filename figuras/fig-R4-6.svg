@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<marker id="fR46-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+<marker id="fR46-seta0" viewBox="0 0 6 6" refX="1" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M6 0 L0 3 L6 6 Z" fill="#000"/></marker>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<g fill="#fff" stroke="#000" stroke-width="0.5">
+<rect x="3" y="3" width="76" height="80" rx="2"/>
+<rect x="83" y="3" width="84" height="80" rx="2"/>
+<rect x="3" y="86" width="76" height="31" rx="2"/>
+<rect x="83" y="86" width="84" height="31" rx="2"/>
+</g>
+<!-- campo -->
+<text x="7" y="10" font-size="3.8" font-weight="700" fill="#000">Campo aberto, visto de cima</text>
+<rect x="7" y="13" width="55" height="67" fill="#555"/>
+<path d="M21 22 H28 L35 60 L42 22 H49 L38 72 H32 Z" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="34.5" y="77.5" font-size="3" fill="#fff" text-anchor="middle">pano claro sobre terra escura</text>
+<path d="M50 22 H70 M39 72 H70" fill="none" stroke="#999" stroke-width="0.35" stroke-dasharray="1 0.8"/>
+<path d="M67 23 V71" fill="none" stroke="#000" stroke-width="0.5" marker-start="url(#fR46-seta0)" marker-end="url(#fR46-seta)"/>
+<text x="72.5" y="47" font-size="3.4" font-weight="700" fill="#000" text-anchor="middle" transform="rotate(-90 72.5 47)">pelo menos 3 m</text>
+<!-- quadro -->
+<text x="87" y="10" font-size="3.8" font-weight="700" fill="#000">O código no chão</text>
+<g fill="#fff" stroke="#999" stroke-width="0.35">
+<rect x="85" y="13" width="26" height="33"/><rect x="113" y="13" width="26" height="33"/><rect x="141" y="13" width="24" height="33"/>
+<rect x="85" y="48" width="26" height="33"/><rect x="113" y="48" width="26" height="33"/><rect x="141" y="48" width="24" height="33"/>
+</g>
+<g fill="#fff" stroke="#000" stroke-width="0.45">
+<rect x="-1.2" y="0" width="2.4" height="13" transform="translate(93 19) rotate(-22.6)"/>
+<rect x="-1.2" y="0" width="2.4" height="13" transform="translate(103 19) rotate(22.6)"/>
+<rect x="-1.2" y="0" width="2.4" height="17" transform="translate(120 19) rotate(-45)"/>
+<rect x="-1.2" y="0" width="2.4" height="17" transform="translate(132 19) rotate(45)"/>
+<rect x="147.8" y="19" width="2.4" height="12"/>
+<rect x="-1.2" y="0" width="2.4" height="15" transform="translate(149 19) rotate(-36.9)"/>
+<rect x="157.8" y="19" width="2.4" height="12"/>
+<rect x="96.8" y="59" width="2.4" height="7.5"/>
+<rect x="-1.2" y="0" width="2.4" height="8.6" transform="translate(93 52) rotate(-35.5)"/>
+<rect x="-1.2" y="0" width="2.4" height="8.6" transform="translate(103 52) rotate(35.5)"/>
+<rect x="124.8" y="52.5" width="2.4" height="14"/>
+<rect x="-1.2" y="0" width="2.4" height="8" transform="translate(126 52) rotate(45)"/>
+<rect x="-1.2" y="0" width="2.4" height="8" transform="translate(126 52) rotate(-45)"/>
+</g>
+<text x="153" y="63" font-size="9" font-weight="700" fill="#fff" stroke="#000" stroke-width="0.45" text-anchor="middle">SOS</text>
+<g font-size="3.1" fill="#000" text-anchor="middle">
+<text x="98" y="39">precisamos</text><text x="98" y="43">de ajuda</text>
+<text x="126" y="39">socorro</text><text x="126" y="43">médico</text>
+<text x="153" y="41" font-weight="700">não</text>
+<text x="98" y="76" font-weight="700">sim</text>
+<text x="126" y="74">seguimos nesta</text><text x="126" y="78">direção</text>
+<text x="153" y="74">na dúvida,</text><text x="153" y="78">use este</text>
+</g>
+<!-- casa riscada -->
+<path d="M14 101 L29 90 L44 101 Z" fill="#ddd" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="17" y="101" width="24" height="13" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="26.8" y="106" width="4.4" height="8" fill="#555"/>
+<text x="29" y="99.5" font-size="3.4" font-weight="700" fill="#000" text-anchor="middle">SOS</text>
+<g fill="#000" transform="rotate(40 29 102)"><rect x="12" y="101.3" width="34" height="1.4"/></g>
+<g fill="#000" transform="rotate(-40 29 102)"><rect x="12" y="101.3" width="34" height="1.4"/></g>
+<g fill="#000" text-anchor="middle"><text x="62" y="99" font-size="3.6" font-weight="700">nunca no</text><text x="62" y="103.5" font-size="3.6" font-weight="700">telhado</text><text x="62" y="109.5" font-size="3.1">ninguém sobe;</text><text x="62" y="113.5" font-size="3.1">o sinal vai no chão</text></g>
+<!-- aviao -->
+<g fill="none" stroke="#999" stroke-width="0.5" stroke-dasharray="1.2 0.8"><path d="M92 97 L128 105"/></g>
+<path d="M92 105 L128 97" fill="none" stroke="#000" stroke-width="0.6"/>
+<path d="M110 97.5 V94" fill="none" stroke="#000" stroke-width="0.6"/>
+<circle cx="110" cy="101" r="2.6" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<g fill="none" stroke="#000" stroke-width="0.45">
+<path d="M90 100 Q88 103 89.5 107" marker-end="url(#fR46-seta)"/>
+<path d="M130 102 Q132 99 130.5 95" marker-end="url(#fR46-seta)"/>
+</g>
+<text x="110" y="113.5" font-size="3" fill="#555" text-anchor="middle">avião visto de frente</text>
+<g fill="#000" text-anchor="middle"><text x="150" y="97" font-size="3.4" font-weight="700">balançou as asas:</text><text x="150" y="102" font-size="3.4" font-weight="700">viu o sinal</text><text x="150" y="109" font-size="3.1">fique onde está</text></g>
+</g>
+</svg>

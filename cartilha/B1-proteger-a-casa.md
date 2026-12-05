@@ -111,12 +111,12 @@ Os tempos que nenhuma fonte dá estão na seção 15.2. **Requisito desta cartil
 
 As fontes listam o mínimo [MMA-INUND; JOINVILLE; RS-INUND; RS-DESL]:
 
-- **documentos** pessoais e da família, dentro de **saco plástico bem fechado** [SEDEC-INUND; RS-INUND];
+- **documentos** pessoais e da família, com o cartão de contatos (Cap. R1, Parte 4), dentro de **saco plástico bem fechado** [SEDEC-INUND; RS-INUND];
 - **remédios** de uso diário [MMA-INUND; JOINVILLE];
 - **água** e **alimento que não estraga** [JOINVILLE; RS-INUND] (o que pôr: Cap. C1, Partes 1 e 2);
 - **lanterna** [MMA-INUND], com pilhas de reserva (requisito desta cartilha);
 - **uma muda de roupa** [MMA-INUND; RS-INUND];
-- **rádio a pilha**, se houver: a fonte dos Estados Unidos recomenda acompanhar as notícias por ele [READY-LAND], e o fôlder nacional manda **ouvir o rádio** [SEDEC-TORN];
+- **rádio a pilha**, se houver: a fonte dos Estados Unidos recomenda acompanhar as notícias por ele [READY-LAND], e o fôlder nacional manda **ouvir o rádio** [SEDEC-TORN]; pilhas de reserva: Cap. R2, Parte 2;
 - **apito**, para avisar e ser achado quando o celular falhar [MMA-DESL; MMA-INUND].
 
 **Requisito desta cartilha:** a mochila fica **perto da porta de saída**, num lugar que todos os adultos conhecem, e não se tira nada dela "emprestado".
@@ -241,7 +241,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 
 ### Parte 3 — Preparar a casa quando o alerta chega
 
-14. **Deixe a mochila de saída pronta** e junto da porta (seção 6.1). Com o alerta **laranja** no Rio Grande do Sul, a orientação é ter o kit pronto "para sair imediatamente, caso necessário" [RS-INUND; RS-DESL; RS-VEND].
+14. **Deixe a mochila de saída pronta** e junto da porta (seção 6.1). No nível **alto**, a norma manda se preparar para sair ou se abrigar [MIDR-2458, art. 12].
 
 15. **Proteja documentos e objetos de valor** em **sacos plásticos bem fechados**, num lugar protegido. Ponha **móveis e utensílios no alto** [SEDEC-INUND; SEDEC-ENXUR; SEDEC-ALAG].
 
@@ -259,12 +259,15 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 
 ### Parte 4 — A hora de sair
 
-20. **Siga o nível do alerta e a ordem das autoridades.** Cada lugar tem sua escala. No Rio Grande do Sul, por exemplo [RS-INUND; RS-VEND]:
+20. **Siga o nível do alerta e a ordem das autoridades.** A norma federal tem cinco níveis [MIDR-2458, art. 12] (resumo no Cap. R2, Parte 4):
 
-    - **amarelo:** calhas e ralos em ordem; conheça o histórico da sua região;
-    - **laranja:** evite sair sem necessidade, **mochila pronta**; quem mora onde já alagou deve **perguntar à Defesa Civil se precisa sair**;
-    - **vermelho:** fique em lugar seguro, acompanhe **inclusive à noite** e **esteja pronto para sair**;
-    - **roxo:** **saia imediatamente** das áreas de risco.
+    - **baixo:** acompanhe as notícias;
+    - **moderado:** mais atenção e medidas de prevenção;
+    - **alto:** **prepare-se**, mochila pronta;
+    - **severo:** o evento pode chegar em **até duas horas**: prepare-se para sair ou se abrigar como a mensagem diz;
+    - **extremo:** **saia** ou **abrigue-se agora**.
+
+    Quem mora onde já alagou: **pergunte à Defesa Civil se precisa sair** [RS-INUND].
 
     Se as autoridades mandarem ir para um abrigo ou ponto seguro, **vá** [SEDEC-INUND]. "Antes de tudo, salve e proteja sua vida" [SEDEC-INUND].
 
@@ -425,7 +428,7 @@ Não há como testar uma enchente em casa. O que dá para conferir:
 
 - **Portas e janelas que emperram** como sinal de deslizamento: só na fonte dos Estados Unidos [READY-LAND].
 - **Cartilha "Comunidade mais segura"** do Serviço Geológico do Brasil (2023): não conseguimos abrir o arquivo.
-- **Escala nacional de alerta:** as cores do passo 20 são do Rio Grande do Sul. Não lemos a escala do INMET nem a do Cemaden, nem o que querem dizer "severo" e "extremo" no alerta que chega ao celular.
+- **Escala nacional de alerta:** os níveis do passo 20 vêm da norma federal, lida em reprodução; falta conferir no Diário Oficial. Não lemos as escalas do INMET e do Cemaden.
 - **Números que nenhuma fonte brasileira dá:** profundidade ou velocidade da água perigosa (os 15, 30 e 60 cm são dos Estados Unidos); quanta chuva acumulada torna a encosta perigosa; quanto tempo esperar para voltar.
 - **Sinais de dano na estrutura ao voltar:** nenhuma fonte brasileira lida lista; o CDC manda não entrar com qualquer dano [CDC-FLOOD]. O passo 35 usa como exemplo os sinais do passo 4.
 - **O cômodo mais seguro no vendaval:** as fontes lidas dizem só "longe de janelas e objetos soltos".
@@ -446,6 +449,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 - Ministério do Meio Ambiente e Mudança do Clima, com o Cemaden Educação (MCTI). *Comunidades preparadas… — Inundações, enchentes e alagamentos*. Brasília, MMA, 2026. https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/educacao-ambiental/protocolo-inundacoes.pdf; NC, só paráfrase — [MMA-INUND]
 - Secretaria Nacional de Proteção e Defesa Civil (SEDEC/Cenad). Fôlderes "Saiba como agir": Inundações, Enxurradas, Alagamentos, Chuvas intensas, Vendavais, Granizo, Tornados. Sem data (c. 2022). https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/informacoes-uteis/centro-nacional-de-gerenciamento-de-riscos-e-desastres-cenad/ (arquivos Inundaes.pdf, Enxurradas.pdf, Alagamentos.pdf, chuvasintensas.pdf, Vendavais.pdf, Granizo.pdf, Tornados.pdf); licença não informada — [SEDEC-INUND], [SEDEC-ENXUR], [SEDEC-ALAG], [SEDEC-CHUVA], [SEDEC-VEND], [SEDEC-GRAN], [SEDEC-TORN]
 - Ministério da Integração e do Desenvolvimento Regional, Defesa Civil Nacional. "Solicitar o recebimento de avisos e alertas de riscos de desastres e eventos adversos". Portal gov.br, sem data. https://www.gov.br/pt-br/servicos/solicitar-cadastro-para-recebimento-de-avisos-e-alertas-de-desastres; licença não declarada — [GOVBR-ALERTA]
+- Ministério da Integração e do Desenvolvimento Regional. *Portaria MIDR nº 2.458, de 30 de julho de 2026* (difusão de alertas; níveis e canais), art. 12. DOU 3 ago. 2026, Ed. Extra-A. Lida em reprodução integral: https://www.lex.com.br/portaria-midr-no-2-458-de-30-de-julho-de-2026/ (DOU não conferido); ato oficial, só paráfrase; mesma referência do Cap. R2 — [MIDR-2458]
 - Anatel. "Defesa Civil Alerta: saiba todos os detalhes sobre a nova ferramenta de alerta de emergência". 15 mar. 2024, modificado 17 nov. 2025. https://www.gov.br/anatel/pt-br/dados/utilidade-publica/alertas-de-desastres/defesa-civil-alerta; CC BY-ND 3.0, só fatos — [ANATEL-DCA]
 - Governo do Estado do Rio Grande do Sul (Secom), com orientação da Defesa Civil do RS. "Saiba como agir em caso de inundações" (15 jul. 2026), https://estado.rs.gov.br/saiba-como-agir-em-caso-de-inundacoes — [RS-INUND]; "…de deslizamentos" (14 jul. 2026), https://www.estado.rs.gov.br/saiba-como-agir-em-caso-de-deslizamentos — [RS-DESL]; "…de vendaval" (15 jul. 2026), https://www.estado.rs.gov.br/saiba-como-agir-em-caso-de-vendaval — [RS-VEND]; "Saiba como agir para evitar acidentes com energia elétrica durante eventos climáticos severos" (17 jul. 2026), https://estado.rs.gov.br/saiba-como-agir-para-evitar-acidentes-com-energia-eletrica-durante-eventos-climaticos-severos — [RS-ENERG]; licença não informada
 - Secretaria de Estado de Defesa Civil do Rio de Janeiro. "Cartilha de deslizamento" (página web). Sem data. https://defesacivil.rj.gov.br/index.php/para-o-cidadao/como-agir-em-desastres/12-cartilha-de-deslizamento; licença não informada — [RJ-DESL]
@@ -532,3 +536,17 @@ Decisões da lista do `editorial/B-INDICE.md`, seção 5.
 - **Seção 6.1 (mochila):** "água e alimento que não estraga" ganhou "(o que pôr: Cap. C1, Partes 1 e 2)" (remissão inversa pedida no fechamento da Parte C).
 - **Para pagar:** saiu da seção 2 o item "não ensina a limpar a lama nem a tratar a água: Cap. A1, seção 9.6, e Cap. A2", que repetia o "Antes de começar" (as duas remissões continuam lá). Nenhuma instrução ou aviso saiu.
 - **Contagem:** **5.975** (era 5.984).
+
+### Decisões do autor 2026-12-05
+
+Decisões da lista do `editorial/R-INDICE.md`, seção 5 (ver "DECISÕES DO AUTOR (2026-12-05)" no fim daquele arquivo).
+
+Parte de Comunicação (`editorial/R-INDICE.md`, decisão 5 e remissões inversas):
+
+- **Passo 20:** a escala de cores do RS deu lugar aos **cinco níveis da norma federal** (baixo, moderado, alto, severo, extremo) [MIDR-2458, art. 12], a mesma chave e o mesmo resumo do R2, Parte 4, com remissão a ele. Do RS ficou a orientação a quem mora onde já alagou (perguntar à Defesa Civil se precisa sair) [RS-INUND]. "Acompanhe inclusive à noite" continua no passo 22.
+- **Passo 14:** o "alerta laranja no RS" virou o nível **alto** da norma federal [MIDR-2458, art. 12].
+- **Seção 15.2:** a lacuna "severo e extremo não lidos" foi trocada por "norma lida em reprodução; falta conferir no DOU" (o DOU bloqueou a leitura em 2026-12-05).
+- **Seção 6.1:** remissões inversas: cartão de contatos (Cap. R1, Parte 4) junto dos documentos; pilhas de reserva do rádio (Cap. R2, Parte 2).
+- **Seção 16:** nova entrada [MIDR-2458], igual à do R2.
+- **Para caber:** o passo 20 ficou mais curto que a lista do RS (sem tirar instrução: calhas e ralos estão na seção 13; acompanhar à noite, no passo 22).
+- **Contagem:** 5.975 → **5.968**.

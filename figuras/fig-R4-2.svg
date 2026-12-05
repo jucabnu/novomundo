@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="84mm" viewBox="0 0 170 84">
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<rect x="44" y="3" width="82" height="78" rx="3" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<circle cx="120" cy="8" r="1.6" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="85" y="10.2" font-size="3.8" font-weight="700" text-anchor="middle">Alfabeto para soletrar</text>
+<path d="M48 12.4 H122 M85 14 V67" fill="none" stroke="#999" stroke-width="0.35"/>
+<g font-size="3.5">
+<text x="52" y="17.0" font-weight="700">A</text><text x="58" y="17.0">Alfa</text><text x="52" y="21.2" font-weight="700">B</text><text x="58" y="21.2">Bravo</text><text x="52" y="25.4" font-weight="700">C</text><text x="58" y="25.4">Charlie</text><text x="52" y="29.6" font-weight="700">D</text><text x="58" y="29.6">Delta</text><text x="52" y="33.8" font-weight="700">E</text><text x="58" y="33.8">Echo</text><text x="52" y="38.0" font-weight="700">F</text><text x="58" y="38.0">Foxtrot</text><text x="52" y="42.2" font-weight="700">G</text><text x="58" y="42.2">Golf</text><text x="52" y="46.4" font-weight="700">H</text><text x="58" y="46.4">Hotel</text><text x="52" y="50.6" font-weight="700">I</text><text x="58" y="50.6">India</text><text x="52" y="54.8" font-weight="700">J</text><text x="58" y="54.8">Juliett</text><text x="52" y="59.0" font-weight="700">K</text><text x="58" y="59.0">Kilo</text><text x="52" y="63.2" font-weight="700">L</text><text x="58" y="63.2">Lima</text><text x="52" y="67.4" font-weight="700">M</text><text x="58" y="67.4">Mike</text><text x="89" y="17.0" font-weight="700">N</text><text x="95" y="17.0">November</text><text x="89" y="21.2" font-weight="700">O</text><text x="95" y="21.2">Oscar</text><text x="89" y="25.4" font-weight="700">P</text><text x="95" y="25.4">Papa</text><text x="89" y="29.6" font-weight="700">Q</text><text x="95" y="29.6">Quebec</text><text x="89" y="33.8" font-weight="700">R</text><text x="95" y="33.8">Romeo</text><text x="89" y="38.0" font-weight="700">S</text><text x="95" y="38.0">Sierra</text><text x="89" y="42.2" font-weight="700">T</text><text x="95" y="42.2">Tango</text><text x="89" y="46.4" font-weight="700">U</text><text x="95" y="46.4">Uniform</text><text x="89" y="50.6" font-weight="700">V</text><text x="95" y="50.6">Victor</text><text x="89" y="54.8" font-weight="700">W</text><text x="95" y="54.8">Whiskey</text><text x="89" y="59.0" font-weight="700">X</text><text x="95" y="59.0">X-ray</text><text x="89" y="63.2" font-weight="700">Y</text><text x="95" y="63.2">Yankee</text><text x="89" y="67.4" font-weight="700">Z</text><text x="95" y="67.4">Zulu</text>
+</g>
+<path d="M48 68.6 H122" fill="none" stroke="#000" stroke-width="0.4"/>
+<g font-size="3.5">
+<text x="50" y="73.4">Rua Ipê: <tspan font-weight="700">India, Papa, Echo</tspan></text>
+<text x="50" y="78">1508: <tspan font-weight="700">um, cinco, zero, oito</tspan></text>
+</g>
+</g>
+</svg>

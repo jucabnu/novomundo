@@ -43,7 +43,7 @@ CONTATO = "@JHVSys"
 import os
 # INTERNA=1 inclui partes ainda sem revisão profissional (Saúde) e marca o PDF como rascunho interno.
 INTERNA = os.environ.get("INTERNA") == "1"
-VERSAO = "v0.5-interna" if INTERNA else "v0.5"
+VERSAO = "v0.6-interna" if INTERNA else "v0.6"
 DATA = "5 de dezembro de 2026"
 APRESENTACAO = RASC / "00-apresentacao.md"
 SAIDA = OUT / ("interno" if INTERNA else "") / f"O-Novo-Mundo_Cartilha_{VERSAO}.pdf"
@@ -99,6 +99,14 @@ PARTES = [
              ("E2", RASC / "E2-gerador-de-bancada.md"),
              ("E3", RASC / "E3-gerador-motor-de-passo.md"),
          ]),
+    dict(cod="R", nome="Comunicação e rádio",
+         resumo="Combinar antes como a família se encontra e se avisa, receber alertas quando a rede cai, entender o rádio e o que é legal transmitir, falar pelo rádio e sinalizar sem eletricidade.",
+         capitulos=[
+             ("R1", RASC / "R1-plano-de-comunicacao.md"),
+             ("R2", RASC / "R2-receber-alertas-e-noticias.md"),
+             ("R3", RASC / "R3-radio-principios.md"),
+             ("R4", RASC / "R4-falar-pelo-radio-e-sinais.md"),
+         ]),
 ]
 
 AVISO_GERAL = ("Tudo o que está aqui vem de fontes publicadas e lidas: órgãos de saúde, universidades, livros didáticos e fabricantes. "
@@ -108,6 +116,7 @@ AVISO_GERAL = ("Tudo o que está aqui vem de fontes publicadas e lidas: órgãos
 FALTA = [
     "<strong>A Parte de Saúde NÃO foi revisada por um profissional de saúde.</strong> Ela segue as orientações publicadas pelo Ministério da Saúde, pela OMS e por conselhos de primeiros socorros, mas nenhum médico, enfermeiro ou socorrista leu o texto. Ela não substitui um curso de primeiros socorros nem o atendimento. Em emergência, ligue 192 primeiro.",
     "<strong>A Parte de Fogo não foi revisada por um bombeiro.</strong> Ela segue as orientações publicadas pelos Corpos de Bombeiros e por órgãos públicos, mas ninguém da corporação leu o texto. Em incêndio, saia e ligue 193.",
+    "<strong>A Parte de Comunicação não foi revisada por um radioamador nem pela Anatel.</strong> As regras sobre o que é legal transmitir vêm das normas da Anatel em vigor na data desta edição; elas mudam, então confira antes de comprar ou usar um rádio.",
     "<strong>As figuras ficam reunidas na seção “Desenhos e esquemas” de cada capítulo.</strong> Os passos indicam a figura correspondente, como “Fig. E3.3”.",
     "<strong>O gerador do Cap. E3 ainda não tem manivela documentada.</strong> Ele pode ser montado e medido girando o eixo com os dedos. Um kit de reprodução foi preparado para que um voluntário construa, meça e registre o projeto completo.",
 ]

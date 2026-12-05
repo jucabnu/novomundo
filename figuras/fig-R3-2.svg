@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fR32-seta" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L6 3L0 6z" fill="#000"/></marker>
+<pattern id="fR32-pontos" width="2.5" height="2.5" patternUnits="userSpaceOnUse"><rect width="2.5" height="2.5" fill="#fff"/><circle cx="1.2" cy="1.2" r="0.35" fill="#999"/></pattern>
+<g id="fR32-radio"><rect x="-1.6" y="-6" width="3.2" height="6" rx="0.6" fill="#fff" stroke="#000" stroke-width="0.45"/><line x1="0.8" y1="-6" x2="0.8" y2="-9" stroke="#000" stroke-width="0.6"/><rect x="-0.9" y="-5" width="1.8" height="1.4" fill="#999"/></g>
+<g id="fR32-base"><rect x="-4" y="-4.5" width="8" height="4.5" rx="0.5" fill="#fff" stroke="#000" stroke-width="0.45"/><circle cx="-1.8" cy="-2.2" r="1.1" fill="#999"/><rect x="0.3" y="-3.2" width="2.6" height="1" fill="#999"/><line x1="2.5" y1="-4.5" x2="2.5" y2="-9" stroke="#000" stroke-width="0.6"/></g>
+</defs>
+<rect width="170" height="120" fill="#fff"/>
+<path d="M0 33.7 A270 270 0 0 1 170 33.7 L170 46.4 A258 258 0 0 0 0 46.4 Z" fill="url(#fR32-pontos)" stroke="#555" stroke-width="0.4"/>
+<text x="168" y="9" font-size="3.6" font-weight="700" text-anchor="end" fill="#000">Ionosfera</text>
+<text x="168" y="14" font-size="3.2" text-anchor="end" fill="#000">cerca de 50 km a mais de 500 km de altura</text>
+<path d="M0 109.0 A200 200 0 0 1 170 109.0 L170 120 L0 120 Z" fill="#ddd" stroke="#000" stroke-width="0.6"/>
+<path d="M8.5 96.4L85 32.8L162.3 95" fill="none" stroke="#000" stroke-width="0.55" marker-end="url(#fR32-seta)"/>
+<text x="85" y="58" font-size="3.4" font-weight="700" text-anchor="middle" fill="#000">HF (3 a 30 MHz)</text>
+<text x="85" y="62.5" font-size="3.4" text-anchor="middle" fill="#000">sobe e volta longe</text>
+<path d="M8.5 96.4L54 3" fill="none" stroke="#000" stroke-width="0.55" stroke-dasharray="2 1" marker-end="url(#fR32-seta)"/>
+<text x="58" y="6" font-size="3.4" font-weight="700" fill="#000">Frequência alta demais:</text>
+<text x="58" y="10.5" font-size="3.4" fill="#000">passa reto para o espaço</text>
+<line x1="30.8" y1="88.7" x2="62.8" y2="81.4" stroke="#000" stroke-width="0.55"/>
+<line x1="95.8" y1="81.3" x2="140.8" y2="88.7" stroke="#999" stroke-width="0.5" stroke-dasharray="1.5 1"/>
+<line x1="95.8" y1="81.3" x2="104" y2="82.7" stroke="#000" stroke-width="0.55"/>
+<path d="M100 90.6 Q112 62 126 94.2Z" fill="#999" stroke="#000" stroke-width="0.5"/>
+<path d="M102.5 79.5l3 3m0-3l-3 3" stroke="#000" stroke-width="0.6" fill="none"/>
+<use href="#fR32-base" x="6" y="105.4"/><use href="#fR32-radio" x="30" y="97.7"/><use href="#fR32-radio" x="62" y="91.3"/><use href="#fR32-radio" x="95" y="90.3"/><use href="#fR32-radio" x="140" y="97.7"/><use href="#fR32-base" x="160" y="105.4"/>
+<text x="46" y="106" font-size="3.4" text-anchor="middle" fill="#000">À vista: linha reta</text>
+<text x="46" y="110.5" font-size="3.4" text-anchor="middle" fill="#000">até o horizonte</text>
+<text x="116" y="106" font-size="3.4" text-anchor="middle" fill="#000">O morro corta</text>
+<text x="116" y="110.5" font-size="3.4" text-anchor="middle" fill="#000">a linha reta</text>
+<text x="85" y="117" font-size="3" font-style="italic" text-anchor="middle" fill="#555">Terra · fora de escala</text>
+</svg>

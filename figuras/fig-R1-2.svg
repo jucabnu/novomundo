@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+  <defs>
+    <marker id="fR12-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#000"/>
+    </marker>
+    <marker id="fR12-setac" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#555"/>
+    </marker>
+    <g id="fR12-pessoa">
+      <circle cx="0" cy="-7" r="1.6" fill="#000"/>
+      <path d="M-2,-5 L2,-5 L2.3,0 L-2.3,0 Z" fill="#000"/>
+    </g>
+    <g id="fR12-band">
+      <line x1="0" y1="0" x2="0" y2="-9" stroke="#000" stroke-width="0.5"/>
+      <path d="M0,-9 L6,-7.2 L0,-5.4 Z" fill="#555" stroke="#000" stroke-width="0.35"/>
+      <ellipse cx="0" cy="0" rx="2" ry="0.6" fill="#999"/>
+    </g>
+    <g id="fR12-x" stroke="#000" stroke-width="0.9" stroke-linecap="round">
+      <line x1="-2.8" y1="-2.8" x2="2.8" y2="2.8"/>
+      <line x1="-2.8" y1="2.8" x2="2.8" y2="-2.8"/>
+    </g>
+    <g id="fR12-arv">
+      <circle cx="0" cy="0" r="2" fill="#ddd" stroke="#000" stroke-width="0.35"/>
+    </g>
+    <pattern id="fR12-hach" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="2" stroke="#555" stroke-width="0.4"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="170" height="120" fill="#fff"/>
+  <g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+    <!-- bairro -->
+    <rect x="4" y="30" width="56" height="62" rx="3" fill="#fff" stroke="#999" stroke-width="0.4" stroke-dasharray="2 1.5"/>
+    <text x="7" y="35" font-size="3.1" fill="#555">seu bairro</text>
+    <!-- casa -->
+    <path d="M14,82 L14,74 L20,69 L26,74 L26,82 Z" fill="#fff" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+    <rect x="18.5" y="77" width="3" height="5" fill="#555"/>
+    <text x="20" y="87" font-size="3.6" font-weight="bold" text-anchor="middle">casa</text>
+    <!-- ponto perto -->
+    <use href="#fR12-band" x="42" y="56"/>
+    <text x="39" y="45" font-size="3.4" font-weight="bold" text-anchor="end">ponto perto</text>
+    <text x="39" y="48.8" font-size="3.4" font-weight="bold" text-anchor="end">de casa</text>
+    <path d="M22,68 Q26,58 38,56" fill="none" stroke="#000" stroke-width="0.5" stroke-dasharray="1.6 1" marker-end="url(#fR12-seta)"/>
+    <!-- praça -->
+    <rect x="84" y="9" width="22" height="18" fill="#fff" stroke="#000" stroke-width="0.5"/>
+    <line x1="84" y1="18" x2="106" y2="18" stroke="#999" stroke-width="0.4"/>
+    <line x1="95" y1="9" x2="95" y2="27" stroke="#999" stroke-width="0.4"/>
+    <use href="#fR12-arv" x="88.5" y="13.5"/>
+    <use href="#fR12-arv" x="101.5" y="22.5"/>
+    <use href="#fR12-band" x="99" y="16"/>
+    <text x="95" y="5" font-size="3.4" font-weight="bold" text-anchor="middle">ponto fora do bairro</text>
+    <text x="88" y="25" font-size="3" text-anchor="middle">praça</text>
+    <path d="M47,50 Q60,24 81,20" fill="none" stroke="#000" stroke-width="0.5" stroke-dasharray="1.6 1" marker-end="url(#fR12-seta)"/>
+    <!-- encosta e rio (evitar) -->
+    <path d="M62,86 Q73,68 84,86 Z" fill="url(#fR12-hach)" stroke="#000" stroke-width="0.45"/>
+    <use href="#fR12-x" x="73" y="80"/>
+    <text x="86" y="81" font-size="3.2">encosta</text>
+    <path d="M62,89 q4.5,-1.5 9,0 t9,0 t9,0 t9,0 t9,0 t9,0 M62,92.5 q4.5,-1.5 9,0 t9,0 t9,0 t9,0 t9,0 t9,0" fill="none" stroke="#000" stroke-width="0.45"/>
+    <use href="#fR12-x" x="98" y="90.8"/>
+    <text x="108" y="86.5" font-size="3.2" text-anchor="middle">rio</text>
+    <path d="M27,78 Q45,76 66,80" fill="none" stroke="#999" stroke-width="0.45" stroke-dasharray="1 1"/>
+    <path d="M27,81 Q55,92 92,91" fill="none" stroke="#999" stroke-width="0.45" stroke-dasharray="1 1"/>
+    <!-- família -->
+    <use href="#fR12-pessoa" x="9" y="82"/>
+    <use href="#fR12-pessoa" x="48" y="56"/>
+    <use href="#fR12-pessoa" x="110" y="27"/>
+    <!-- outra cidade -->
+    <rect x="124" y="34" width="44" height="58" rx="3" fill="#fff" stroke="#000" stroke-width="0.5"/>
+    <text x="127" y="40" font-size="3.6" font-weight="bold">outra cidade</text>
+    <path d="M156,74 L156,61 L163,61 L163,74 Z" fill="#ddd" stroke="#555" stroke-width="0.35"/>
+    <!-- setas ao contato -->
+    <path d="M11,74 Q70,58 140,69" fill="none" stroke="#555" stroke-width="0.45" marker-end="url(#fR12-setac)"/>
+    <path d="M51,51 Q100,50 140,64" fill="none" stroke="#555" stroke-width="0.45" marker-end="url(#fR12-setac)"/>
+    <path d="M113,22 Q168,30 149,57" fill="none" stroke="#555" stroke-width="0.45" marker-end="url(#fR12-setac)"/>
+    <use href="#fR12-pessoa" x="0" y="0" transform="translate(147,74) scale(1.8)"/>
+    <line x1="126" y1="74.2" x2="166" y2="74.2" stroke="#000" stroke-width="0.4"/>
+    <text x="146" y="80" font-size="3.4" font-weight="bold" text-anchor="middle">contato fora</text>
+    <text x="146" y="84" font-size="3.4" font-weight="bold" text-anchor="middle">da cidade</text>
+    <text x="146" y="88.5" font-size="3" text-anchor="middle" fill="#555">recebe a notícia de todos</text>
+    <!-- regra -->
+    <g font-size="3.3" text-anchor="middle">
+      <rect x="4" y="101" width="36" height="13" rx="2" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+      <text x="22" y="106.6">sem</text><text x="22" y="110.6">notícia</text>
+      <rect x="46" y="101" width="36" height="13" rx="2" fill="#fff" stroke="#000" stroke-width="0.45"/>
+      <text x="64" y="106.6">ponto perto</text><text x="64" y="110.6">de casa</text>
+      <rect x="88" y="101" width="36" height="13" rx="2" fill="#fff" stroke="#000" stroke-width="0.45"/>
+      <text x="106" y="106.6">ponto fora</text><text x="106" y="110.6">do bairro</text>
+      <rect x="130" y="101" width="36" height="13" rx="2" fill="#fff" stroke="#000" stroke-width="0.45"/>
+      <text x="148" y="106.6">mensagem</text><text x="148" y="110.6">ao contato</text>
+    </g>
+    <g stroke="#000" stroke-width="0.5" marker-end="url(#fR12-seta)">
+      <line x1="40.5" y1="107.5" x2="45.3" y2="107.5"/>
+      <line x1="82.5" y1="107.5" x2="87.3" y2="107.5"/>
+      <line x1="124.5" y1="107.5" x2="129.3" y2="107.5"/>
+    </g>
+    <text x="4" y="118.5" font-size="3" fill="#555">Ninguém sai procurando os outros pelas ruas.</text>
+  </g>
+</svg>

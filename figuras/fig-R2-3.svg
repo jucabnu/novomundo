@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="115mm" viewBox="0 0 170 115">
+<defs>
+<marker id="fR23-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L6 3L0 6z" fill="#000"/></marker>
+<g id="fR23-pilha" stroke="#000" stroke-width="0.4">
+<rect x="0" y="0" width="16" height="5.5" rx="0.6"/>
+<rect x="16" y="1.6" width="1" height="2.3" fill="#000"/>
+</g>
+<g id="fR23-pote" stroke="#000" stroke-width="0.5">
+<rect x="0" y="5" width="34" height="36" rx="2" fill="#fff"/>
+<rect x="-1" y="0" width="36" height="5" rx="1" fill="#555"/>
+</g>
+<path id="fR23-x" d="M-13 -11L13 11M13 -11L-13 11" stroke="#000" stroke-width="1" fill="none"/>
+</defs>
+<rect x="0" y="0" width="170" height="115" fill="#fff"/>
+<!-- pote NOVAS -->
+<use href="#fR23-pote" x="6" y="14"/>
+<rect x="10" y="22" width="26" height="21" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<g fill="#fff">
+<use href="#fR23-pilha" transform="translate(11.5 41.5) rotate(-90)"/>
+<use href="#fR23-pilha" transform="translate(17.5 41.5) rotate(-90)"/>
+<use href="#fR23-pilha" transform="translate(23.5 41.5) rotate(-90)"/>
+<use href="#fR23-pilha" transform="translate(29.5 41.5) rotate(-90)"/>
+</g>
+<!-- pote USADAS -->
+<use href="#fR23-pote" x="48" y="14"/>
+<g fill="#ddd">
+<use href="#fR23-pilha" x="52" y="37"/>
+<use href="#fR23-pilha" x="60" y="30.5"/>
+<use href="#fR23-pilha" transform="translate(55 27) rotate(-15)"/>
+</g>
+<path d="M85 36H119" stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fR23-seta)"/>
+<!-- loja -->
+<g stroke="#000" stroke-width="0.5">
+<rect x="122" y="14" width="40" height="41" fill="#fff"/>
+<rect x="128" y="16" width="28" height="5" fill="#fff" stroke-width="0.4"/>
+<path d="M122 23H162V26.5Q160 28.5 158 26.5Q156 28.5 154 26.5Q152 28.5 150 26.5Q148 28.5 146 26.5Q144 28.5 142 26.5Q140 28.5 138 26.5Q136 28.5 134 26.5Q132 28.5 130 26.5Q128 28.5 126 26.5Q124 28.5 122 26.5Z" fill="#999"/>
+<rect x="125" y="33" width="9" height="9" fill="#ddd" stroke-width="0.4"/>
+<rect x="137" y="37" width="11" height="18" fill="#fff"/>
+<rect x="151" y="43" width="9" height="12" fill="#ddd" stroke-width="0.4"/>
+<path d="M153 46H158" stroke-width="0.8" fill="none"/>
+</g>
+<!-- separador -->
+<path d="M4 67H166M72 70V112" stroke="#999" stroke-width="0.35" stroke-dasharray="2 1.5" fill="none"/>
+<!-- radio guardado sem pilhas + pote pequeno -->
+<g stroke="#000" stroke-width="0.5">
+<rect x="6" y="80" width="32" height="14" rx="1.5" fill="#fff"/>
+<path d="M11 80V76H33V80" fill="none"/>
+<path d="M35 80L30 71" fill="none"/>
+<circle cx="14" cy="87" r="4.4" fill="#ddd"/>
+<circle cx="14" cy="87" r="2.6" fill="none" stroke-width="0.35"/>
+<rect x="22" y="83.5" width="12" height="4" fill="#fff" stroke-width="0.4"/>
+<path d="M3 94H70" fill="none"/>
+</g>
+<g transform="translate(46 73.5) scale(0.5)">
+<use href="#fR23-pote"/>
+<g fill="#fff">
+<use href="#fR23-pilha" x="5" y="30"/>
+<use href="#fR23-pilha" x="9" y="22"/>
+</g>
+</g>
+<!-- errado 1: nova com velha -->
+<rect x="79" y="74" width="22" height="16" rx="1" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<use href="#fR23-pilha" x="81.5" y="76.5" fill="#fff"/>
+<use href="#fR23-pilha" x="81.5" y="83" fill="#ddd"/>
+<!-- errado 2: bolso com moedas -->
+<path d="M108 75V93Q121 99 134 93V75Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M108 77.5H134" stroke="#555" stroke-width="0.35" stroke-dasharray="1 0.8" fill="none"/>
+<use href="#fR23-pilha" x="111" y="80" fill="#fff"/>
+<g fill="#ddd" stroke="#000" stroke-width="0.4">
+<circle cx="114" cy="90" r="2.4"/><circle cx="120" cy="91.5" r="2.4"/><circle cx="126" cy="89.5" r="2.4"/>
+</g>
+<!-- errado 3: fogo, rio, bueiro -->
+<use href="#fR23-pilha" x="143.5" y="75" fill="#fff"/>
+<g stroke="#000" stroke-width="0.5">
+<rect x="140" y="85" width="12" height="7" fill="#555"/>
+<path d="M143 85V92M146 85V92M149 85V92" stroke="#fff" fill="none"/>
+<path d="M154 87.5q1.5-1.5 3 0t3 0t3 0M154 91q1.5-1.5 3 0t3 0t3 0" fill="none" stroke="#555"/>
+</g>
+<use href="#fR23-x" x="90" y="82"/>
+<use href="#fR23-x" x="121" y="84"/>
+<use href="#fR23-x" x="152" y="83"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" text-anchor="middle">
+<text x="6" y="8" font-size="3.4" fill="#555" text-anchor="start">guardar fechado, longe do calor</text>
+<text x="23" y="52.5" font-size="4.4" font-weight="bold">NOVAS</text>
+<text x="65" y="52.5" font-size="4.4" font-weight="bold">USADAS</text>
+<text x="142" y="19.8" font-size="3" font-weight="bold">PILHAS</text>
+<text x="23" y="59.5" font-size="3.4">mesma marca,</text>
+<text x="23" y="63.5" font-size="3.4">na embalagem</text>
+<text x="65" y="59.5" font-size="3.4">gastas, longe</text>
+<text x="65" y="63.5" font-size="3.4">das novas</text>
+<text x="142" y="59.5" font-size="3.4">loja que vende pilhas</text>
+<text x="102" y="33" font-size="3.2" fill="#555">quando der</text>
+<text x="36" y="101" font-size="3.4">rádio guardado sem pilhas,</text>
+<text x="36" y="105.5" font-size="3.4">pilhas ao lado, no pote</text>
+<text x="90" y="101" font-size="3.4">nova com velha</text>
+<text x="90" y="105.5" font-size="3.4">no mesmo rádio</text>
+<text x="121" y="101" font-size="3.4">solta, com</text>
+<text x="121" y="105.5" font-size="3.4">moedas no bolso</text>
+<text x="152" y="101" font-size="3.4">no fogo, no rio,</text>
+<text x="152" y="105.5" font-size="3.4">no bueiro</text>
+</g>
+</svg>

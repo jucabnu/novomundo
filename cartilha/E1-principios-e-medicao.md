@@ -18,7 +18,7 @@ Este é o capítulo de fundamentos da Parte de Energia. Ele não ensina a montar
 
 Aqui você vai entender como um ímã em movimento produz eletricidade, usar o **multímetro**, calcular **potência**, contar a **rotação**, preencher a **ficha de registro** e conhecer as **regras de segurança** e os **números de emergência** que valem para toda esta parte. Leia este capítulo antes do E2 e do E3; os dois remetem a ele pelo número da seção, assim: "(ver Cap. E1, seção 6.3)".
 
-Os geradores desta parte são de **baixa tensão**. Eles não ligam nada da tomada e não substituem a rede elétrica. Carregar bateria ou celular com um gerador manual **não** é tratado nesta parte; o assunto fica para o capítulo de baterias.
+Os geradores desta parte são de **baixa tensão**. Eles não ligam nada da tomada e não substituem a rede elétrica. Carregar bateria ou celular com um gerador manual **não** é tratado nesta parte; o assunto fica para o capítulo de baterias, previsto. Como poupar a carga do celular e do rádio na crise: Cap. R1, Parte 7, e Cap. R2, Parte 2.
 
 ---
 
@@ -438,7 +438,7 @@ O CIATox é o **Centro de Informação e Assistência Toxicológica**. Anote ant
 
 - **Ninguém construiu nem testou** os geradores desta parte, e o texto não teve revisão técnica. Os seus resultados podem ser diferentes dos números das fontes. Anote-os na ficha (seção 8).
 - **Não há número de potência elétrica** para nenhum dos dois geradores. Nenhuma fonte que lemos mediu isso (seção 7).
-- **Gerador manual não guarda energia.** A carga só funciona enquanto você gira. Guardar energia em bateria fica para o capítulo de baterias.
+- **Gerador manual não guarda energia.** A carga só funciona enquanto você gira. Guardar energia em bateria fica para o capítulo de baterias, previsto.
 
 **Da medição:**
 
@@ -602,3 +602,12 @@ Arquivo sobrescrito (v0.3 ainda não publicada). Fontes relidas nesta passada: O
 
 - **D5, queimadura (9.2, passo 1):** água corrente fria, não gelada, por **cerca de 20 minutos** [OMS, Queimaduras, 2026], antes ~10 min. A OMS passou a abrir a lista de fontes do bloco. Os ~10 min do MS/BVS 2004 e do SAMU-SP 2022 (dossiê `pesquisa/rodada3-pendencias.md`) foram para nota logo após o passo 7. Trecho da OMS usado (dossiê `pesquisa/02-rodada2-enchente-agua-fumaca.md`): "approximately 20 minutes is commonly advised for smaller burns where this can be done safely". Referência OMS acrescentada às Fontes com a mesma chave e o mesmo endereço do Cap. A2. Alinha E1 com A1 e A2 e fecha a pendência do `A-INDICE.md`.
 - Conferidos E2 e E3: nenhum tempo de resfriamento de queimadura; o E3 remete ao E1, seção 9, sem número. Nada a alinhar.
+
+### Decisões do autor 2026-12-05
+
+Decisões da lista do `editorial/R-INDICE.md`, seção 5 (ver "DECISÕES DO AUTOR (2026-12-05)" no fim daquele arquivo).
+
+Parte de Comunicação (`editorial/R-INDICE.md`, decisão 4 e remissões inversas):
+
+- **Seção 1 e 15:** "capítulo de baterias" virou "capítulo de baterias, previsto" (registrado como E4 no `PLANO-PARTES.md`); a seção 1 remete ao Cap. R1, Parte 7, e ao Cap. R2, Parte 2, para poupar a carga do celular e do rádio.
+- **Contagem:** 5.311 → **5.333**.

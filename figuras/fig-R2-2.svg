@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<marker id="fR22-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L6 3L0 6z" fill="#000"/></marker>
+<g id="fR22-torre" stroke="#000" stroke-width="0.5" fill="none">
+<path d="M0 0L-4 28M0 0L4 28M-1 7H1M-2 14H2M-3 21H3M-1 7L2 14L-3 21L4 28"/>
+<circle cx="0" cy="-1" r="0.8" fill="#000" stroke="none"/>
+</g>
+<g id="fR22-casa">
+<path d="M0 7L8 0L16 7V18H0Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="9.5" y="10" width="4" height="8" fill="#999" stroke="#000" stroke-width="0.35"/>
+<rect x="2.5" y="9.5" width="4" height="4" fill="#fff" stroke="#000" stroke-width="0.35"/>
+</g>
+</defs>
+<rect x="0" y="0" width="170" height="80" fill="#fff"/>
+<path d="M85 2V78" stroke="#999" stroke-width="0.35" stroke-dasharray="2 1.5" fill="none"/>
+<path d="M4 62H81M89 62H166" stroke="#000" stroke-width="0.5" fill="none"/>
+<!-- DIA -->
+<circle cx="70" cy="16" r="4" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M70 9.5V8M70 22.5V24M63.5 16H62M76.5 16H78M65.4 11.4L64.3 10.3M74.6 11.4L75.7 10.3M65.4 20.6L64.3 21.7M74.6 20.6L75.7 21.7" stroke="#000" stroke-width="0.5" fill="none"/>
+<use href="#fR22-torre" x="12" y="34"/>
+<path d="M17 58.5q1.5-2 3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0L45 58.5" stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fR22-seta)"/>
+<use href="#fR22-casa" x="48" y="44"/>
+<!-- NOITE -->
+<rect x="89" y="13" width="77" height="6" fill="#ddd"/>
+<path d="M89 19H166" stroke="#555" stroke-width="0.35" fill="none"/>
+<path d="M163 4.5A3.5 3.5 0 1 0 163 10.5A4.5 4.5 0 0 1 163 4.5Z" fill="#555" stroke="#000" stroke-width="0.35"/>
+<g fill="#555">
+<circle cx="132" cy="6" r="0.6"/><circle cx="145" cy="9" r="0.6"/><circle cx="152" cy="4" r="0.6"/><circle cx="122" cy="9.5" r="0.6"/>
+</g>
+<use href="#fR22-torre" x="98" y="34"/>
+<path d="M100.5 32.5L127 19.5L154 41.5" stroke="#000" stroke-width="0.5" fill="none" stroke-dasharray="2.5 1" marker-end="url(#fR22-seta)"/>
+<use href="#fR22-casa" x="150" y="44"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<text x="6" y="8" font-size="4.2" font-weight="bold">De dia</text>
+<text x="91" y="8" font-size="4.2" font-weight="bold">De noite</text>
+<text x="134" y="17.3" font-size="3.2">faixa alta do céu</text>
+<text x="12" y="68" font-size="3.4" text-anchor="middle">emissora</text>
+<text x="34" y="74" font-size="3.4" text-anchor="middle">onda rente ao chão</text>
+<text x="56" y="68" font-size="3.4" text-anchor="middle">casa perto</text>
+<text x="98" y="68" font-size="3.4" text-anchor="middle">emissora</text>
+<text x="158" y="68" font-size="3.4" text-anchor="middle">casa longe</text>
+<text x="128" y="75" font-size="3.8" font-weight="bold" text-anchor="middle">chega de longe, com chiado</text>
+</g>
+</svg>

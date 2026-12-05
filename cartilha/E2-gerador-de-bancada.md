@@ -33,7 +33,7 @@ Você vai medir quanto fio enrolou com o multímetro e observar, pelos LEDs, o e
 - **Testar os "quatro botões" do gerador** (ver Cap. E1, seção 3.4). A fonte publica medições de três deles (seção 3.3).
 - **Praticar o multímetro**: medir resistência e, com ela, saber quantos metros de fio você enrolou.
 
-Não serve para alimentar aparelho nem carregar bateria, celular ou pilha. Ligar geradores a baterias será assunto do capítulo de baterias desta parte.
+Não serve para alimentar aparelho nem carregar bateria, celular ou pilha. Ligar geradores a baterias será assunto do capítulo de baterias desta parte, previsto.
 
 ---
 
@@ -361,7 +361,7 @@ Fora deste capítulo:
 
 - **Motor de passo reaproveitado**, girado por manivela: Cap. E3.
 - **Bobina num prego com ímã girando ao lado**, da Open University [Open University, 2024]: não informa a orientação dos polos nem resultados medidos, e por isso esta cartilha não a ensina.
-- **Gerador ligado a bateria ou carregador USB:** capítulo de baterias.
+- **Gerador ligado a bateria ou carregador USB:** capítulo de baterias, previsto.
 
 ---
 
@@ -523,3 +523,12 @@ Arquivo sobrescrito (v0.3 ainda não publicada).
 ### Remissões ao E1 (conferidas em 2026-11-25)
 
 3.1, 3.3, 3.4, 3.6, 4, 4.1, 4.3, 5, 5.2, 5.3, 5.4, 9 e 9.2 de `rascunhos/E1-principios-e-medicao-v0.3.md`, todas existentes com esses números.
+
+### Decisões do autor 2026-12-05
+
+Decisões da lista do `editorial/R-INDICE.md`, seção 5 (ver "DECISÕES DO AUTOR (2026-12-05)" no fim daquele arquivo).
+
+Parte de Comunicação (`editorial/R-INDICE.md`, decisão 4):
+
+- Seções 2 e 15: "capítulo de baterias" virou "capítulo de baterias, previsto" (E4 no `PLANO-PARTES.md`).
+- **Contagem:** 4.620 → **4.622**.

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fT42-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<pattern id="fT42-hach" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.6" height="1.6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="1.6" stroke="#000" stroke-width="0.5"/></pattern>
+<g id="fT42-tabua"><rect x="3" y="56" width="36" height="8" fill="#ddd" stroke="#000" stroke-width="0.5"/><path d="M6,59 h10 M20,61.5 h14" stroke="#999" stroke-width="0.3" fill="none"/></g>
+<g id="fT42-pessoa"><path d="M30,40 Q30,26 36,24 L41,24 L41,40 Z" fill="#555" stroke="#000" stroke-width="0.4"/><circle cx="36" cy="16" r="4.6" fill="#555" stroke="#000" stroke-width="0.4"/><rect x="30.6" y="13.6" width="5.2" height="2.6" rx="0.6" fill="#fff" stroke="#000" stroke-width="0.4"/><rect x="35.8" y="13.6" width="2.6" height="2.6" fill="#999" stroke="#000" stroke-width="0.3"/><path d="M38.4,14.9 H40.8" stroke="#000" stroke-width="0.5"/></g>
+<g id="fT42-mart"><rect x="2.4" y="-1.2" width="16.6" height="2.4" rx="0.8" fill="#fff" stroke="#000" stroke-width="0.4"/><rect x="-2.6" y="-5" width="5" height="9" fill="#555" stroke="#000" stroke-width="0.4"/><circle cx="17.6" cy="0" r="1.9" fill="#ddd" stroke="#000" stroke-width="0.4"/></g>
+<g id="fT42-mao"><rect x="2" y="47" width="7" height="6" fill="#999" stroke="#000" stroke-width="0.4"/><path d="M9,47.5 Q14,46.5 15,48.5 L20.2,48.6 L20.2,50.2 L15,50.4 L15,51 L20.2,51.2 L20.2,52.6 L14,52.8 Q11,53.5 9,52.5 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/></g>
+</defs>
+<rect x="0" y="0" width="170" height="80" fill="#fff"/>
+<!-- quadro 1 -->
+<g>
+<rect x="0.5" y="0.5" width="41" height="78" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="3" y="6" font-size="3.4" font-weight="bold" fill="#000">1. Toques leves</text>
+<use href="#fT42-tabua"/>
+<path d="M21,56 V47 M19.4,47 H22.6" stroke="#000" stroke-width="0.6" fill="none"/>
+<use href="#fT42-mao"/>
+<use href="#fT42-pessoa"/>
+<use href="#fT42-mart" x="21" y="38"/>
+<path d="M38.6,25 L38.6,36" stroke="#555" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M26,40.5 V44.5" stroke="#000" stroke-width="0.35" marker-end="url(#fT42-seta)"/>
+<text x="20" y="10.5" font-size="3" fill="#000">óculos</text>
+<path d="M24,12 L30,14" stroke="#000" stroke-width="0.3" marker-end="url(#fT42-seta)"/>
+<text x="3" y="70" font-size="3" fill="#000">dedos seguram o prego</text>
+<text x="3" y="74" font-size="3" fill="#000">até a ponta entrar</text>
+</g>
+<!-- quadro 2 -->
+<g transform="translate(43 0)">
+<rect x="0.5" y="0.5" width="41" height="78" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="3" y="6" font-size="3.4" font-weight="bold" fill="#000">2. Tire a mão</text>
+<use href="#fT42-tabua"/>
+<path d="M21,56 V48 M19.4,48 H22.6" stroke="#000" stroke-width="0.6" fill="none"/>
+<use href="#fT42-mao" transform="translate(-1 -18) scale(0.75)"/>
+<path d="M17,46 L10,25" stroke="#000" stroke-width="0.4" marker-end="url(#fT42-seta)"/>
+<use href="#fT42-pessoa"/>
+<use href="#fT42-mart" x="21" y="38"/>
+<path d="M38.6,25 L38.6,36" stroke="#555" stroke-width="1.8" stroke-linecap="round"/>
+<text x="3" y="70" font-size="3" fill="#000">mão já fora; o prego</text>
+<text x="3" y="74" font-size="3" fill="#000">fica em pé sozinho</text>
+</g>
+<!-- quadro 3 -->
+<g transform="translate(86 0)">
+<rect x="0.5" y="0.5" width="41" height="78" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="3" y="6" font-size="3.4" font-weight="bold" fill="#000">3. Bata reto</text>
+<use href="#fT42-tabua"/>
+<path d="M21,56 V53 M19.4,53 H22.6" stroke="#000" stroke-width="0.6" fill="none"/>
+<use href="#fT42-pessoa"/>
+<use href="#fT42-mart" x="21" y="48.5"/>
+<path d="M38.6,25 L38.6,46.5" stroke="#555" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M14,52.8 H17.5 M24.5,52.8 H28" stroke="#000" stroke-width="0.4" stroke-dasharray="0.8 0.6"/>
+<text x="3" y="44" font-size="3" fill="#000">cara</text>
+<text x="3" y="47.5" font-size="3" fill="#000">paralela</text>
+<text x="3" y="70" font-size="3" fill="#000">cara paralela à madeira;</text>
+<text x="3" y="74" font-size="3" fill="#000">mão perto da ponta do cabo</text>
+</g>
+<!-- riscado -->
+<g transform="translate(129 0)">
+<rect x="0.5" y="0.5" width="40" height="78" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="3" y="6" font-size="3.4" font-weight="bold" fill="#000">Não</text>
+<rect x="3" y="56" width="35" height="8" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<path d="M21,56 V47 M19.4,47 H22.6" stroke="#000" stroke-width="0.6" fill="none"/>
+<rect x="2" y="47" width="7" height="6" fill="url(#fT42-hach)" stroke="#000" stroke-width="0.4"/>
+<path d="M9,47.5 Q14,46.5 15,48.5 L20.2,48.6 L20.2,50.2 L15,50.4 L15,51 L20.2,51.2 L20.2,52.6 L14,52.8 Q11,53.5 9,52.5 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M6,30 L36,62 M36,30 L6,62" stroke="#000" stroke-width="1.4"/>
+<text x="3" y="70" font-size="3" fill="#000">mão de outra pessoa</text>
+<text x="3" y="74" font-size="3" fill="#000">no prego</text>
+</g>
+</svg>

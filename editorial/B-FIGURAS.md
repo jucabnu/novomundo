@@ -213,8 +213,8 @@ Rodapé: "**Qualquer dano na estrutura: não entre até a Defesa Civil ver**" [C
 Rodapé, a frase única de B1 e B4 (decisão 3 do autor, 2026-12-03): "**Chave geral só com quadro, mão e chão secos, alcançada de lugar seco; senão, não toque; nunca religue sem eletricista**" [CDC-FLOOD; SES-RS-2026]. Nenhuma pessoa perto da água no quadro 2.
 
 **Fig. B4.5 — Lona na janela, por dentro** (aviso antes do passo 42; passos 41 a 44). Meia página:
-- janela **vista de dentro**, lona com **borda dobrada**, **ripa por cima**, pregos com a cota "**no máximo 30 cm**" entre eles [IFRC-OXFAM-PLAST];
-- detalhe: prego com **tampinha** (lado cortante para fora) [IFRC-OXFAM-PLAST];
+- janela **vista de dentro**, lona com **borda dobrada**, **ripa por cima**, pregos com a cota "**no máximo 30 cm**" entre eles [IFRC-OXFAM-PS];
+- detalhe: prego com **tampinha** (lado cortante para fora) [IFRC-OXFAM-PS];
 - linha tracejada na altura da mão de um adulto em silhueta **com os dois pés no chão**: acima dela, "**daqui para cima, equipe**" (requisito desta cartilha). Ao lado, **escada, banco e cadeira riscados com X**, sem ninguém;
 - no chão, caixa fechada escrita "**VIDRO**" e vassoura com pá (requisito desta cartilha). Nenhum caco na mão de ninguém.
 
@@ -230,5 +230,5 @@ Rodapé: "Peça **lona ou telha** à Defesa Civil. Quem instala no alto usa prot
 ## Conferência
 
 - Toda "Fig. B*n.m*" citada nos capítulos B1 a B4 existe aqui, e vice-versa (24 figuras). As referências no corpo do texto (B2: Figs. B2.1 a B2.6 nos passos) conferem com a seção 10.
-- Todas as cotas desta lista estão no texto do capítulo com a mesma fonte: 15 e 30 cm [NWS-TADD; READY-FLOOD] e 60 cm [NWS-TADD]; 50 m de rio [ACNUR-SEGURO]; 30 m da fogueira (F3, passo 4 [CBMDF-AGBR]); latrina 30 m da água e no máximo 50 m do abrigo (A1 6.2; A4 passo 9 [Sphere, 2018]); 2,5 × a altura entre abrigos [IFRC-OXFAM-PS; OCHA-TENTS]; tabela das lonas e 3,5/4,5 m² [IFRC-OXFAM-PS; SPHERE]; vara de 4 m e 50 cm de borda [IFRC-OXFAM-PS]; 30 cm entre pregos e pedra de 3 cm [IFRC-OXFAM-PS / IFRC-OXFAM-PLAST]; 5 % de abertura [ACNUR-SEGURO]; 15 cm da lâmpada [IFRC-OXFAM-PS]; horários 8h–10h, 13h e depois das 22h e "2 a 3 horas" [OMS-EURO-CALOR]; bolsa até dois terços [COBIS-BOLSA]; "até 12 anos" [MDS-SNAS-16].
+- Todas as cotas desta lista estão no texto do capítulo com a mesma fonte: 15 e 30 cm [NWS-TADD; READY-FLOOD] e 60 cm [NWS-TADD]; 50 m de rio [ACNUR-SEGURO]; 30 m da fogueira (F3, passo 4 [CBMDF-AGBR]); latrina 30 m da água e no máximo 50 m do abrigo (A1 6.2; A4 passo 9 [Sphere, 2018]); 2,5 × a altura entre abrigos [IFRC-OXFAM-PS; OCHA-TENTS]; tabela das lonas e 3,5/4,5 m² [IFRC-OXFAM-PS; SPHERE]; vara de 4 m e 50 cm de borda [IFRC-OXFAM-PS]; 30 cm entre pregos e pedra de 3 cm [IFRC-OXFAM-PS / IFRC-OXFAM-PS]; 5 % de abertura [ACNUR-SEGURO]; 15 cm da lâmpada [IFRC-OXFAM-PS]; horários 8h–10h, 13h e depois das 22h e "2 a 3 horas" [OMS-EURO-CALOR]; bolsa até dois terços [COBIS-BOLSA]; "até 12 anos" [MDS-SNAS-16].
 - Fora das figuras de propósito: 32 °C e 24 °C (referência europeia, nota); 18 °C (só para quem tem termômetro); 2 m e 2,6 m de altura (decisão 8); vala de até 50 cm (OCHA, casos extremos, nota); declive de 1 a 6 % e 2 a 4 % (nota); 60 × 60 cm (conta nossa); 1 km do lixão; qualquer distância de fio, encosta, árvore ou casa que pode cair (sem fonte).

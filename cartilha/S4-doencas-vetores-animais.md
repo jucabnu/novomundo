@@ -34,13 +34,13 @@ O que este capítulo **não** ensina: tratar nenhuma dessas doenças em casa, da
 
 A dengue, a zika e a chikungunya são causadas por **vírus** e passam de uma pessoa para outra pela **picada do mosquito *Aedes aegypti***, que pica principalmente **de dia** [MS, dengue, portal]. **Não há remédio que mate esses vírus**: o tratamento é cuidar do corpo enquanto ele se defende — repouso, líquidos e vigilância [MS, dengue, portal]. Por isso o que mais importa em casa é **não desidratar**, **não tomar remédio que piore** e **perceber cedo** quando o caso fica grave.
 
-**Por que a dengue engana.** A febre dura de **2 a 7 dias**. O momento mais perigoso começa **quando a febre baixa**, em geral **entre o 3º e o 7º dia**: é nessa fase que podem aparecer os sinais de alarme [MS, dengue 2024, p. 12]. A pessoa parece melhorar e, justamente aí, pode piorar. A OMS também diz que os sintomas graves costumam vir **depois que a febre passa** [OMS, dengue 2025].
+**Por que a dengue engana.** A febre dura de **2 a 7 dias**. O momento mais perigoso começa **quando a febre baixa**, em geral **entre o 3º e o 7º dia**: é nessa fase que podem aparecer os sinais de alarme [MS, dengue 2024, p. 12]. A OMS também diz que os sintomas graves costumam vir **depois que a febre passa** [OMS, dengue 2025].
 
 **Por que certos remédios pioram.** A dengue pode causar **sangramento**. O AAS (aspirina) e os anti-inflamatórios aumentam esse risco, e o sangramento grave do estômago e do intestino é mais comum em quem tomou esses remédios [MS, dengue 2024, p. 17; OMS, dengue 2025]. Como no começo não dá para saber se é dengue, zika ou chikungunya, o Ministério da Saúde também manda evitar os anti-inflamatórios na chikungunya, "além da possibilidade de dengue" [MS, chikungunya 2017, p. 29].
 
 ### 3.2 Leptospirose
 
-É uma doença causada por uma **bactéria** que sai na **urina de animais, principalmente ratos**, e entra pela pele em contato com água ou lama de enchente (ver Cap. A1, seções 5.2 e 9.6). **Não passa de pessoa para pessoa** [MS, leptospirose FAQ 2026]. Os sintomas aparecem de 1 a 30 dias depois do contato, **normalmente entre 7 e 14 dias** [MS, leptospirose FAQ 2026]. Existe tratamento com antibiótico, que funciona melhor quando começa **na primeira semana** [Ministério da Saúde, leptospirose, s.d.]. Por isso a regra é **não esperar piorar**.
+É uma doença causada por uma **bactéria** que sai na **urina de animais, principalmente ratos**, e entra pela pele em contato com água ou lama de enchente (ver Cap. A1, seções 5.2 e 9.6). **Não passa de pessoa para pessoa** [MS, leptospirose FAQ 2026]. Os sintomas aparecem de 1 a 30 dias depois do contato, **normalmente entre 7 e 14 dias** [MS, leptospirose FAQ 2026]. Existe tratamento com antibiótico, que funciona melhor quando começa **na primeira semana** [Ministério da Saúde, leptospirose, s.d.].
 
 ### 3.3 Animais peçonhentos
 
@@ -50,7 +50,7 @@ O único tratamento eficaz contra o veneno de cobra é o **soro antiveneno**, ap
 
 **Por que não amarrar.** A maioria dos acidentes com cobra no Brasil é de **jararaca**, cujo veneno destrói o local da picada. Amarrar o membro **prende o veneno ali**, piora a destruição dos tecidos e **aumenta a chance de amputação** [MS, peçonhentos, portal].
 
-**Por que não chupar nem cortar.** A boca tem bactérias: chupar causa **infecção** [MS, peçonhentos, portal]. Os remédios caseiros (ervas, borra de café, "garrafada", querosene, gasolina) **não funcionam** [MS, peçonhentos, portal].
+**Por que não chupar nem cortar.** A boca tem bactérias: chupar causa **infecção** [MS, peçonhentos, portal].
 
 ### 3.4 Palavras deste capítulo
 
@@ -149,7 +149,6 @@ Este é o **resumo**. Cada aviso aparece também **antes do passo perigoso** (se
 - Você está prestes a **amarrar o membro**, cortar, chupar, pôr gelo, borra de café ou qualquer outra coisa na picada: **pare**. Só piora [MS, peçonhentos, portal; MS, Guia peçonhentos 2024, p. 164].
 - Lavar o local está **atrasando a saída**: **pare de lavar e vá** [MS, Guia peçonhentos 2024, p. 163].
 - Alguém oferece **remédio caseiro, "garrafada" ou benzimento no lugar** do hospital: recuse. Remédio caseiro **não funciona** contra o veneno [MS, peçonhentos, portal], e o tratamento tradicional não pode atrasar o médico [OMS, SEARO 2016, p. 115].
-- A pessoa com dengue tem **qualquer sinal de alarme**: pare o cuidado em casa e **vá ao serviço de saúde na hora** (Parte 2).
 
 **Quando PROCURAR AJUDA**
 
@@ -177,13 +176,13 @@ Este é o **resumo**. Cada aviso aparece também **antes do passo perigoso** (se
     | Dor nas juntas | leve | leve a moderada | **moderada a forte**, com junta inchada |
     | Outro sinal | dor atrás dos olhos | olho vermelho **sem pus**, coceira | — |
 
-    **Na dúvida, cuide como se fosse dengue** (requisito desta cartilha). O próprio Ministério da Saúde manda evitar anti-inflamatório na chikungunya pela "possibilidade de dengue" [MS, chikungunya 2017, p. 29].
+    **Na dúvida, cuide como se fosse dengue** (requisito desta cartilha; ver seção 3.1).
 
 > **⚠ Antes do passo 3.** **Não tome AAS (aspirina), anti-inflamatório** (ibuprofeno, diclofenaco, nimesulida, naproxeno e outros) **nem corticoide** [MS, dengue 2024, p. 28; OMS, dengue 2025; MS, chikungunya 2017, p. 29]. Eles aumentam o risco de sangramento [MS, dengue 2024, p. 17]. Leia a bula: remédio para gripe ou dor pode ter AAS ou anti-inflamatório **misturado** (requisito desta cartilha). **Toma AAS ou remédio para afinar o sangue por ordem médica?** **Não pare e não continue por conta própria**: procure o profissional de saúde ou ligue 192 (requisito desta cartilha) [MS, dengue 2024, p. 59].
 
-3. **Remédio, só o que o profissional de saúde indicar**, seguindo a bula. O Ministério da Saúde manda **não se automedicar** [MS, dengue, portal]. Esta cartilha não dá nome de remédio para febre nem dose.
+3. **Remédio, só o que o profissional de saúde indicar**, seguindo a bula. O Ministério da Saúde manda **não se automedicar** [MS, dengue, portal].
 
-4. **Dê líquidos o dia todo**, durante **toda a febre** e por **mais 24 a 48 horas depois que ela passar** [MS, dengue 2024, p. 30]. Água tratada (Cap. A2), sucos e o soro de reidratação. **Não pare a comida** e **não pare de amamentar**: a amamentação deve continuar e ser estimulada [MS, dengue 2024, p. 30].
+4. **Dê líquidos o dia todo**, durante **toda a febre** e por **mais 24 a 48 horas depois que ela passar** [MS, dengue 2024, p. 30]. Água tratada (Cap. A2), sucos e o soro de reidratação. **Não pare a comida** nem a amamentação, que deve ser estimulada [MS, dengue 2024, p. 30].
 
     - O **soro** segue a **ordem segura do Cap. A5, seção 9, Parte 5**: primeiro o envelope de SRO; soro caseiro só com a colher-medida, em 200 mL. **Nunca** soro com colher de cozinha ou pitada.
     - Sinais de desidratação: **Cap. A5, seção 9, Parte 4**.
@@ -193,7 +192,7 @@ Este é o **resumo**. Cada aviso aparece também **antes do passo perigoso** (se
 
 6. **Anote todos os dias** na ficha da seção 11: febre, quanto bebeu, se urinou, e cada sinal de alarme da Parte 2 (requisito desta cartilha).
 
-7. **Volte ao serviço de saúde no dia em que a febre baixar**, mesmo que a pessoa pareça melhor. **Se a febre não baixar, volte no 5º dia** [MS, dengue 2024, p. 28]. É nessa hora que começa a fase perigosa [MS, dengue 2024, p. 12].
+7. **Volte ao serviço de saúde no dia em que a febre baixar**, mesmo que a pessoa pareça melhor. **Se a febre não baixar, volte no 5º dia** [MS, dengue 2024, p. 28].
 
 8. **Chikungunya:** para a dor nas juntas, **compressa fria**. **Nunca use calor** (bolsa quente, pano quente) [MS, chikungunya 2017, Fig. 9]. Repouso e nada de esforço. Volte ao serviço se a **febre passar de 5 dias** ou se aparecer qualquer sinal da Parte 2 [MS, chikungunya 2017, Fig. 9].
 
@@ -273,7 +272,7 @@ Este é o **resumo**. Cada aviso aparece também **antes do passo perigoso** (se
 
 > **⚠ Antes do passo 26.** **Não pegue o animal**, nem com pau, nem morto: animal peçonhento não deve ser tocado, ainda que pareça morto [MS, Guia peçonhentos 2024, p. 159]. A OMS lembra que até a cabeça cortada de uma cobra pode morder [OMS, SEARO 2016, p. 116]. Não se aproxime para a foto.
 
-26. **Fotografe o animal de longe**, se der, ou **anote** o tipo, a cor e o tamanho [MS, Guia peçonhentos 2024, p. 163]. A foto ajuda o médico a escolher o soro. Se o animal sumiu, **vá assim mesmo**. *Nota: o Ministério da Saúde ensina a capturar o escorpião num pote, só "se a pessoa se sentir segura e protegida" [MS, peçonhentos, portal]. Esta cartilha segue a regra mais cautelosa: só a foto.*
+26. **Fotografe o animal de longe**, se der, ou **anote** o tipo, a cor e o tamanho [MS, Guia peçonhentos 2024, p. 163]. Se o animal sumiu, **vá assim mesmo**. *Nota: o Ministério da Saúde ensina a capturar o escorpião num pote, só "se a pessoa se sentir segura e protegida" [MS, peçonhentos, portal]. Esta cartilha segue a regra mais cautelosa: só a foto.*
 
 27. **Repouso, com o membro picado elevado e parado** até chegar ao hospital [MS, Guia peçonhentos 2024, p. 163; MS, PCDT ofídicos 2026, p. 23]. **Não deixe a pessoa andar** se houver como carregá-la (requisito desta cartilha). *Nota: a OMS, num guia para as cobras da Ásia, prefere tala ou tipoia e a pessoa deitada de lado [OMS, SEARO 2016, p. 116–117]; seguimos o Ministério da Saúde. O enfaixamento apertado desse guia **não é recomendado por nenhuma fonte brasileira**: não faça.*
 
@@ -294,7 +293,7 @@ Este é o **resumo**. Cada aviso aparece também **antes do passo perigoso** (se
 
 33. **Aranha-marrom:** a picada **quase não se sente**, e a ferida piora em **24 a 72 horas** [IVB, guia 2025]. Se surgir uma ferida que escurece ou cresce depois de uma picada, procure o serviço de saúde. **Urina escura ou olhos e pele amarelados**, em geral nas primeiras 24 horas, são sinal de forma grave: **urgência** [MS, peçonhentos, portal].
 
-34. **Picada de cobra sem veneno, ou que parece "nada":** vá assim mesmo. Não há como saber em casa se houve veneno [MS, peçonhentos, portal]. Mordida de animal não peçonhento também pode infeccionar e transmitir **tétano**: atualize a vacina [IVB, guia 2025]. Sobre tétano, ver **Cap. S2, seção 3.3**.
+34. **Picada de cobra sem veneno, ou que parece "nada":** vá assim mesmo. Não há como saber em casa se houve veneno [MS, peçonhentos, portal]. Mordida de animal não peçonhento também pode infeccionar e transmitir **tétano**: atualize a vacina [IVB, guia 2025].
 
 ### Parte 6 — Prevenção em casa e no mato
 
@@ -318,7 +317,7 @@ Este é o **resumo**. Cada aviso aparece também **antes do passo perigoso** (se
 
 42. **Dentro de casa:** **sacuda roupas, toalhas e sapatos** antes de usar. **Cama e berço afastados da parede**, lençol e mosquiteiro **sem encostar no chão**, roupa não pendurada na parede [MS, Guia peçonhentos 2024, p. 159–161].
 
-43. **Depois de enchente**, ao limpar a casa, o quintal e o entulho, use **bota e luva** (Cap. A1, seção 9.6), não ponha a mão onde não vê e siga os passos 36, 39 e 42 (requisito desta cartilha). As orientações do Butantan para enchentes não puderam ser lidas (seção 15).
+43. **Depois de enchente**, ao limpar a casa, o quintal e o entulho, use **bota e luva** (Cap. A1, seção 9.6), não ponha a mão onde não vê e siga os passos 36, 39 e 42 (requisito desta cartilha).
 
 ---
 
@@ -367,7 +366,7 @@ Anote **uma linha por dia** para cada pessoa com febre (requisito desta cartilha
 
 ## 12. Problemas comuns
 
-Nada foi testado pela equipe. A coluna da direita diz o que fazer com segurança.
+A coluna da direita diz o que fazer com segurança.
 
 | Situação | O que a fonte diz | O que fazer |
 |---|---|---|
@@ -411,14 +410,14 @@ Nada foi testado pela equipe. A coluna da direita diz o que fazer com segurança
 - **Dose de qualquer remédio**, inclusive de febre e de dor. É regra desta cartilha. Siga a bula ou o profissional de saúde.
 - **Quantidade de líquido por quilo de peso:** é prescrição do profissional [MS, dengue 2024, p. 30].
 - **Soro antiveneno.** Só o hospital aplica [MS, peçonhentos, portal].
-- **Reconhecer cobra venenosa pela aparência.** As fontes dizem que os sinais populares não decidem e que a identificação deve ser feita por profissional [IVB, guia 2025]. Por isso os desenhos da seção 10 são só silhuetas.
+- **Reconhecer cobra venenosa pela aparência.** As fontes dizem que os sinais populares não decidem e que a identificação deve ser feita por profissional [IVB, guia 2025].
 - **Enfaixamento apertado (técnica da OMS para cobras da Ásia).** Nenhuma fonte brasileira recomenda; o Ministério da Saúde proíbe amarrar [MS, Guia peçonhentos 2024, p. 164; OMS, SEARO 2016].
 - **Repelente caseiro** (citronela, andiroba, cravo e outros), **tela improvisada** e **mosquiteiro com inseticida:** não há fonte oficial lida.
 
 ### 15.2 O que as fontes não respondem
 
-- **E se não houver como chegar ao hospital?** **Nenhuma** fonte lida diz o que fazer quando não há acesso ao soro nem ao serviço de saúde, seja na dengue com sinal de alarme, na picada de cobra ou na leptospirose grave. Todas mandam ir já, e esta cartilha **não inventa conduta**: o soro só existe no hospital [MS, peçonhentos, portal]. Se o serviço estiver longe, **saia o quanto antes**, ligue 192 ou 193 e siga a Parte 5 no caminho.
-- **Torniquete que já foi colocado.** As fontes brasileiras lidas só dizem "não amarre". A OMS diz para não soltar antes do hospital [OMS, SEARO 2016, p. 117]. O passo 32 é um requisito desta cartilha e **precisa de revisão de um profissional de saúde**.
+- **E se não houver como chegar ao hospital?** **Nenhuma** fonte lida diz o que fazer quando não há acesso ao soro nem ao serviço de saúde, seja na dengue com sinal de alarme, na picada de cobra ou na leptospirose grave. Todas mandam ir já, e esta cartilha **não inventa conduta**. Se o serviço estiver longe, **saia o quanto antes**, ligue 192 ou 193 e siga a Parte 5 no caminho.
+- **Torniquete que já foi colocado.** O passo 32 é um requisito desta cartilha e **precisa de revisão de um profissional de saúde**.
 - **Instituto Butantan:** as páginas sobre acidentes, soros, escorpião e enchentes não puderam ser abertas.
 - **Disque-Intoxicação 0800 722 6001:** o número vem do Cap. A1, seção 10.1. Nesta pesquisa não foi lida uma fonte oficial nova com o número e o horário.
 - **Sinais de alarme no bebê e na criança pequena com dengue** e **cuidados da gestante com dengue:** o guia profissional trata desses casos, mas ainda não foram extraídos.
@@ -511,3 +510,22 @@ Revisor-corretor de fatos e segurança. Números, tempos e listas conferidos con
 5. **Forma:** linha em branco antes das listas dos passos 4 e 30.
 
 **Não corrigido (decisões do autor):** passo 32 (torniquete já posto) segue como requisito sem fonte brasileira; a única fonte lida (OMS-SEARO) diz para não soltar antes do hospital, e o texto não manda soltar; revisão profissional antes da v1. Compressa fria "de 4 em 4 h por 20 min"; 8 ou 6 sinais de alarme; ampliar o escopo; reconfirmar o 0800 722 6001; diluição de hipoclorito para lama, que não está no A1, A3 nem A4 (checado por busca).
+
+### Ajuste do editor 2026-12-06: corte de repetições para caber em 6.000
+
+Contagem ao leitor (`ferramentas/contar_palavras.py`): 6.091 → 5.931. Só saíram repetições; nenhuma instrução, aviso, número, fonte, telefone ou sinal de alerta, e nenhum dado de saúde mudou. Seção 16 intacta.
+
+1. **3.1:** "A pessoa parece melhorar e, justamente aí, pode piorar" (repetia a frase anterior).
+2. **3.2:** "Por isso a regra é não esperar piorar" (o passo 20 diz o mesmo, com a razão).
+3. **3.3:** frase dos remédios caseiros que não funcionam (repetida na seção 8 e no aviso antes do passo 22, com os mesmos itens).
+4. **Seção 8, Quando PARAR:** item "dengue com sinal de alarme: vá na hora" (o mesmo item está em Quando PROCURAR AJUDA, com 192 e choque).
+5. **Passo 2:** a citação do MS sobre chikungunya e "possibilidade de dengue" virou remissão à seção 3.1, que já a traz.
+6. **Passo 3:** "Esta cartilha não dá nome de remédio para febre nem dose" (dito no selo, na seção 8 e em 15.1).
+7. **Passo 4:** "não pare de amamentar: a amamentação deve continuar" condensado (dizia duas vezes).
+8. **Passo 7:** "É nessa hora que começa a fase perigosa" (seção 3.1, seção 8 e Parte 2).
+9. **Passo 26:** "A foto ajuda o médico a escolher o soro" (seção 7).
+10. **Passo 34:** remissão ao tétano no Cap. S2 (já no "Antes de começar").
+11. **Passo 43:** nota do Butantan não lido (está em 15.2).
+12. **Seção 12:** "Nada foi testado pela equipe" (dito no selo).
+13. **15.1:** "Por isso os desenhos da seção 10 são só silhuetas" (dito na seção 10).
+14. **15.2:** "o soro só existe no hospital" (seção 3.3) e, no item do torniquete, a explicação de fontes que o passo 32 já dá.

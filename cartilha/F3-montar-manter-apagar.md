@@ -108,7 +108,7 @@ Nenhuma fonte lida diz quantos minutos leva para apagar, nem quanto tempo a cinz
 
 - **Isca, gravetos e lenha secos**, separados em três montes (Cap. F2). Pegue no chão galhos secos que **não estejam cobertos de folhas**, porque a folha segura a umidade [SMOKEY].
 - **Não corte árvore nem galho**, vivo ou morto: o material vivo não queima, e a árvore morta em pé abriga bichos [SMOKEY].
-- **Lenha rachada** em peças mais finas pega mais rápido, porque a casca queima pior que o miolo [NPS-CAMP].
+- **Lenha rachada** em peças mais finas pega mais rápido, porque a casca queima pior que o miolo [NPS-CAMP] (rachar: Cap. T2, Parte 5).
 
 ### 6.2 Para a segurança (separe **antes** de acender)
 
@@ -462,3 +462,7 @@ Revisor de fatos e segurança. Conferidos contra o dossiê todos os números (30
 ### Decisão do autor (2026-12-02)
 - Pastilha sólida: aceita como no F2 (uso antes de acender, nunca jogada no fogo); gel e líquido seguem proibidos. Nota da seção 7 ajustada.
 - Distância de 30 m mantida como regra única.
+
+### Decisões do autor 2026-12-06
+
+O autor aceitou a recomendação ("Rec.") de todas as decisões pendentes da Parte de Ferramentas (`editorial/T-INDICE.md`, seção 5, decisões 1 a 12). Neste capítulo: (2) seção 6.1, item da lenha rachada, ganhou "(rachar: Cap. T2, Parte 5)". Contagem: 5.417 → **5.422**.

@@ -73,7 +73,7 @@ Casa com **dano na estrutura** pode cair com a pessoa dentro. As fontes mandam *
 
 ### 3.5 A lona: firme, esticada e longe do fogo
 
-A lona plástica é usada no mundo todo para **reparos rápidos** em casa danificada, para segurar goteira e corrente de ar; a lona **translúcida** serve de **janela provisória** [IFRC-OXFAM-PLAST]. Ela rasga onde a força se concentra: num prego só, numa quina, num ponto que **bate ao vento**. Por isso o guia da Cruz Vermelha Internacional com a Oxfam pede **espalhar a força** com uma ripa por cima, **dobrar a borda**, **esticar** e evitar **pontas e quinas** [IFRC-OXFAM-PLAST]. E a lona comum **pega fogo e solta fumaça tóxica**; num abrigo de lona, o fogo pode destruir tudo **em menos de 60 segundos** [IFRC-OXFAM-PLAST].
+A lona plástica é usada no mundo todo para **reparos rápidos** em casa danificada, para segurar goteira e corrente de ar; a lona **translúcida** serve de **janela provisória** [IFRC-OXFAM-PS]. Ela rasga onde a força se concentra: num prego só, numa quina, num ponto que **bate ao vento**. Por isso o guia da Cruz Vermelha Internacional com a Oxfam pede **espalhar a força** com uma ripa por cima, **dobrar a borda**, **esticar** e evitar **pontas e quinas** [IFRC-OXFAM-PS]. E a lona comum **pega fogo e solta fumaça tóxica**; num abrigo de lona, o fogo pode destruir tudo **em menos de 60 segundos** [IFRC-OXFAM-PS].
 
 ### 3.6 Palavras deste capítulo
 
@@ -131,10 +131,10 @@ Comece pela **mochila de saída** do Cap. B1, seção 6.1: **documentos, muda de
 
 ### 6.2 Para os reparos do chão
 
-- **Lona plástica**, de preferência a que tem **faixas de reforço** nas bordas (geralmente cinza) [IFRC-OXFAM-PLAST]. **Lona translúcida** deixa passar luz e serve de janela provisória [IFRC-OXFAM-PLAST].
-- **Ripas de madeira**, para pregar **por cima** da lona e espalhar a força [IFRC-OXFAM-PLAST].
-- **Pregos**, de preferência de **cabeça larga**. Prego comum de cabeça pequena **atravessa** o plástico com facilidade; melhora com uma **arruela** ou uma **tampinha de garrafa** entre a cabeça e a lona, com o lado cortante virado para fora do plástico [IFRC-OXFAM-PLAST].
-- **Fita adesiva** para remendar furo pequeno. A fita prateada comum **não aguenta sol** e se desfaz rápido; fita própria para sol (butílica, resistente a UV) dura mais [IFRC-OXFAM-PLAST].
+- **Lona plástica**, de preferência a que tem **faixas de reforço** nas bordas (geralmente cinza) [IFRC-OXFAM-PS]. **Lona translúcida** deixa passar luz e serve de janela provisória [IFRC-OXFAM-PS].
+- **Ripas de madeira**, para pregar **por cima** da lona e espalhar a força [IFRC-OXFAM-PS].
+- **Pregos**, de preferência de **cabeça larga**. Prego comum de cabeça pequena **atravessa** o plástico com facilidade; melhora com uma **arruela** ou uma **tampinha de garrafa** entre a cabeça e a lona, com o lado cortante virado para fora do plástico [IFRC-OXFAM-PS].
+- **Fita adesiva** para remendar furo pequeno. A fita prateada comum **não aguenta sol** e se desfaz rápido; fita própria para sol (butílica, resistente a UV) dura mais [IFRC-OXFAM-PS].
 - **Luvas grossas** e **calçado fechado** de sola firme para mexer com vidro, entulho e lama. O guia gaúcho pede **botas e luvas** porque a lama esconde **objetos cortantes e bichos peçonhentos** [SES-RS-2026] (Cap. S4, Parte 5).
 - **Lanterna a pilha**, nunca vela [CDC-FLOOD].
 - Requisito desta cartilha: **vassoura e pá de lixo**, **jornal ou papelão** e uma **caixa de papelão** para os cacos de vidro; **tijolos ou blocos** e **sacos plásticos grandes** para erguer e cobrir móveis.
@@ -145,16 +145,16 @@ Comece pela **mochila de saída** do Cap. B1, seção 6.1: **documentos, muda de
 
 | Item | Alternativa | Observação |
 |---|---|---|
-| Ripa por cima da lona | Pregar através de **lona dobrada** ou de uma **corda** | As três espalham a força [IFRC-OXFAM-PLAST] |
-| Prego de cabeça larga | Prego comum **com arruela ou tampinha de garrafa** | Prego sozinho rasga a lona [IFRC-OXFAM-PLAST] |
-| Costura no rasgo | Fita adesiva resistente ao sol | A costura deixa vazar; a fita prateada comum dura pouco no sol [IFRC-OXFAM-PLAST] |
+| Ripa por cima da lona | Pregar através de **lona dobrada** ou de uma **corda** | As três espalham a força [IFRC-OXFAM-PS] |
+| Prego de cabeça larga | Prego comum **com arruela ou tampinha de garrafa** | Prego sozinho rasga a lona [IFRC-OXFAM-PS] |
+| Costura no rasgo | Fita adesiva resistente ao sol | A costura deixa vazar; a fita prateada comum dura pouco no sol [IFRC-OXFAM-PS]. Costura **e** fita: Cap. T4, passo 36 |
 | Lona na janela | **Madeira compensada** | A Defesa Civil de Joinville cita a madeira compensada para **proteger** a janela **antes** do vendaval [DC-JOINVILLE] |
 | Lanterna | Nenhuma: **vela não** | Ver a nota abaixo |
 | Lona no telhado posta pela família | **Nenhuma.** Peça à Defesa Civil (199) | Passo 46 [OSHA-3926; NORMADEC-001] |
 | Escora feita em casa | **Nenhuma.** Não entre e ligue 199 | Passo 36; requisito desta cartilha |
 | Escada para alcançar o alto da janela | **Nenhuma.** Feche só até onde a mão alcança com os dois pés no chão | Passo 41; requisito desta cartilha |
 
-> **Nota sobre a vela.** O guia da IFRC com a Oxfam aceita vela em vidro ou lata, nunca acesa com alguém dormindo [IFRC-OXFAM-PLAST]; o CDC manda usar só **lanterna a pilha** [CDC-FLOOD]. Esta cartilha segue a mais cautelosa: **nenhuma vela** (Cap. F4).
+> **Nota sobre a vela.** O guia da IFRC com a Oxfam aceita vela em vidro ou lata, nunca acesa com alguém dormindo [IFRC-OXFAM-PS]; o CDC manda usar só **lanterna a pilha** [CDC-FLOOD]. Esta cartilha segue a mais cautelosa: **nenhuma vela** (Cap. F4).
 
 ---
 
@@ -166,7 +166,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 - **Criança só sai do abrigo com os pais** ou o responsável [PROT-2013; MDS-SNAS-16].
 - **Idoso e pessoa com deficiência que dependem de cuidados** não ficam sozinhos nas áreas comuns e só saem acompanhados [MDS-SNAS-16].
 - **Nada de álcool, drogas ou armas** no abrigo, inclusive **faca e objeto cortante ou pontudo** [MDS-SNAS-16; PROT-2025].
-- **Nada de fogo, brasa, fogareiro, vela ou gerador dentro** do abrigo, da barraca ou da casa (Cap. A1, seção 9.8; Cap. F4). **Não fume** nas áreas comuns [MDS-SNAS-16]. A lona pega fogo [IFRC-OXFAM-PLAST].
+- **Nada de fogo, brasa, fogareiro, vela ou gerador dentro** do abrigo, da barraca ou da casa (Cap. A1, seção 9.8; Cap. F4). **Não fume** nas áreas comuns [MDS-SNAS-16]. A lona pega fogo [IFRC-OXFAM-PS].
 - **Não volte** para casa sem a liberação dos órgãos oficiais [RS-VENDAVAL; RS-NAORETORNAR].
 - **Qualquer dano na estrutura: não entre até a Defesa Civil ver.** Ligue **199** ou **193** [CDC-FLOOD; SES-RS-2026; CDC-RETURN]. Casa atingida por **deslizamento**: também não entre, e **não escore** nada por conta própria (requisitos desta cartilha).
 - **Ninguém sobe** em telhado, laje sem proteção, escada ou árvore, nem para pôr lona. Lona no telhado é serviço de **equipe com proteção contra queda** [OSHA-3926].
@@ -319,9 +319,9 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 
 42. **Vidro quebrado.** Nenhuma fonte lida ensina este passo; ele é todo requisito desta cartilha. Não puxe caco preso no caixilho **acima da cabeça**: deixe, cubra e avise quem vier consertar. Caco solto e baixo: tire devagar, sem forçar. Varra o chão com vassoura e pá, nunca com a mão. Embrulhe os cacos em jornal, ponha numa caixa fechada e escreva **VIDRO**.
 
-43. **Prepare a lona.** Corte um pedaço que cubra a janela ou o buraco **com sobra** em volta e **dobre a borda** onde for pregar [IFRC-OXFAM-PLAST]. Se a lona tem **faixas de reforço**, pregue por elas [IFRC-OXFAM-PLAST]. Para ter luz, use lona **translúcida** [IFRC-OXFAM-PLAST].
+43. **Prepare a lona.** Corte um pedaço que cubra a janela ou o buraco **com sobra** em volta e **dobre a borda** onde for pregar [IFRC-OXFAM-PS]. Se a lona tem **faixas de reforço**, pregue por elas [IFRC-OXFAM-PS]. Para ter luz, use lona **translúcida** [IFRC-OXFAM-PS].
 
-44. **Pregue com ripa, esticada e sem quina.** Ponha a **ripa por cima** da lona, sobre a moldura ou a parede, e pregue através dela; pontos **a no máximo 30 cm** um do outro [IFRC-OXFAM-PLAST]. Use prego de cabeça larga ou **arruela ou tampinha** sob a cabeça [IFRC-OXFAM-PLAST]. Deixe a lona **esticada**, para não bater ao vento, sem prego saliente nem quina que a fure [IFRC-OXFAM-PLAST]. Lâmpada **a pelo menos 15 cm** da lona, e nenhuma chama perto [IFRC-OXFAM-PLAST].
+44. **Pregue com ripa, esticada e sem quina.** Ponha a **ripa por cima** da lona, sobre a moldura ou a parede, e pregue através dela; pontos **a no máximo 30 cm** um do outro [IFRC-OXFAM-PS]. Use prego de cabeça larga ou **arruela ou tampinha** sob a cabeça [IFRC-OXFAM-PS]. Deixe a lona **esticada**, para não bater ao vento, sem prego saliente nem quina que a fure [IFRC-OXFAM-PS]. Lâmpada **a pelo menos 15 cm** da lona, e nenhuma chama perto [IFRC-OXFAM-PS].
 
 45. **Proteja os móveis da goteira.** Afaste-os da água, erga-os do chão sobre tijolos ou blocos e cubra-os com lona ou saco plástico (requisito desta cartilha). Nada empilhado que possa cair em alguém (**Cap. B1**, seção 6.2). Aparelho elétrico que molhou só volta a uso **completamente seco** e depois do eletricista [CDC-FLOOD].
 
@@ -353,7 +353,7 @@ Nenhuma fonte lida traz teste para o morador. Os testes abaixo são **requisito 
 - **A criança está protegida?** Cada criança está de pulseira, tem um adulto **de olho** agora e sabe dizer o nome do responsável e do abrigo.
 - **Quem depende de ajuda tem um responsável?** Para cada idoso ou pessoa com deficiência, um nome da família.
 - **Você sabe a quem denunciar?** Ache no abrigo o cartaz com os canais de denúncia [PROT-2025]. Se não houver, peça.
-- **A lona está firme?** Puxe de leve a borda, do chão: ela não pode sair do prego nem rasgar no furo. Com vento, ela **não bate** [IFRC-OXFAM-PLAST].
+- **A lona está firme?** Puxe de leve a borda, do chão: ela não pode sair do prego nem rasgar no furo. Com vento, ela **não bate** [IFRC-OXFAM-PS].
 - **A lona veda?** Depois da primeira chuva, olhe por dentro se há água escorrendo pela parede ou pela moldura.
 - **O chão está sem vidro?** Passe a lanterna rente ao chão: o caco brilha.
 
@@ -368,11 +368,11 @@ Nenhuma fonte lida traz teste para o morador. Os testes abaixo são **requisito 
 | Não há cartaz de denúncia | Peça; enquanto isso, use o Disque 100 e o Conselho Tutelar | [PROT-2025; PROT-2013] |
 | O abrigo não aceita o animal | Pergunte se há abrigo de animais na cidade | [MIDR-OO4-2026] |
 | O remédio contínuo acabou | Avise a coordenação ou a equipe de saúde; não interrompa por conta | [SES-RS-2026] |
-| Alguém fuma ou acende vela no abrigo | Avise a coordenação; a lona e o colchão pegam fogo | [MDS-SNAS-16; IFRC-OXFAM-PLAST] |
+| Alguém fuma ou acende vela no abrigo | Avise a coordenação; a lona e o colchão pegam fogo | [MDS-SNAS-16; IFRC-OXFAM-PS] |
 | A Defesa Civil demora a liberar a casa | Não entre; continue ligando 199 | [SES-RS-2026; RS-VENDAVAL] |
-| A lona rasga no prego | Ripa por cima, borda dobrada, tampinha sob o prego | [IFRC-OXFAM-PLAST] |
-| A lona bate ao vento | Estique e acrescente pontos, até 30 cm entre eles | [IFRC-OXFAM-PLAST] |
-| Furo pequeno na lona | Fita resistente ao sol; a prateada comum dura pouco | [IFRC-OXFAM-PLAST] |
+| A lona rasga no prego | Ripa por cima, borda dobrada, tampinha sob o prego | [IFRC-OXFAM-PS] |
+| A lona bate ao vento | Estique e acrescente pontos, até 30 cm entre eles | [IFRC-OXFAM-PS] |
+| Furo pequeno na lona | Fita resistente ao sol; a prateada comum dura pouco | [IFRC-OXFAM-PS] |
 | A janela é alta demais | Feche só até a mão alcançar com os pés no chão; o resto é da equipe | Requisito desta cartilha |
 | Goteira do telhado | Balde e móveis afastados; ligue 199 para a lona ou a telha | [NORMADEC-001; OSHA-3926] |
 
@@ -380,7 +380,7 @@ Nenhuma fonte lida traz teste para o morador. Os testes abaixo são **requisito 
 
 ## 13. Manutenção e armazenamento
 
-- **Lona:** confira depois de cada chuva e de cada vento, do chão (passo 47). Remende furo pequeno com fita própria para sol [IFRC-OXFAM-PLAST]. Lona usada que vai ser guardada ou reaproveitada é **lavada e desinfetada** antes [IFRC-OXFAM-PLAST] (como desinfetar superfícies: **Cap. A1, seção 9.6**).
+- **Lona:** confira depois de cada chuva e de cada vento, do chão (passo 47). Remende (seção 7). Lona usada que vai ser guardada ou reaproveitada é **lavada e desinfetada** antes [IFRC-OXFAM-PS] (como desinfetar superfícies: **Cap. A1, seção 9.6**).
 - **Ripas, pregos e lona de reserva:** guarde num lugar seco, junto da mochila de saída (requisito desta cartilha).
 - **Documentos e lista de remédios:** revise a lista quando mudar um remédio [MDHC-IDOSA]; mantenha as cópias no saco plástico.
 - **No abrigo:** limpe todo dia o espaço da família [MDS-SNAS-16]; a coordenação limpa corrimãos e maçanetas [SES-RS-2026] e as **caixas d'água** [PROT-2013].
@@ -398,7 +398,7 @@ Nenhuma fonte lida traz teste para o morador. Os testes abaixo são **requisito 
 
 ### 15.1 O que esta cartilha não ensina, e por quê
 
-- **Pôr lona ou telha no telhado.** Até o trabalhador só fica em pé em telhado inclinado com **proteção contra queda**, e nunca com chuva ou vento [OSHA-3926]. O guia da IFRC e da Oxfam prevê kits para a própria família consertar o telhado [IFRC-OXFAM-PLAST]; esta cartilha segue a regra mais cautelosa e não ensina.
+- **Pôr lona ou telha no telhado.** Até o trabalhador só fica em pé em telhado inclinado com **proteção contra queda**, e nunca com chuva ou vento [OSHA-3926]. O guia da IFRC e da Oxfam prevê kits para a própria família consertar o telhado [IFRC-OXFAM-PS]; esta cartilha segue a regra mais cautelosa e não ensina.
 - **Escorar, reforçar ou demolir** parede, laje, muro ou telhado. É obra; exige avaliação de estrutura por especialista [SPHERE-2018] e entrar onde pode cair.
 - **Mexer no quadro molhado, em fiação ou em tomada** que ficou debaixo d'água. É do eletricista ou da concessionária [SES-RS-2026; CDC-FLOOD].
 - **Usar escada**, mesmo para janela alta. Por isso não entra aqui a técnica de apoio de escada que a OSHA traz para trabalhadores.
@@ -430,7 +430,7 @@ Nenhuma fonte lida traz teste para o morador. Os testes abaixo são **requisito 
 - Governo do Estado do Rio Grande do Sul, com a Defesa Civil estadual. "Saiba como agir em caso de vendaval". Sem data na página. https://www.estado.rs.gov.br/saiba-como-agir-em-caso-de-vendaval; sem licença declarada — [RS-VENDAVAL]
 - Defesa Civil de Joinville (SC). *Vendavais: como agir?* Abr. 2025. https://www.joinville.sc.gov.br/wp-content/uploads/2025/04/Cartilha-Vendavais-como-agir.pdf; sem licença declarada — [DC-JOINVILLE]
 - Sphere Association. *The Sphere Handbook*, 4ª ed. 2018. https://www.unicef.org/media/61556/file; todos os direitos reservados (só fatos, texto nosso, nenhuma tabela copiada) — [SPHERE-2018]
-- International Federation of Red Cross and Red Crescent Societies (IFRC) e Oxfam. *Plastic Sheeting: a guide to the specification and use of plastic sheeting in humanitarian relief*. 2007. https://preparecenter.org/wp-content/sites/default/files/plastic_sheeting_2007_2.pdf; © IFRC e Oxfam (só fatos, texto nosso, nenhuma figura copiada) — [IFRC-OXFAM-PLAST]
+- International Federation of Red Cross and Red Crescent Societies (IFRC) e Oxfam. *Plastic Sheeting: a guide to the specification and use of plastic sheeting in humanitarian relief*. 2007. https://preparecenter.org/wp-content/sites/default/files/plastic_sheeting_2007_2.pdf; © IFRC e Oxfam (só fatos, texto nosso, nenhuma figura copiada) — [IFRC-OXFAM-PS]
 - Ministério das Mulheres. "Ligue 180 — Central de Atendimento à Mulher". Portal gov.br, sem data na página. https://www.gov.br/mulheres/pt-br/ligue180; lida em 2026-12-03 (ligação gratuita, 24 horas, todos os dias; WhatsApp (61) 9610-0180; emergência: 190); CC BY-ND 3.0, só fatos — [MULHERES-180]
 - US Centers for Disease Control and Prevention (CDC). "Safety Guidelines: Reentering Your Flooded Home". Atualizado em 24 ago. 2026. https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html; obra federal dos EUA — [CDC-FLOOD]
 - CDC. "Safety Guidelines: Returning Home After a Natural Disaster". Atualizado em 30 abr. 2026. https://www.cdc.gov/natural-disasters/safety/returning-home-after-natural-disaster.html; obra federal dos EUA — [CDC-RETURN]
@@ -506,3 +506,7 @@ Parte de Comunicação (`editorial/R-INDICE.md`, remissões inversas):
 
 - **Passo 8:** uma frase remete ao ponto de recados (Cap. R1, passo 32) e ao bilhete do Cap. R4, passo 48.
 - **Contagem:** 5.937 → **5.950**.
+
+### Decisões do autor 2026-12-06
+
+O autor aceitou a recomendação ("Rec.") de todas as decisões pendentes da Parte de Ferramentas (`editorial/T-INDICE.md`, seção 5, decisões 1 a 12). Neste capítulo: (12) seção 7, linha "Costura no rasgo", ganhou "Costura **e** fita: Cap. T4, passo 36"; chave [IFRC-OXFAM-PLAST] → **[IFRC-OXFAM-PS]** em todo o texto e na seção 16 (mesma obra do B2; a URL do B4 foi mantida). Para compensar, a seção 13 remete à seção 7 em vez de repetir a fita. Contagem: 5.950 → **5.951**.

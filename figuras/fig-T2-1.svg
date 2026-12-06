@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="122mm" viewBox="0 0 170 122">
+<defs>
+<marker id="fT21-seta" viewBox="0 0 6 6" refX="6" refY="3" markerUnits="userSpaceOnUse" markerWidth="2.4" markerHeight="2.4" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+<g id="fT21-cab" stroke="#000" stroke-width="0.5">
+<path d="M-6 -8 L6 -8 L6 8 Q5 18 11 29 Q0 32 -11 29 Q-5 18 -6 8 Z" fill="#fff"/>
+<path d="M-11 29 Q0 32 11 29 L9.4 25.2 Q0 27.8 -9.4 25.2 Z" fill="#ddd"/>
+</g>
+</defs>
+<rect x="0" y="0" width="170" height="122" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.3" fill="#000">
+<!-- 1 faca de cozinha -->
+<g stroke="#000" stroke-width="0.45">
+<rect x="6" y="6.5" width="18" height="5" rx="1.5" fill="#999"/>
+<circle cx="11" cy="9" r="0.6" fill="#fff"/><circle cx="18" cy="9" r="0.6" fill="#fff"/>
+<path d="M24 6.3 L66 6.6 Q70 7 72 7.6 Q63 12.6 24 12 Z" fill="#fff"/>
+</g>
+<text x="6" y="17">faca de cozinha</text>
+<!-- 2 faca de uso geral na bainha -->
+<g stroke="#000" stroke-width="0.45">
+<rect x="6" y="22" width="15" height="5" rx="1.5" fill="#999"/>
+<rect x="21" y="20.8" width="1.6" height="7.4" fill="#fff"/>
+<path d="M22.6 21.2 L52 21.6 Q57 22.4 59 24.6 Q55 27.6 22.6 27.8 Z" fill="#555"/>
+<path d="M26 22.8 L52 23.2" fill="none" stroke="#fff" stroke-width="0.35" stroke-dasharray="1 1"/>
+</g>
+<text x="6" y="32.5">faca de uso geral, na bainha</text>
+<!-- 3 canivete fechado -->
+<g stroke="#000" stroke-width="0.45">
+<rect x="6" y="37.5" width="32" height="6" rx="3" fill="#ddd"/>
+<circle cx="10" cy="40.5" r="1" fill="#fff"/>
+<path d="M14 37.5 Q16 36.4 18 37.5" fill="none"/>
+</g>
+<text x="6" y="48">canivete fechado</text>
+<!-- 4 facão na bainha -->
+<g stroke="#000" stroke-width="0.45">
+<rect x="6" y="53" width="17" height="5" rx="1.5" fill="#999"/>
+<circle cx="11" cy="55.5" r="0.6" fill="#fff"/><circle cx="18" cy="55.5" r="0.6" fill="#fff"/>
+<path d="M23 52.2 L70 52.4 Q76 53 80 56 Q76 60 23 59 Z" fill="#555"/>
+<path d="M28 53.8 L70 54" fill="none" stroke="#fff" stroke-width="0.35" stroke-dasharray="1 1"/>
+</g>
+<text x="6" y="63.5">facão, na bainha</text>
+<!-- 5 machadinha -->
+<path d="M6 70 Q7 69.4 9 70.2 L49 70.2 L49 72.4 L9 72.4 Q7 73.2 6 72.6 Z" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<use href="#fT21-cab" transform="translate(45 71.3) scale(0.5)"/>
+<text x="6" y="90">machadinha</text>
+<!-- 6 machado com nomes -->
+<path d="M92 34.6 Q94 33.6 97 35.6 L152 35.6 L152 40.4 L97 40.4 Q94 42.4 92 41.4 Z" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<use href="#fT21-cab" transform="translate(146 38) scale(1.15)"/>
+<rect x="140.8" y="34" width="10.4" height="8" rx="1" fill="none" stroke="#000" stroke-width="0.35" stroke-dasharray="1 0.8"/>
+<g stroke="#000" stroke-width="0.35" fill="none" marker-end="url(#fT21-seta)">
+<path d="M146 22.5 L146 27.6"/>
+<path d="M128 27 L140 33.4"/>
+<path d="M122 62 L135.6 67.2"/>
+<path d="M146 79.5 L146 74.4"/>
+<path d="M108 48 L108 41.4"/>
+</g>
+<g font-weight="700">
+<text x="146" y="20.8" text-anchor="middle">costas</text>
+<text x="127" y="26.4" text-anchor="end">olho</text>
+<text x="121" y="63" text-anchor="end">chanfro</text>
+<text x="146" y="83.4" text-anchor="middle">fio</text>
+<text x="108" y="51.4" text-anchor="middle">cabo</text>
+</g>
+<text x="96" y="89.5">machado</text>
+<!-- errado -->
+<line x1="4" y1="95" x2="166" y2="95" stroke="#999" stroke-width="0.35"/>
+<path d="M22 104.6 Q24 103.6 27 105.6 L84 105.6 L84 109.4 L27 109.4 Q24 111.4 22 110.4 Z" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<path d="M40 107.5 L44 106.6 L47 108.4 L51 106.8 L55 108.2 L59 107" fill="none" stroke="#000" stroke-width="0.45"/>
+<use href="#fT21-cab" transform="translate(80 104.4) rotate(12) scale(0.46)"/>
+<path d="M73.6 104.6 Q72 106 73.6 107.6 M86.4 105.6 Q88 107 86.4 108.6" fill="none" stroke="#000" stroke-width="0.35"/>
+<path d="M18 98 L94 119 M18 119 L94 98" stroke="#000" stroke-width="1.2" fill="none"/>
+<text x="102" y="104.5" font-weight="700">Cabeça que mexe</text>
+<text x="102" y="109">ou cabo rachado:</text>
+<text x="102" y="114.5" font-weight="700">NÃO USE.</text>
+</g>
+</svg>

@@ -156,7 +156,7 @@ Junte **bastante** isca. **Requisito desta cartilha:** um punhado só costuma ac
 | Fazer faísca | Pederneira (ferrocério) raspada com faca [FM21-76] | Pedra e aço **carbono** [FM21-76] | Aço inox não dá boa faísca [FM21-76]. Só faísca não basta: precisa de isca muito fina e seca |
 | Usar o sol | Lente convexa (lupa, lente de binóculo ou de câmera) [FM21-76] | — | **Só com sol forte** [FM21-76] |
 | Acender mais fácil | Isca bem seca e bem picada | Acendedor sólido comprado pronto [CBMMG-CHURR] | **Nunca** líquido |
-| Rachar lenha | Machadinha ou facão | — | Corte de ferramenta: ver Cap. S2 |
+| Rachar lenha | Machadinha (Cap. T2, Parte 5) | — | Facão não racha lenha (Cap. T2, passo 1). Corte de ferramenta: ver Cap. S2 |
 
 A **fricção** (arco e broca, arado de fogo) existe, mas é **cansativa e pede prática** [FM21-76]. Esta cartilha **não ensina**: o leitor que precisar de fogo vai gastar menos energia guardando fósforos secos.
 
@@ -442,3 +442,7 @@ Corrigido:
 Não corrigido: "lenha seca **e coberta**" (FM diz só "seca"; baixo risco). Remissões ao F1 (capítulo não existe: o redator falhou), F3 e F4 seguem pendentes.
 
 - 2026-12-02 (revisão cética do F1): seção 3.1 voltou a remeter ao **Cap. F1, seções 3.1 e 3.5** (antes, provisoriamente, F4 3.1). +11 palavras.
+
+### Decisões do autor 2026-12-06
+
+O autor aceitou a recomendação ("Rec.") de todas as decisões pendentes da Parte de Ferramentas (`editorial/T-INDICE.md`, seção 5, decisões 1 a 12). Neste capítulo: (2) seção 7, "Rachar lenha": "Machadinha ou facão" → "**Machadinha (Cap. T2, Parte 5)**", com "Facão não racha lenha (Cap. T2, passo 1)" na observação. Contagem: 4.711 → **4.721**.

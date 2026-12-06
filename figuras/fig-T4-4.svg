@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="115mm" viewBox="0 0 170 115" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fT44-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#000"/></marker>
+<g id="fT44-botao"><circle r="10" fill="#fff" stroke="#000" stroke-width="0.5"/><circle r="8.3" fill="none" stroke="#999" stroke-width="0.35"/><circle cx="-3" cy="-3" r="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/><circle cx="3" cy="-3" r="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/><circle cx="-3" cy="3" r="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/><circle cx="3" cy="3" r="1.2" fill="#fff" stroke="#000" stroke-width="0.35"/></g>
+<rect id="fT44-pano" x="-16" y="-14" width="32" height="28" fill="#ddd" stroke="#999" stroke-width="0.35"/>
+<path id="fT44-agulha" d="M0 0L0.6 -1.5L0.6 -16L0 -17L-0.6 -16L-0.6 -1.5Z M0 -14.8L0 -12.8" fill="#fff" stroke="#000" stroke-width="0.35"/>
+</defs>
+<rect x="0" y="0" width="170" height="115" fill="#fff"/>
+<g fill="#000" font-size="3.4" font-weight="bold"><text x="10" y="7">Ponto atrás (vista de lado)</text><text x="10" y="68">Botão de quatro furos</text><text x="94" y="68">Tecido grosso: botão com pé</text></g>
+<!-- tecido -->
+<rect x="12" y="30" width="110" height="3" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<g fill="none" stroke-linecap="round">
+<path d="M20 33Q38 40 56 33M38 33Q56 42 74 33M56 33Q74 41 92 33" stroke="#555" stroke-width="0.8"/>
+<path d="M20 30Q29 26.5 38 30M38 30Q47 26.5 56 30M56 30Q65 26.5 74 30" stroke="#000" stroke-width="1.2"/>
+<path d="M92 29C91 19 77 19 75 26.5" stroke="#000" stroke-width="0.5" marker-end="url(#fT44-seta)"/>
+<path d="M74 36C80 51 104 51 109.5 37" stroke="#000" stroke-width="0.5" stroke-dasharray="1.6 1" marker-end="url(#fT44-seta)"/>
+</g>
+<circle cx="92" cy="30" r="0.9" fill="#000"/>
+<use href="#fT44-agulha" transform="translate(110 29) rotate(20)"/>
+<g fill="#000" font-size="3.1">
+<text x="12" y="25">direito</text><text x="12" y="40.5" fill="#555">avesso</text>
+<text x="84" y="15" text-anchor="middle">1. volte ao fim do ponto anterior</text>
+<text x="92" y="55" text-anchor="middle">2. saia adiante, sempre à mesma distância</text>
+</g>
+<!-- agulhas contadas -->
+<rect x="129" y="13" width="36" height="38" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<rect x="135" y="17" width="24" height="15" rx="1" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<g fill="#000"><use href="#fT44-agulha" transform="translate(141 30) scale(0.7)"/><use href="#fT44-agulha" transform="translate(147 30) scale(0.7)"/><use href="#fT44-agulha" transform="translate(153 30) scale(0.7)"/></g>
+<g fill="#000" font-size="3.1" text-anchor="middle"><text x="147" y="38">agulhas contadas</text><text x="147" y="42">e guardadas,</text><text x="147" y="46">longe de crianças</text></g>
+<line x1="10" y1="60" x2="160" y2="60" stroke="#999" stroke-width="0.35"/>
+<!-- botoes -->
+<g transform="translate(28 84)"><use href="#fT44-pano"/><use href="#fT44-botao"/><path d="M-3 -3V3M3 -3V3" stroke="#000" stroke-width="1" stroke-linecap="round" fill="none"/></g>
+<g transform="translate(68 84)"><use href="#fT44-pano"/><use href="#fT44-botao"/><path d="M-3 -3L3 3M3 -3L-3 3" stroke="#000" stroke-width="1" stroke-linecap="round" fill="none"/></g>
+<g transform="translate(108 84)"><use href="#fT44-pano"/><use href="#fT44-botao"/><rect x="-15" y="-0.9" width="30" height="1.8" rx="0.6" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M-3 -3V3M3 -3V3" stroke="#000" stroke-width="1" stroke-linecap="round" fill="none"/></g>
+<g transform="translate(146 84)">
+<rect x="-16" y="5" width="32" height="6" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<rect x="-10" y="-9" width="20" height="3" rx="1" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="-2.4" y="-6" width="4.8" height="11" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M-2.4 -4.5L2.4 -3.5M-2.4 -2.5L2.4 -1.5M-2.4 -0.5L2.4 0.5M-2.4 1.5L2.4 2.5M-2.4 3.5L2.4 4.5" stroke="#000" stroke-width="0.4" fill="none"/>
+<path d="M11 -1H4" stroke="#000" stroke-width="0.4" marker-end="url(#fT44-seta)" fill="none"/>
+<text x="12" y="0" font-size="3.1" fill="#000">pé</text>
+</g>
+<g fill="#000" font-size="3.1" text-anchor="middle">
+<text x="28" y="103">pontos paralelos</text><text x="68" y="103">pontos em cruz</text>
+<text x="48" y="108" fill="#555">linha dobrada, 4 a 6 passadas, até ficar firme</text>
+<text x="108" y="103">1. palito por cima;</text><text x="108" y="107">costure sobre ele</text>
+<text x="146" y="103">2. tire o palito, puxe o</text><text x="146" y="107">botão e enrole a linha</text><text x="146" y="111">várias voltas: o pé</text>
+</g>
+</svg>

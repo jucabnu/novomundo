@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<rect id="fT34-fundo" x="0" y="0" width="170" height="80" fill="#fff"/>
+<text x="2" y="6" font-size="3.6" text-anchor="start" font-weight="700" fill="#000">Volta do fiel (vara deitada)</text>
+<rect x="8" y="24" width="50" height="10" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<ellipse cx="58" cy="29" rx="2.2" ry="5" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<path d="M8 24Q6 29 8 34" fill="none" stroke="#000" stroke-width="0.45"/>
+<path d="M42 35.4L42 14Q42 10 46 10L60 10Q64 10 64 14" fill="none" stroke="#000" stroke-width="2.4"/><path d="M42 35.4L42 14Q42 10 46 10L60 10Q64 10 64 14" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M32 48L24 48" fill="none" stroke="#000" stroke-width="2.4"/><path d="M32 48L24 48" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M28 76L28 25Q28 22.3 30.5 22.6" fill="none" stroke="#000" stroke-width="2.4"/><path d="M28 76L28 25Q28 22.3 30.5 22.6" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M21.6 35.2Q21.6 33.8 24 33.4L46 24.6Q48.4 23.6 48.6 24.4" fill="none" stroke="#000" stroke-width="2.4"/><path d="M21.6 35.2Q21.6 33.8 24 33.4L46 24.6Q48.4 23.6 48.6 24.4" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M24 48Q20 48 20 51.5Q20 55 24 55L33 55Q36 55 36 52L36 42" fill="none" stroke="#000" stroke-width="2.4"/><path d="M24 48Q20 48 20 51.5Q20 55 24 55L33 55Q36 55 36 52L36 42" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M64 14L64 45Q64 48 61 48L32 48" fill="none" stroke="#000" stroke-width="2.4"/><path d="M64 14L64 45Q64 48 61 48L32 48" fill="none" stroke="#fff" stroke-width="1.4"/>
+<text x="2" y="17" font-size="3" text-anchor="start" fill="#000">barra diagonal</text>
+<path d="M12 18.5L24.5 32.4" fill="none" stroke="#000" stroke-width="0.3"/>
+<text x="38" y="42.5" font-size="3" text-anchor="start" fill="#000">ponta</text>
+<text x="4" y="52.5" font-size="3" text-anchor="start" fill="#000">cote</text>
+<path d="M11 51.5L18.6 51.5" fill="none" stroke="#000" stroke-width="0.3"/>
+<text x="31" y="77" font-size="3" text-anchor="start" fill="#000">firme</text>
+<text x="44" y="64" font-size="3" text-anchor="start" fill="#000">pontas saem para</text>
+<text x="44" y="68" font-size="3" text-anchor="start" fill="#000">lados opostos</text>
+<path d="M87 3L87 77" fill="none" stroke="#999" stroke-width="0.3" stroke-dasharray="1 1"/>
+<text x="90" y="6" font-size="3.6" text-anchor="start" font-weight="700" fill="#000">Volta redonda com dois cotes (mourão)</text>
+<path d="M100 22L100 74L110 74L110 22Z" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<ellipse cx="105" cy="22" rx="5" ry="1.8" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<path d="M90 74L128 74" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M92 74l-2 2.5M97 74l-2 2.5M115 74l-2 2.5M120 74l-2 2.5M125 74l-2 2.5" fill="none" stroke="#555" stroke-width="0.3"/>
+<path d="M127.5 38.6L127.5 33.4" fill="none" stroke="#000" stroke-width="2.4"/><path d="M127.5 38.6L127.5 33.4" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M141.5 38.6L141.5 33.4" fill="none" stroke="#000" stroke-width="2.4"/><path d="M141.5 38.6L141.5 33.4" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M168 36L110.4 36" fill="none" stroke="#000" stroke-width="2.4"/><path d="M168 36L110.4 36" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M101.4 35.6Q98.2 35.8 98.2 37.6Q98.2 39.4 101 39.5L109.5 41Q112 41.4 112 42.2Q112 43 110 43.2" fill="none" stroke="#000" stroke-width="2.4"/><path d="M101.4 35.6Q98.2 35.8 98.2 37.6Q98.2 39.4 101 39.5L109.5 41Q112 41.4 112 42.2Q112 43 110 43.2" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M101.4 41.6Q98.2 41.8 98.2 43.6Q98.2 45.4 101 45.5L111 47C115 47.6 115 41 118 41" fill="none" stroke="#000" stroke-width="2.4"/><path d="M101.4 41.6Q98.2 41.8 98.2 43.6Q98.2 45.4 101 45.5L111 47C115 47.6 115 41 118 41" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M127.5 33.4Q127.5 31 125 31Q123 31 122.8 34L122.2 44Q122.5 46.5 126 46.5L126 46.5C129 46.5 130 41 132 41" fill="none" stroke="#000" stroke-width="2.4"/><path d="M127.5 33.4Q127.5 31 125 31Q123 31 122.8 34L122.2 44Q122.5 46.5 126 46.5L126 46.5C129 46.5 130 41 132 41" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M118 41L125 41Q127.5 41 127.5 38.6" fill="none" stroke="#000" stroke-width="2.4"/><path d="M118 41L125 41Q127.5 41 127.5 38.6" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M141.5 33.4Q141.5 31 139 31Q137 31 136.8 34L136.2 44Q136.5 46.5 140 46.5L149 46.5" fill="none" stroke="#000" stroke-width="2.4"/><path d="M141.5 33.4Q141.5 31 139 31Q137 31 136.8 34L136.2 44Q136.5 46.5 140 46.5L149 46.5" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M132 41L139 41Q141.5 41 141.5 38.6" fill="none" stroke="#000" stroke-width="2.4"/><path d="M132 41L139 41Q141.5 41 141.5 38.6" fill="none" stroke="#fff" stroke-width="1.4"/>
+<text x="133" y="27" font-size="3" text-anchor="middle" fill="#000">dois cotes</text>
+<text x="168" y="33" font-size="3" text-anchor="end" fill="#000">firme</text>
+<text x="150" y="49.5" font-size="3" text-anchor="start" fill="#000">ponta</text>
+<text x="113" y="59" font-size="3" text-anchor="start" fill="#000">volta e meia</text>
+<path d="M112.5 56.5L104.5 48.6" fill="none" stroke="#000" stroke-width="0.3"/>
+<text x="168" y="56" font-size="3" text-anchor="end" fill="#000">sobra de 10 cm</text>
+<text x="168" y="60" font-size="3" text-anchor="end" fill="#000">ou mais</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fT41-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<g id="fT41-pessoa"><circle cx="0" cy="-48" r="4.2" fill="#555" stroke="#000" stroke-width="0.4"/><path d="M-5,-42 Q0,-44 5,-42 L5.5,-20 L3.5,-20 L3.5,0 L0.6,0 L0.6,-18 L-0.6,-18 L-0.6,0 L-3.5,0 L-3.5,-20 L-5.5,-20 Z" fill="#555" stroke="#000" stroke-width="0.4"/><path d="M-1.5,0 h-3 v-1.8 h3 Z M1.5,0 h3 v-1.8 h-3 Z" fill="#000"/></g>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<!-- ESQUADRO -->
+<text x="6" y="7" font-size="3.6" font-weight="bold" fill="#000">Esquadro</text>
+<rect x="8" y="12" width="62" height="26" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<text x="12" y="17" font-size="3" fill="#000">tábua</text>
+<rect x="26" y="38" width="30" height="5" fill="#555" stroke="#000" stroke-width="0.5"/>
+<rect x="51" y="12" width="5" height="26" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<line x1="50.3" y1="10" x2="50.3" y2="38" stroke="#000" stroke-width="0.6"/>
+<path d="M46.3,38 V34 H50.3" fill="none" stroke="#000" stroke-width="0.4"/>
+<text x="38" y="33" font-size="3.4" font-weight="bold" fill="#000">90°</text>
+<text x="59" y="42" font-size="3" fill="#000">encoste</text>
+<text x="59" y="45.5" font-size="3" fill="#000">na borda</text>
+<text x="14" y="50" font-size="3" fill="#000">risque pelo outro lado</text>
+<path d="M44,48.5 Q49,47 50,39.5" fill="none" stroke="#000" stroke-width="0.4" marker-end="url(#fT41-seta)"/>
+<!-- 3-4-5 -->
+<text x="6" y="59" font-size="3.6" font-weight="bold" fill="#000">Sem esquadro: 3, 4 e 5</text>
+<rect x="10" y="63" width="62" height="45" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<path d="M10,108 V81 M10,108 H46" fill="none" stroke="#000" stroke-width="1"/>
+<path d="M10,81 H14 M46,104 V108" stroke="#000" stroke-width="0.6"/>
+<line x1="10" y1="81" x2="46" y2="108" stroke="#000" stroke-width="0.5" stroke-dasharray="1.5 1"/>
+
+<text x="12" y="96" font-size="3.6" font-weight="bold" fill="#000">3</text>
+<text x="27" y="105" font-size="3.6" font-weight="bold" fill="#000">4</text>
+<text x="30" y="92" font-size="3.6" font-weight="bold" fill="#000">5</text>
+<text x="11" y="113" font-size="3" fill="#000">3 e 4 palmos (ou 30 e 40 cm); se der 5 (ou 50 cm), está reto</text>
+<text x="36" y="70" font-size="3" fill="#000">conta nossa (Pitágoras),</text>
+<text x="36" y="74" font-size="3" fill="#000">não de fonte técnica</text>
+<!-- NIVEL DE MANGUEIRA -->
+<text x="84" y="7" font-size="3.6" font-weight="bold" fill="#000">Nível de mangueira, a dois, no chão</text>
+<rect x="84" y="12" width="82" height="96" fill="#fff" stroke="#999" stroke-width="0.4"/>
+<text x="140" y="17" font-size="3" fill="#555">parede</text>
+<line x1="80" y1="108" x2="170" y2="108" stroke="#000" stroke-width="0.6"/>
+<path d="M101,62 V96 Q101,100 105,100 H145 Q149,100 149,96 V62" fill="none" stroke="#000" stroke-width="2.6"/>
+<path d="M101,62.2 V96 Q101,100 105,100 H145 Q149,100 149,96 V62.2" fill="none" stroke="#fff" stroke-width="1.6"/>
+<path d="M101,72 V96 Q101,100 105,100 H145 Q149,100 149,96 V72" fill="none" stroke="#999" stroke-width="1.6"/>
+<rect x="114" y="98.2" width="2" height="3.6" fill="#555"/><rect x="134" y="98.2" width="2" height="3.6" fill="#555"/>
+<ellipse cx="125" cy="100" rx="2.2" ry="0.75" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<path d="M121.5,96.5 L128.5,103.5 M128.5,96.5 L121.5,103.5" stroke="#000" stroke-width="0.6"/>
+<text x="117" y="94.5" font-size="3" fill="#000">bolha: não</text>
+<line x1="94" y1="72" x2="156" y2="72" stroke="#000" stroke-width="0.4" stroke-dasharray="1.5 1"/>
+<text x="109" y="70.5" font-size="3" font-weight="bold" fill="#000">mesma altura</text>
+<path d="M95,72 h3 M152,72 h3" stroke="#000" stroke-width="0.8"/>
+<text x="104" y="60" font-size="3" fill="#000">trecho vazio</text>
+<text x="127" y="60" font-size="3" fill="#000">trecho vazio</text>
+<path d="M107,61 Q104,62 102.6,65" fill="none" stroke="#000" stroke-width="0.3" marker-end="url(#fT41-seta)"/>
+<path d="M143,61 Q146,62 147.4,65" fill="none" stroke="#000" stroke-width="0.3" marker-end="url(#fT41-seta)"/>
+<text x="104" y="84" font-size="3" fill="#000">mangueira transparente</text>
+<text x="104" y="88" font-size="3" fill="#000">e fina, cheia de água</text>
+<use href="#fT41-pessoa" x="92" y="108"/>
+<use href="#fT41-pessoa" x="158" y="108"/>
+<path d="M96.5,66 L100,73 M95,67 L99.5,78" stroke="#555" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+<path d="M153.5,66 L150,73 M155,67 L150.5,78" stroke="#555" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+</svg>

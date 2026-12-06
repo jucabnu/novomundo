@@ -329,7 +329,7 @@ O modelo é o do guia da Cruz Vermelha: uma **vara deitada no alto** (cumeeira),
 
 ### Parte 8 — Todo dia, e quando o tempo vira
 
-36. **Confira o abrigo todo dia** (requisito desta cartilha): lona rasgada ou com poça, corda gasta, estaca solta, prego saindo, vala entupida. Corda ao sol pode se estragar **em até 6 meses** [OCHA-TENTS]. Remende rasgo logo, com lona sobreposta, dobrada e costurada com linha forte [IFRC-OXFAM-PS].
+36. **Confira o abrigo todo dia** (requisito desta cartilha): lona rasgada ou com poça, corda gasta, estaca solta, prego saindo, vala entupida. Corda ao sol pode se estragar **em até 6 meses** [OCHA-TENTS]. Remende rasgo logo, com lona sobreposta, dobrada e costurada com linha forte [IFRC-OXFAM-PS], e fita por cima (**Cap. T4, passo 36**).
 
 37. **Antes de temporal**, reforce cordas e bordas e desentupa a vala. Lona e barraca **não aguentam bem** vento forte e chuva forte [ACNUR-ABRIGO]. Se o vento estiver arrancando a lona, **deixe-a ir**: ninguém segura lona no vendaval nem sobe para prendê-la (requisito desta cartilha). Vá para um lugar firme e ligue **199** para saber de abrigo.
 
@@ -382,7 +382,7 @@ Não há aparelho caseiro que aprove um abrigo. O que dá para conferir:
 
 ## 13. Manutenção e armazenamento
 
-- **Material de conserto** sempre junto do abrigo: pedaço de lona, corda, pregos, arruelas, arame [IFRC-OXFAM-PS].
+- **Material de conserto** (seção 6.4) sempre junto do abrigo.
 - **Cobertores e roupas** guardados secos em saco plástico grosso [ICMBIO-ACAMP].
 - **Lona guardada:** limpa e seca, longe de sol, de ponta e de calor (requisito desta cartilha, com base nos cuidados do passo 17).
 
@@ -480,3 +480,7 @@ Conferidos contra o dossiê todos os números (3,5 e 4,5 m²; tabela 5×4/6×4/7
 - **Baixo (remissão):** passo 39 passa a remeter ao Cap. B1, passo 26 (não atravessar água corrente).
 
 Sem correção, para o autor: o passo 12 generaliza o ACNUR ("clima incerto, use a conta do frio"), que fala de clima árido com estação fria e quente; é a leitura mais cautelosa e ficou. As decisões 1, 3 e 4 seguem abertas.
+
+### Decisões do autor 2026-12-06
+
+O autor aceitou a recomendação ("Rec.") de todas as decisões pendentes da Parte de Ferramentas (`editorial/T-INDICE.md`, seção 5, decisões 1 a 12). Neste capítulo: (12) passo 36 ganhou "e fita por cima (**Cap. T4, passo 36**)", alinhado com o T4 (costura **e** fita no rasgo). Para compensar, a seção 13 deixou de repetir a lista do material de conserto (remete à seção 6.4). A chave [IFRC-OXFAM-PS] daqui passa a ser a única da obra (T4 e B4 trocaram). Contagem: 5.975 → **5.977**.

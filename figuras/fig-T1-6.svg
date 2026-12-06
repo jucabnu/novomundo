@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<marker id="fT16-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L6 3L0 6z" fill="#000"/></marker>
+</defs>
+<rect x="0" y="0" width="170" height="80" fill="#fff"/>
+<g fill="#fff" stroke="#999" stroke-width="0.35">
+<rect x="2" y="2" width="39.5" height="76" rx="2"/>
+<rect x="44.2" y="2" width="39.5" height="76" rx="2"/>
+<rect x="86.3" y="2" width="39.5" height="76" rx="2"/>
+<rect x="128.5" y="2" width="39.5" height="76" rx="2"/>
+</g>
+<!-- 1 martelo pelo cabo -->
+<g stroke="#000" stroke-width="0.4">
+<rect x="20.5" y="14" width="3" height="38" rx="1" fill="#fff"/>
+<path d="M13 52H28V58H13Z" fill="#555"/>
+<path d="M28 52Q33 53 34 58H28Z" fill="#555"/>
+<path d="M3 43.5H18Q24 43.5 24 46.5Q24 49.5 18 49.5H3Z" fill="#fff"/>
+<path d="M17 43.5V49.5M13 43.5V49.5" fill="none" stroke-width="0.35"/>
+</g>
+<path d="M38 12Q32 12 25 16" stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fT16-seta)"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.2">
+<text x="38" y="20.5" text-anchor="end">quem</text>
+<text x="38" y="24.2" text-anchor="end">recebe</text>
+<text x="38" y="27.9" text-anchor="end">pega</text>
+<text x="38" y="31.6" text-anchor="end">aqui</text>
+</g>
+<!-- 2 serrote com papelao -->
+<g stroke="#000" stroke-width="0.4">
+<path d="M47 27H57V42H47Z M49.5 30V39H54.5V30Z" fill="#fff" fill-rule="evenodd"/>
+<rect x="57" y="27.5" width="24.5" height="13" fill="#ddd"/>
+<rect x="63" y="27.5" width="1.6" height="13" fill="#555"/>
+<rect x="74" y="27.5" width="1.6" height="13" fill="#555"/>
+</g>
+<path d="M59 31H62M66 31H72M59 36H62M66 36H72M77 31H80M77 36H80" stroke="#999" stroke-width="0.35" fill="none"/>
+<!-- 3 estilete no bolso, riscado -->
+<g stroke="#000" stroke-width="0.4">
+<g transform="rotate(12 101.5 21)"><rect x="99" y="10" width="5" height="22" rx="1" fill="#fff"/><rect x="100.8" y="13" width="1.4" height="4" fill="#555"/></g>
+<path d="M92 22Q106 30 120 22V50Q106 58 92 50Z" fill="#fff"/>
+</g>
+<path d="M94.5 26V48.6Q106 55 117.5 48.6V26" stroke="#999" stroke-width="0.35" stroke-dasharray="1 0.8" fill="none"/>
+<g fill="#000" transform="translate(106 33)">
+<rect x="-20" y="-0.9" width="40" height="1.8" transform="rotate(40)"/>
+<rect x="-20" y="-0.9" width="40" height="1.8" transform="rotate(-40)"/>
+</g>
+<!-- 4 armario -->
+<g stroke="#000" stroke-width="0.4">
+<rect x="133" y="18" width="25" height="46" fill="#fff"/>
+<rect x="134.5" y="41" width="22" height="1.2" fill="#999"/>
+<path d="M158 18L165 21.5V60.5L158 64Z" fill="#fff"/>
+<rect x="136" y="50" width="19" height="13" fill="#555"/>
+<rect x="136" y="50" width="19" height="3" fill="#999"/>
+<rect x="144" y="52" width="3" height="2.5" fill="#fff"/>
+</g>
+<circle cx="163.5" cy="41" r="0.8" fill="#000"/>
+<path d="M131 64H166" stroke="#999" stroke-width="0.35" fill="none"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.2" text-anchor="middle">
+<text x="21.8" y="69" font-weight="bold">pelo cabo,</text>
+<text x="21.8" y="72.7">cabeça para baixo</text>
+<text x="64" y="69" font-weight="bold">papelão na lâmina</text>
+<text x="64" y="72.7">ou capa plástica</text>
+<text x="106" y="69" font-weight="bold">estilete no bolso:</text>
+<text x="106" y="72.7">nunca</text>
+<text x="148.2" y="69" font-weight="bold">caixa fechada</text>
+<text x="148.2" y="72.7" font-weight="bold">em armário,</text>
+<text x="148.2" y="76.4">longe de crianças</text>
+</g>
+</svg>

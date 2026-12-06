@@ -16,7 +16,8 @@ Ordem por prioridade de vida.
    - E4 Baterias e pilhas: v0.1 em produção desde 2026-12-05 (pilhas, lítio, carregar com segurança, chumbo-ácido, descarte). Decisão do autor 2026-12-05 (R-INDICE, decisão 4). E1 a E3 e R1 a R3 já remetem ao "Cap. E4" (ajuste do editor 2026-12-05); pilhas comuns do rádio continuam no R2, Parte 2, e no R3, Parte 8.
 7. Comunicação (R1–R4): v0.1 em produção desde 2026-12-05 — R1 plano de comunicação da família, R2 receber alertas e notícias, R3 rádio: princípios rudimentares (ondas, antena, alcance, faixas e o que é legal), R4 falar pelo rádio e sinais sem eletricidade
 8. Química (Q1–Q4): v0.1 em produção desde 2026-12-05 — Q1 Produtos químicos em casa: ler, guardar e nunca misturar; Q2 Limpar e desinfetar com pouco: sabão, água sanitária e álcool; Q3 Sabão de óleo usado: transformar o óleo da fritura em sabão de limpeza, sem fogo e sem álcool; Q4 Cal, cinza e carvão: usos e cuidados. Índice e decisões: `editorial/Q-INDICE.md`; figuras: `editorial/Q-FIGURAS.md`.
-9. Depois: Ferramentas, Ciência
+9. Ferramentas (T1–T4): v0.1 em produção desde 2026-12-06 — T1 Kit de ferramentas e uso seguro: montar o kit da casa, proteger o corpo e usar, carregar e guardar cada ferramenta sem se ferir; T2 Faca, facão e machado: escolher, usar, afiar, carregar e guardar as ferramentas de fio sem se ferir e sem ferir ninguém; T3 Cordas e nós: escolher, amarrar, esticar e cuidar da corda de carga e de lona; T4 Consertos simples: medir, pregar, parafusar, colar e costurar à mão para manter a casa, a roupa e o abrigo de pé, sem subir em nada e sem mexer em fio. Índice e decisões: `editorial/T-INDICE.md`; figuras: `editorial/T-FIGURAS.md`.
+10. Próxima: Ciência
 
 Nota editorial: a "regra dos 3" (3 h sem abrigo, 3 dias sem água, 3 semanas sem comida) é ditado popular, não entra como número na cartilha.
 

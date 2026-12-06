@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="122mm" viewBox="0 0 170 122">
+<defs>
+<marker id="fT23-seta" viewBox="0 0 6 6" refX="6" refY="3" markerUnits="userSpaceOnUse" markerWidth="2.6" markerHeight="2.6" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+<g id="fT23-mao" stroke="#000" stroke-width="0.4">
+<rect x="-3.2" y="0" width="6.4" height="5" fill="#999"/>
+<path d="M-3 0 L-3 -10 Q-2.2 -11.4 -1.5 -10 L-1.5 -6.5 L-1.5 -11.4 Q-0.7 -12.6 0 -11.4 L0 -6.5 L0 -11 Q0.8 -12.2 1.5 -11 L1.5 -6.5 L1.5 -9.6 Q2.3 -10.6 3 -9.6 L3 -4 L5 -6.6 Q6.2 -7 5.8 -5.6 L3.4 -1 L3 0 Z" fill="#fff"/>
+</g>
+<rect id="fT23-quadro" x="0" y="0" width="82" height="58" rx="1.5" fill="#fff" stroke="#999" stroke-width="0.4"/>
+</defs>
+<rect x="0" y="0" width="170" height="122" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.2" fill="#000">
+<!-- 1 apoiar e dobrar os dedos -->
+<g transform="translate(2 2)">
+<use href="#fT23-quadro"/>
+<circle cx="5" cy="5" r="3" fill="#000"/><text x="5" y="6.2" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="10" y="6.2" font-weight="700" font-size="3.5">Apoie e dobre os dedos</text>
+<g stroke="#000" stroke-width="0.4">
+<path d="M2 45 L57 45 L57.6 48.4 L1.4 48.4 Z" fill="#999"/><path d="M12 45.4 L11 48 M30 45.4 L31 48 M46 45.4 L45 48" fill="none"/>
+<rect x="4" y="39" width="51" height="6" fill="#ddd"/>
+<rect x="6" y="32" width="46" height="7" rx="3.5" fill="#fff"/>
+<path d="M18 10 L21.6 10 L20.6 37 L19.8 38.6 L19 37 Z" fill="#555"/>
+<rect x="48" y="11.5" width="8" height="16" fill="#999"/>
+<path d="M48 13 Q34 12 27 16 Q21.6 19 22 24 Q22 29 25 32 L30 32 Q28 28 30 26 L48 26 Z" fill="#fff"/>
+<path d="M27 17.6 Q24.4 21 25.4 25 M31 15 Q29 18 30.4 21" fill="none"/>
+<path d="M34 26 Q36 30 42 29.6 L46 26 Z" fill="#ddd"/>
+</g>
+<g font-size="3">
+<text x="59" y="18">dedos</text><text x="59" y="21.4">dobrados,</text><text x="59" y="24.8">polegar</text><text x="59" y="28.2">recolhido</text>
+<text x="59" y="47">pano por</text><text x="59" y="50.4">baixo</text>
+<text x="4" y="54">a lâmina encosta nos nós dos dedos</text>
+</g>
+<path d="M58 20 L32 23" stroke="#000" stroke-width="0.3" fill="none" marker-end="url(#fT23-seta)"/>
+</g>
+<!-- 2 cortar para longe -->
+<g transform="translate(86 2)">
+<use href="#fT23-quadro"/>
+<circle cx="5" cy="5" r="3" fill="#000"/><text x="5" y="6.2" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="10" y="6.2" font-weight="700" font-size="3.5">Corte para longe de você</text>
+<text x="10" y="10.4" font-size="3">vista de cima</text>
+<g stroke="#000" stroke-width="0.4">
+<rect x="6" y="16" width="70" height="26" fill="#ddd"/>
+<rect x="6" y="22" width="70" height="3" fill="#fff"/>
+<path d="M40 52 L49 38 L53 40 L45 53 Z" fill="#999"/>
+<ellipse cx="41" cy="53" rx="18" ry="4" fill="#999"/>
+<circle cx="41" cy="52" r="3.6" fill="#555"/>
+<rect x="39.6" y="31" width="3" height="10" rx="1" fill="#999"/>
+<path d="M39.8 31 L39.8 21 Q41 17.6 42.4 21 L42.4 31 Z" fill="#fff"/>
+<rect x="38" y="33" width="6.4" height="6" rx="2" fill="#fff"/>
+</g>
+<path d="M50 36 L50 14" stroke="#000" stroke-width="0.9" fill="none" marker-end="url(#fT23-seta)"/>
+<text x="62" y="54.5" font-size="3">você</text>
+<text x="8" y="21" font-size="3">corda</text>
+</g>
+<!-- 3 deixe cair -->
+<g transform="translate(2 62)">
+<use href="#fT23-quadro"/>
+<circle cx="5" cy="5" r="3" fill="#000"/><text x="5" y="6.2" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="10" y="6.2" font-weight="700" font-size="3.5">A faca escapou?</text>
+<g stroke="#000" stroke-width="0.4">
+<rect x="4" y="30" width="28" height="3" fill="#ddd"/>
+<rect x="8" y="33" width="2" height="11" fill="#ddd"/>
+<rect x="27" y="33" width="2" height="11" fill="#ddd"/>
+<path d="M2 44 L80 44" fill="none" stroke-width="0.5"/>
+<g transform="translate(48 30) rotate(65)">
+<rect x="-9" y="-1.2" width="6" height="2.4" rx="0.8" fill="#999"/>
+<path d="M-3 -1.2 L7 -1.2 Q9 -1 10 0 Q6 1.4 -3 1.2 Z" fill="#fff"/>
+</g>
+<path d="M42 18 L42 23 M46 16 L46 21 M56 18 L56 23" fill="none" stroke="#999" stroke-width="0.4"/>
+</g>
+<use href="#fT23-mao" transform="translate(17 23) rotate(-25)"/>
+<use href="#fT23-mao" transform="translate(72 23) rotate(25) scale(-1 1)"/>
+<g stroke="#000" stroke-width="0.4" fill="none" marker-end="url(#fT23-seta)">
+<path d="M13 10.4 L7 8.4"/><path d="M76 10.4 L80 8.4"/>
+</g>
+<text x="41" y="54" text-anchor="middle" font-weight="700" font-size="6">DEIXE CAIR</text>
+</g>
+<!-- 4 entregar pelo cabo -->
+<g transform="translate(86 62)">
+<use href="#fT23-quadro"/>
+<circle cx="5" cy="5" r="3" fill="#000"/><text x="5" y="6.2" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<text x="10" y="6.2" font-weight="700" font-size="3.5">Entregue pelo cabo</text>
+<g stroke="#000" stroke-width="0.4">
+<path d="M44 28 L20 28 Q17 28.4 15 30.6 Q26 34 44 33 Z" fill="#fff"/>
+<rect x="44" y="28" width="20" height="5" rx="1.5" fill="#999"/>
+<path d="M45 27 L35 12 L41 9.6 L51 26 Z" fill="#999"/>
+<rect x="44.4" y="26.4" width="7" height="8" rx="2" fill="#fff"/>
+</g>
+<use href="#fT23-mao" transform="translate(77 31) rotate(-90)"/>
+<path d="M24 42 L28 34.2" stroke="#000" stroke-width="0.3" fill="none" marker-end="url(#fT23-seta)"/>
+<text x="12" y="45.4" font-size="3">fio para baixo e para longe</text>
+<text x="66" y="22" text-anchor="middle" font-size="3">pelo cabo</text>
+<text x="4" y="54" font-size="3">ou ponha na mesa para a outra pessoa pegar</text>
+</g>
+</g>
+</svg>

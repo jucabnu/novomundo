@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<rect id="fT36-fundo" x="0" y="0" width="170" height="120" fill="#fff"/>
+<defs><pattern id="fT36-barb" width="0.8" height="2" patternUnits="userSpaceOnUse"><rect width="0.8" height="2" fill="#fff"/><path d="M0.4 0L0.4 2" fill="none" stroke="#000" stroke-width="0.25"/></pattern>
+<pattern id="fT36-fibra" width="3" height="6" patternUnits="userSpaceOnUse"><rect width="3" height="6" fill="#fff"/><path d="M0 6L3 0" fill="none" stroke="#999" stroke-width="0.3"/></pattern>
+<marker id="fT36-cota" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#000"/></marker></defs>
+<text x="2" y="6" font-size="3.6" text-anchor="start" font-weight="700" fill="#000">Quina: acolchoe</text>
+<rect x="4" y="20" width="18" height="24" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<path d="M13 19.1L22.9 19.1L22.9 31" fill="none" stroke="#555" stroke-width="1.2"/>
+<path d="M2 17.4L22.2 17.4Q24.6 17.4 24.6 19.8L24.6 44" fill="none" stroke="#000" stroke-width="2.4"/><path d="M2 17.4L22.2 17.4Q24.6 17.4 24.6 19.8L24.6 44" fill="none" stroke="#fff" stroke-width="1.4"/>
+<rect x="30" y="20" width="18" height="24" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<path d="M28 18.8L48.4 18.8Q49.2 18.8 49.2 20L49.2 44" fill="none" stroke="#000" stroke-width="2.4"/><path d="M28 18.8L48.4 18.8Q49.2 18.8 49.2 20L49.2 44" fill="none" stroke="#fff" stroke-width="1.4"/>
+<text x="13" y="49.5" font-size="3" text-anchor="middle" fill="#000">com papelão</text>
+<path d="M10 53l2 2.5l4.5-5.5" fill="none" stroke="#000" stroke-width="0.8"/>
+<text x="39" y="49.5" font-size="3" text-anchor="middle" fill="#000">sem proteção</text>
+<path d="M36.5 51.0L41.5 56.0M41.5 51.0L36.5 56.0" fill="none" stroke="#000" stroke-width="0.8"/>
+<path d="M54 3L54 56" fill="none" stroke-width="0.3" stroke="#999" stroke-dasharray="1 1"/>
+<text x="58" y="6" font-size="3.6" text-anchor="start" font-weight="700" fill="#000">Chicoteie antes de cortar</text>
+<rect x="58" y="11" width="110" height="40" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<rect x="58" y="20" width="110" height="6" fill="url(#fT36-fibra)" stroke="#000" stroke-width="0.4"/>
+<rect x="91" y="19.5" width="6" height="7" fill="url(#fT36-barb)" stroke="#000" stroke-width="0.35"/>
+<rect x="100" y="19.5" width="6" height="7" fill="url(#fT36-barb)" stroke="#000" stroke-width="0.35"/>
+<rect x="120" y="19.5" width="6" height="7" fill="url(#fT36-barb)" stroke="#000" stroke-width="0.35"/>
+<rect x="129" y="19.5" width="6" height="7" fill="url(#fT36-barb)" stroke="#000" stroke-width="0.35"/>
+<path d="M113 18.6L113 31.5" fill="none" stroke="#000" stroke-width="0.4" stroke-dasharray="1.2 0.8"/>
+<text x="113" y="17.6" font-size="3" text-anchor="middle" fill="#000">dois chicotes de cada lado do corte</text>
+<text x="113" y="35" font-size="3" text-anchor="middle" fill="#000">corte aqui</text>
+<path d="M120 29L126 29" fill="none" stroke="#000" stroke-width="0.3" marker-start="url(#fT36-cota)" marker-end="url(#fT36-cota)"/>
+<path d="M165 20L165 26" fill="none" stroke="#000" stroke-width="0.3" marker-start="url(#fT36-cota)" marker-end="url(#fT36-cota)"/>
+<path d="M163.5 20L166.5 20" fill="none" stroke="#000" stroke-width="0.3"/>
+<path d="M163.5 26L166.5 26" fill="none" stroke="#000" stroke-width="0.3"/>
+<text x="128" y="33.3" font-size="3" text-anchor="start" fill="#000">comprimento de cada chicote</text>
+<text x="128" y="37" font-size="3" text-anchor="start" fill="#000">= grossura da corda</text>
+<rect x="66" y="40" width="18" height="3.6" rx="1" fill="#555" stroke="#000" stroke-width="0.35"/>
+<path d="M84 40L100 40Q105 40 108 43.6L84 43.6Z" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="111" y="44" font-size="3" text-anchor="start" fill="#000">faca sobre a tábua</text>
+<text x="166" y="48.5" font-size="3" text-anchor="end" fill="#000">tábua</text>
+<path d="M0 58.5L170 58.5M56 61L56 118M114 61L114 118" fill="none" stroke="#999" stroke-width="0.3" stroke-dasharray="1 1"/>
+<text x="2" y="66" font-size="3.6" text-anchor="start" font-weight="700" fill="#000">Seque e guarde</text>
+<path d="M2 70L33 70L33 73L2 73Z" fill="#555"/>
+<text x="35" y="73" font-size="3" text-anchor="start" fill="#000">à sombra</text>
+<rect x="4" y="73" width="3" height="45" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M11 81.6C2 104.0 32 104.0 23 81.6" fill="none" stroke="#000" stroke-width="1.9"/><path d="M11 81.6C2 104.0 32 104.0 23 81.6" fill="none" stroke="#fff" stroke-width="0.9"/>
+<path d="M13 81.6C4 105.5 34 105.5 24 81.6" fill="none" stroke="#000" stroke-width="1.9"/><path d="M13 81.6C4 105.5 34 105.5 24 81.6" fill="none" stroke="#fff" stroke-width="0.9"/>
+<path d="M15 81.6C6 107.0 36 107.0 25 81.6" fill="none" stroke="#000" stroke-width="1.9"/><path d="M15 81.6C6 107.0 36 107.0 25 81.6" fill="none" stroke="#fff" stroke-width="0.9"/>
+<path d="M17 81.6C8 108.5 38 108.5 26 81.6" fill="none" stroke="#000" stroke-width="1.9"/><path d="M17 81.6C8 108.5 38 108.5 26 81.6" fill="none" stroke="#fff" stroke-width="0.9"/>
+<rect x="7" y="80" width="23" height="2.6" fill="#999" stroke="#000" stroke-width="0.4"/><ellipse cx="30" cy="81.3" rx="0.7" ry="1.3" fill="#999" stroke="#000" stroke-width="0.3"/>
+<text x="32" y="82.3" font-size="3" text-anchor="start" fill="#000">pino de madeira</text>
+<text x="37" y="98" font-size="3" text-anchor="start" fill="#000">voltas</text>
+<text x="37" y="101.7" font-size="3" text-anchor="start" fill="#000">largas e</text>
+<text x="37" y="105.4" font-size="3" text-anchor="start" fill="#000">frouxas</text>
+<text x="28" y="115" font-size="3" text-anchor="middle" fill="#000">fresco e seco, sem sol</text>
+<text x="60" y="66" font-size="3.6" text-anchor="start" font-weight="700" fill="#000">Corda condenada</text>
+<path d="M66 92L76 90" fill="none" stroke="#000" stroke-width="2.4"/><path d="M66 92L76 90" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M70 97L79 101" fill="none" stroke="#000" stroke-width="2.4"/><path d="M70 97L79 101" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M80 88L88 94" fill="none" stroke="#000" stroke-width="2.4"/><path d="M80 88L88 94" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M82 99L92 98" fill="none" stroke="#000" stroke-width="2.4"/><path d="M82 99L92 98" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M90 90L99 87" fill="none" stroke="#000" stroke-width="2.4"/><path d="M90 90L99 87" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M94 96L103 100" fill="none" stroke="#000" stroke-width="2.4"/><path d="M94 96L103 100" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M72 104L82 106" fill="none" stroke="#000" stroke-width="2.4"/><path d="M72 104L82 106" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M88 104L97 107" fill="none" stroke="#000" stroke-width="2.4"/><path d="M88 104L97 107" fill="none" stroke="#fff" stroke-width="1.4"/>
+<path d="M99 92L106 93" fill="none" stroke="#000" stroke-width="2.4"/><path d="M99 92L106 93" fill="none" stroke="#fff" stroke-width="1.4"/>
+<text x="85" y="78" font-size="3" text-anchor="middle" fill="#000">pedaços curtos</text>
+<text x="85" y="115" font-size="3.2" text-anchor="middle" font-weight="700" fill="#000">destruir, não reaproveitar</text>
+<text x="116" y="66" font-size="3.6" text-anchor="start" font-weight="700" fill="#000">Sem isqueiro nem chama</text>
+<rect x="118" y="89" width="26" height="5" fill="url(#fT36-fibra)" stroke="#000" stroke-width="0.4"/>
+<rect x="148" y="84" width="9" height="16" rx="1.5" fill="#ddd" stroke="#000" stroke-width="0.4"/><rect x="149" y="80.5" width="7" height="3.5" fill="#999" stroke="#000" stroke-width="0.35"/>
+<path d="M141 77L164 104M164 77L141 104" fill="none" stroke="#000" stroke-width="1"/>
+<text x="142" y="112" font-size="3" text-anchor="middle" fill="#000">isqueiro apagado:</text>
+<text x="142" y="116" font-size="3" text-anchor="middle" fill="#000">não queime a ponta</text>
+</svg>

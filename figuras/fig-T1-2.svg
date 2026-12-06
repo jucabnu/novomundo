@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<g id="fT12-luva" stroke="#000" stroke-width="0.45" stroke-linejoin="round">
+<rect x="2.6" y="3" width="2.2" height="7" rx="1.1" fill="inherit"/>
+<rect x="4.9" y="1" width="2.2" height="9" rx="1.1" fill="inherit"/>
+<rect x="7.2" y="1.6" width="2.2" height="8.4" rx="1.1" fill="inherit"/>
+<rect x="9.5" y="3.6" width="2" height="6.4" rx="1" fill="inherit"/>
+<rect x="-1.2" y="8.6" width="2.2" height="6.6" rx="1.1" fill="inherit" transform="rotate(-38 0 12)"/>
+<rect x="2.4" y="7.6" width="9.2" height="8" rx="1.6" fill="inherit"/>
+</g>
+<circle id="fT12-p" r="0.6" fill="#000"/>
+</defs>
+<rect width="170" height="120" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3" fill="#000" stroke-linejoin="round" stroke-linecap="round">
+<g stroke="#000" stroke-width="0.45">
+<circle cx="22" cy="6.4" r="2.4" fill="#555"/>
+<circle cx="22" cy="13.5" r="5.6" fill="#999"/>
+<path d="M16,25 Q16,20 22,20 Q28,20 28,25 Z" fill="#ddd"/>
+<path d="M14.5,23 Q15,20.5 18,20.5 L26,20.5 Q29,20.5 29.5,23 L30,54 L14,54 Z" fill="#ddd"/>
+<path d="M14.5,23 L10.5,52.5 L13.6,53 L17,30 Z M29.5,23 L33.5,52.5 L30.4,53 L27,30 Z" fill="#ddd"/>
+<path d="M10.5,52.5 h3.1 M30.4,53 h3.1" fill="none" stroke-width="0.8"/>
+<ellipse cx="12" cy="56" rx="1.8" ry="2.6" fill="#fff"/>
+<ellipse cx="32" cy="56" rx="1.8" ry="2.6" fill="#fff"/>
+<path d="M14,54 L30,54 L29.5,95 L23,95 L22,62 L21,95 L14.5,95 Z" fill="#999"/>
+<path d="M13.5,95 h8 v3.6 h-10 q0,-3.6 2,-3.6 Z M22.5,95 h8 q2,0 2,3.6 h-10 Z" fill="#000"/>
+<path d="M16.5,12 h11 M16.3,11.8 l-1.4,0.3 v3 l1.4,0.4 Z M27.7,11.8 l1.4,0.3 v3 l-1.4,0.4 Z" fill="#555"/>
+<rect x="17.2" y="11.6" width="4.3" height="3.6" rx="0.8" fill="#fff"/>
+<rect x="22.5" y="11.6" width="4.3" height="3.6" rx="0.8" fill="#fff"/>
+</g>
+<g fill="none" stroke="#555" stroke-width="0.35">
+<path d="M23.5,6 L37,6"/><path d="M29.5,13.5 L37,13.5"/><path d="M34,55 L37,55"/><path d="M28,75 L37,75"/><path d="M32.8,97 L37,97"/>
+</g>
+<text x="38" y="7">cabelo preso</text>
+<text x="38" y="12.8">óculos com</text><text x="38" y="16.2">proteção lateral</text>
+<text x="38" y="54.2">manga até o</text><text x="38" y="57.6">pulso, sem anel</text>
+<text x="38" y="76">calça comprida</text>
+<text x="38" y="98">calçado fechado</text>
+
+<g fill="#fff" stroke="#999" stroke-width="0.4"><rect x="70" y="4" width="47" height="47" rx="1.5"/><rect x="120" y="4" width="47" height="47" rx="1.5"/><rect x="70" y="54" width="47" height="50" rx="1.5"/><rect x="120" y="54" width="47" height="50" rx="1.5"/></g>
+<g text-anchor="middle">
+<g transform="translate(70,4)">
+<g transform="translate(2,0)"><use href="#fT12-luva" x="3" y="10" fill="#999" transform="scale(1.3)" />
+<rect x="5.6" y="30" width="12.6" height="5" rx="0.6" fill="#999" stroke="#000" stroke-width="0.45"/></g>
+<path d="M6.4,32.5 h11" fill="none" stroke="#000" stroke-width="0.3" stroke-dasharray="0.8 0.6"/>
+<path d="M23,22 H29" fill="none" stroke="#000" stroke-width="0.5"/><use href="#fT12-p" x="23" y="22"/><use href="#fT12-p" x="29" y="22"/>
+<g stroke="#000" stroke-width="0.45"><path d="M30,33 L32,26 L37,24 L40,28 L39,33 Z" fill="#999"/><path d="M38,33 L39,27 L44,25 L45.5,29 L44,33 Z" fill="#ddd"/><path d="M33,24.5 L34,19 L39.5,18 L41,23 L37,24 Z" fill="#555"/><rect x="31" y="33" width="14" height="4.5" fill="#fff"/><path d="M38,33 v4.5" fill="none"/></g>
+<text x="14" y="41.5">couro grosso</text><text x="38" y="41.5">entulho</text><text x="38" y="45">e pedra</text>
+</g>
+<g transform="translate(120,4)">
+<g transform="translate(2,0)"><use href="#fT12-luva" x="3" y="10" fill="#ddd" transform="scale(1.3)" />
+<rect x="5.6" y="30" width="12.6" height="4" rx="0.6" fill="#ddd" stroke="#000" stroke-width="0.45"/></g>
+<path d="M23,22 H29" fill="none" stroke="#000" stroke-width="0.5"/><use href="#fT12-p" x="23" y="22"/><use href="#fT12-p" x="29" y="22"/>
+<g fill="none" stroke="#000" stroke-width="0.35"><ellipse cx="38" cy="25" rx="7.5" ry="7"/><ellipse cx="38.4" cy="25.3" rx="6.9" ry="6.5"/><ellipse cx="37.6" cy="24.7" rx="6.4" ry="6"/><ellipse cx="38" cy="25" rx="5.8" ry="5.4"/><ellipse cx="38" cy="25" rx="3" ry="2.8" stroke="#999"/><path d="M45.3,26 q1,3 -1,6"/></g>
+<text x="14" y="41.5">couro</text><text x="38" y="41.5">arame</text>
+</g>
+<g transform="translate(70,54)">
+<g transform="translate(2,0)"><use href="#fT12-luva" x="3" y="8" fill="#555" transform="scale(1.3)" />
+<path d="M5.6,27.4 H18.2 L19.4,37 H4.4 Z" fill="#555" stroke="#000" stroke-width="0.45"/></g>
+<path d="M23,22 H29" fill="none" stroke="#000" stroke-width="0.5"/><use href="#fT12-p" x="23" y="22"/><use href="#fT12-p" x="29" y="22"/>
+<g stroke="#000" stroke-width="0.45"><rect x="36" y="9" width="5" height="3.5" rx="0.5" fill="#555"/><path d="M36.5,12.5 h4 v2.5 q4,1 4,4.5 V35 q0,1.5 -1.5,1.5 h-9 q-1.5,0 -1.5,-1.5 V19.5 q0,-3.5 4,-4.5 Z" fill="#fff"/><rect x="34" y="22" width="9" height="9" fill="#ddd"/></g>
+<path d="M35.5,25 h6 M35.5,28 h4" fill="none" stroke="#555" stroke-width="0.4"/>
+<text x="14" y="41.5">borracha</text><text x="14" y="45">ou nitrila</text><text x="38.5" y="41.5">produto de</text><text x="38.5" y="45">limpeza</text>
+<rect x="31" y="46.3" width="15" height="3.4" rx="0.8" fill="#fff" stroke="#000" stroke-width="0.3"/><text x="38.5" y="48.9">Cap. Q1</text>
+</g>
+<g transform="translate(120,54)">
+<g transform="translate(2,0)"><use href="#fT12-luva" x="3" y="10" fill="#fff" transform="scale(1.3)" />
+<rect x="5.6" y="30" width="12.6" height="3" rx="0.6" fill="#fff" stroke="#000" stroke-width="0.45"/></g>
+<path d="M23,22 H29" fill="none" stroke="#000" stroke-width="0.5"/><use href="#fT12-p" x="23" y="22"/><use href="#fT12-p" x="29" y="22"/>
+<g stroke="#000" stroke-width="0.4"><path d="M35,18 h6 q0,2 -3,2 q-3,0 -3,-2 Z" fill="#999"/><path d="M37.2,20 h1.6 V29 L38,31 L37.2,29 Z" fill="#999"/><path d="M37.2,22 l1.6,-0.8 M37.2,24 l1.6,-0.8 M37.2,26 l1.6,-0.8 M37.2,28 l1.6,-0.8" fill="none"/><path d="M36.8,18 h2.4" fill="none"/></g>
+<text x="14" y="41.5">couro fino</text><text x="38" y="41.5">parafuso</text><text x="38" y="45">pequeno</text>
+</g>
+</g>
+<rect x="70" y="107.5" width="97" height="9" rx="1" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="118.5" y="113.3" text-anchor="middle" font-size="3.6" font-weight="bold">nenhuma destas luvas protege de choque</text>
+</g>
+</svg>

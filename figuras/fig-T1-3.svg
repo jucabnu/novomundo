@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<g id="fT13-x" fill="none" stroke-linecap="round"><path d="M-12,-14 L12,14 M12,-14 L-12,14" stroke="#fff" stroke-width="3"/><path d="M-12,-14 L12,14 M12,-14 L-12,14" stroke="#000" stroke-width="1.2"/></g>
+<g id="fT13-faca" stroke="#000" stroke-width="0.45" stroke-linejoin="round"><rect x="0" y="-2.2" width="10" height="4.4" rx="1.5" fill="#555"/><path d="M10,-3 H28 Q27,1 22,3 H10 Z" fill="#ddd"/><path d="M10,3 H22 Q27,1 28,-3" fill="none" stroke-width="0.9"/></g>
+</defs>
+<rect width="170" height="80" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.2" fill="#000" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+<text x="52" y="6" font-weight="bold" font-size="3.6">sai de uso</text>
+<text x="136" y="6" font-weight="bold" font-size="3.6">confira o fio, sem o dedo</text>
+<path d="M2,9 H102 M106,9 H168" fill="none" stroke="#999" stroke-width="0.4"/>
+
+<g stroke="#000" stroke-width="0.45">
+<rect x="15.5" y="19" width="5" height="40" rx="1.5" fill="#fff"/>
+<path d="M8,13 h15 q4,0 7,4 q-4,-1 -7,0 v3 h-15 Z" fill="#555"/>
+<path d="M18.6,44 L17.4,47 L19.2,50 L17.4,53 L18.6,56" fill="none" stroke-width="0.9"/>
+</g>
+<use href="#fT13-x" x="18" y="34"/>
+<text x="18" y="66">martelo</text><text x="18" y="70">de cabo rachado</text>
+
+<g stroke="#000" stroke-width="0.45">
+<rect x="48.5" y="13" width="7" height="17" rx="2.5" fill="#555"/>
+<path d="M50.6,30 h2.8 V52 Q53.4,56 52,56 Q50.6,56 50.6,52 Z" fill="#999"/>
+</g>
+<circle cx="52" cy="54" r="4.5" fill="none" stroke="#555" stroke-width="0.4" stroke-dasharray="1 0.8"/>
+<use href="#fT13-x" x="52" y="36"/>
+<text x="52" y="66">chave de fenda de</text><text x="52" y="70">ponta arredondada</text>
+
+<g stroke="#000" stroke-width="0.45">
+<path d="M70,30 L92,26.5 V44 L90.5,45.4 L89.9,43.3 L88.4,44.8 L87.8,42.6 L86.3,44.0 L85.7,41.9 L84.2,43.3 L83.6,41.2 L82.1,42.6 L81.5,40.5 L80.0,41.9 L79.4,39.8 L77.9,41.2 L77.3,39.1 L75.8,40.5 L75.2,38.4 L73.8,39.8 L73.1,37.7 L71.6,39.1 L71.0,37.0 Z" fill="#ddd"/>
+<path d="M92,24 h4 q4,0 4,4 v14 q0,4 -4,4 h-4 Z M94,30 h3 v8 h-3 Z" fill="#555" fill-rule="evenodd"/>
+<path d="M74.6,29.6 L75.8,31.6 L74.4,33.4 L75.6,35.6" fill="none" stroke-width="0.9"/>
+</g>
+<use href="#fT13-x" x="85" y="36"/>
+<text x="85" y="66">serrote de</text><text x="85" y="70">lâmina trincada</text>
+
+<use href="#fT13-faca" x="108" y="28"/>
+<g stroke="#000" stroke-width="0.45" transform="rotate(-20 124 44)">
+<rect x="120" y="31" width="7" height="22" rx="0.5" fill="#ddd"/>
+<path d="M122,33 v18 M124.5,32 q1,8 0,20" fill="none" stroke="#999" stroke-width="0.35"/>
+</g>
+<circle cx="113" cy="48" r="3.6" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M111.2,48 l1.3,1.4 l2.6,-3" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="122" y="66" font-weight="bold">assim confere</text><text x="122" y="70">pedaço de madeira</text>
+
+<use href="#fT13-faca" x="141" y="28"/>
+<g stroke="#000" stroke-width="0.45">
+<path d="M155,33.5 q4.5,0 4.5,4.5 V58 h-9 V38 q0,-4.5 4.5,-4.5 Z" fill="#fff"/>
+<path d="M152.8,38 q2.2,-2 4.4,0 v3.6 h-4.4 Z" fill="#ddd"/>
+<path d="M150.5,46 h9 M150.5,53 h9" fill="none" stroke="#999" stroke-width="0.35"/>
+</g>
+<use href="#fT13-x" x="155" y="46"/>
+<text x="155" y="66">nunca o dedo</text><text x="155" y="70">nem a palma</text>
+</g>
+</svg>

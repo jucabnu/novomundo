@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<marker id="fT15-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L6 3L0 6z" fill="#000"/></marker>
+<ellipse id="fT15-pe" cx="0" cy="0" rx="1.8" ry="3.6"/>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<path d="M102 3V117M105 93H167" stroke="#999" stroke-width="0.35" fill="none"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<text x="4" y="8" font-size="4" font-weight="bold">Pá</text>
+<text x="11" y="8" font-size="3.2" fill="#555">de luva e calçado fechado</text>
+<text x="106" y="8" font-size="4" font-weight="bold">Enxada</text>
+<text x="124" y="8" font-size="3.2" fill="#555">vista de cima</text>
+</g>
+<!-- pes virando (vista de cima) -->
+<g stroke="#999" stroke-width="0.35" fill="#ddd">
+<use href="#fT15-pe" x="11" y="27"/><use href="#fT15-pe" x="17" y="27"/>
+</g>
+<g fill="#000" transform="rotate(45 14 27)">
+<use href="#fT15-pe" x="11" y="27"/><use href="#fT15-pe" x="17" y="27"/>
+</g>
+<path d="M7 20A9 9 0 0 1 20 17.5" stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fT15-seta)"/>
+<!-- relogio -->
+<circle cx="88" cy="21" r="7" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M88 21V14A7 7 0 0 1 94.1 17.5Z" fill="#ddd"/>
+<path d="M88 21V15.5M88 21L92 23" stroke="#000" stroke-width="0.5" fill="none"/>
+<!-- chao, monte, trajetoria, cotas -->
+<path d="M4 100H98" stroke="#999" stroke-width="0.35" fill="none"/>
+<path d="M68 100Q76 91 84 100Z" fill="#999"/>
+<path d="M57 79Q66 22 77 91" stroke="#000" stroke-width="0.5" stroke-dasharray="1.2 0.8" fill="none" marker-end="url(#fT15-seta)"/>
+<g stroke="#555" stroke-width="0.35" fill="none">
+<path d="M67 54H90M88 54V100M86.5 54H89.5M86.5 100H89.5"/>
+<path d="M34 107H76M34 105.5V108.5M76 105.5V108.5M34 101V105M76 101V105" />
+<path d="M48 51L51.5 77M44 90.5L40.5 85.5"/>
+</g>
+<!-- pessoa -->
+<g stroke="#000" stroke-width="0.4">
+<path d="M25 71L31 72L33 85L27 97L22 97L28 85Z" fill="#999"/>
+<path d="M27 51L35 52L34 72L25 71Z" fill="#999"/>
+<path d="M26 70L34 71L41 83L36 97L31 97L35 84Z" fill="#999"/>
+<circle cx="31" cy="46" r="4.2" fill="#999"/>
+<path d="M30 52L33.5 53L27.5 64.5L24.5 63Z" fill="#999"/>
+<path d="M24.4 61.4L50.4 79.4L49.6 80.6L23.6 62.6Z" fill="#fff"/>
+<path d="M48 78L56 81L55 85.5L47 83Z" fill="#555"/>
+<path d="M31 53L34 52L41 72L38.5 73.5Z" fill="#999"/>
+</g>
+<path d="M49 79Q52.5 75.5 55.5 80.8Z" fill="#999" stroke="#000" stroke-width="0.35"/>
+<g fill="#000">
+<circle cx="26" cy="63.6" r="1.9"/><circle cx="40" cy="73" r="1.9"/>
+<path d="M30 96H37L40 100H30Z"/><path d="M21 96H28L30.5 100H20.5Z"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.2">
+<text x="14" y="37.5" text-anchor="middle">vire os pés,</text>
+<text x="14" y="41.2" text-anchor="middle">não o tronco</text>
+<text x="88" y="35" text-anchor="middle" font-weight="bold">15 min, pausa</text>
+<text x="38" y="45.5">carga pequena,</text>
+<text x="38" y="49.2">perto do corpo</text>
+<text x="44" y="94">joelhos dobrados</text>
+<text x="90" y="74">até</text>
+<text x="90" y="77.7">1,3 m</text>
+<text x="55" y="112.5" text-anchor="middle">pouco mais de 1 m</text>
+</g>
+<!-- enxada vista de cima -->
+<path d="M129 38V81M145 38V81" stroke="#555" stroke-width="0.4" stroke-dasharray="1.2 0.8" fill="none"/>
+<g stroke="#000" stroke-width="0.4">
+<ellipse cx="137" cy="31" rx="10" ry="3.8" fill="#999"/>
+<path d="M129 32L133 33.5L136 39L134.5 40Z M145 32L141 33.5L138 46L139.5 47Z" fill="#999"/>
+<rect x="136.3" y="36" width="1.4" height="38" fill="#fff"/>
+<rect x="130" y="74" width="14" height="3" fill="#555"/>
+<circle cx="137" cy="31" r="3.2" fill="#555"/>
+<circle cx="135.8" cy="39.5" r="1.4" fill="#fff"/><circle cx="138.4" cy="46.5" r="1.4" fill="#fff"/>
+</g>
+<g fill="#000" transform="translate(0 6)">
+<path d="M118 28.5C118 26,123 26,123 28.5V37C123 39.5,118 39.5,118 37Z"/>
+<path d="M151 28.5C151 26,156 26,156 28.5V37C156 39.5,151 39.5,151 37Z"/>
+</g>
+<path d="M141.8 70V50" stroke="#000" stroke-width="0.6" fill="none" marker-end="url(#fT15-seta)"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.2">
+<text x="120.5" y="51" text-anchor="middle">pé fora</text>
+<text x="120.5" y="54.7" text-anchor="middle">da linha</text>
+<text x="153.5" y="51" text-anchor="middle">pé fora</text>
+<text x="153.5" y="54.7" text-anchor="middle">da linha</text>
+<text x="147" y="72">linha da</text>
+<text x="147" y="75.7">lâmina</text>
+<text x="137" y="86.5" text-anchor="middle">pés afastados, lâmina vem entre eles</text>
+</g>
+<!-- poste e caixa de luz -->
+<path d="M106 115H167" stroke="#999" stroke-width="0.35" fill="none"/>
+<ellipse cx="121" cy="115" rx="15" ry="2.6" fill="none" stroke="#000" stroke-width="0.4" stroke-dasharray="1.2 0.8"/>
+<g stroke="#000" stroke-width="0.4">
+<rect x="114" y="96" width="2.2" height="19" fill="#555"/>
+<rect x="109" y="98" width="12.2" height="1.4" fill="#555"/>
+<rect x="124" y="104" width="7" height="8" fill="#fff"/>
+<rect x="126.8" y="112" width="1.4" height="3" fill="#555"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.2">
+<text x="139" y="102" font-weight="bold">não cave perto</text>
+<text x="139" y="106">de poste e</text>
+<text x="139" y="109.7">caixa de luz</text>
+</g>
+</svg>

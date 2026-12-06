@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fT43-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<pattern id="fT43-hach" width="2.2" height="2.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2.2" height="2.2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2.2" stroke="#999" stroke-width="0.6"/></pattern>
+<g id="fT43-nf"><rect x="-8.5" y="-3" width="17" height="4.4" fill="#fff" stroke="#000" stroke-width="0.35"/><text x="0" y="0.4" font-size="3" font-weight="bold" text-anchor="middle" fill="#000">não fure</text></g>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<!-- parede -->
+<rect x="4" y="6" width="106" height="108" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<g fill="url(#fT43-hach)" stroke="#555" stroke-width="0.3" stroke-dasharray="1 0.8">
+<rect x="18" y="6" width="12" height="108"/>
+<rect x="76" y="6" width="12" height="108"/>
+<rect x="4" y="46" width="106" height="16"/>
+<rect x="4" y="86" width="106" height="12"/>
+<path d="M24,86 L82,52 L82,64 L24,98 Z"/>
+</g>
+<!-- interruptor -->
+<rect x="20.5" y="49" width="7" height="10" rx="0.8" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="23" y="51.5" width="2" height="5" fill="#555"/>
+<!-- tomada -->
+<rect x="20" y="87.5" width="8" height="9" rx="0.8" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<circle cx="24" cy="90" r="0.8" fill="#000"/><circle cx="22.2" cy="93.5" r="0.8" fill="#000"/><circle cx="25.8" cy="93.5" r="0.8" fill="#000"/>
+<!-- torneira e pia -->
+<rect x="80" y="50" width="4" height="4" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M82,51 h5 q2,0 2,2 v2.5 h-1.6 v-1.8 q0,-1 -1,-1 H82 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M68,60 H96 L93,70 Q82,74 71,70 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M78,72.5 L79,84 H85 L86,72.5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<!-- rotulos -->
+<g fill="#fff"><rect x="31" y="53.4" width="14" height="3.6"/><rect x="31" y="91.4" width="9.6" height="3.6"/><rect x="89.5" y="51.4" width="11" height="3.6"/></g>
+<text x="31.5" y="56" font-size="3" fill="#000">interruptor</text>
+<text x="31.5" y="94" font-size="3" fill="#000">tomada</text>
+<text x="90" y="54" font-size="3" fill="#000">torneira</text>
+<text x="97" y="66" font-size="3" fill="#000">pia</text>
+<use href="#fT43-nf" x="24" y="24"/>
+<use href="#fT43-nf" x="82" y="24"/>
+<use href="#fT43-nf" x="24" y="72"/>
+<use href="#fT43-nf" x="49" y="52"/>
+<use href="#fT43-nf" x="55" y="78"/>
+<use href="#fT43-nf" x="24" y="108"/>
+<use href="#fT43-nf" x="82" y="100"/>
+<text x="38" y="20" font-size="3" fill="#000">acima, abaixo, ao lado</text>
+<text x="38" y="24" font-size="3" fill="#000">e na linha entre eles</text>
+<text x="38" y="34" font-size="3" fill="#000">na dúvida, não fure</text>
+<!-- canto livre: embalagem -->
+<rect x="118" y="6" width="48" height="26" rx="1" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<text x="142" y="12" font-size="3.4" font-weight="bold" text-anchor="middle" fill="#000">BUCHAS</text>
+<rect x="121" y="15" width="42" height="14" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<path d="M124,20 h14 l2,1.5 l-2,1.5 h-14 Z" fill="#999" stroke="#000" stroke-width="0.3"/>
+<path d="M126,20 l2,3 M130,20 l2,3 M134,20 l2,3" stroke="#000" stroke-width="0.3"/>
+<text x="124" y="27.5" font-size="3" fill="#000">broca para esta bucha</text>
+<text x="118" y="37" font-size="3.2" font-weight="bold" fill="#000">a broca é a da embalagem</text>
+<!-- broca, bucha, parafuso -->
+<path d="M118,46 h24 l3,2 l-3,2 h-24 Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M126,46 l2,4 M130,46 l2,4 M134,46 l2,4 M138,46 l2,4" stroke="#000" stroke-width="0.35"/>
+<text x="148" y="49.5" font-size="3" fill="#000">broca</text>
+<path d="M118,56 h20 l3,1.2 v3.6 l-3,1.2 h-20 Z" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M122,56 v6 M126,56 v6 M130,56 v6 M134,56 v6" stroke="#000" stroke-width="0.3"/>
+<text x="148" y="60" font-size="3" fill="#000">bucha</text>
+<rect x="118" y="65.5" width="2.4" height="6" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M120.4,67.3 h18 l3,1.2 l-3,1.2 h-18 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M123,67.3 l1,2.4 M126,67.3 l1,2.4 M129,67.3 l1,2.4 M132,67.3 l1,2.4 M135,67.3 l1,2.4" stroke="#000" stroke-width="0.3"/>
+<text x="148" y="70" font-size="3" fill="#000">parafuso</text>
+<!-- chave que encaixa -->
+<rect x="129" y="78" width="6" height="9" rx="1" fill="#555" stroke="#000" stroke-width="0.4"/>
+<rect x="131.2" y="87" width="1.6" height="10" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M131.2,97 L124,102 H140 L132.8,97 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M122,102 H142 L136,108 H128 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="124" y="102" width="16" height="1.6" fill="#555"/>
+<path d="M130,108 V116 H134 V108" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M146,94 l3,3.5 l6,-8" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="144" y="104" font-size="3" fill="#000">a ponta encaixa</text>
+<text x="144" y="108" font-size="3" fill="#000">inteira na fenda</text>
+</svg>

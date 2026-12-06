@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<marker id="fT24-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<g id="fT24-x"><path d="M-12,-10 L12,10 M-12,10 L12,-10" fill="none" stroke="#000" stroke-width="2.2"/><path d="M-12,-10 L12,10 M-12,10 L12,-10" fill="none" stroke="#fff" stroke-width="0.9"/></g>
+<g id="fT24-pe"><ellipse cx="0" cy="0" rx="2.4" ry="4.6" fill="#999" stroke="#000" stroke-width="0.4"/></g>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.3" fill="#000">
+<!-- area livre -->
+<path d="M3,105 A41,97 0 0 1 85,105" fill="none" stroke="#555" stroke-width="0.45" stroke-dasharray="2 1.5"/>
+<text x="4" y="112">área livre (tracejado): ninguém por perto</text>
+<line x1="0" y1="105" x2="96" y2="105" stroke="#000" stroke-width="0.5"/>
+<!-- cepo e peca -->
+<rect x="56" y="90" width="26" height="15" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<ellipse cx="69" cy="90" rx="13" ry="2" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<text x="64" y="100" font-size="3">cepo</text>
+<rect x="62" y="66" width="14" height="24" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<path d="M66,68 V88 M71,70 V86" fill="none" stroke="#999" stroke-width="0.35"/>
+<ellipse cx="69" cy="66" rx="7" ry="1.4" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<!-- cota -->
+<path d="M59,66 V90" fill="none" stroke="#000" stroke-width="0.35" marker-start="url(#fT24-seta)" marker-end="url(#fT24-seta)"/>
+<path d="M57,66 H62 M57,90 H62" fill="none" stroke="#000" stroke-width="0.3"/>
+<g text-anchor="end"><text x="57.5" y="77">cerca de</text><text x="57.5" y="81">30 a 60 cm</text></g>
+<!-- pessoa: pernas -->
+<path d="M31,64 L25,103 M33,64 L39,103" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+<path d="M31,64 L25,103 M33,64 L39,103" fill="none" stroke="#999" stroke-width="4" stroke-linecap="round"/>
+<!-- perneiras -->
+<path d="M24.4,80 L28.6,80 L27,93 L22.6,93 Z M34.4,80 L38.6,80 L40.2,93 L36,93 Z" fill="#555" stroke="#000" stroke-width="0.4"/>
+<!-- botas de cano alto -->
+<path d="M22.4,93 H27.2 L27,103 L30,103.4 L30,105 H21.6 Z M35.8,93 H40.6 L41,103 L45,103.4 L45,105 H36 Z" fill="#000"/>
+<!-- tronco -->
+<path d="M27,38 Q33,36 37,40 L37,64 L27,64 Z" fill="#999" stroke="#000" stroke-width="0.45"/>
+<!-- bracos -->
+<path d="M33,41 L46,58" fill="none" stroke="#000" stroke-width="4.6" stroke-linecap="round"/>
+<path d="M33,41 L46,58" fill="none" stroke="#999" stroke-width="3.6" stroke-linecap="round"/>
+<!-- cabeca e oculos -->
+<circle cx="31" cy="31" r="5" fill="#999" stroke="#000" stroke-width="0.45"/>
+<path d="M26.2,30 H33" fill="none" stroke="#000" stroke-width="0.6"/>
+<rect x="32.6" y="28.6" width="4" height="2.8" rx="0.6" fill="#000"/>
+<!-- machado: cabo e cabeca, fio encostado no topo da peca -->
+<path d="M44,58.5 L69.5,59.5" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M44,58.5 L69.5,59.5" fill="none" stroke="#fff" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M67.5,52.5 H71.5 L73.5,62 Q69.5,66.5 65.5,64.5 Z" fill="#555" stroke="#000" stroke-width="0.45"/>
+<!-- luvas -->
+<circle cx="44.5" cy="57" r="1.8" fill="#000"/><circle cx="47.5" cy="58.4" r="1.8" fill="#000"/>
+<!-- golpe -->
+<path d="M70,38 V49.5" fill="none" stroke="#000" stroke-width="0.55" marker-end="url(#fT24-seta)"/>
+<g text-anchor="end"><text x="68" y="40">golpe reto</text><text x="68" y="44">para baixo</text></g>
+<!-- rotulos EPI -->
+<text x="40" y="23">óculos</text><path d="M43,24 L36,28.4" fill="none" stroke="#000" stroke-width="0.3"/>
+<text x="47" y="50">luvas</text><path d="M49,51 L47.6,56" fill="none" stroke="#000" stroke-width="0.3"/>
+<text x="4" y="78" stroke="#fff" stroke-width="1" paint-order="stroke">perneira</text><path d="M16,77 L23.6,84" fill="none" stroke="#000" stroke-width="0.3"/>
+<g stroke="#fff" stroke-width="1" paint-order="stroke"><text x="4" y="91">calçado de</text><text x="4" y="95">cano alto</text></g><path d="M18,93.5 L22,98" fill="none" stroke="#000" stroke-width="0.3"/>
+<!-- coluna direita -->
+<rect x="101" y="2" width="67" height="27" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="104" y="7.5">pés na largura dos ombros (visto de cima)</text>
+<path d="M120,13 H148" fill="none" stroke="#000" stroke-width="0.35" marker-start="url(#fT24-seta)" marker-end="url(#fT24-seta)"/>
+<path d="M120,11 V15 M148,11 V15" fill="none" stroke="#000" stroke-width="0.3"/>
+<use href="#fT24-pe" x="122" y="21.5"/><use href="#fT24-pe" x="146" y="21.5"/>
+<text x="128" y="17" font-size="3">ombros</text>
+<!-- riscado 1: mao junto da lenha -->
+<rect x="101" y="32" width="67" height="27" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<rect x="104" y="36" width="9" height="20" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<ellipse cx="108.5" cy="36" rx="4.5" ry="1" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<g fill="#fff" stroke="#000" stroke-width="0.4">
+<rect x="113.4" y="39" width="2.2" height="8" rx="1"/><rect x="115.7" y="38" width="2.2" height="8" rx="1"/><rect x="118" y="38.6" width="2.2" height="8" rx="1"/><rect x="120.3" y="40" width="2.2" height="7" rx="1"/>
+<path d="M123.5,49 L126,45.5 Q127.4,45 127,46.6 L124.5,51 Z"/>
+<rect x="113.4" y="45" width="11" height="9" rx="2.2"/>
+</g>
+<use href="#fT24-x" x="116" y="46"/>
+<text x="133" y="44">mão junto</text><text x="133" y="48">da lenha</text>
+<!-- riscado 2: lenha sobre a bota -->
+<rect x="101" y="62" width="67" height="27" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M106,65 H112 V79 L122,81.5 Q125,82.5 125,85 V86 H106 Z" fill="#555" stroke="#000" stroke-width="0.45"/>
+<rect x="111" y="75" width="18" height="5" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<ellipse cx="129" cy="77.5" rx="1.2" ry="2.5" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<use href="#fT24-x" x="116" y="76"/>
+<text x="133" y="74">lenha sobre</text><text x="133" y="78">a bota</text>
+<!-- riscado 3: costas do machado sobre cunha de aco -->
+<rect x="101" y="92" width="67" height="27" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<rect x="106" y="108" width="16" height="9" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<path d="M112,110 L112.8,103 H115.2 L116,110 Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M112.6,101.6 H115.4 L117,94.5 H111 Z" fill="#555" stroke="#000" stroke-width="0.45"/>
+<rect x="116" y="97" width="13" height="2" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<use href="#fT24-x" x="116" y="104"/>
+<text x="133" y="100">costas do machado</text><text x="133" y="104">sobre cunha</text><text x="133" y="108">de aço</text>
+</g>
+</svg>

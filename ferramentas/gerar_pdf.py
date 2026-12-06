@@ -43,7 +43,7 @@ CONTATO = "@JHVSys"
 import os
 # INTERNA=1 inclui partes ainda sem revisão profissional (Saúde) e marca o PDF como rascunho interno.
 INTERNA = os.environ.get("INTERNA") == "1"
-VERSAO = "v0.8-interna" if INTERNA else "v0.8"
+VERSAO = "v0.9-interna" if INTERNA else "v0.9"
 DATA = "6 de dezembro de 2026"
 APRESENTACAO = RASC / "00-apresentacao.md"
 SAIDA = OUT / ("interno" if INTERNA else "") / f"O-Novo-Mundo_Cartilha_{VERSAO}.pdf"
@@ -116,6 +116,14 @@ PARTES = [
              ("Q3", RASC / "Q3-sabao-de-oleo-usado.md"),
              ("Q4", RASC / "Q4-cal-cinza-e-carvao.md"),
          ]),
+    dict(cod="T", nome="Ferramentas e trabalho manual",
+         resumo="Montar um kit básico e usá-lo sem se ferir, cortar e afiar com faca, facão e machado, dar os nós que seguram carga e lona, e fazer consertos simples em casa.",
+         capitulos=[
+             ("T1", RASC / "T1-kit-e-uso-seguro.md"),
+             ("T2", RASC / "T2-faca-facao-e-machado.md"),
+             ("T3", RASC / "T3-cordas-e-nos.md"),
+             ("T4", RASC / "T4-consertos-simples.md"),
+         ]),
 ]
 
 AVISO_GERAL = ("Tudo o que está aqui vem de fontes publicadas e lidas: órgãos de saúde, universidades, livros didáticos e fabricantes. "
@@ -126,6 +134,7 @@ FALTA = [
     "<strong>A Parte de Saúde NÃO foi revisada por um profissional de saúde.</strong> Ela segue as orientações publicadas pelo Ministério da Saúde, pela OMS e por conselhos de primeiros socorros, mas nenhum médico, enfermeiro ou socorrista leu o texto. Ela não substitui um curso de primeiros socorros nem o atendimento. Em emergência, ligue 192 primeiro.",
     "<strong>A Parte de Fogo não foi revisada por um bombeiro.</strong> Ela segue as orientações publicadas pelos Corpos de Bombeiros e por órgãos públicos, mas ninguém da corporação leu o texto. Em incêndio, saia e ligue 193.",
     "<strong>A Parte de Comunicação não foi revisada por um radioamador nem pela Anatel.</strong> As regras sobre o que é legal transmitir vêm das normas da Anatel em vigor na data desta edição; elas mudam, então confira antes de comprar ou usar um rádio.",
+    "<strong>As figuras dos nós (Cap. T3) são esquemáticas.</strong> Para dar o nó, siga o texto do passo a passo e confira o nó como o capítulo ensina. Os desenhos ainda serão refeitos e conferidos por quem sabe dar nós.",
     "<strong>As figuras ficam reunidas na seção “Desenhos e esquemas” de cada capítulo.</strong> Os passos indicam a figura correspondente, como “Fig. E3.3”.",
     "<strong>O gerador do Cap. E3 ainda não tem manivela documentada.</strong> Ele pode ser montado e medido girando o eixo com os dedos. Um kit de reprodução foi preparado para que um voluntário construa, meça e registre o projeto completo.",
 ]

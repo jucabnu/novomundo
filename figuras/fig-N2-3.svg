@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="115mm" viewBox="0 0 170 115" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<ellipse id="fN23-pedra" rx="5.2" ry="4" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+</defs>
+<rect width="170" height="115" fill="#fff"/>
+<text x="4" y="7" font-size="3.4" font-weight="bold" fill="#000">de cima</text>
+<!-- cruz das direcoes -->
+<path d="M62,17 V95" stroke="#000" stroke-width="0.6" fill="none"/>
+<path d="M19,56 H105" stroke="#000" stroke-width="0.5" fill="none"/>
+<use href="#fN23-pedra" x="62" y="13"/><use href="#fN23-pedra" x="62" y="99"/>
+<use href="#fN23-pedra" x="15" y="56"/><use href="#fN23-pedra" x="109" y="56"/>
+<circle cx="62" cy="56" r="1.8" fill="#000"/>
+<g font-size="4" font-weight="bold" fill="#000" text-anchor="middle">
+<text x="62" y="14.4">N</text><text x="62" y="100.4">S</text><text x="15" y="57.4">O</text><text x="109" y="57.4">L</text>
+<text x="15" y="66">6 h</text><text x="109" y="66">18 h</text>
+</g>
+<g font-size="3.2" fill="#000">
+<text x="65" y="51">bastão em pé</text><text x="65" y="54.4">no cruzamento</text>
+<text transform="translate(59,36) rotate(-90)" text-anchor="middle">linha do meio-dia</text>
+<text x="15" y="70" text-anchor="middle">ponta oeste</text><text x="109" y="70" text-anchor="middle">ponta leste</text>
+<text x="62" y="110" text-anchor="middle">sem horas no meio: elas mudam com o lugar e a data</text>
+</g>
+<!-- caderno -->
+<rect x="119" y="30" width="48" height="50" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M123,30 V26.5 M129,30 V26.5 M135,30 V26.5 M141,30 V26.5 M147,30 V26.5 M153,30 V26.5 M159,30 V26.5" stroke="#555" stroke-width="0.6" fill="none"/>
+<path d="M121,46 H165 M121,58 H165 M121,70 H165" stroke="#ddd" stroke-width="0.4" fill="none"/>
+<g font-size="3.2" fill="#000">
+<text x="121.5" y="39">meio-dia do Sol aqui: 12h__</text>
+<text x="121.5" y="53">até cerca de 16 min de</text>
+<text x="121.5" y="56.4">diferença no ano</text>
+<text x="121.5" y="66">repita uma vez por mês</text>
+</g>
+<text x="143" y="88" font-size="3.2" fill="#000" text-anchor="middle">caderno</text>
+</svg>

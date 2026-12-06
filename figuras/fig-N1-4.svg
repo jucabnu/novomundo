@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="82mm" viewBox="0 0 170 82">
+<defs>
+<marker id="fN14-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<!-- chao -->
+<line x1="6" y1="74" x2="124" y2="74" stroke="#000" stroke-width="0.5"/>
+<path d="M8,74 l-2,2.5 M16,74 l-2,2.5 M24,74 l-2,2.5 M32,74 l-2,2.5 M40,74 l-2,2.5 M48,74 l-2,2.5 M56,74 l-2,2.5 M64,74 l-2,2.5 M72,74 l-2,2.5 M80,74 l-2,2.5 M88,74 l-2,2.5 M96,74 l-2,2.5 M104,74 l-2,2.5 M112,74 l-2,2.5 M120,74 l-2,2.5" stroke="#999" stroke-width="0.35" fill="none"/>
+<!-- varal -->
+<rect x="14" y="22" width="2" height="52" fill="#555"/>
+<rect x="104" y="22" width="2" height="52" fill="#555"/>
+<line x1="15" y1="23" x2="105" y2="23" stroke="#000" stroke-width="0.6"/>
+<text x="60" y="20" font-size="3.2" text-anchor="middle">varal na altura do peito</text>
+<!-- posicao afastada (tracejada) -->
+<line x1="50" y1="23" x2="56.7" y2="62.4" stroke="#999" stroke-width="0.4" stroke-dasharray="1.2,0.8"/>
+<ellipse cx="56.7" cy="63.4" rx="3" ry="2.6" fill="#fff" stroke="#999" stroke-width="0.4" stroke-dasharray="1,0.7"/>
+<!-- pendulo parado -->
+<line x1="50" y1="23" x2="50" y2="61" stroke="#000" stroke-width="0.4"/>
+<path d="M48.2,61 L51.8,61 L53,65.5 Q50,67 47,65.5 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<text x="38.5" y="70.5" font-size="3" text-anchor="middle">saquinho de pano</text>
+<!-- cota 1 m -->
+<line x1="40" y1="23" x2="40" y2="63.5" stroke="#000" stroke-width="0.35" marker-start="url(#fN14-seta)" marker-end="url(#fN14-seta)"/>
+<line x1="38" y1="63.5" x2="48" y2="63.5" stroke="#000" stroke-width="0.3" stroke-dasharray="0.8,0.6"/>
+<text x="38.5" y="40" font-size="3.3" text-anchor="end" font-weight="bold">cerca de 1 m</text>
+<text x="38.5" y="44" font-size="3" text-anchor="end">do apoio ao</text>
+<text x="38.5" y="47.5" font-size="3" text-anchor="end">meio do peso</text>
+<!-- afastamento -->
+<line x1="50" y1="55" x2="56.7" y2="55" stroke="#000" stroke-width="0.35" marker-start="url(#fN14-seta)" marker-end="url(#fN14-seta)"/>
+<line x1="56.7" y1="53.5" x2="56.7" y2="60.5" stroke="#000" stroke-width="0.3" stroke-dasharray="0.8,0.6"/>
+<text x="59" y="50.5" font-size="3.1">afastamento pequeno:</text>
+<text x="59" y="54.2" font-size="3.3" font-weight="bold">no máximo 1/6 do fio</text>
+<!-- adulto em silhueta -->
+<g transform="translate(26,0)"><circle cx="90" cy="9.5" r="3.6" fill="#555"/>
+<path d="M85,14.5 Q90,13 95,14.5 L96.5,40 L93.5,40 L92.8,73 L90.6,73 L90,44 L89.4,73 L87.2,73 L86.5,40 L83.5,40 Z" fill="#555"/></g>
+<g transform="translate(5,0)"><!-- celular -->
+<rect x="128" y="10" width="26" height="44" rx="3" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="130.5" y="15" width="21" height="32" fill="#ddd"/>
+<text x="141" y="22" font-size="3" text-anchor="middle">cronômetro</text>
+<text x="141" y="32.5" font-size="6.5" text-anchor="middle" font-weight="bold">00:30</text>
+<circle cx="141" cy="40.5" r="3" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M140,39 L142.4,40.5 L140,42 Z" fill="#000"/>
+<text x="141" y="60" font-size="3.5" text-anchor="middle" font-weight="bold">30 balanços ≈ 30 s</text>
+<text x="141" y="64" font-size="3" text-anchor="middle">conte só a ida;</text>
+<text x="141" y="67.5" font-size="3" text-anchor="middle">repita três vezes</text>
+</g>
+<!-- nota -->
+<text x="146" y="74" font-size="3" text-anchor="middle">Fio mais curto se</text>
+<text x="146" y="77.5" font-size="3" text-anchor="middle">o apoio é baixo;</text>
+<text x="146" y="81" font-size="3" text-anchor="middle" font-weight="bold">não suba em nada.</text>
+</g>
+</svg>

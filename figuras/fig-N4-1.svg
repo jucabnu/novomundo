@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<marker id="fN41-seta" markerWidth="3.2" markerHeight="3.2" refX="2.8" refY="1.6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L3.2 1.6 L0 3.2 Z" fill="#000"/></marker>
+</defs>
+<rect width="170" height="120" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<g fill="none" stroke="#999" stroke-width="0.35">
+<rect x="2" y="2" width="54" height="70" fill="#fff"/><rect x="58" y="2" width="54" height="70" fill="#fff"/><rect x="114" y="2" width="54" height="70" fill="#fff"/>
+</g>
+<g font-size="3.6" font-weight="bold" text-anchor="middle">
+<text x="29" y="8">apoio no meio</text><text x="85" y="8">carga no meio</text><text x="141" y="8">força no meio</text>
+</g>
+<g font-size="3.2" text-anchor="middle" fill="#555">
+<text x="29" y="12.5">pé de cabra</text><text x="85" y="12.5">carrinho de mão</text><text x="141" y="12.5">pá</text>
+</g>
+<!-- 1: pe de cabra -->
+<rect x="5" y="60" width="48" height="6" fill="#ddd" stroke="#000" stroke-width="0.35"/>
+<line x1="10" y1="60" x2="10" y2="54" stroke="#000" stroke-width="0.5"/>
+<line x1="10" y1="60" x2="10" y2="64" stroke="#555" stroke-width="0.5" stroke-dasharray="1 0.8"/>
+<line x1="8.6" y1="54" x2="11.4" y2="54" stroke="#000" stroke-width="0.6"/>
+<polygon points="18,48.2 14.5,60 21.5,60" fill="#999" stroke="#000" stroke-width="0.35"/>
+<path d="M50 28 L12 52.7 Q9.5 54.5 9.8 56" fill="none" stroke="#000" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="50" y1="17" x2="50" y2="26" stroke="#000" stroke-width="0.5" marker-end="url(#fN41-seta)"/>
+<text x="47.5" y="21" font-size="3.2" text-anchor="end">mão</text>
+<line x1="5.5" y1="45" x2="5.5" y2="55" stroke="#000" stroke-width="0.5" marker-end="url(#fN41-seta)"/>
+<text x="4" y="43" font-size="3.2">carga (prego)</text>
+<text x="23" y="57.5" font-size="3.2">apoio</text>
+<!-- 2: carrinho -->
+<line x1="60" y1="65" x2="110" y2="65" stroke="#555" stroke-width="0.35"/>
+<line x1="96" y1="46.8" x2="95" y2="65" stroke="#000" stroke-width="0.6"/>
+<polygon points="76,55 92,48.6 97,38 71,38" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<line x1="68" y1="58" x2="108" y2="42" stroke="#000" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="68" cy="58" r="7" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<polygon points="68,58 65.2,62.5 70.8,62.5" fill="#999" stroke="#000" stroke-width="0.35"/>
+<line x1="84" y1="25" x2="84" y2="36" stroke="#000" stroke-width="0.5" marker-end="url(#fN41-seta)"/>
+<text x="86" y="28" font-size="3.2">carga</text>
+<line x1="108" y1="54" x2="108" y2="43.5" stroke="#000" stroke-width="0.5" marker-end="url(#fN41-seta)"/>
+<text x="106" y="58" font-size="3.2" text-anchor="end">mão</text>
+<text x="68" y="69.5" font-size="3.2" text-anchor="middle">apoio (roda)</text>
+<!-- 3: pa -->
+<polygon points="122,24 118.5,31 125.5,31" fill="#999" stroke="#000" stroke-width="0.35"/>
+<line x1="122" y1="24" x2="152" y2="50" stroke="#000" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="150.5,47 155,44.5 164,56 159,59.5" fill="#999" stroke="#000" stroke-width="0.4"/>
+<ellipse cx="160" cy="53" rx="3" ry="1.6" fill="#555"/>
+<line x1="163" y1="37" x2="163" y2="48" stroke="#000" stroke-width="0.5" marker-end="url(#fN41-seta)"/>
+<text x="166" y="34" font-size="3.2" text-anchor="end">carga</text>
+<line x1="140" y1="51" x2="140" y2="41.5" stroke="#000" stroke-width="0.5" marker-end="url(#fN41-seta)"/>
+<text x="140" y="55" font-size="3.2" text-anchor="middle">mão</text>
+<text x="116" y="37" font-size="3.2">apoio</text>
+<text x="116" y="41" font-size="3" fill="#555">(mão de trás)</text>
+<!-- barra -->
+<line x1="2" y1="76" x2="168" y2="76" stroke="#999" stroke-width="0.35"/>
+<rect x="18" y="80" width="17" height="11.4" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<text x="26.5" y="87" font-size="3.2" text-anchor="middle">carga</text>
+<line x1="40" y1="101" x2="60" y2="101" stroke="#555" stroke-width="0.35"/>
+<polygon points="50,92.6 45.5,101 54.5,101" fill="#999" stroke="#000" stroke-width="0.35"/>
+<line x1="16" y1="92" x2="150" y2="92" stroke="#000" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="148" y1="79" x2="148" y2="90" stroke="#000" stroke-width="0.5" marker-end="url(#fN41-seta)"/>
+<text x="145.5" y="83" font-size="3.2" text-anchor="end">mão</text>
+<text x="56" y="99" font-size="3.2">apoio</text>
+<g fill="none" stroke="#000" stroke-width="0.4">
+<path d="M26.5 103 q0 2 2 2 H36.2 q2 0 2 2 q0 -2 2 -2 H47.5 q2 0 2 -2"/>
+<path d="M50.5 103 q0 2 2 2 H97.2 q2 0 2 2 q0 -2 2 -2 H146 q2 0 2 -2"/>
+</g>
+<text x="38.2" y="111.5" font-size="3.2" text-anchor="middle">braço de carga</text>
+<text x="99.2" y="111.5" font-size="3.2" text-anchor="middle">braço de força</text>
+<text x="99" y="85" font-size="3.8" font-weight="bold" text-anchor="middle">mão anda mais, faz menos força</text>
+<text x="166" y="118" font-size="3" text-anchor="end" fill="#555">a balança do Cap. N1 usa a mesma regra</text>
+</g>
+</svg>

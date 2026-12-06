@@ -311,13 +311,13 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 
 39. **Perdido ou isolado, fique onde está.** Mudar de lugar dificulta a busca; só saia se houver **ameaça imediata à vida** [NPS-PLAN]. Os Bombeiros de SC também mandam **não se afastar** e criar **sinais físicos** [CBMSC-TRILHA]. Em casa com a água subindo, siga o **Cap. B1, passo 28**.
 
-40. **Apito: apite forte, pare, escute, repita.** O apito ajuda a ser achado e **poupa a voz** [NPS-PLAN]; serve para chamar a atenção de quem procura **por terra** [FAA-CAMI]. Apite **várias vezes**, com força [NPS-PLAN], e **pare para escutar** se alguém responde (requisito desta cartilha). Repita de tempos em tempos. *Nota: muita gente usa grupos de três apitos como pedido de socorro; não achamos fonte oficial que confirme (seção 15.2).*
+40. **Apito: apite forte, pare, escute, repita.** O apito ajuda a ser achado [NPS-PLAN]; serve para chamar a atenção de quem procura **por terra** [FAA-CAMI]. Apite **várias vezes**, com força [NPS-PLAN], e **pare para escutar** se alguém responde (requisito desta cartilha). Repita de tempos em tempos. *Nota: muita gente usa grupos de três apitos como pedido de socorro; não achamos fonte oficial que confirme (seção 15.2).*
 
 41. **Lanterna à noite: SOS.** A lanterna é um bom sinal **à noite** [FAA-CAMI]. Pisque o padrão **SOS**: **três rápidos, três lentos, três rápidos** [NPS-PLAN]. Isso **gasta a pilha**: use com juízo [NPS-PLAN], quando ouvir ou vir alguém procurando (requisito desta cartilha).
 
-> **⚠ Antes do passo 42.** **Nunca mire o reflexo nos olhos** de ninguém, nem deixe o brilho **parado** sobre a cabine do avião ou do helicóptero: passe o reflexo **por cima e por baixo** dele (requisito desta cartilha; nenhuma fonte lida trata disso). Criança não brinca com o espelho apontado para pessoas (requisito desta cartilha). **Laser, nunca** (seção 15.1).
+> **⚠ Antes do passo 42.** **Nunca olhe para o Sol ao mirar**; ver **Cap. N2, seção 8**. **Nunca mire o reflexo nos olhos** de ninguém, nem deixe o brilho **parado** sobre a cabine do avião ou do helicóptero: passe o reflexo **por cima e por baixo** dele. Criança não brinca com o espelho apontado para pessoas (requisitos desta cartilha; nenhuma fonte lida trata disso). **Laser, nunca** (seção 15.1).
 
-42. **Espelho de dia.** O espelho **não gasta pilha** [NPS-PLAN] e chama a atenção de **aviões e helicópteros** [NPS-PLAN]. O reflexo já foi visto a **mais de 25 milhas** (cerca de 40 km, conta nossa) [FAA-CAMI]. Funciona melhor com **sol**, mas ainda serve em dia nublado [FAA-CAMI]. **Varra o horizonte** com o reflexo de tempos em tempos, mesmo sem ouvir motor [FAA-CAMI].
+42. **Espelho de dia.** O espelho chama a atenção de **aviões e helicópteros** [NPS-PLAN]. O reflexo já foi visto a **mais de 25 milhas** (cerca de 40 km, conta nossa) [FAA-CAMI]. Funciona melhor com **sol**, mas ainda serve em dia nublado [FAA-CAMI]. **Varra o horizonte** com o reflexo de tempos em tempos, mesmo sem ouvir motor [FAA-CAMI].
 
 43. **Cor e brilho.** Use **roupa de cor viva** [NPS-PLAN]. Estenda **pano, lona ou roupa** de cor forte num lugar aberto [NPS-PLAN; FAA-AIM-SAR]. A **manta térmica** também serve de sinal pelo lado que brilha [FAA-CAMI].
 
@@ -514,3 +514,11 @@ Decisões da lista do `editorial/R-INDICE.md`, seção 5 (ver "DECISÕES DO AUTO
 - **12 (em bloco):** "câmbio", três apitos, horários 8/12/18 h, RENER e [CBMSC-TRILHA] mantidos. Seção 7: "Espelho de bolsa" virou "Espelho de bolsa de metal ou plástico" (coerente com a seção 6, sem caco).
 - **Para caber (teto de 6.000):** seção 14 deixou de repetir Nadazero/Unaone (remete ao passo 16) e encurtou o PAN PAN; seção 15.2 ("Anatel") encurtada. Nenhuma instrução ou aviso saiu.
 - **Contagem:** 5.988 → **5.997**.
+
+### Decisões do autor 2026-12-06
+
+Decisões da Parte de Ciência (`editorial/N-INDICE.md`, seção 5, 1 a 12): **todas pela recomendação** (ver "DECISÕES DO AUTOR (2026-12-06)" no fim daquele arquivo).
+
+- **5 (espelho):** o aviso antes do passo 42 começa com "**Nunca olhe para o Sol ao mirar**; ver **Cap. N2, seção 8**". Os dois "requisito desta cartilha" do aviso viraram um só.
+- **Para caber (teto de 6.000):** passo 40 deixou de repetir "poupa a voz" e passo 42 deixou de repetir "não gasta pilha" (os dois fatos estão nas seções 2 e 3). Nenhuma instrução ou aviso saiu.
+- **Contagem:** 5.997 → **5.997**.

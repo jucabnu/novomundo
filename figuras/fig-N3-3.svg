@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="118mm" viewBox="0 0 170 118">
+<defs>
+<marker id="fN33-seta" viewBox="0 0 6 6" refX="6" refY="3" markerUnits="userSpaceOnUse" markerWidth="2.6" markerHeight="2.6" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+<marker id="fN33-seta0" viewBox="0 0 6 6" refX="0" refY="3" markerUnits="userSpaceOnUse" markerWidth="2.6" markerHeight="2.6" orient="auto"><path d="M6 0 L0 3 L6 6 Z" fill="#000"/></marker>
+<pattern id="fN33-agua" width="2" height="1.4" patternUnits="userSpaceOnUse"><rect width="2" height="1.4" fill="#ddd"/><line x1="0" y1="0.7" x2="2" y2="0.7" stroke="#555" stroke-width="0.3"/></pattern>
+<circle id="fN33-ped" r="1.6" fill="#999" stroke="#000" stroke-width="0.35"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<text x="42" y="7" font-size="3.8" font-weight="700" text-anchor="middle">1. Um adulto corta, na mesa</text>
+<text x="128" y="7" font-size="3.8" font-weight="700" text-anchor="middle">2. Garrafa cortada e marcada</text>
+<line x1="86" y1="3" x2="86" y2="114" stroke="#999" stroke-width="0.35" stroke-dasharray="1.5 1.5"/>
+<!-- mesa -->
+<rect x="2" y="96" width="80" height="3" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M6 99V114M78 99V114" stroke="#000" stroke-width="0.6" fill="none"/>
+<!-- adulto em silhueta -->
+<g fill="#000"><circle cx="11" cy="38" r="4.2"/><path d="M4 46 Q11 43 18 46 L19 96 H3 Z"/></g>
+<!-- garrafa inteira -->
+<rect x="37" y="23" width="6" height="4" rx="0.6" fill="#555" stroke="#000" stroke-width="0.4"/>
+<path d="M37.5 27V31C37.5 35 31 37 31 43V92Q31 96 34 96H46Q49 96 49 92V43C49 37 42.5 35 42.5 31V27Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<line x1="27" y1="47" x2="53" y2="47" stroke="#000" stroke-width="0.5" stroke-dasharray="1.6 1"/>
+<!-- bracos e maos -->
+<path d="M16 50 L23 47.3 M16 56 L30 68" stroke="#000" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<ellipse cx="31" cy="68.5" rx="2.4" ry="3.2" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<!-- tesoura: aneis com a mao, laminas no traco -->
+<ellipse cx="25" cy="47" rx="2.4" ry="3" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<g stroke="#000" stroke-width="0.45"><circle cx="25.5" cy="45.3" r="1.3" fill="none"/><circle cx="25.5" cy="48.7" r="1.3" fill="none"/><path d="M26.6 45.6L37 44.6L29.4 47Z M26.6 48.4L37 49.4L29.4 47Z" fill="#555"/><circle cx="29.4" cy="47" r="0.5" fill="#fff"/></g>
+<text x="20" y="42" font-size="3" text-anchor="middle">tesoura</text>
+<line x1="35" y1="51.5" x2="46" y2="51.5" stroke="#000" stroke-width="0.5" marker-end="url(#fN33-seta)"/>
+<text x="40.5" y="56" font-size="3" text-anchor="middle">para longe</text>
+<text x="40.5" y="59.5" font-size="3" text-anchor="middle">do corpo</text>
+<!-- cota 10 cm -->
+<line x1="56" y1="23" x2="56" y2="47" stroke="#000" stroke-width="0.4" marker-start="url(#fN33-seta0)" marker-end="url(#fN33-seta)"/>
+<path d="M53 23H58" stroke="#000" stroke-width="0.35" fill="none"/>
+<g font-size="3.2"><text x="59" y="32">cerca de 10 cm</text><text x="59" y="36">abaixo da tampa</text></g>
+<text x="59" y="47.8" font-size="3" fill="#555">linha de corte</text>
+<text x="40" y="82" font-size="3" fill="#555" text-anchor="middle">corpo liso</text>
+<!-- garrafa cortada -->
+<path d="M109 30V96Q109 100 113 100H127Q131 100 131 96V30" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M109.3 84H130.7V96Q130.7 99.7 127 99.7H113Q109.3 99.7 109.3 96Z" fill="url(#fN33-agua)"/>
+<use href="#fN33-ped" x="112" y="97.5"/><use href="#fN33-ped" x="116" y="98"/><use href="#fN33-ped" x="120.5" y="97.7"/><use href="#fN33-ped" x="125" y="98"/><use href="#fN33-ped" x="128.5" y="97.4"/><use href="#fN33-ped" x="114" y="94.5"/><use href="#fN33-ped" x="118.5" y="94.8"/><use href="#fN33-ped" x="123" y="94.6"/><use href="#fN33-ped" x="127.3" y="94.4"/><use href="#fN33-ped" x="111.8" y="91.5"/><use href="#fN33-ped" x="116.5" y="91.6"/><use href="#fN33-ped" x="121" y="91.8"/><use href="#fN33-ped" x="125.5" y="91.4"/><use href="#fN33-ped" x="129" y="90.8"/><use href="#fN33-ped" x="114" y="88.4"/><use href="#fN33-ped" x="119" y="88.6"/><use href="#fN33-ped" x="123.6" y="88.2"/><use href="#fN33-ped" x="128" y="87.6"/><use href="#fN33-ped" x="111.5" y="86.2"/>
+<!-- escala mm: um traco por mm, numero a cada 10 mm -->
+<path d="M124 84H130M127 83H130M127 82H130M127 81H130M127 80H130M125.5 79H130M127 78H130M127 77H130M127 76H130M127 75H130M124 74H130M127 73H130M127 72H130M127 71H130M127 70H130M125.5 69H130M127 68H130M127 67H130M127 66H130M127 65H130M124 64H130M127 63H130M127 62H130M127 61H130M127 60H130M125.5 59H130M127 58H130M127 57H130M127 56H130M127 55H130M124 54H130M127 53H130M127 52H130M127 51H130M127 50H130M125.5 49H130M127 48H130M127 47H130M127 46H130M127 45H130M124 44H130M127 43H130M127 42H130M127 41H130M127 40H130M125.5 39H130M127 38H130M127 37H130M127 36H130M127 35H130M124 34H130" stroke="#000" stroke-width="0.35" fill="none"/>
+<line x1="109.3" y1="84" x2="130.7" y2="84" stroke="#000" stroke-width="0.6"/>
+<g font-size="3" text-anchor="end"><text x="123" y="85">0</text><text x="123" y="75">10</text><text x="123" y="65">20</text><text x="123" y="55">30</text><text x="123" y="45">40</text><text x="123" y="35">50</text></g>
+<text x="120" y="29" font-size="3" text-anchor="middle">mm</text>
+<!-- fita transparente -->
+<rect x="117.5" y="32" width="13" height="54" fill="#fff" fill-opacity="0.25" stroke="#555" stroke-width="0.35" stroke-dasharray="1 0.8"/>
+<!-- rotulos -->
+<g stroke="#000" stroke-width="0.35" fill="none"><path d="M131 44H139"/><path d="M131 64H139"/><path d="M131 84H139"/><path d="M131 93H139"/></g>
+<g font-size="3.2"><text x="140" y="43"><tspan font-weight="700">fita</tspan></text><text x="140" y="46.5">transparente</text>
+<text x="140" y="63"><tspan font-weight="700">escala em mm</tspan></text><text x="140" y="66.5">número a</text><text x="140" y="70">cada 10 mm</text>
+<text x="140" y="83"><tspan font-weight="700">0</tspan>: topo do</text><text x="140" y="86.5">enchimento</text>
+<text x="140" y="94">pedrinhas</text><text x="140" y="97.5">e água</text></g>
+<text x="120" y="107" font-size="3" fill="#555" text-anchor="middle">a parte de cima não é usada</text>
+</g>
+</svg>

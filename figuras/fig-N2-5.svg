@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<circle id="fN25-disco" r="4.2" fill="#555" stroke="#000" stroke-width="0.4"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<rect x="75" y="21" width="60" height="88" fill="#ddd"/>
+<path d="M75,10 V8 H135 V10" fill="none" stroke="#000" stroke-width="0.4"/>
+<text x="105" y="6.5" font-size="3.4" text-anchor="middle">noite</text>
+<line x1="45" y1="21" x2="165" y2="21" stroke="#000" stroke-width="0.6"/>
+<g stroke="#000" stroke-width="0.5">
+<line x1="45" y1="19.5" x2="45" y2="22.5"/><line x1="75" y1="19.5" x2="75" y2="22.5"/><line x1="105" y1="19.5" x2="105" y2="22.5"/><line x1="135" y1="19.5" x2="135" y2="22.5"/><line x1="165" y1="19.5" x2="165" y2="22.5"/>
+</g>
+<g font-size="3.2" font-weight="bold">
+<text x="45" y="17" text-anchor="middle">meio-dia</text>
+<text x="75" y="17" text-anchor="middle">pôr do Sol</text>
+<text x="105" y="17" text-anchor="middle">meia-noite</text>
+<text x="135" y="17" text-anchor="middle">nascer do Sol</text>
+<text x="165" y="17" text-anchor="end">meio-dia</text>
+</g>
+<text x="31.2" y="27.5" font-size="3" text-anchor="middle">O</text>
+<text x="40.8" y="27.5" font-size="3" text-anchor="middle">L</text>
+<g font-size="3.2">
+<text x="2.5" y="38">Nova</text>
+<text x="2.5" y="54">Crescente fina</text>
+<text x="2.5" y="70">Quarto Crescente</text>
+<text x="2.5" y="86">Cheia</text>
+<text x="2.5" y="102">Quarto Minguante</text>
+</g>
+<g stroke="#999" stroke-width="0.3">
+<line x1="2" y1="45" x2="165" y2="45"/><line x1="2" y1="61" x2="165" y2="61"/><line x1="2" y1="77" x2="165" y2="77"/><line x1="2" y1="93" x2="165" y2="93"/>
+</g>
+<use href="#fN25-disco" x="36" y="37"/>
+<use href="#fN25-disco" x="36" y="53"/>
+<path d="M36,48.8 A4.2,4.2 0 0 0 36,57.2 A2.5,4.2 0 0 1 36,48.8 Z" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<use href="#fN25-disco" x="36" y="69"/>
+<path d="M36,64.8 A4.2,4.2 0 0 0 36,73.2 Z" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<circle cx="36" cy="85" r="4.2" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<use href="#fN25-disco" x="36" y="101"/>
+<path d="M36,96.8 A4.2,4.2 0 0 1 36,105.2 Z" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<g font-size="3.1">
+<text x="47" y="38">não se vê</text>
+<rect x="75" y="51" width="8" height="4" fill="#000"/>
+<text x="85" y="54.2">no começo da noite, baixa, do lado oeste</text>
+<rect x="52" y="67" width="53" height="4" fill="#000"/>
+<text x="107" y="70.2">da tarde até a meia-noite</text>
+<rect x="75" y="83" width="60" height="4" fill="#000"/>
+<text x="137" y="86.2">a noite toda</text>
+<rect x="105" y="99" width="45" height="4" fill="#000"/>
+<text x="103" y="102.2" text-anchor="end">da meia-noite até a manhã</text>
+</g>
+<g font-size="3.2">
+<text x="2.5" y="114">Lado claro = lado do Sol. Lua vista de frente para o norte: O = oeste, L = leste.</text>
+<text x="2.5" y="118.5" font-weight="bold">Cerca de 29,5 dias de uma Lua Nova à seguinte.</text>
+</g>
+</g>
+</svg>

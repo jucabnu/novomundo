@@ -15,7 +15,7 @@ Selo: **Documentado** · Versão: **v0.1, 2026-12-03**
 
 Ao fim deste capítulo, você vai saber:
 
-- reconhecer os **sinais** de que o terreno ou a casa podem deslizar: rachadura nova, árvore ou poste inclinando, água brotando do chão, muro embarrigado, barulho na terra;
+- reconhecer os **sinais** de que o terreno ou a casa podem deslizar (seção 3.2 e passo 21);
 - **receber os alertas** da Defesa Civil no celular: pelo **SMS 40199** e pelo aviso que aparece sozinho na tela;
 - montar com a família um **plano**: rota de fuga, ponto de encontro, quem ajuda quem, como avisar sem celular;
 - preparar a **mochila de saída** e a casa: documentos protegidos, móveis no alto, energia, água e gás desligados **antes** da água chegar;
@@ -253,7 +253,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 
     > **Nota sobre "depois".** O fôlder nacional manda, depois da enchente, "desligar a energia" [SEDEC-INUND]. Esta cartilha usa, antes e depois, a mesma regra da chave geral (seção 8; passo 37) [RS-ENERG; CDC-FLOOD].
 
-18. **Feche os registros.** Feche o **registro de entrada de água** [SEDEC-INUND] e o **registro do botijão de gás** (Cap. F4, passo 16) [SEDEC-VEND]. Se há **raios**, tire os aparelhos da tomada, se houver tempo e segurança, e **não use chuveiro elétrico** [RS-ENERG].
+18. **Feche os registros.** Feche o **registro de entrada de água** [SEDEC-INUND] e o **registro do botijão de gás** (Cap. F4, passo 16) [SEDEC-VEND]. Com previsão de **raios**, tire os aparelhos da tomada **só antes** dos trovões; com trovão, não mexa em tomada, e **nada de banho nem torneira** [NWS-IN] (**Cap. N3, Partes 6 e 7**).
 
 19. **Feche bem portas e janelas** [SEDEC-INUND]. Leve o **lixo** para um lugar que não alaga [SEDEC-INUND]. Com previsão de vendaval, ponha **no chão** tudo o que pode cair [SEDEC-VEND].
 
@@ -266,6 +266,8 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
     - **alto:** **prepare-se**, mochila pronta;
     - **severo:** o evento pode chegar em **até duas horas**: prepare-se para sair ou se abrigar como a mensagem diz;
     - **extremo:** **saia** ou **abrigue-se agora**.
+
+    As **cores** do jornal (amarelo, laranja, vermelho) são do **aviso do INMET**, que fala do tempo, não do nível do alerta [INMET-AVISO] (**Cap. N3, seção 3.1**).
 
     Quem mora onde já alagou: **pergunte à Defesa Civil se precisa sair** [RS-INUND].
 
@@ -450,6 +452,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 - Secretaria Nacional de Proteção e Defesa Civil (SEDEC/Cenad). Fôlderes "Saiba como agir": Inundações, Enxurradas, Alagamentos, Chuvas intensas, Vendavais, Granizo, Tornados. Sem data (c. 2022). https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/informacoes-uteis/centro-nacional-de-gerenciamento-de-riscos-e-desastres-cenad/ (arquivos Inundaes.pdf, Enxurradas.pdf, Alagamentos.pdf, chuvasintensas.pdf, Vendavais.pdf, Granizo.pdf, Tornados.pdf); licença não informada — [SEDEC-INUND], [SEDEC-ENXUR], [SEDEC-ALAG], [SEDEC-CHUVA], [SEDEC-VEND], [SEDEC-GRAN], [SEDEC-TORN]
 - Ministério da Integração e do Desenvolvimento Regional, Defesa Civil Nacional. "Solicitar o recebimento de avisos e alertas de riscos de desastres e eventos adversos". Portal gov.br, sem data. https://www.gov.br/pt-br/servicos/solicitar-cadastro-para-recebimento-de-avisos-e-alertas-de-desastres; licença não declarada — [GOVBR-ALERTA]
 - Ministério da Integração e do Desenvolvimento Regional. *Portaria MIDR nº 2.458, de 30 de julho de 2026* (difusão de alertas; níveis e canais), art. 12. DOU 3 ago. 2026, Ed. Extra-A. Lida em reprodução integral: https://www.lex.com.br/portaria-midr-no-2-458-de-30-de-julho-de-2026/ (DOU não conferido); ato oficial, só paráfrase; mesma referência do Cap. R2 — [MIDR-2458]
+- INMET. *Aviso meteorológico ou Alerta? Entenda a diferença*. 23 out. 2026. https://portal.inmet.gov.br/noticias/aviso-meteorol%C3%B3gico-e-alerta-entenda-a-diferenca; licença não declarada, só fatos; lida para o Cap. N3 em 2026-12-06 — [INMET-AVISO]
 - Anatel. "Defesa Civil Alerta: saiba todos os detalhes sobre a nova ferramenta de alerta de emergência". 15 mar. 2024, modificado 17 nov. 2025. https://www.gov.br/anatel/pt-br/dados/utilidade-publica/alertas-de-desastres/defesa-civil-alerta; CC BY-ND 3.0, só fatos — [ANATEL-DCA]
 - Governo do Estado do Rio Grande do Sul (Secom), com orientação da Defesa Civil do RS. "Saiba como agir em caso de inundações" (15 jul. 2026), https://estado.rs.gov.br/saiba-como-agir-em-caso-de-inundacoes — [RS-INUND]; "…de deslizamentos" (14 jul. 2026), https://www.estado.rs.gov.br/saiba-como-agir-em-caso-de-deslizamentos — [RS-DESL]; "…de vendaval" (15 jul. 2026), https://www.estado.rs.gov.br/saiba-como-agir-em-caso-de-vendaval — [RS-VEND]; "Saiba como agir para evitar acidentes com energia elétrica durante eventos climáticos severos" (17 jul. 2026), https://estado.rs.gov.br/saiba-como-agir-para-evitar-acidentes-com-energia-eletrica-durante-eventos-climaticos-severos — [RS-ENERG]; licença não informada
 - Secretaria de Estado de Defesa Civil do Rio de Janeiro. "Cartilha de deslizamento" (página web). Sem data. https://defesacivil.rj.gov.br/index.php/para-o-cidadao/como-agir-em-desastres/12-cartilha-de-deslizamento; licença não informada — [RJ-DESL]
@@ -461,6 +464,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 - FEMA (Department of Homeland Security). "Floods". Ready.gov, atualizado 18 nov. 2026. https://www.ready.gov/floods; obra federal dos EUA — [READY-FLOOD]
 - FEMA. "Landslides & Debris Flow". Ready.gov, atualizado 11 maio 2026. https://www.ready.gov/landslides-debris-flow; obra federal dos EUA — [READY-LAND]
 - US Centers for Disease Control and Prevention (CDC). "Safety Guidelines: Reentering Your Flooded Home". Atualizado em 24 ago. 2026. https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html; obra federal dos EUA; lida em 2026-12-03 na cópia do Internet Archive de 19 nov. 2026 (a página bloqueia acesso automático): "If your home has damage, do not reenter until it has been examined by a building inspector"; "can turn off the main power from a dry location"; "Have an electrician check… before turning the power on again" — [CDC-FLOOD] (a mesma chave do Cap. B4)
+- NOAA/National Weather Service. *Lightning Safety: Indoors*. Sem data. https://www.weather.gov/safety/lightning-indoors; obra federal dos EUA; lida para o Cap. N3 em 2026-12-06 — [NWS-IN]
 - NOAA National Weather Service. "Turn Around Don't Drown". Sem data. https://www.weather.gov/safety/flood-turn-around-dont-drown; obra federal dos EUA; o nome da campanha é marca registrada e não é usado nesta cartilha — [NWS-TADD]
 
 ---
@@ -550,3 +554,13 @@ Parte de Comunicação (`editorial/R-INDICE.md`, decisão 5 e remissões inversa
 - **Seção 16:** nova entrada [MIDR-2458], igual à do R2.
 - **Para caber:** o passo 20 ficou mais curto que a lista do RS (sem tirar instrução: calhas e ralos estão na seção 13; acompanhar à noite, no passo 22).
 - **Contagem:** 5.975 → **5.968**.
+
+### Decisões do autor 2026-12-06
+
+Decisões da Parte de Ciência (`editorial/N-INDICE.md`, seção 5, 1 a 12): **todas pela recomendação** (ver "DECISÕES DO AUTOR (2026-12-06)" no fim daquele arquivo).
+
+- **4 (passo 18 × N3):** "tire os aparelhos da tomada, se houver tempo e segurança, e não use chuveiro elétrico [RS-ENERG]" virou "tire os aparelhos da tomada **só antes** dos trovões; com trovão, não mexa em tomada, e nada de banho nem torneira [NWS-IN] (Cap. N3, Partes 6 e 7)", a orientação mais cautelosa.
+- **10:** passo 20 ganhou "as cores do jornal (amarelo, laranja, vermelho) são do aviso do INMET, que fala do tempo, não do nível do alerta [INMET-AVISO] (Cap. N3, seção 3.1)".
+- **Seção 16:** novas entradas [NWS-IN] e [INMET-AVISO], as mesmas do N3.
+- **Para caber:** a seção 1 deixou de repetir a lista dos sinais de deslizamento (remete à seção 3.2 e ao passo 21, onde a lista continua inteira).
+- **Contagem:** 5.968 → **5.997**.

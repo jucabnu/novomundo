@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="118mm" viewBox="0 0 170 118">
+<defs>
+<path id="fN16-vaso" d="M-7,26 L7,26 L5,40 L-5,40 Z" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<g id="fN16-planta"><path d="M0,26 L0,17" stroke="#000" stroke-width="0.5" fill="none"/><path d="M0,20 Q-4,16 -5,18.5 Q-3,21 0,20 Z M0,19 Q4,15 5,17.5 Q3,20 0,19 Z" fill="#fff" stroke="#000" stroke-width="0.4"/></g>
+<path id="fN16-palha" d="M-6.5,25.6 L-4,23.6 M-4.5,25.6 L-1.5,24 M-2,25.6 L-4.5,23.8 M1,25.6 L3.5,23.6 M2.5,25.6 L5.5,24 M5,25.6 L2.8,23.8 M-1,25.6 L1.5,24.2" stroke="#000" stroke-width="0.5" fill="none"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<text x="85" y="8" font-size="3.5" text-anchor="middle" font-weight="bold">Oito vasos numerados, misturados na fileira pelo sorteio</text>
+<text x="85" y="12.5" font-size="3" text-anchor="middle">tudo igual: vaso, terra, planta, lugar e rega; só a palha muda</text>
+<line x1="6" y1="40" x2="164" y2="40" stroke="#000" stroke-width="0.5"/>
+<use href="#fN16-vaso" x="17" y="0"/>
+<use href="#fN16-planta" x="17" y="0"/>
+<rect x="8.0" y="44.5" width="18" height="5" rx="1" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="17" y="48" font-size="3" text-anchor="middle">testemunha</text>
+<circle cx="17" cy="33" r="2.6" fill="#fff" stroke="#000" stroke-width="0.4"/><text x="17" y="34.2" font-size="3.3" text-anchor="middle" font-weight="bold">1</text>
+<use href="#fN16-vaso" x="36" y="0"/>
+<use href="#fN16-planta" x="36" y="0"/>
+<use href="#fN16-palha" x="36" y="0"/>
+<text x="36" y="48" font-size="3" text-anchor="middle">com palha</text>
+<circle cx="36" cy="33" r="2.6" fill="#fff" stroke="#000" stroke-width="0.4"/><text x="36" y="34.2" font-size="3.3" text-anchor="middle" font-weight="bold">2</text>
+<use href="#fN16-vaso" x="55" y="0"/>
+<use href="#fN16-planta" x="55" y="0"/>
+<use href="#fN16-palha" x="55" y="0"/>
+<text x="55" y="48" font-size="3" text-anchor="middle">com palha</text>
+<circle cx="55" cy="33" r="2.6" fill="#fff" stroke="#000" stroke-width="0.4"/><text x="55" y="34.2" font-size="3.3" text-anchor="middle" font-weight="bold">3</text>
+<use href="#fN16-vaso" x="74" y="0"/>
+<use href="#fN16-planta" x="74" y="0"/>
+<rect x="65.0" y="44.5" width="18" height="5" rx="1" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="74" y="48" font-size="3" text-anchor="middle">testemunha</text>
+<circle cx="74" cy="33" r="2.6" fill="#fff" stroke="#000" stroke-width="0.4"/><text x="74" y="34.2" font-size="3.3" text-anchor="middle" font-weight="bold">4</text>
+<use href="#fN16-vaso" x="93" y="0"/>
+<use href="#fN16-planta" x="93" y="0"/>
+<use href="#fN16-palha" x="93" y="0"/>
+<text x="93" y="48" font-size="3" text-anchor="middle">com palha</text>
+<circle cx="93" cy="33" r="2.6" fill="#fff" stroke="#000" stroke-width="0.4"/><text x="93" y="34.2" font-size="3.3" text-anchor="middle" font-weight="bold">5</text>
+<use href="#fN16-vaso" x="112" y="0"/>
+<use href="#fN16-planta" x="112" y="0"/>
+<rect x="103.0" y="44.5" width="18" height="5" rx="1" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="112" y="48" font-size="3" text-anchor="middle">testemunha</text>
+<circle cx="112" cy="33" r="2.6" fill="#fff" stroke="#000" stroke-width="0.4"/><text x="112" y="34.2" font-size="3.3" text-anchor="middle" font-weight="bold">6</text>
+<use href="#fN16-vaso" x="131" y="0"/>
+<use href="#fN16-planta" x="131" y="0"/>
+<rect x="122.0" y="44.5" width="18" height="5" rx="1" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="131" y="48" font-size="3" text-anchor="middle">testemunha</text>
+<circle cx="131" cy="33" r="2.6" fill="#fff" stroke="#000" stroke-width="0.4"/><text x="131" y="34.2" font-size="3.3" text-anchor="middle" font-weight="bold">7</text>
+<use href="#fN16-vaso" x="150" y="0"/>
+<use href="#fN16-planta" x="150" y="0"/>
+<use href="#fN16-palha" x="150" y="0"/>
+<text x="150" y="48" font-size="3" text-anchor="middle">com palha</text>
+<circle cx="150" cy="33" r="2.6" fill="#fff" stroke="#000" stroke-width="0.4"/><text x="150" y="34.2" font-size="3.3" text-anchor="middle" font-weight="bold">8</text>
+<!-- pote do sorteio -->
+<path d="M14,78 L14,104 Q14,107 17,107 L45,107 Q48,107 48,104 L48,78 Z" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="12.5" y="75" width="37" height="3" rx="1" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<path d="M19,104 l5,-4 l3,4 Z M28,104 l4,-5 l4,5 Z M38,104 l4,-3 l3,3 Z M22,99 l5,-3 l2,4 Z M33,98 l4,-3 l3,4 Z" fill="#ddd" stroke="#000" stroke-width="0.35"/>
+<rect x="28" y="66" width="7" height="13" fill="#fff" stroke="#000" stroke-width="0.4" transform="rotate(-8 31.5 72)"/>
+<text x="31.5" y="74" font-size="3.3" text-anchor="middle" font-weight="bold">5</text>
+<path d="M58,50 L46,58 L50,63 L62,55 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M47,57 Q44,55 39,58 L33,64 Q31,66.5 33.5,67 L38,64 L36.5,67.5 Q37,70 39.5,68.5 Q46,66 51,62 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="31" y="112" font-size="3" text-anchor="middle">o papelzinho decide</text>
+<text x="31" y="115.5" font-size="3" text-anchor="middle">quem recebe palha</text>
+<!-- caderno -->
+<rect x="76" y="56" width="86" height="46" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<line x1="78" y1="64.5" x2="160" y2="64.5" stroke="#000" stroke-width="0.4"/>
+<line x1="94" y1="58" x2="94" y2="91" stroke="#999" stroke-width="0.3"/>
+<line x1="114" y1="58" x2="114" y2="91" stroke="#999" stroke-width="0.3"/>
+<text x="86" y="62.5" font-size="3.1" text-anchor="middle" font-weight="bold">vaso</text>
+<text x="104" y="62.5" font-size="3.1" text-anchor="middle" font-weight="bold">palha?</text>
+<text x="137" y="62.5" font-size="3.3" text-anchor="middle" font-weight="bold">dias até secar</text>
+<text x="86" y="72" font-size="3.2" text-anchor="middle">1</text><text x="104" y="72" font-size="3.2" text-anchor="middle">não</text><text x="137" y="72" font-size="3.2" text-anchor="middle">__</text>
+<line x1="78" y1="73.6" x2="160" y2="73.6" stroke="#999" stroke-width="0.3"/>
+<text x="86" y="78" font-size="3.2" text-anchor="middle">2</text><text x="104" y="78" font-size="3.2" text-anchor="middle">sim</text><text x="137" y="78" font-size="3.2" text-anchor="middle">__</text>
+<line x1="78" y1="79.6" x2="160" y2="79.6" stroke="#999" stroke-width="0.3"/>
+<text x="86" y="84" font-size="3.2" text-anchor="middle">3</text><text x="104" y="84" font-size="3.2" text-anchor="middle">sim</text><text x="137" y="84" font-size="3.2" text-anchor="middle">__</text>
+<line x1="78" y1="85.6" x2="160" y2="85.6" stroke="#999" stroke-width="0.3"/>
+<text x="86" y="90" font-size="3.2" text-anchor="middle">4</text><text x="104" y="90" font-size="3.2" text-anchor="middle">não</text><text x="137" y="90" font-size="3.2" text-anchor="middle">__</text>
+<line x1="78" y1="91.6" x2="160" y2="91.6" stroke="#999" stroke-width="0.3"/>
+<text x="80" y="97" font-size="3.2" font-style="italic">__/__: vaso 3 tombou</text>
+<text x="119" y="110" font-size="3.4" text-anchor="middle" font-weight="bold">O teste não diz se é bom de comer.</text>
+</g>
+</svg>

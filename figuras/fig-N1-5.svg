@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="82mm" viewBox="0 0 170 82">
+<defs>
+<path id="fN15-garrafa" d="M-8,0 L-8,-30 Q-8,-34 -4,-37 L-3,-40 L-3,-44 L3,-44 L3,-40 L4,-37 Q8,-34 8,-30 L8,0 Z"/>
+<path id="fN15-x" d="M-9,-9 L9,9 M9,-9 L-9,9" stroke="#000" stroke-width="0.9" fill="none"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<line x1="4" y1="74" x2="166" y2="74" stroke="#000" stroke-width="0.5"/>
+<!-- garrafa de referencia despejando -->
+<g transform="translate(50,27.5) rotate(125) scale(0.7) translate(0,44)">
+<use href="#fN15-garrafa" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="-8" y="-24" width="16" height="10" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+</g>
+<text x="56" y="9" font-size="3.2" font-weight="bold">referência: 1 L</text>
+<text x="56" y="12.8" font-size="3">garrafa que veio lacrada</text>
+<line x1="50.2" y1="28.5" x2="48.4" y2="44" stroke="#999" stroke-width="0.8"/>
+<!-- garrafa lisa no chao -->
+<rect x="40.6" y="46" width="14.8" height="27.6" fill="#ddd"/>
+<use href="#fN15-garrafa" transform="translate(48,74)" fill="none" stroke="#000" stroke-width="0.6"/>
+<line x1="38" y1="46" x2="58" y2="46" stroke="#000" stroke-width="0.6"/>
+<text x="59" y="47.2" font-size="3.6" font-weight="bold">1 L</text>
+<text x="48" y="79.5" font-size="3" text-anchor="middle">no chão</text>
+<!-- olho -->
+<path d="M14,46 Q19,42.5 24,46 Q19,49.5 14,46 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<circle cx="19" cy="46" r="1.4" fill="#000"/>
+<line x1="25" y1="46" x2="37" y2="46" stroke="#555" stroke-width="0.4" stroke-dasharray="1,0.8"/>
+<text x="4" y="53" font-size="3">olho na altura</text>
+<text x="4" y="56.5" font-size="3">da marca</text>
+<!-- etiqueta -->
+<rect x="57" y="56" width="27" height="11" rx="1" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<line x1="56" y1="60" x2="57" y2="61" stroke="#000" stroke-width="0.4"/>
+<text x="70.5" y="60.5" font-size="3.1" text-anchor="middle">não é para</text>
+<text x="70.5" y="64.3" font-size="3.1" text-anchor="middle" font-weight="bold">cloro nem soro</text>
+<!-- riscados -->
+<text x="111" y="40" font-size="3.1" text-anchor="middle">nunca nesta garrafa</text>
+<path d="M95,74 L95,54 Q95,51 98,50 L99,47 L104,47 L105,50 Q108,51 108,54 L108,74 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M108,55 Q112,57 108,63" fill="none" stroke="#000" stroke-width="0.5"/>
+<text x="101.5" y="79.5" font-size="3" text-anchor="middle">cloro</text>
+<use href="#fN15-x" transform="translate(101.5,61)"/>
+<path d="M115,52 L128,52 L128,72 L115,72 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M115,54.5 L117,53.5 L119,54.5 L121,53.5 L123,54.5 L125,53.5 L128,54.5" fill="none" stroke="#000" stroke-width="0.35"/>
+<text x="121.5" y="79.5" font-size="3" text-anchor="middle">soro</text>
+<use href="#fN15-x" transform="translate(121.5,62)"/>
+<!-- balde -->
+<path d="M139,52 L163,52 L160,74 L142,74 Z" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<path d="M139,52 Q151,40 163,52" fill="none" stroke="#000" stroke-width="0.4"/>
+<line x1="140.4" y1="59" x2="161.6" y2="59" stroke="#000" stroke-width="0.4" stroke-dasharray="1.2,0.8"/>
+<text x="151" y="79.5" font-size="3" text-anchor="middle">risco por dentro</text>
+<text x="151" y="36" font-size="3.3" text-anchor="middle" font-weight="bold">balde = __ L</text>
+</g>
+</svg>

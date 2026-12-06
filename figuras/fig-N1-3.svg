@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<marker id="fN13-seta" viewBox="0 0 6 6" refX="6" refY="3" markerUnits="userSpaceOnUse" markerWidth="2.2" markerHeight="2.2" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+<marker id="fN13-seta0" viewBox="0 0 6 6" refX="0" refY="3" markerUnits="userSpaceOnUse" markerWidth="2.2" markerHeight="2.2" orient="auto"><path d="M6 0 L0 3 L6 6 Z" fill="#000"/></marker>
+<path id="fN13-sacola" d="M-9 0 H9 L7.6 14 H-7.6 Z M-4 0 Q0 -4 4 0" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<path id="fN13-sacp" d="M-5 0 H5 L4.2 9 H-4.2 Z M-2.2 0 Q0 -2.4 2.2 0" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path id="fN13-grao" d="M-6 13 Q-6 8 0 7.4 Q6 8 6 13 Z" fill="#ddd" stroke="#000" stroke-width="0.3" stroke-dasharray="0.5 0.5"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<!-- chao -->
+<path d="M2 108 H121" stroke="#000" stroke-width="0.5" fill="none"/>
+<!-- cadeiras: encostos virados um para o outro -->
+<g stroke="#000" stroke-width="0.6" fill="none">
+<path d="M20 72 V108 M6 90 H20 M6 90 V108"/>
+<path d="M92 72 V108 M92 90 H106 M106 90 V108"/>
+</g>
+<rect x="17.6" y="72" width="4.8" height="9" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<rect x="89.6" y="72" width="4.8" height="9" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<text x="13" y="100.5" font-size="3" text-anchor="middle">cadeira</text>
+<text x="13" y="104" font-size="3" text-anchor="middle">pesada</text>
+<text x="99" y="100.5" font-size="3" text-anchor="middle">cadeira</text>
+<text x="99" y="104" font-size="3" text-anchor="middle">pesada</text>
+<!-- cabo de vassoura -->
+<rect x="15" y="70.2" width="82" height="1.8" rx="0.9" fill="#999" stroke="#000" stroke-width="0.35"/>
+<text x="36" y="66.5" font-size="3.2" text-anchor="middle">cabo de vassoura</text>
+<!-- barbante do meio, amarrado por cima da vara -->
+<path d="M56 72 V77.4" stroke="#000" stroke-width="0.4" fill="none"/>
+<circle cx="56" cy="77" r="1" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<!-- vara -->
+<rect x="28" y="77.6" width="56" height="1.4" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M56 76.6 V80.2" stroke="#000" stroke-width="0.4" fill="none"/>
+<text x="60" y="76" font-size="3">meio</text>
+<!-- prendedor -->
+<rect x="72.4" y="76" width="1.6" height="5" fill="#555" stroke="#000" stroke-width="0.25"/>
+<!-- distancias iguais -->
+<path d="M34.8 81.6 H55.2 M56.8 81.6 H77.2" stroke="#000" stroke-width="0.35" fill="none" marker-start="url(#fN13-seta0)" marker-end="url(#fN13-seta)"/>
+<!-- barbantes iguais e sacolas -->
+<path d="M34 79 V87 M78 79 V87" stroke="#000" stroke-width="0.4" fill="none"/>
+<use href="#fN13-sacola" x="34" y="87"/><use href="#fN13-sacola" x="78" y="87"/>
+<rect x="28.5" y="89" width="11" height="10.6" fill="#ddd" stroke="#000" stroke-width="0.35"/>
+<text x="34" y="93.2" font-size="2.9" text-anchor="middle">arroz</text>
+<text x="34" y="97.6" font-size="2.9" text-anchor="middle">1 kg</text>
+<use href="#fN13-grao" x="78" y="87"/>
+<!-- rotulos -->
+<path d="M70 67.6 L72.8 75.6" stroke="#555" stroke-width="0.3" fill="none"/>
+<text x="58" y="66.5" font-size="3">prendedor no lado mais leve</text>
+<text x="34" y="110.5" font-size="3" text-anchor="middle" dominant-baseline="hanging">pacote lacrado</text>
+<text x="78" y="110.5" font-size="3" text-anchor="middle" dominant-baseline="hanging">grão solto</text>
+<text x="56" y="86.5" font-size="2.9" text-anchor="middle">mesma distância</text>
+<!-- altura do peito -->
+<path d="M24 58 H106" stroke="#999" stroke-width="0.35" stroke-dasharray="1.4 1" fill="none"/>
+<text x="24" y="56.5" font-size="3" fill="#555">altura do peito: sacolas sempre abaixo desta linha</text>
+<!-- adulto em silhueta, calcado fechado -->
+<circle cx="114" cy="44.4" r="3.6" fill="#555"/>
+<rect x="109" y="49" width="10" height="30" rx="2.4" fill="#555"/>
+<rect x="109.4" y="76" width="4" height="29" rx="1.6" fill="#555"/>
+<rect x="114.6" y="76" width="4" height="29" rx="1.6" fill="#555"/>
+<path d="M108.4 108 V105 H113.4 V108 Z M114.6 108 V105 H119.6 V108 Z" fill="#000"/>
+<text x="114" y="114" font-size="3" text-anchor="middle">calçado</text>
+<text x="114" y="117.5" font-size="3" text-anchor="middle">fechado</text>
+<!-- quadro: trocou de lado -->
+<rect x="125" y="4" width="43" height="54" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M136 12 H158" stroke="#000" stroke-width="1.2" fill="none"/>
+<path d="M147 12.6 V17" stroke="#000" stroke-width="0.35" fill="none"/>
+<rect x="133" y="17" width="28" height="1.1" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<path d="M136 18 V22.5 M158 18 V22.5" stroke="#000" stroke-width="0.35" fill="none"/>
+<use href="#fN13-sacp" x="136" y="22.5"/><use href="#fN13-sacp" x="158" y="22.5"/>
+<path d="M134.2 27 Q136 25.4 137.8 27 L137.6 30.6 H134.4 Z" fill="#ddd" stroke="#000" stroke-width="0.25"/>
+<rect x="154.6" y="23.6" width="6.8" height="6.6" fill="#ddd" stroke="#000" stroke-width="0.3"/>
+<text x="158" y="28" font-size="2.9" text-anchor="middle">1 kg</text>
+<path d="M139 35 Q147 39 155 35" stroke="#000" stroke-width="0.35" fill="none" marker-start="url(#fN13-seta0)" marker-end="url(#fN13-seta)"/>
+<text x="146.5" y="45" font-size="3.2" text-anchor="middle">trocou e ficou reta:</text>
+<text x="146.5" y="49.5" font-size="3.2" font-weight="700" text-anchor="middle">braços iguais</text>
+<!-- riscado: prato por cima da vara -->
+<rect x="125" y="62" width="43" height="38" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M150 66 V75" stroke="#000" stroke-width="0.35" fill="none"/>
+<rect x="132" y="75" width="32" height="1.2" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M131 72 H145 L143 75 H133 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M129 65 L147 83 M147 65 L129 83" stroke="#000" stroke-width="1" fill="none"/>
+<text x="146.5" y="90" font-size="3.2" text-anchor="middle">prato apoiado por cima</text>
+<text x="146.5" y="94.5" font-size="3.2" text-anchor="middle">da vara: não</text>
+<!-- aviso -->
+<text x="146.5" y="106" font-size="3.2" font-weight="700" text-anchor="middle">não serve para remédio,</text>
+<text x="146.5" y="110.5" font-size="3.2" font-weight="700" text-anchor="middle">cloro, sal do soro</text>
+<text x="146.5" y="115" font-size="3.2" font-weight="700" text-anchor="middle">ou adubo</text>
+</g>
+</svg>

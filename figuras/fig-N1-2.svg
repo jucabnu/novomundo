@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="116mm" viewBox="0 0 170 116">
+<defs>
+<marker id="fN12-seta" viewBox="0 0 6 6" refX="6" refY="3" markerUnits="userSpaceOnUse" markerWidth="2.4" markerHeight="2.4" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+<marker id="fN12-seta0" viewBox="0 0 6 6" refX="0" refY="3" markerUnits="userSpaceOnUse" markerWidth="2.4" markerHeight="2.4" orient="auto"><path d="M6 0 L0 3 L6 6 Z" fill="#000"/></marker>
+<path id="fN12-bolso" d="M0 0 V10 Q0 14 5 14 Q10 14 10 10 V0" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<ellipse id="fN12-pedra" rx="1.1" ry="0.8" fill="#999" stroke="#000" stroke-width="0.25"/>
+<circle id="fN12-no" r="0.9" fill="#000"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<!-- quadros -->
+<rect x="1" y="1" width="168" height="59" rx="1.5" fill="#fff" stroke="#999" stroke-width="0.35"/>
+<rect x="1" y="63" width="168" height="52" rx="1.5" fill="#fff" stroke="#999" stroke-width="0.35"/>
+<text x="4" y="6.5" font-size="3.6" font-weight="700">1</text>
+<text x="4" y="68.5" font-size="3.6" font-weight="700">2</text>
+<!-- quadro 1: percurso plano -->
+<path d="M6 46 H134" stroke="#000" stroke-width="0.5" fill="none"/>
+<path d="M9 46 Q9 42.6 13 42.4 Q17.5 42.6 17.5 46 Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M119 46 Q119 42.6 123.5 42.4 Q128 42.6 128 46 Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<text x="13.2" y="39.5" font-size="3.2" text-anchor="middle">começo</text>
+<text x="123.5" y="39.5" font-size="3.2" text-anchor="middle">fim</text>
+<!-- silhueta andando -->
+<g stroke="#555" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M58 22.5 L57 33 L52.5 45 M57 33 L62.5 45"/>
+<path d="M58 24 L54 30.5 M58 24 L62 30"/>
+</g>
+<circle cx="58.5" cy="18.4" r="2.6" fill="#555"/>
+<path d="M66 18 H80" stroke="#000" stroke-width="0.4" fill="none" marker-end="url(#fN12-seta)"/>
+<text x="66" y="15" font-size="3.2">conte os passos</text>
+<text x="70" y="43.5" font-size="3.2" fill="#555">chão plano</text>
+<!-- cota -->
+<path d="M13.2 47.5 V54 M123.5 47.5 V54" stroke="#555" stroke-width="0.3" stroke-dasharray="1 0.8" fill="none"/>
+<path d="M15 52 H121.7" stroke="#000" stroke-width="0.4" fill="none" marker-start="url(#fN12-seta0)" marker-end="url(#fN12-seta)"/>
+<rect x="55" y="49.6" width="27" height="4.4" fill="#fff"/>
+<text x="68.4" y="53.1" font-size="3.4" font-weight="700" text-anchor="middle">100 m a 600 m</text>
+<!-- detalhe: bolsos -->
+<rect x="138" y="5" width="28" height="44" rx="1" fill="#fff" stroke="#000" stroke-width="0.35" stroke-dasharray="1.2 0.8"/>
+<text x="152" y="10.5" font-size="3.2" text-anchor="middle">pedrinha passa</text>
+<text x="152" y="14.3" font-size="3.2" text-anchor="middle">de um bolso</text>
+<text x="152" y="18.1" font-size="3.2" text-anchor="middle">ao outro</text>
+<use href="#fN12-bolso" x="141" y="27"/><use href="#fN12-bolso" x="153" y="27"/>
+<use href="#fN12-pedra" x="144.5" y="38"/><use href="#fN12-pedra" x="147" y="37.2"/><use href="#fN12-pedra" x="145.6" y="36"/>
+<use href="#fN12-pedra" x="158" y="38"/>
+<path d="M146 25.5 Q152 19.5 157.5 25.5" stroke="#000" stroke-width="0.4" fill="none" marker-end="url(#fN12-seta)"/>
+<use href="#fN12-pedra" x="152" y="22.3"/>
+<text x="152" y="46" font-size="3.2" font-weight="700" text-anchor="middle">1 a cada 100 m</text>
+<!-- quadro 2: palmo -->
+<rect x="8" y="87.5" width="72" height="6" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M12 87.5 v1.6 M16 87.5 v1.6 M20 87.5 v2.6 M24 87.5 v1.6 M28 87.5 v1.6 M32 87.5 v2.6 M36 87.5 v1.6 M40 87.5 v1.6 M44 87.5 v2.6 M48 87.5 v1.6 M52 87.5 v1.6 M56 87.5 v2.6 M60 87.5 v1.6 M64 87.5 v1.6 M68 87.5 v2.6 M72 87.5 v1.6 M76 87.5 v1.6" stroke="#000" stroke-width="0.3" fill="none"/>
+<g stroke="#000" stroke-linecap="round" fill="none">
+<path d="M17 90 L33 96 M33 85 L31 77 M42 84 L42 75 M50 85 L54 77.5 M55 92 L71 89" stroke-width="6.3"/>
+<path d="M37 93 H51" stroke-width="16.8"/><path d="M44 100 V106" stroke-width="11.8"/>
+</g>
+<g stroke="#fff" stroke-linecap="round" fill="none">
+<path d="M17 90 L33 96 M33 85 L31 77 M42 84 L42 75 M50 85 L54 77.5 M55 92 L71 89" stroke-width="5.5"/>
+<path d="M37 93 H51" stroke-width="16"/><path d="M44 100 V106" stroke-width="11"/>
+</g>
+<path d="M14 72 V87 M74 72 V87" stroke="#555" stroke-width="0.3" stroke-dasharray="1 0.8" fill="none"/>
+<path d="M15.5 72 H72.5" stroke="#000" stroke-width="0.4" fill="none" marker-start="url(#fN12-seta0)" marker-end="url(#fN12-seta)"/>
+<text x="16" y="70" font-size="3.4" font-weight="700">o seu palmo</text>
+<text x="8" y="98.5" font-size="3.2">régua</text>
+<text x="40" y="70" font-size="3">do polegar ao mínimo</text>
+<!-- cordao com nos -->
+<rect x="92" y="94" width="74" height="5" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<path d="M94 94 v2.6 M101 94 v1.6 M108 94 v1.6 M115 94 v1.6 M122 94 v1.6 M129 94 v2.6 M136 94 v1.6 M143 94 v1.6 M150 94 v1.6 M157 94 v1.6 M164 94 v2.6" stroke="#000" stroke-width="0.3" fill="none"/>
+<path d="M94 90 H166" stroke="#000" stroke-width="0.5" fill="none"/>
+<use href="#fN12-no" x="101" y="90"/><use href="#fN12-no" x="108" y="90"/><use href="#fN12-no" x="115" y="90"/><use href="#fN12-no" x="122" y="90"/><use href="#fN12-no" x="129" y="90"/><use href="#fN12-no" x="136" y="90"/><use href="#fN12-no" x="143" y="90"/><use href="#fN12-no" x="150" y="90"/><use href="#fN12-no" x="157" y="90"/>
+<use href="#fN12-no" x="163.1" y="90"/><use href="#fN12-no" x="164.9" y="90"/>
+<path d="M94 88.5 V91.5" stroke="#000" stroke-width="0.5" fill="none"/>
+<text x="94" y="80" font-size="3.4" font-weight="700">cordão com nós</text>
+<text x="94" y="84.5" font-size="3">nós a intervalos iguais</text>
+<path d="M160 82.5 L163.5 88.2" stroke="#000" stroke-width="0.35" fill="none" marker-end="url(#fN12-seta)"/>
+<text x="166" y="80.5" font-size="3.2" text-anchor="end">nó duplo: 1 m</text>
+<text x="94" y="104" font-size="3.2">trena</text>
+<text x="94" y="109.5" font-size="3">confira o cordão contra a trena de tempos em tempos</text>
+</g>
+</svg>

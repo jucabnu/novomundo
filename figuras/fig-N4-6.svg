@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="125mm" viewBox="0 0 170 125">
+<defs>
+<marker id="fN46-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0L6,3L0,6z" fill="#000"/></marker>
+<g id="fN46-par"><circle cx="0" cy="0" r="3" fill="#000"/><path d="M0,4V22M0,22L-4,35M0,22L4,35M0,5L4,10L4.5,4.5" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4.5" cy="4.3" r="1.1" fill="#555"/><rect x="-6.5" y="35" width="4" height="1.5" fill="#000"/><rect x="2.5" y="35" width="4" height="1.5" fill="#000"/></g>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" font-size="3.2" fill="#000">
+<rect width="170" height="125" fill="#fff"/>
+<line x1="2" y1="61" x2="80" y2="61" stroke="#000" stroke-width="0.5"/>
+<path d="M21,45L29,47L22,59M21,45L33,44L32,59M21,45L27,31M27,31L33,39" fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="29" cy="26.5" r="3" fill="#000"/>
+<rect x="32.5" y="32" width="12" height="13" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<circle cx="33" cy="39" r="1.2" fill="#555"/>
+<rect x="19" y="59" width="5" height="1.6" fill="#000"/><rect x="30.5" y="59" width="5" height="1.6" fill="#000"/>
+<line x1="5" y1="29" x2="23" y2="38" stroke="#000" stroke-width="0.35"/>
+<text x="2" y="27">costas retas</text>
+<text x="50" y="28">carga junto</text><text x="50" y="32">ao corpo</text>
+<line x1="49.5" y1="30" x2="45" y2="34" stroke="#000" stroke-width="0.35"/>
+<line x1="54" y1="55" x2="54" y2="38" stroke="#000" stroke-width="0.6" marker-end="url(#fN46-seta)"/>
+<text x="57" y="44">levante com as</text><text x="57" y="48">pernas, devagar</text>
+<path d="M15,63.2A13,2.4 0 0 0 41,63.2" fill="none" stroke="#000" stroke-width="0.5" marker-end="url(#fN46-seta)"/>
+<text x="44" y="64.5">gire com os pés</text>
+<text x="2" y="51" font-size="3">pés</text><text x="2" y="55" font-size="3">afastados</text>
+<text x="2" y="6" font-weight="bold">Levantar</text>
+<text x="92" y="6" font-weight="bold">Dividir</text>
+<line x1="86" y1="3" x2="86" y2="66" stroke="#999" stroke-width="0.35"/>
+<line x1="90" y1="61" x2="168" y2="61" stroke="#000" stroke-width="0.5"/>
+<rect x="94" y="41" width="14" height="20" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<text x="101" y="37" text-anchor="middle">a carga</text>
+<line x1="110" y1="51" x2="119" y2="51" stroke="#000" stroke-width="0.6" marker-end="url(#fN46-seta)"/>
+<g fill="none" stroke="#000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M135,22V41L131,59M135,41L139,59M132,24L127,40M138,24L143,40M132,24H138"/></g>
+<circle cx="135" cy="17" r="3" fill="#000"/>
+<rect x="129" y="59" width="4.5" height="1.6" fill="#000"/><rect x="136.5" y="59" width="4.5" height="1.6" fill="#000"/>
+<path d="M123,43L127,40.5L131,43M139,43L143,40.5L147,43" fill="none" stroke="#000" stroke-width="0.5"/>
+<rect x="122" y="43" width="10" height="9" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<rect x="138" y="43" width="10" height="9" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<circle cx="127" cy="40.5" r="1.2" fill="#555"/><circle cx="143" cy="40.5" r="1.2" fill="#555"/>
+<text x="128" y="66.5" text-anchor="middle">dois volumes, um em cada mão</text>
+<line x1="2" y1="70" x2="168" y2="70" stroke="#999" stroke-width="0.35"/>
+<text x="2" y="76" font-weight="bold">Em dupla</text>
+<line x1="2" y1="123" x2="140" y2="123" stroke="#000" stroke-width="0.5"/>
+<rect x="38" y="90" width="92" height="2.5" fill="#999" stroke="#000" stroke-width="0.4"/>
+<use href="#fN46-par" x="56" y="86.5"/><use href="#fN46-par" x="106" y="86.5"/>
+<rect x="18" y="74" width="50" height="7.5" rx="2" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<path d="M50,81.5L54,84.5L54,81.5" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<line x1="50.3" y1="81.5" x2="53.7" y2="81.5" stroke="#fff" stroke-width="0.6"/>
+<text x="43" y="79" text-anchor="middle">levanta, anda, para, baixa</text>
+<text x="82" y="106" text-anchor="middle" font-size="3">mesmo ombro, mesmo passo</text>
+<line x1="142" y1="80" x2="142" y2="124" stroke="#555" stroke-width="0.45" stroke-dasharray="1.5 1"/>
+<text x="156" y="94" text-anchor="middle">criança não</text><text x="156" y="98" text-anchor="middle">carrega peso</text>
+<circle cx="156" cy="104" r="2.2" fill="#000"/>
+<path d="M156,107V115L153.5,122M156,115L158.5,122M156,108.5L153,113M156,108.5L159,113" fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+</svg>

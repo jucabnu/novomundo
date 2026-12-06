@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="114mm" viewBox="0 0 170 114">
+<defs>
+<marker id="fN31-seta" viewBox="0 0 6 6" refX="6" refY="3" markerUnits="userSpaceOnUse" markerWidth="2.6" markerHeight="2.6" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+<pattern id="fN31-hach" width="1.2" height="1.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.2" height="1.2" fill="#999"/><line x1="0" y1="0" x2="0" y2="1.2" stroke="#000" stroke-width="0.7"/></pattern>
+<path id="fN31-nuv" d="M0 0 Q-1 -4 3 -5 Q4 -9 9 -8 Q12 -11 16 -7 Q20 -7 20 -3 Q22 -1 21 0 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<circle id="fN31-gr" r="0.9" fill="#fff" stroke="#000" stroke-width="0.35"/>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<!-- Sol no canto -->
+<g stroke="#000" stroke-width="0.45"><circle cx="8" cy="8" r="2.6" fill="#fff"/><path d="M8 3.6V2.2M8 12.4V13.8M3.6 8H2.2M12.4 8H13.8M4.9 4.9L3.9 3.9M11.1 11.1L12.1 12.1M11.1 4.9L12.1 3.9M4.9 11.1L3.9 12.1" fill="none"/></g>
+<text x="16" y="9.2" font-size="2.9" fill="#555">Sol</text>
+<!-- tempo bom -->
+<use href="#fN31-nuv" x="18" y="38"/><use href="#fN31-nuv" x="46" y="30"/><use href="#fN31-nuv" x="62" y="44"/>
+<text x="40" y="52" font-size="3.4" font-weight="700" text-anchor="middle">tempo bom</text>
+<text x="40" y="56" font-size="3" text-anchor="middle">nuvens baixas e soltas</text>
+<!-- torre -->
+<path d="M107 62 C104 52 111 46 109 38 C106 32 113 28 113 21 L88 16 L93 12 L164 10 L168 14 L147 20 C147 28 153 32 151 40 C156 46 151 54 155 62 Z" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<path d="M107 62 C106 59 108 56 107.5 53 Q120 55 130 52 Q142 55 153.5 52 C153 56 156 59 155 62 Z" fill="url(#fN31-hach)" stroke="#000" stroke-width="0.5"/>
+<text x="128" y="17.5" font-size="3" text-anchor="middle">topo achatado: bigorna</text>
+<text x="128" y="39" font-size="3.4" font-weight="700" text-anchor="middle">nuvem de</text>
+<text x="128" y="43" font-size="3.4" font-weight="700" text-anchor="middle">tempestade</text>
+<text x="130.5" y="50.5" font-size="3" text-anchor="middle">base escura</text>
+<!-- chuva em pancada -->
+<path d="M106 64L103 80M111 64L108 84M116 64L113 82M121 64L118 86M126 64L123 80M131 64L128 84M136 64L133 82M141 64L138 86M108 86L106 96M118 89L116 98M128 87L126 97M136 89L134 98" stroke="#000" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+<use href="#fN31-gr" x="114" y="88"/><use href="#fN31-gr" x="122" y="92"/><use href="#fN31-gr" x="131" y="90"/><use href="#fN31-gr" x="110" y="93"/><use href="#fN31-gr" x="125" y="84"/>
+<text x="121" y="106" font-size="3" text-anchor="middle">chuva em pancada e granizo</text>
+<!-- raio ao longe -->
+<path d="M148 63 L143 76 L147.5 76 L142 90 L146 90 L141 100 L152 86 L148 86 L153 74 L149 74 L153 63 Z" fill="#000" stroke="#000" stroke-width="0.35"/>
+<text x="148" y="106" font-size="3" text-anchor="middle">raio</text>
+<!-- chao -->
+<line x1="0" y1="100" x2="170" y2="100" stroke="#000" stroke-width="0.5"/>
+<!-- casa com porta aberta -->
+<path d="M6 100V74H34V100" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M3 75L20 66L37 75" fill="none" stroke="#000" stroke-width="0.5"/>
+<rect x="24" y="82" width="8" height="18" fill="#555" stroke="#000" stroke-width="0.4"/>
+<path d="M32 82L37 84V100L32 100Z" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<!-- adulto de costas para o Sol, olhando a torre -->
+<g fill="#000"><circle cx="54" cy="81.5" r="2.3"/><path d="M54.8 80.3 L58 80.6 L57.6 81.3 L55 81.3 Z"/><path d="M51.4 84.6H56.6L57.6 92H56.2L55.8 100H54.2L54 93.5L53.8 100H52.2L51.8 92H50.4Z"/></g>
+<path d="M50 90 Q45 92 40 92" fill="none" stroke="#000" stroke-width="0.5" marker-end="url(#fN31-seta)"/>
+<text x="38" y="106.5" font-size="3.4" font-weight="700" text-anchor="middle">ouviu trovão: entre</text>
+<text x="38" y="110.5" font-size="3" text-anchor="middle">de costas para o Sol, perto da porta</text>
+<!-- sinais: vento vira, temperatura cai -->
+<path d="M70 60 H82 Q87 60 87 65 Q87 70 82 70 H78" fill="none" stroke="#000" stroke-width="0.55" marker-end="url(#fN31-seta)"/>
+<text x="79" y="57.5" font-size="3" text-anchor="middle">vento vira</text>
+<g stroke="#000" stroke-width="0.45"><rect x="72" y="80" width="2.6" height="12" rx="1.3" fill="#fff"/><circle cx="73.3" cy="93.5" r="2.2" fill="#000"/><line x1="73.3" y1="87" x2="73.3" y2="92"/></g>
+<line x1="79" y1="81" x2="79" y2="93" stroke="#000" stroke-width="0.6" marker-end="url(#fN31-seta)"/>
+<text x="76" y="78" font-size="3" text-anchor="middle">temperatura cai</text>
+</g>
+</svg>

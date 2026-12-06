@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="122mm" viewBox="0 0 170 122">
+<defs>
+<marker id="fN43-seta" markerWidth="3.2" markerHeight="3.2" refX="2.8" refY="1.6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L3.2 1.6 L0 3.2 Z" fill="#000"/></marker>
+<g id="fN43-rolo"><circle r="3" fill="#999" stroke="#000" stroke-width="0.45"/><circle r="0.8" fill="#000"/></g>
+<g id="fN43-x"><path d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#000" stroke-width="0.9" stroke-linecap="round" fill="none"/></g>
+</defs>
+<rect width="170" height="122" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<line x1="4" y1="72" x2="166" y2="72" stroke="#555" stroke-width="0.45"/>
+<text x="6" y="8" font-size="3.4" font-weight="bold">Chão firme e plano</text>
+<text x="6" y="12.5" font-size="3.2">três rolos iguais, espaçados por igual</text>
+<!-- pessoa empurrando, inclinada -->
+<g transform="translate(44 72) rotate(15)">
+<path d="M-3.2 0 L-1.8 -14 H1.8 L3.2 0 H1.4 L0 -11 L-1.4 0 Z" fill="#000"/>
+<path d="M-2.2 -14 L-2.5 -24 Q0 -25.6 2.5 -24 L2.2 -14 Z" fill="#000"/>
+<circle cx="0" cy="-28" r="2.6" fill="#000"/>
+</g>
+<rect x="38.5" y="70.7" width="4" height="1.3" fill="#000"/><rect x="43.5" y="70.7" width="4" height="1.3" fill="#000"/>
+<path d="M50 50 L59 48" stroke="#000" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<circle cx="59.2" cy="48" r="1.1" fill="#000"/>
+<text x="30" y="38" font-size="3">mãos no alto</text>
+<text x="30" y="41.5" font-size="3">da carga</text>
+<!-- carga e rolos -->
+<rect x="60" y="44" width="50" height="22" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<text x="85" y="52" font-size="3.4" text-anchor="middle">carga</text>
+<line x1="73" y1="59" x2="97" y2="59" stroke="#000" stroke-width="0.5" marker-end="url(#fN43-seta)"/>
+<text x="85" y="63.8" font-size="3" text-anchor="middle">devagar</text>
+<use href="#fN43-rolo" transform="translate(66 69)"/>
+<use href="#fN43-rolo" transform="translate(85 69)"/>
+<use href="#fN43-rolo" transform="translate(104 69)"/>
+<circle cx="54" cy="69" r="3" fill="#fff" stroke="#555" stroke-width="0.4" stroke-dasharray="0.8 0.6"/>
+<text x="54" y="77" font-size="3" text-anchor="middle">saiu atrás</text>
+<path d="M57 40 Q90 14 120 56" fill="none" stroke="#000" stroke-width="0.45" stroke-dasharray="1.4 0.9" marker-end="url(#fN43-seta)"/>
+<text x="89" y="24" font-size="3" text-anchor="middle">pega pelo lado e leva para a frente</text>
+<use href="#fN43-rolo" transform="translate(123 69)"/>
+<!-- perna e bota -->
+<path d="M131.5 42 L138 42 L134 63 L130.5 63 Z" fill="#555"/>
+<path d="M126.2 72 H134.5 V63 H130 V67 L127.5 68 Q126.2 68.4 126.2 70 Z" fill="#000"/>
+<text x="140" y="52" font-size="3">pé, pelo lado</text>
+<!-- esmagamento -->
+<circle cx="104" cy="66" r="4.5" fill="none" stroke="#000" stroke-width="0.6" stroke-dasharray="1.2 0.8"/>
+<line x1="106" y1="70.5" x2="110" y2="76.5" stroke="#000" stroke-width="0.35"/>
+<text x="111" y="79" font-size="3.2" font-weight="bold">ponto de esmagamento</text>
+<!-- inset visto de cima -->
+<rect x="128" y="3" width="38" height="34" fill="#fff" stroke="#555" stroke-width="0.35" stroke-dasharray="1 0.7"/>
+<text x="129.5" y="6.8" font-size="2.9" fill="#555">visto de cima</text>
+<g fill="#999" stroke="#000" stroke-width="0.35">
+<rect x="135.8" y="10" width="2.4" height="21"/><rect x="144.8" y="10" width="2.4" height="21"/><rect x="153.8" y="10" width="2.4" height="21"/>
+</g>
+<rect x="133" y="13" width="25" height="15" fill="#ddd" fill-opacity="0.85" stroke="#000" stroke-width="0.4"/>
+<rect x="160.8" y="8" width="2.4" height="21" fill="#999" stroke="#000" stroke-width="0.35"/>
+<path d="M159.6 36 V30.5 Q159.6 29.6 162 29.6 Q164.4 29.6 164.4 30.5 V36 Z" fill="#000"/>
+<line x1="157" y1="35.5" x2="157" y2="31" stroke="#000" stroke-width="0.45" marker-end="url(#fN43-seta)"/>
+<line x1="134" y1="33.5" x2="150" y2="33.5" stroke="#000" stroke-width="0.45" marker-end="url(#fN43-seta)"/>
+<!-- riscados -->
+<text x="4" y="90" font-size="3.2" font-weight="bold">Nunca:</text>
+<rect x="32" y="96" width="24" height="8" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<use href="#fN43-rolo" transform="translate(36 107)"/><use href="#fN43-rolo" transform="translate(44 107)"/><use href="#fN43-rolo" transform="translate(52 107)"/>
+<path d="M18 108 Q22 106.6 26 108 T34 108 T42 108 T50 108 T58 108 T66 108 T72 108 V114 H18 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<g fill="#555"><circle cx="24" cy="111" r="0.4"/><circle cx="36" cy="112" r="0.4"/><circle cx="48" cy="110.6" r="0.4"/><circle cx="60" cy="111.8" r="0.4"/><circle cx="30" cy="110.4" r="0.4"/><circle cx="66" cy="110.8" r="0.4"/></g>
+<use href="#fN43-x" transform="translate(44 102) scale(1.1)"/>
+<text x="45" y="119.5" font-size="3.2" text-anchor="middle">rolo em chão mole</text>
+<polygon points="95,114 150,114 150,96" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<g transform="translate(100 112.4) rotate(-18.1)">
+<use href="#fN43-rolo" transform="translate(12 -3)"/><use href="#fN43-rolo" transform="translate(20 -3)"/><use href="#fN43-rolo" transform="translate(28 -3)"/>
+<rect x="8" y="-14" width="24" height="8" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+</g>
+<use href="#fN43-x" transform="translate(121 101) scale(1.1)"/>
+<text x="122" y="119.5" font-size="3.2" text-anchor="middle">rolos em rampa</text>
+</g>
+</svg>

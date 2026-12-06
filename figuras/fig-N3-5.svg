@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="125mm" viewBox="0 0 170 125">
+<defs>
+<g id="fN35-x"><path d="M-7 -7L7 7M-7 7L7 -7" fill="none" stroke="#000" stroke-width="0.8"/></g>
+<g id="fN35-ok"><circle r="3.6" fill="#fff" stroke="#000" stroke-width="0.5"/><path d="M-1.8 0.1L-0.5 1.5L2 -1.4" fill="none" stroke="#000" stroke-width="0.6"/></g>
+</defs>
+<rect width="170" height="125" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" stroke-linejoin="round">
+<g fill="none" stroke="#000" stroke-width="0.5"><rect x="1.5" y="1.5" width="60" height="57" rx="1.5"/><rect x="64" y="1.5" width="104.5" height="57" rx="1.5"/></g>
+<text x="31.5" y="7.5" font-size="4.2" font-weight="bold" text-anchor="middle">abriga</text>
+<text x="116" y="7.5" font-size="4.2" font-weight="bold" text-anchor="middle">não protege</text>
+<!-- casa -->
+<path d="M5 46H60" fill="none" stroke="#000" stroke-width="0.45"/>
+<path d="M7 46V27H31V46Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<path d="M4.5 27L19 17L33.5 27Z" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<rect x="16.5" y="37" width="5" height="9" fill="#999" stroke="#000" stroke-width="0.35"/>
+<path d="M10 29.5V43" fill="none" stroke="#000" stroke-width="0.4" stroke-dasharray="1.2 0.6"/>
+<path d="M28 47.5V31.5" fill="none" stroke="#555" stroke-width="1.1"/>
+<text x="11" y="33" font-size="3">fio</text>
+<text x="26.5" y="34.5" font-size="3" text-anchor="end">cano</text>
+<text x="19" y="51" font-size="3.2" text-anchor="middle">casa com fio</text>
+<text x="19" y="54.6" font-size="3.2" text-anchor="middle">e cano</text>
+<!-- carro -->
+<path d="M35 43.5V38.5L38.5 37.5L41.5 32.5H52L55.5 37.5L59 38.5V43.5Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<path d="M42.3 33.5H46.5V37.3H40ZM47.5 33.5H51.5L54 37.3H47.5Z" fill="#ddd" stroke="#000" stroke-width="0.35"/>
+<circle cx="40" cy="44" r="2.1" fill="#555"/><circle cx="54" cy="44" r="2.1" fill="#555"/>
+<g font-size="3.1" text-anchor="middle"><text x="47.5" y="51">carro de teto</text><text x="47.5" y="54.3">de metal, vidros</text><text x="47.5" y="57.6">fechados</text></g>
+<!-- nao protege: linha 1 -->
+<path d="M67 27H96M101 27H130M135 27H165M67 51.5H96M101 51.5H130M135 51.5H165" fill="none" stroke="#000" stroke-width="0.4"/>
+<path d="M80.6 27V20.5H82.4V27Z" fill="#999" stroke="#000" stroke-width="0.35"/><ellipse cx="81.5" cy="16" rx="6" ry="6" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<use href="#fN35-x" x="81.5" y="19"/>
+<path d="M107 27L115.5 13L124 27Z" fill="#ddd" stroke="#000" stroke-width="0.45"/><path d="M115.5 27V19.5" fill="none" stroke="#000" stroke-width="0.4"/>
+<use href="#fN35-x" x="115.5" y="19"/>
+<path d="M150 27V15" fill="none" stroke="#000" stroke-width="0.5"/><path d="M141 17Q150 8 159 17Z" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<use href="#fN35-x" x="150" y="19"/>
+<g font-size="3.2" text-anchor="middle"><text x="81.5" y="31.5">árvore isolada</text><text x="115.5" y="31.5">barraca</text><text x="150" y="31.5">guarda-sol</text>
+<text x="81.5" y="56">quiosque</text><text x="115.5" y="56">cerca</text><text x="150" y="56">água</text></g>
+<!-- linha 2 -->
+<path d="M72 41L81.5 35L91 41Z" fill="#ddd" stroke="#000" stroke-width="0.45"/><path d="M73.5 41V51.5M89.5 41V51.5" fill="none" stroke="#000" stroke-width="0.5"/>
+<use href="#fN35-x" x="81.5" y="44"/>
+<path d="M105 51.5V38M115.5 51.5V38M126 51.5V38" fill="none" stroke="#555" stroke-width="0.8"/><path d="M104 41H127M104 45H127M104 49H127" fill="none" stroke="#000" stroke-width="0.35"/>
+<use href="#fN35-x" x="115.5" y="44"/>
+<path d="M139 42Q141.5 40.5 144 42T149 42T154 42T159 42M139 46Q141.5 44.5 144 46T149 46T154 46T159 46" fill="none" stroke="#555" stroke-width="0.45"/>
+<use href="#fN35-x" x="150" y="44"/>
+<!-- faixa do meio -->
+<rect x="1.5" y="61" width="167" height="23" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<circle cx="13" cy="72.5" r="8" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<path d="M13 72.5V67M13 72.5L17 74.5" fill="none" stroke="#000" stroke-width="0.6"/>
+<path d="M13 65.2V66.3M13 78.7V79.8M5.7 72.5H6.8M19.2 72.5H20.3" fill="none" stroke="#000" stroke-width="0.4"/>
+<text x="25" y="70" font-size="3.4">do clarão ao trovão:</text>
+<text x="25" y="77" font-size="4.6" font-weight="bold">segundos ÷ 3 = km</text>
+<text x="25" y="81.5" font-size="3.2" fill="#555">conte já abrigado</text>
+<path d="M88 64V81" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="93" y="70" font-size="3.4">para sair, espere</text>
+<text x="93" y="77" font-size="4.6" font-weight="bold">30 min depois do último trovão</text>
+<text x="93" y="81.5" font-size="3.2" fill="#555">trovejou de novo: conte outra vez</text>
+<!-- dentro de casa -->
+<rect x="1.5" y="87" width="167" height="36.5" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="5" y="93" font-size="3.6" font-weight="bold">dentro de casa, com trovão</text>
+<!-- telefone com fio -->
+<path d="M8 112V106.5L11 104.5H23L26 106.5V112Z" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<path d="M9.5 102.5Q17 98.5 24.5 102.5L23.5 104.5H10.5Z" fill="#555"/>
+<path d="M26 109Q28 108 28 110T29.5 112T31 110" fill="none" stroke="#000" stroke-width="0.4"/>
+<use href="#fN35-x" x="17" y="106"/>
+<!-- chuveiro -->
+<path d="M44 97H51V100" fill="none" stroke="#000" stroke-width="0.6"/><path d="M47 100H55L53.5 103H48.5Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M49 105V107M51 105V108M53 105V107M50 109.5V111M52 110V112" fill="none" stroke="#555" stroke-width="0.45"/>
+<use href="#fN35-x" x="51" y="106"/>
+<!-- torneira -->
+<path d="M75 98V113" fill="none" stroke="#000" stroke-width="0.6"/>
+<path d="M75 102H83Q86.5 102 86.5 105.5V107H84V105.5Q84 104.5 83 104.5H75Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M79.5 102V99.5M77.5 99.5H81.5" fill="none" stroke="#000" stroke-width="0.6"/>
+<path d="M85.2 108.5L86.1 110.2A1 1 0 1 1 84.3 110.2Z" fill="#555"/>
+<use href="#fN35-x" x="81" y="106"/>
+<!-- janela -->
+<rect x="107" y="98.5" width="16" height="14" fill="#fff" stroke="#000" stroke-width="0.5"/><path d="M115 98.5V112.5M107 105.5H123" fill="none" stroke="#000" stroke-width="0.4"/>
+<use href="#fN35-x" x="115" y="105.5"/>
+<!-- radio a pilha -->
+<path d="M137 111.5V102H157V111.5Z" fill="#ddd" stroke="#000" stroke-width="0.45"/><path d="M155 102L159 95" fill="none" stroke="#000" stroke-width="0.45"/>
+<circle cx="142.5" cy="106.7" r="3" fill="#fff" stroke="#000" stroke-width="0.4"/><rect x="148" y="104.5" width="7" height="2.5" fill="#fff" stroke="#000" stroke-width="0.35"/><circle cx="151.5" cy="109.3" r="1" fill="#555"/>
+<use href="#fN35-ok" x="162.5" y="101"/>
+<g font-size="3.2" text-anchor="middle"><text x="18" y="119">telefone com fio</text><text x="51" y="119">chuveiro</text><text x="81.5" y="119">torneira</text><text x="115" y="119">janela</text><text x="148" y="119">rádio a pilha: pode</text></g>
+</g>
+</svg>

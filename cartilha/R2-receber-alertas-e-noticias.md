@@ -177,7 +177,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 
 > **Nota.** Uma reportagem da própria EBC compara o tamanho das ondas da AM, da FM e das ondas curtas de um jeito que não vale para a FM [AB-RS2024]. Não repetimos essa comparação.
 
-6. **Aprenda os cinco níveis de alerta** com a família (Parte 4). Se a defesa civil do seu **estado** usa uma escala por **cores** (como a do RS, Cap. B1, passo 20), aprenda também essa, **antes** da crise (requisito desta cartilha).
+6. **Aprenda os cinco níveis de alerta** com a família (Parte 4). As **cores** do jornal (amarelo, laranja, vermelho) são do **aviso do INMET**, que fala do tempo, não do nível do alerta [INMET-AVISO] (**Cap. N3, seção 3.1**). Se a defesa civil do seu **estado** usa outra escala por **cores**, aprenda também essa, **antes** da crise (requisito desta cartilha).
 
 7. **Cadastre o alerta no celular.** O cadastro (SMS **40199** com o CEP, WhatsApp, Telegram) está no **Cap. B1, passo 2**. O rádio não substitui esse cadastro: os dois se completam (seção 3.3).
 
@@ -363,6 +363,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 
 - Agência Brasil (EBC). "Rádio Nacional chega onde falta energia e ajuda população do RS". 18 maio 2024. https://agenciabrasil.ebc.com.br/geral/noticia/2024-05/radio-nacional-chega-onde-falta-energia-e-ajuda-populacao-do-rs; reprodução com crédito (página de licença não lida), só fatos — [AB-RS2024]
 - Radioagência Nacional (EBC). "Ondas curtas: como funciona a tecnologia que levou Nacional à Amazônia" (série Rádio Nacional 90 anos). 2026. https://agenciabrasil.ebc.com.br/radioagencia-nacional/radio-nacional-90-anos-em-90-historias/ondas-curtas-como-funciona-tecnologia-que-levou-nacional-amazonia; só fatos — [EBC-OC]
+- INMET. *Aviso meteorológico ou Alerta? Entenda a diferença*. 23 out. 2026. https://portal.inmet.gov.br/noticias/aviso-meteorol%C3%B3gico-e-alerta-entenda-a-diferenca; licença não declarada, só fatos; lida para o Cap. N3 em 2026-12-06 — [INMET-AVISO]
 - Portal gov.br (EBC). "Acessar informações e se comunicar via rádios EBC". Sem data. https://www.gov.br/pt-br/servicos/acessar-informacoes-e-se-comunicar-via-radios-ebc; CC BY-ND 3.0, só fatos — [GOVBR-EBC]
 - Agência Gov (EBC). "TV 3.0 começa a operar em junho para levar interatividade e ultradefinição aos brasileiros". 8 abr. 2026. https://agenciagov.ebc.com.br/noticias/202604/tv-3-0-comeca-a-operar-em-junho-para-levar-interatividade-e-ultradefinicao-aos-brasileiros; só fatos — [AGGOV-TV30]
 - CUT / Intervozes. "EBC pode perder concessão da Rádio Nacional da Amazônia, que segue fora do ar". 1 set. 2017. https://www.cut.org.br/noticias/ebc-pode-perder-concessao-da-radio-nacional-da-amazonia-que-segue-fora-do-ar-17ae/; reportagem de opinião, só o fato da parada — [CUT-2017]
@@ -437,3 +438,11 @@ Decisões da lista do `editorial/R-INDICE.md`, seção 5 (ver "DECISÕES DO AUTO
 - **Contagem:** 5.151 → **5.174**.
 
 **Ajuste do editor 2026-12-05: remissão ao E4.** Seção 15.1: carga solar e baterias, "Cap. E4, Parte 4"; pilha recarregável e carregador, "Cap. E4, passos 8 e 15". Contagem: 5.174 → **5.171**.
+
+### Decisões do autor 2026-12-06
+
+Decisões da Parte de Ciência (`editorial/N-INDICE.md`, seção 5, 1 a 12): **todas pela recomendação** (ver "DECISÕES DO AUTOR (2026-12-06)" no fim daquele arquivo).
+
+- **10:** passo 6 ganhou "as cores do jornal (amarelo, laranja, vermelho) são do aviso do INMET, que fala do tempo, não do nível do alerta [INMET-AVISO] (Cap. N3, seção 3.1)". Saiu a remissão antiga "(como a do RS, Cap. B1, passo 20)": o B1 já não usa a escala do RS desde 2026-12-05.
+- **Seção 16:** nova entrada [INMET-AVISO], a mesma do N3.
+- **Contagem:** 5.171 → **5.189**.

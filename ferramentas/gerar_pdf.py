@@ -43,7 +43,7 @@ CONTATO = "@JHVSys"
 import os
 # INTERNA=1 inclui partes ainda sem revisão profissional (Saúde) e marca o PDF como rascunho interno.
 INTERNA = os.environ.get("INTERNA") == "1"
-VERSAO = "v0.9-interna" if INTERNA else "v0.9"
+VERSAO = "v0.10-interna" if INTERNA else "v0.10"
 DATA = "6 de dezembro de 2026"
 APRESENTACAO = RASC / "00-apresentacao.md"
 SAIDA = OUT / ("interno" if INTERNA else "") / f"O-Novo-Mundo_Cartilha_{VERSAO}.pdf"
@@ -123,6 +123,14 @@ PARTES = [
              ("T2", RASC / "T2-faca-facao-e-machado.md"),
              ("T3", RASC / "T3-cordas-e-nos.md"),
              ("T4", RASC / "T4-consertos-simples.md"),
+         ]),
+    dict(cod="N", nome="Ciência prática",
+         resumo="Medir e registrar com o que há em casa e testar uma ideia, achar a hora e a direção pelo céu, ler o tempo, medir a chuva e se proteger de raios, e mover peso com alavanca, rampa e roldana sem se machucar.",
+         capitulos=[
+             ("N1", RASC / "N1-medir-e-testar.md"),
+             ("N2", RASC / "N2-ceu-hora-e-direcao.md"),
+             ("N3", RASC / "N3-tempo-e-clima.md"),
+             ("N4", RASC / "N4-maquinas-simples.md"),
          ]),
 ]
 

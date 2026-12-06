@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<path id="fQ44-x" d="M-10 -10 L10 10 M10 -10 L-10 10" fill="none" stroke="#000" stroke-width="0.6"/>
+<g id="fQ44-tora">
+<circle r="5" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<circle r="2.8" fill="none" stroke="#555" stroke-width="0.35"/>
+<circle r="0.9" fill="#555"/>
+</g>
+<marker id="fQ44-seta" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.4" text-anchor="middle">
+<!-- lenha natural -->
+<text x="27" y="8" font-weight="bold" fill="#000">cinza de lenha natural</text>
+<g transform="translate(27 38)">
+<use href="#fQ44-tora" x="-10" y="8"/><use href="#fQ44-tora" x="0" y="8"/><use href="#fQ44-tora" x="10" y="8"/>
+<use href="#fQ44-tora" x="-5" y="-1"/><use href="#fQ44-tora" x="5" y="-1"/>
+<use href="#fQ44-tora" x="0" y="-10"/>
+</g>
+<rect x="5" y="55" width="44" height="9" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="27" y="60.8" font-weight="bold" fill="#000">só com análise de solo</text>
+<path d="M56 4 V68" fill="none" stroke="#999" stroke-width="0.35" stroke-dasharray="1.5 1.5"/>
+<!-- riscados -->
+<text x="113" y="8" font-weight="bold" fill="#000">cinza que nunca vai para a terra</text>
+<!-- madeira pintada -->
+<g transform="translate(75 24)">
+<rect x="-11" y="-4" width="22" height="8" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<rect x="-11" y="-4" width="11" height="8" fill="#555" stroke="#000" stroke-width="0.45"/>
+<path d="M3 -2 H9 M2 1 H8" fill="none" stroke="#999" stroke-width="0.35"/>
+<use href="#fQ44-x"/>
+</g>
+<text x="75" y="39" fill="#000">madeira pintada</text>
+<text x="75" y="43" fill="#000">ou tratada</text>
+<!-- MDF -->
+<g transform="translate(113 24)">
+<path d="M-10 -6 L8 -6 L11 -3 L11 7 L-7 7 L-10 4 Z" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<path d="M-10 -6 L-10 4 M-10 4 L8 4 L8 -6 M8 4 L11 7" fill="none" stroke="#000" stroke-width="0.4"/>
+<use href="#fQ44-x"/>
+</g>
+<text x="113" y="39" fill="#000">MDF</text>
+<!-- plastico -->
+<g transform="translate(151 24)">
+<path d="M-1.5 -9 H1.5 V-6 Q4.5 -4 4.5 -1 V8 H-4.5 V-1 Q-4.5 -4 -1.5 -6 Z" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<rect x="-2" y="-10.5" width="4" height="2" fill="#555"/>
+<use href="#fQ44-x"/>
+</g>
+<text x="151" y="39" fill="#000">plástico</text>
+<!-- lixo -->
+<g transform="translate(94 56)">
+<path d="M-2 -6 L-5 -8 M2 -6 L5 -8" fill="none" stroke="#000" stroke-width="0.45"/>
+<path d="M-2 -6 Q-9 -2 -8 7 H8 Q9 -2 2 -6 Z" fill="#999" stroke="#000" stroke-width="0.45"/>
+<use href="#fQ44-x"/>
+</g>
+<text x="94" y="70" fill="#000">lixo</text>
+<!-- oleo -->
+<g transform="translate(132 56)">
+<path d="M-6 -4 L-3 -7 H6 V7 H-6 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<rect x="-5" y="-9.5" width="3.5" height="2.5" fill="#555"/>
+<path d="M1 -7 V-9 H5 V-7" fill="none" stroke="#000" stroke-width="0.45"/>
+<use href="#fQ44-x"/>
+</g>
+<text x="132" y="70" fill="#000">óleo</text>
+<!-- casa, distancia e lata -->
+<path d="M4 76 H166" fill="none" stroke="#999" stroke-width="0.35" stroke-dasharray="1.5 1.5"/>
+<path d="M4 113 H166" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M12 113 V92 L28 82 L44 92 V113 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="24" y="100" width="7" height="13" fill="#999" stroke="#000" stroke-width="0.4"/>
+<rect x="15" y="95" width="6" height="5" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<text x="28" y="118.5" fill="#000">casa</text>
+<path d="M45 104 H117" fill="none" stroke="#000" stroke-width="0.45" marker-start="url(#fQ44-seta)" marker-end="url(#fQ44-seta)"/>
+<text x="81" y="101" font-weight="bold" font-size="3.8" fill="#000">pelo menos 3 m</text>
+<g transform="translate(130 0)">
+<rect x="-10" y="95" width="20" height="18" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<path d="M-10 99 H10 M-10 109 H10" fill="none" stroke="#999" stroke-width="0.35"/>
+<rect x="-11.5" y="92" width="23" height="3.5" rx="0.8" fill="#555" stroke="#000" stroke-width="0.45"/>
+<rect x="-3" y="90" width="6" height="2" rx="0.6" fill="#555" stroke="#000" stroke-width="0.4"/>
+<text x="0" y="105.5" font-weight="bold" fill="#000">CINZA</text>
+</g>
+<text x="150" y="96" text-anchor="start" fill="#000" font-size="3.2">lata de</text>
+<text x="150" y="100" text-anchor="start" fill="#000" font-size="3.2">metal,</text>
+<text x="150" y="104" text-anchor="start" fill="#000" font-size="3.2">tampada</text>
+<text x="130" y="118.5" fill="#000">fora de casa</text>
+</g>
+</svg>

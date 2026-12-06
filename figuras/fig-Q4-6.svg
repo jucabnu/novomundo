@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<path id="fQ46-x" d="M-9 -9 L9 9 M9 -9 L-9 9" fill="none" stroke="#000" stroke-width="0.6"/>
+<marker id="fQ46-seta" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#000"/></marker>
+<g id="fQ46-braco">
+<path d="M-22 -4 H14 Q18 -4 18 0 Q18 4 14 4 H-22 Z" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+</g>
+<g id="fQ46-torneira">
+<path d="M-8 -6 H2 Q5 -6 5 -3 V0 H1 V-2 H-8 Z" fill="#999" stroke="#000" stroke-width="0.45"/>
+<rect x="-4" y="-9" width="3" height="3" fill="#555"/>
+</g>
+<path id="fQ46-agua" d="M1.6 0 V20 M3 0 V20 M4.4 0 V20" fill="none" stroke="#999" stroke-width="0.4"/>
+<g id="fQ46-copo">
+<path d="M-5 -8 H5 L4 7 H-4 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+</g>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<g fill="none" stroke="#000" stroke-width="0.5">
+<rect x="1" y="1" width="54" height="118" rx="1.5"/>
+<rect x="58" y="1" width="54" height="118" rx="1.5"/>
+<rect x="115" y="1" width="54" height="118" rx="1.5"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.4" text-anchor="middle">
+<!-- quadro 1: pele -->
+<text x="28" y="8" font-weight="bold" fill="#000">1. Cal na pele</text>
+<g transform="translate(30 30)">
+<use href="#fQ46-braco"/>
+<g fill="#555"><circle cx="-14" cy="-1" r="0.5"/><circle cx="-10" cy="1.5" r="0.5"/><circle cx="-6" cy="-1.5" r="0.5"/><circle cx="-12" cy="2" r="0.5"/><circle cx="-8" cy="-0.5" r="0.5"/></g>
+<rect x="-2" y="-9" width="10" height="6" rx="1" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<path d="M-1 -9 V-16 Q-1 -18 1 -18 H6 Q8 -18 8 -16 V-9 Z M8 -13 L11 -15 Q12.5 -14 11 -12 L8 -10.5" fill="#555" stroke="#000" stroke-width="0.45"/>
+<path d="M1.5 -18 V-14 M3.5 -18 V-14 M5.5 -18 V-14" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M-3 -12 H-12" fill="none" stroke="#000" stroke-width="0.45" marker-end="url(#fQ46-seta)"/>
+</g>
+<text x="28" y="44" font-weight="bold" fill="#000">primeiro: pano seco,</text>
+<text x="28" y="48" font-weight="bold" fill="#000">tire o pó</text>
+<path d="M28 52 V58" fill="none" stroke="#000" stroke-width="0.45" marker-end="url(#fQ46-seta)"/>
+<g transform="translate(30 88)">
+<use href="#fQ46-torneira" transform="translate(-6 -22)"/>
+<use href="#fQ46-agua" transform="translate(-6 -22)"/>
+<use href="#fQ46-braco"/>
+</g>
+<text x="28" y="102" font-weight="bold" fill="#000">depois: água corrente</text>
+<text x="45" y="13" fill="#000">luva</text>
+<text x="28" y="111" fill="#000">luva em quem ajuda</text>
+<!-- quadro 2: olho -->
+<text x="85" y="8" font-weight="bold" fill="#000">2. Cal no olho</text>
+<g transform="translate(85 52)">
+<path d="M-24 -6 Q-22 6 -21 14" fill="none" stroke="#000" stroke-width="0.45"/>
+<path d="M-19 0 Q0 -14 20 0 Q0 12 -19 0 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<circle cx="0" cy="0" r="5.5" fill="#999" stroke="#000" stroke-width="0.45"/>
+<circle cx="0" cy="0" r="2.3" fill="#000"/>
+<path d="M-12 -12 Q-4 -16 4 -12 L3 -8 Q-4 -11 -11 -8 Z" fill="#555" stroke="#000" stroke-width="0.4"/>
+<path d="M-11 9 Q-3 13 5 9 L4 13 Q-3 16 -10 13 Z" fill="#555" stroke="#000" stroke-width="0.4"/>
+<use href="#fQ46-torneira" transform="translate(-14 -32)"/>
+<path d="M-12.4 -32 V-6 M-11 -32 V-5 M-9.6 -32 V-4" fill="none" stroke="#999" stroke-width="0.4"/>
+<path d="M-14 20 H16" fill="none" stroke="#000" stroke-width="0.5" marker-end="url(#fQ46-seta)"/>
+</g>
+<text x="66" y="80" fill="#000" text-anchor="start">dentro</text>
+<text x="104" y="80" fill="#000" text-anchor="end">fora</text>
+<text x="102" y="38" fill="#000">pálpebras</text>
+<text x="102" y="42" fill="#000">abertas</text>
+<text x="85" y="94" font-weight="bold" font-size="4" fill="#000">pelo menos 20 min,</text>
+<text x="85" y="99.5" font-weight="bold" font-size="4" fill="#000">sem parar</text>
+<text x="85" y="111" fill="#000">não esfregue</text>
+<!-- quadro 3: engoliu -->
+<text x="142" y="8" font-weight="bold" fill="#000">3. Engoliu</text>
+<g transform="translate(130 30)">
+<use href="#fQ46-copo"/>
+<path d="M-4.6 -3 H4.6 L4 7 H-4 Z" fill="#ddd"/>
+<use href="#fQ46-copo"/>
+<use href="#fQ46-x"/>
+</g>
+<text x="130" y="46" fill="#000">água</text>
+<g transform="translate(154 30)">
+<path d="M-4.6 -3 H4.6 L4 7 H-4 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<use href="#fQ46-copo"/>
+<path d="M-4.6 -3 H4.6" fill="none" stroke="#000" stroke-width="0.4"/>
+<use href="#fQ46-x"/>
+</g>
+<text x="154" y="46" fill="#000">leite</text>
+<text x="142" y="55" font-weight="bold" fill="#000">nada pela boca</text>
+<g transform="translate(142 71)">
+<rect x="-5" y="-8" width="10" height="16" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="-3.5" y="-5.5" width="7" height="9" fill="#ddd"/>
+<circle cx="0" cy="5.8" r="0.9" fill="#555"/>
+</g>
+<text x="142" y="91" font-weight="bold" font-size="5" fill="#000">192</text>
+<text x="142" y="97" fill="#000">e</text>
+<text x="142" y="103" font-weight="bold" font-size="4" fill="#000">0800 722 6001</text>
+<text x="142" y="111" fill="#000">Disque-Intoxicação</text>
+</g>
+</svg>

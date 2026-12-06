@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fQ23-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<circle id="fQ23-num" r="3.6" fill="#000" stroke="none"/>
+</defs>
+<!-- seta grande -->
+<path d="M5,6 L15,6 L15,60 L19,60 L10,74 L1,60 L5,60 Z" fill="#ddd" stroke="#000" stroke-width="0.5" stroke-linejoin="round"/>
+<text transform="translate(11.2,33) rotate(90)" font-size="3.4" font-weight="700" fill="#000" text-anchor="middle">de cima para baixo</text>
+<!-- banheiro em corte -->
+<path d="M24,4 L24,70 L168,70 L168,4" fill="none" stroke="#000" stroke-width="0.6"/>
+<rect x="24" y="70" width="144" height="5" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<path d="M30,70 L30,75 M42,70 L42,75 M54,70 L54,75 M66,70 L66,75 M78,70 L78,75 M90,70 L90,75 M102,70 L102,75 M114,70 L114,75 M126,70 L126,75 M138,70 L138,75 M150,70 L150,75 M162,70 L162,75" stroke="#999" stroke-width="0.35" fill="none"/>
+<!-- pia -->
+<g stroke="#000" stroke-width="0.5" stroke-linejoin="round">
+<path d="M28,40 L52,40 L50,47 Q40,50 30,47 Z" fill="#fff"/>
+<path d="M37,47.5 L43,47.5 L44,70 L36,70 Z" fill="#fff"/>
+<path d="M38,40 L38,36 L44,36 L44,38" fill="none" stroke-width="1"/>
+</g>
+<!-- box -->
+<g stroke="#000" stroke-width="0.5">
+<rect x="62" y="67" width="44" height="3" fill="#999"/>
+<path d="M62,10 L62,67 M106,10 L106,67 M62,10 L106,10" fill="none" stroke="#555"/>
+<path d="M66,20 L72,14 M66,28 L80,14 M98,62 L102,58" fill="none" stroke="#999" stroke-width="0.35"/>
+<path d="M98,4 L98,14 L92,17" fill="none" stroke-width="0.8"/>
+<path d="M89,16 L95,19 L94,20.5 L88,17.5 Z" fill="#555"/>
+</g>
+<!-- vaso -->
+<g stroke="#000" stroke-width="0.5" stroke-linejoin="round">
+<rect x="134" y="36" width="16" height="15" rx="1" fill="#fff"/>
+<path d="M118,51 L150,51 L150,55 L118,55 Z" fill="#ddd"/>
+<path d="M120,55 L148,55 Q146,62 140,63 L139,70 L128,70 L127,63 Q121,62 120,55 Z" fill="#fff"/>
+</g>
+<!-- numeros e setas -->
+<g stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fQ23-seta)">
+<path d="M40,13 L40,33"/>
+<path d="M84,30 L84,44"/>
+<path d="M130,27 L136,34"/>
+<path d="M158,52 L158,73"/>
+<path d="M45.5,9 L76,9" stroke="#999" stroke-dasharray="1.2,1"/>
+<path d="M90,26 L122,24" stroke="#999" stroke-dasharray="1.2,1"/>
+<path d="M131,22 Q154,22 157,44" stroke="#999" stroke-dasharray="1.2,1"/>
+</g>
+<use href="#fQ23-num" x="40" y="9"/>
+<use href="#fQ23-num" x="84" y="26"/>
+<use href="#fQ23-num" x="126" y="23"/>
+<use href="#fQ23-num" x="158" y="48"/>
+<g fill="#fff" font-size="4.6" font-weight="700" text-anchor="middle">
+<text x="40" y="10.6">1</text><text x="84" y="27.6">2</text><text x="126" y="24.6">3</text><text x="158" y="49.6">4</text>
+</g>
+<g fill="#000" font-size="3.3">
+<text x="47" y="25">pia e</text>
+<text x="47" y="29">torneira</text>
+<text x="76" y="38">box</text>
+<text x="119" y="48.5">vaso</text>
+<text x="166" y="79.2" text-anchor="end">chão, por último</text>
+</g>
+</svg>

@@ -23,8 +23,7 @@ Ao fim deste capítulo, você vai saber:
 - apagar **panela com gordura** em chamas e usar um **extintor** num fogo pequeno;
 - o que fazer se a **roupa pegar fogo**: **não corra, deite, cubra o rosto, role**;
 - sair de casa num **incêndio**, ficar fora e ligar **193**;
-- entender o risco das **queimadas** e o que a **lei** diz sobre pôr fogo em vegetação, soltar balão e queimar lixo;
-- a lista de **prevenção de queimaduras em casa**.
+- entender o risco das **queimadas** e o que a **lei** diz sobre pôr fogo em vegetação, soltar balão e queimar lixo; e prevenir **queimaduras em casa**.
 
 ---
 
@@ -36,7 +35,7 @@ Em crise prolongada, falta luz, falta gás, e o fogo volta para dentro da rotina
 - A fumaça de cozinhar com fogo aberto ou fogão ineficiente dentro de casa está ligada a cerca de **2,9 milhões de mortes por ano** no mundo (dado de 2021) [OMS-AR-2025] (ver também Cap. A1, seção 9.8).
 - Fogueira e churrasco **mal apagados**, queima de lixo e queima de pasto estão entre as causas acidentais de incêndio no mato [ICMBIO-MIF-2025].
 
-Este capítulo serve para usar o fogo todo dia sem acidente, **gastar menos lenha** e saber o que fazer nos **primeiros segundos** de um fogo que escapou. Ele **não** ensina a construir fogão nem a combater incêndio, **não** ensina queimada e **não** trata a queimadura (Cap. S2); a seção 15 explica por quê.
+Este capítulo serve para usar o fogo todo dia sem acidente, **gastar menos lenha** e saber o que fazer nos **primeiros segundos** de um fogo que escapou. O que ele **não** faz está na seção 15.
 
 ---
 
@@ -213,7 +212,7 @@ Não achamos fonte com **medidas** para construir um fogão improvisado (seção
 
 9. **Acenda sem líquido nenhum**, com isca e gravetos (Cap. F2, Parte 3).
 
-> **Nota sobre acender.** O guia do D-Lab relata um estudo em que **álcool em gel** diminuiu a fumaça da partida [DLAB-2017], e uma ficha da UFMT com a Embrapa sugere pão velho com álcool [UFMT-LENHA]. Esta cartilha **não** adota nenhum dos dois: nenhum acelerante, por causa do risco de explosão [CBMMG-QUEIM].
+> **Nota sobre acender.** O D-Lab relata menos fumaça com **álcool em gel** na partida [DLAB-2017], e a UFMT sugere pão velho com álcool [UFMT-LENHA]. Esta cartilha **não** adota acelerante nenhum, pelo risco de explosão [CBMMG-QUEIM].
 
 ### Parte 3 — Cozinhar e ferver sem se queimar
 
@@ -391,14 +390,12 @@ Desenhos originais, em preto e branco. Nenhuma figura das fontes é reproduzida.
 
 ### 13.1 Prevenção de queimadura em casa
 
-Cada item tem fonte:
-
 - cabos de panela **para dentro** e uso das **bocas de trás** [SBP, queimaduras 2024; CBMMG-QUEIM; CBMBA-DOM];
 - criança **fora da cozinha** durante o preparo e **nunca no colo** com alimento ou líquido quente [SBP, queimaduras 2024; CBMMG-QUEIM];
 - líquido quente no **centro da mesa**; cuidado com **toalha de mesa** [SBP, queimaduras 2024; CBMMG-ACID];
 - **teste a água do banho do bebê** antes, com o **cotovelo** ou com termômetro [SBP, queimaduras 2024; CBMMG-QUEIM] (os Bombeiros de Minas citam o dorso da mão; nenhuma fonte dá temperatura);
 - álcool, fósforo, isqueiro e vela acesa **fora do alcance** de crianças [CBMMG-QUEIM; CBMMG-ACID];
-- **não guarde álcool acima de 45 %** em casa [SBP, queimaduras 2024];
+- **não guarde álcool líquido acima de 45 %** em casa [SBP, queimaduras 2024]; o **gel** de mãos e superfícies (Cap. A5; Cap. Q2) pode ficar, longe de chama e de criança, usado com adulto por perto [SBP, queimaduras 2024]. A SBP não diz "líquido": é requisito desta cartilha, porque ela aceita o gel na mesma lista;
 - **nunca** jogue álcool nem outro líquido inflamável no fogo [CBMMG-QUEIM];
 - pano, cortina e guardanapo longe do fogão; **vela longe de cortina** [CBMBA-DOM; CBMMG-QUEIM];
 - tudo o que queima a **pelo menos 1 metro** de lareira, fogão a lenha, aquecedor e vela (passo 19) [USFA-AQUEC];
@@ -547,3 +544,9 @@ Revisor de fatos e segurança. Conferidos contra o dossiê todos os números (15
 - **Monóxido (decisão 4 da Parte de Abrigo, `editorial/B-INDICE.md`):** na seção 8 ("Quando PARAR"), a ordem mudou para a frase única dos Caps. A1 (9.8), S3 e B3: "pode ser monóxido: **192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha; Cap. A1, seção 9.8)". Antes mandava apagar e sair e só depois ligar.
 - **Para caber no teto:** a seção 15.2, item "Distância do fogo ao ar livre", foi encurtada (repetia o passo 4 e a Fig. F4.1, que já trazem os 30 m do F3 e o poço, a fossa e o tanque). Nenhuma instrução saiu.
 - **Contagem:** **5.987** palavras (`contar_palavras.py`).
+
+### Decisões do autor 2026-12-06
+
+- **Decisão 4 da Parte de Química (`editorial/Q-INDICE.md`): alcance da regra dos 45 %.** Relida a página da SBP [SBP, queimaduras 2024] no texto baixado: a lista de prevenção diz só "álcool acima de 45 %", **sem** distinguir líquido de gel, e na mesma lista aceita o uso de álcool em gel com supervisão de adulto, longe do fogo, quando não há água e sabão. A seção 13.1 passa a dizer "álcool **líquido** acima de 45 %", com a restrição ao líquido marcada como requisito desta cartilha, e permite o gel de mãos e superfícies (Cap. A5: ≥ 60 %; Cap. Q2: 70 %), longe de chama e de criança, com adulto por perto. Coerente com o A5 (seção 13) e o Q2 (passo 21, álcool opcional).
+- **Cortes para caber:** seção 2 (o que o capítulo não ensina, que repetia a 15.1), nota sobre acender (encurtada, mesmo conteúdo), linha "Cada item tem fonte" da 13.1 e o último item da seção 1 (fundido no anterior). Contagem: 5.987 → **5.988**.
+

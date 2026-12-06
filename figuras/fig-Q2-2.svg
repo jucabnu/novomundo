@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fQ22-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<path id="fQ22-x" d="M-10,-11 L10,11 M10,-11 L-10,11" fill="none" stroke="#000" stroke-width="1.1" stroke-linecap="round"/>
+<path id="fQ22-frasco" d="M-3,-12 L3,-12 L3,-8 L6,-5 L6,11 Q6,12 5,12 L-5,12 Q-6,12 -6,11 L-6,-5 L-3,-8 Z" stroke="#000" stroke-width="0.5"/>
+</defs>
+<!-- galao de agua sanitaria -->
+<g stroke="#000" stroke-width="0.5" stroke-linejoin="round">
+<rect x="13" y="12" width="8" height="5" fill="#555"/>
+<path d="M12,17 L22,17 L24,22 L34,22 L34,72 Q34,74 32,74 L8,74 Q6,74 6,72 L6,26 Q6,22 12,22 Z" fill="#fff"/>
+<path d="M24,22 Q24,15 29,15 L31,15 Q34,15 34,20 L34,32 L30,32 L30,21 Q30,19 28,19 Q27,19 27,22" fill="#ddd"/>
+<rect x="9" y="36" width="22" height="28" fill="#fff" stroke-width="1"/>
+</g>
+<g fill="#000" font-size="2.9" font-weight="700" text-anchor="middle">
+<text x="20" y="41">ÁGUA</text><text x="20" y="44.5">SANITÁRIA</text>
+</g>
+<path d="M12,49 L28,49 M12,52 L26,52 M12,55 L28,55 M12,58 L24,58 M12,61 L27,61" stroke="#999" stroke-width="0.6" fill="none"/>
+<text x="1.5" y="7" font-size="3.8" font-weight="700" fill="#000">leia aqui</text>
+<path d="M3,9 L3,50 L8,50" fill="none" stroke="#000" stroke-width="0.6" marker-end="url(#fQ22-seta)"/>
+<!-- colher presa ao galao, mao de luva -->
+<path d="M34,31 Q36,44 43,49" fill="none" stroke="#555" stroke-width="0.4"/>
+<path d="M43,30 L43,55" stroke="#000" stroke-width="1" fill="none"/>
+<ellipse cx="43" cy="59" rx="3" ry="4.5" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<g stroke="#000" stroke-width="0.5" stroke-linejoin="round">
+<path d="M40,12 L47,12 L47,23 L40,23 Z" fill="#999"/>
+<path d="M39,23 L48,23 Q50,26 49,32 Q47,35 43,35 Q38,35 37.5,31 Q37,26 39,23 Z" fill="#ddd"/>
+<path d="M38,27 Q43,26 46,29 M38.5,31 L42,31" fill="none" stroke-width="0.4"/>
+</g>
+<rect x="46" y="38" width="21" height="9" rx="1" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M43,42 L46,42" stroke="#000" stroke-width="0.4"/>
+<g fill="#000" font-size="2.9" font-weight="700" text-anchor="middle">
+<text x="56.5" y="41.8">SÓ ÁGUA</text><text x="56.5" y="45.3">SANITÁRIA</text>
+</g>
+<text x="50" y="16" font-size="3.2" fill="#000">luva</text>
+<path d="M50,17 L48.5,24" stroke="#555" stroke-width="0.35" fill="none"/>
+<!-- balde de plastico -->
+<g stroke="#000" stroke-width="0.5">
+<path d="M72,32 Q90,14 108,32" fill="none"/>
+<path d="M72,32 L108,32 L104,70 L76,70 Z" fill="#fff"/>
+<ellipse cx="90" cy="32" rx="18" ry="2.5" fill="#ddd"/>
+<path d="M73.2,43 L106.8,43" stroke-dasharray="1.5,1" fill="none"/>
+</g>
+<text x="90" y="52" font-size="6" font-weight="700" fill="#000" text-anchor="middle">1 L</text>
+<text x="90" y="62" font-size="3" fill="#000" text-anchor="middle">balde de plástico</text>
+<g font-size="3.2" fill="#000" text-anchor="middle">
+<text x="90" y="8" font-weight="700" font-size="3.6">2 ½ colheres de sopa,</text>
+<text x="90" y="12.5">se o rótulo não disser</text>
+<text x="90" y="74.5">não é para água de beber</text>
+</g>
+<!-- oculos na mesa -->
+<g stroke="#000" stroke-width="0.5">
+<path d="M111,66 Q111,62 115,62 L125,62 Q129,62 129,66 L129,70 Q129,72 127,72 L122,72 L120,69 L118,72 L113,72 Q111,72 111,70 Z" fill="#ddd"/>
+<path d="M111,66 L109,67 M129,66 L131,67" fill="none"/>
+</g>
+<text x="120" y="59" font-size="3.2" fill="#000" text-anchor="middle">óculos</text>
+<!-- frasco opaco rotulado -->
+<g stroke="#000" stroke-width="0.5">
+<rect x="143" y="14" width="10" height="5" fill="#000"/>
+<path d="M144,19 L152,19 L152,23 L164,28 L164,72 Q164,74 162,74 L134,74 Q132,74 132,72 L132,28 L144,23 Z" fill="#555"/>
+<rect x="134" y="33" width="28" height="33" fill="#fff"/>
+</g>
+<g fill="#000" font-size="3" font-weight="700" text-anchor="middle">
+<text x="148" y="38.5">ÁGUA</text><text x="148" y="42.3">SANITÁRIA</text><text x="148" y="46.1">DILUÍDA —</text><text x="148" y="51.5" font-size="3.6">NÃO BEBER</text>
+<text x="148" y="60" font-weight="400" font-size="3">data: __/__</text>
+</g>
+<text x="148" y="10" font-size="3.2" fill="#000" text-anchor="middle">frasco opaco</text>
+<path d="M1,76 L169,76" stroke="#000" stroke-width="0.6" fill="none"/>
+<!-- nada disso -->
+<rect x="1" y="80" width="168" height="39" rx="2" fill="#fff" stroke="#000" stroke-width="0.5" stroke-dasharray="2,1.2"/>
+<text x="5" y="85.5" font-size="3.4" font-weight="700" fill="#000">Só água sanitária e água. Longe do balde:</text>
+<g transform="translate(0,-2)">
+<!-- balde de metal -->
+<g stroke="#000" stroke-width="0.5">
+<path d="M12,92 Q20,85 28,92" fill="none"/>
+<path d="M11,92 L29,92 L27,110 L13,110 Z" fill="#ddd"/>
+<path d="M15,95 L15,107 M17,95 L17,107 M25,95 L25,107" stroke="#fff" stroke-width="0.6"/>
+</g>
+<use href="#fQ22-x" transform="translate(20,101)"/>
+<!-- garrafa de refrigerante -->
+<path d="M51,90 L55,90 L55,93 Q58,96 58,99 L58,109 Q58,111 56,111 L50,111 Q48,111 48,109 L48,99 Q48,96 51,93 Z" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<rect x="48" y="101" width="10" height="4" fill="#999" stroke="#000" stroke-width="0.4"/>
+<use href="#fQ22-x" transform="translate(53,101)"/>
+<!-- vinagre -->
+<use href="#fQ22-frasco" transform="translate(86,100)" fill="#ddd"/>
+<use href="#fQ22-x" transform="translate(86,101)"/>
+<!-- limao -->
+<ellipse cx="119" cy="102" rx="7" ry="5" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<path d="M119,97 Q122,93 125,94 Q122,97 119,97 Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<use href="#fQ22-x" transform="translate(119,101)"/>
+<!-- outro produto -->
+<use href="#fQ22-frasco" transform="translate(152,100)" fill="#999"/>
+<use href="#fQ22-x" transform="translate(152,101)"/>
+</g>
+<g font-size="3.2" fill="#000" text-anchor="middle">
+<text x="20" y="117">balde de metal</text>
+<text x="53" y="117">refrigerante</text>
+<text x="53" y="113.3">garrafa de</text>
+<text x="86" y="117">vinagre</text>
+<text x="119" y="117">limão</text>
+<text x="152" y="117">outro produto</text>
+</g>
+</svg>

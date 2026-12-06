@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<marker id="fQ12-seta" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L6,3L0,6z" fill="#000"/></marker>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<!-- rotulo inventado -->
+<rect x="6" y="5" width="84" height="110" rx="2" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="8" y="7" width="80" height="106" rx="1.5" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="48" y="15" font-size="4" text-anchor="middle" font-weight="700" letter-spacing="0.3">PRODUTO DE LIMPEZA</text>
+<path d="M14,18.5h68" stroke="#999" stroke-width="0.35" fill="none"/>
+<rect x="31" y="21" width="34" height="9.5" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="48" y="28.5" font-size="7" text-anchor="middle" font-weight="700" letter-spacing="0.5">PERIGO</text>
+<text x="48" y="35" font-size="3" text-anchor="middle">Provoca queimadura severa à pele</text>
+<text x="48" y="38.6" font-size="3" text-anchor="middle">e dano aos olhos.</text>
+<rect x="11" y="42" width="74" height="10" fill="#ddd" stroke="none"/>
+<text x="48" y="46" font-size="3.1" text-anchor="middle" font-weight="700">CONSERVE FORA DO ALCANCE DE</text>
+<text x="48" y="50" font-size="3.1" text-anchor="middle" font-weight="700">CRIANÇAS E ANIMAIS DOMÉSTICOS</text>
+<text x="48" y="57.5" font-size="2.9" text-anchor="middle" font-weight="700">ANTES DE USAR LEIA AS INSTRUÇÕES DO RÓTULO</text>
+<path d="M14,61h68" stroke="#999" stroke-width="0.35" fill="none"/>
+<text x="12" y="67" font-size="3">Não reutilize a embalagem vazia</text>
+<text x="12" y="70.6" font-size="3">para outros fins.</text>
+<text x="12" y="78" font-size="3">Se cair no olho ou na pele: lave com</text>
+<text x="12" y="81.6" font-size="3">água em abundância.</text>
+<text x="12" y="87.6" font-size="3">Se engolir: não provoque vômito; procure</text>
+<text x="12" y="91.2" font-size="3">o CIATox ou o médico levando a</text>
+<text x="12" y="94.8" font-size="3">embalagem ou o rótulo.</text>
+<path d="M14,99h68" stroke="#999" stroke-width="0.35" fill="none"/>
+<text x="12" y="106" font-size="3.2" font-weight="700">CIATox:</text>
+<path d="M26,106.4h8M36,106.4h12M50,106.4h12" stroke="#000" stroke-width="0.4" fill="none"/>
+<!-- setas e chamadas -->
+<g stroke="#000" stroke-width="0.45" fill="none" marker-end="url(#fQ12-seta)">
+<path d="M100,25.8H67"/>
+<path d="M100,47.8H87"/>
+<path d="M100,68.6H72"/>
+<path d="M100,86.6H87"/>
+<path d="M100,105.8H64"/>
+</g>
+<g font-size="3.6" font-weight="700">
+<text x="102" y="27">palavra de aviso</text>
+<text x="102" y="49">longe de crianças</text>
+<text x="102" y="70">não reutilize a embalagem</text>
+<text x="102" y="85.4">se engolir,</text>
+<text x="102" y="89.6">se cair no olho</text>
+<text x="102" y="107">telefone do CIATox</text>
+</g>
+<g font-size="3" fill="#555">
+<text x="102" y="31.2">PERIGO, ATENÇÃO ou CUIDADO</text>
+<text x="102" y="53.2">e de animais</text>
+<text x="102" y="74.2">vazia, para nada</text>
+<text x="102" y="93.8">o que fazer</text>
+<text x="102" y="111.2">o número vem no rótulo</text>
+</g>
+</g>
+</svg>

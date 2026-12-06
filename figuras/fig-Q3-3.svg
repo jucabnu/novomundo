@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="118mm" viewBox="0 0 170 118" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="fQ33-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+    <g id="fQ33-luva"><ellipse cx="0" cy="0" rx="2.6" ry="2.1" fill="#000"/></g>
+  </defs>
+  <rect x="0" y="0" width="170" height="118" fill="#fff"/>
+
+  <!-- chao e mesa -->
+  <line x1="6" y1="98" x2="110" y2="98" stroke="#000" stroke-width="0.5"/>
+  <rect x="50" y="72" width="56" height="2.5" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+  <line x1="54" y1="74.5" x2="54" y2="98" stroke="#000" stroke-width="0.5"/>
+  <line x1="102" y1="74.5" x2="102" y2="98" stroke="#000" stroke-width="0.5"/>
+
+  <!-- copo com agua, apoiado -->
+  <path d="M62,52 L64,72 L78,72 L80,52" fill="#fff" stroke="#000" stroke-width="0.6"/>
+  <path d="M62.6,58 L79.4,58 L78,72 L64,72 Z" fill="#ddd"/>
+  <path d="M62,52 L64,72 L78,72 L80,52" fill="none" stroke="#000" stroke-width="0.6"/>
+  <!-- bastao -->
+  <line x1="74" y1="41" x2="70" y2="69" stroke="#555" stroke-width="1.2"/>
+  <!-- escamas caindo -->
+  <g fill="#000"><rect x="64.5" y="47" width="1" height="0.6"/><rect x="66" y="50" width="0.8" height="0.6"/><rect x="65" y="53" width="1" height="0.5"/></g>
+  <!-- pote despejando -->
+  <g transform="rotate(125 59 42)"><path d="M53,36 L53,46 L63,46 L63,36" fill="#fff" stroke="#000" stroke-width="0.6"/></g>
+
+  <!-- pessoa de lado, rosto afastado -->
+  <circle cx="28" cy="20" r="6" fill="#999"/>
+  <rect x="21" y="17.5" width="5" height="3.2" rx="1" fill="#fff" stroke="#000" stroke-width="0.6"/>
+  <path d="M22,18.2 Q28,15 34,18.6" fill="none" stroke="#000" stroke-width="0.6"/>
+  <path d="M22,28 Q30,25 37,28 L38,62 L21,62 Z" fill="#999"/>
+  <path d="M24,34 L36,34 L37,64 L23,64 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+  <path d="M24,62 L23,96 L28,96 L30,70 L32,96 L37,96 L36,62 Z" fill="#555"/>
+  <path d="M21,96 L29,96 L29,98 L21,98 Z M31,96 L39,96 L39,98 L31,98 Z" fill="#000"/>
+  <path d="M35,30 L52,40" stroke="#999" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+  <path d="M35,33 L56,40 L73,42" stroke="#999" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <use href="#fQ33-luva" x="54" y="40"/>
+  <use href="#fQ33-luva" x="74" y="42"/>
+
+  <!-- rotulos -->
+  <g font-size="3.4" fill="#000">
+    <text x="4" y="9">óculos de proteção</text><text x="46" y="57">luva</text>
+    <text x="38" y="12">rosto afastado</text>
+    <text x="84" y="44">soda aos poucos,</text><text x="84" y="48">mexendo</text>
+    <text x="84" y="60">água primeiro</text>
+    <text x="84" y="68">copo apoiado</text>
+  </g>
+  <line x1="12" y1="10.5" x2="21" y2="17" stroke="#000" stroke-width="0.35" marker-end="url(#fQ33-seta)"/>
+  <line x1="49" y1="53.5" x2="53" y2="43.5" stroke="#000" stroke-width="0.35" marker-end="url(#fQ33-seta)"/>
+  <line x1="40" y1="13" x2="34" y2="16.5" stroke="#000" stroke-width="0.35" marker-end="url(#fQ33-seta)"/>
+  <line x1="83" y1="45" x2="66" y2="48" stroke="#000" stroke-width="0.35" marker-end="url(#fQ33-seta)"/>
+  <line x1="83" y1="59" x2="78" y2="62" stroke="#000" stroke-width="0.35" marker-end="url(#fQ33-seta)"/>
+  <line x1="83" y1="67" x2="79" y2="71" stroke="#000" stroke-width="0.35" marker-end="url(#fQ33-seta)"/>
+
+  <text x="58" y="111" font-size="8" font-weight="bold" text-anchor="middle" fill="#000">SODA NA ÁGUA</text>
+
+  <!-- divisoria -->
+  <line x1="116" y1="8" x2="116" y2="108" stroke="#999" stroke-width="0.35" stroke-dasharray="1.5 1.5"/>
+
+  <!-- errado: jarra sobre o pote de soda -->
+  <rect x="129" y="66" width="18" height="20" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+  <rect x="128" y="63" width="20" height="3" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+  <text x="138" y="78" font-size="4" font-weight="bold" text-anchor="middle" fill="#000">SODA</text>
+  <g transform="rotate(-40 140 48)">
+    <path d="M133,40 L147,40 L146,58 L134,58 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+    <path d="M133.6,47 L146.4,47 L146,58 L134,58 Z" fill="#ddd"/>
+    <path d="M147,43 Q152,46 147,52" fill="none" stroke="#000" stroke-width="0.5"/>
+  </g>
+  <line x1="122" y1="34" x2="160" y2="90" stroke="#000" stroke-width="1.6"/>
+  <line x1="160" y1="34" x2="122" y2="90" stroke="#000" stroke-width="1.6"/>
+  <text x="141" y="100" font-size="4" text-anchor="middle" fill="#000">nunca água</text>
+  <text x="141" y="105" font-size="4" text-anchor="middle" fill="#000">na soda</text>
+</svg>

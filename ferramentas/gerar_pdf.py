@@ -43,8 +43,8 @@ CONTATO = "@JHVSys"
 import os
 # INTERNA=1 inclui partes ainda sem revisão profissional (Saúde) e marca o PDF como rascunho interno.
 INTERNA = os.environ.get("INTERNA") == "1"
-VERSAO = "v0.7-interna" if INTERNA else "v0.7"
-DATA = "5 de dezembro de 2026"
+VERSAO = "v0.8-interna" if INTERNA else "v0.8"
+DATA = "6 de dezembro de 2026"
 APRESENTACAO = RASC / "00-apresentacao.md"
 SAIDA = OUT / ("interno" if INTERNA else "") / f"O-Novo-Mundo_Cartilha_{VERSAO}.pdf"
 PARTES_SO_INTERNAS = set()  # decisão do autor 2026-12-02: Saúde sai na pública com aviso forte
@@ -107,6 +107,14 @@ PARTES = [
              ("R2", RASC / "R2-receber-alertas-e-noticias.md"),
              ("R3", RASC / "R3-radio-principios.md"),
              ("R4", RASC / "R4-falar-pelo-radio-e-sinais.md"),
+         ]),
+    dict(cod="Q", nome="Química do dia a dia",
+         resumo="Ler o rótulo, guardar e nunca misturar produtos de casa, limpar e desinfetar com pouco, transformar óleo usado em sabão com segurança e usar cal, cinza e carvão sem se ferir.",
+         capitulos=[
+             ("Q1", RASC / "Q1-produtos-quimicos-em-casa.md"),
+             ("Q2", RASC / "Q2-limpar-e-desinfetar.md"),
+             ("Q3", RASC / "Q3-sabao-de-oleo-usado.md"),
+             ("Q4", RASC / "Q4-cal-cinza-e-carvao.md"),
          ]),
 ]
 

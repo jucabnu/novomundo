@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<path id="fQ45-x" d="M-11 -11 L11 11 M11 -11 L-11 11" fill="none" stroke="#000" stroke-width="0.6"/>
+<path id="fQ45-pedra" d="M-3 -1 L-1 -3 L2.5 -2.5 L3.5 0.5 L1.5 2.5 L-2.5 2 Z" fill="#555" stroke="#000" stroke-width="0.35"/>
+<circle id="fQ45-grao" r="0.6" fill="#000"/>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.4" text-anchor="middle">
+<!-- comparacao -->
+<g transform="translate(18 28)">
+<use href="#fQ45-pedra" x="-6" y="6"/><use href="#fQ45-pedra" x="0" y="7"/><use href="#fQ45-pedra" x="6" y="6"/>
+<use href="#fQ45-pedra" x="-3" y="1.5"/><use href="#fQ45-pedra" x="3.5" y="2"/><use href="#fQ45-pedra" x="0.5" y="-3"/>
+</g>
+<text x="18" y="49" fill="#000">carvão</text>
+<text x="18" y="53" fill="#000">de churrasco</text>
+<text x="35" y="33" font-size="7" fill="#000">≠</text>
+<g transform="translate(52 28)">
+<path d="M-7 -6 H7 V10 H-7 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<rect x="-8" y="-9" width="16" height="3" rx="0.6" fill="#999" stroke="#000" stroke-width="0.4"/>
+<rect x="-7" y="-1" width="14" height="11" fill="#ddd"/>
+<g><use href="#fQ45-grao" x="-5" y="1"/><use href="#fQ45-grao" x="-2" y="3"/><use href="#fQ45-grao" x="1" y="1"/><use href="#fQ45-grao" x="4" y="3"/><use href="#fQ45-grao" x="-4" y="6"/><use href="#fQ45-grao" x="-1" y="8"/><use href="#fQ45-grao" x="2" y="6"/><use href="#fQ45-grao" x="5" y="8"/><use href="#fQ45-grao" x="-5" y="9"/><use href="#fQ45-grao" x="5" y="1"/></g>
+<path d="M-7 -6 H7 V10 H-7 Z" fill="none" stroke="#000" stroke-width="0.45"/>
+</g>
+<text x="52" y="49" fill="#000">carvão</text>
+<text x="52" y="53" fill="#000">ativado</text>
+<text x="35" y="10" font-weight="bold" fill="#000">não são a mesma coisa</text>
+<path d="M72 4 V54" fill="none" stroke="#999" stroke-width="0.35" stroke-dasharray="1.5 1.5"/>
+<!-- filtro riscado -->
+<g transform="translate(87 27)">
+<path d="M-5 -12 H5 V-9 Q7 -7 7 -4 V10 H-7 V-4 Q-7 -7 -5 -9 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<rect x="-7" y="-2" width="14" height="5" fill="#555"/>
+<rect x="-7" y="3" width="14" height="4" fill="#ddd"/>
+<rect x="-7" y="7" width="14" height="3" fill="#999"/>
+<path d="M-5 -12 H5 V-9 Q7 -7 7 -4 V10 H-7 V-4 Q-7 -7 -5 -9 Z" fill="none" stroke="#000" stroke-width="0.45"/>
+<use href="#fQ45-x"/>
+</g>
+<text x="87" y="49" font-weight="bold" fill="#000">filtro</text>
+<text x="87" y="53" font-weight="bold" fill="#000">de carvão</text>
+<text x="136" y="10" font-weight="bold" fill="#000">água de beber: Cap. A2</text>
+<!-- panela -->
+<g transform="translate(108 30)">
+<rect x="-8" y="-4" width="16" height="10" rx="1" fill="#999" stroke="#000" stroke-width="0.45"/>
+<rect x="-9" y="-6" width="18" height="2" rx="0.6" fill="#555" stroke="#000" stroke-width="0.4"/>
+<rect x="-1.5" y="-8" width="3" height="2" rx="0.5" fill="#555"/>
+<path d="M-8 -1 H-11 M8 -1 H11" fill="none" stroke="#000" stroke-width="0.6"/>
+</g>
+<text x="108" y="49" fill="#000">ferver</text>
+<!-- cloro -->
+<g transform="translate(131 28)">
+<rect x="-4" y="-11" width="8" height="12" rx="1" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<path d="M-2.5 1 H2.5 L0.8 5 H-0.8 Z" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M0 7 Q-1.4 9.4 0 10.2 Q1.4 9.4 0 7 Z" fill="#000"/>
+<path d="M-6 12 H6 V16 H-6 Z" fill="#fff" stroke="#000" stroke-width="0.4"/>
+</g>
+<text x="131" y="49" fill="#000">gotas</text>
+<text x="131" y="53" fill="#000">de cloro</text>
+<!-- garrafa ao sol -->
+<g transform="translate(155 30)">
+<circle cx="6" cy="-9" r="2.5" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M6 -13.5 V-12.5 M6 -5.5 V-4.5 M1.5 -9 H2.5 M9.5 -9 H10.5 M2.8 -12.2 L3.5 -11.5 M9.2 -12.2 L8.5 -11.5" fill="none" stroke="#000" stroke-width="0.35"/>
+<path d="M-8 6 L4 0 L6 3 L-6 9 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<rect x="4.5" y="-0.5" width="2.5" height="2.5" fill="#555" transform="rotate(-27 5.7 0.7)"/>
+</g>
+<text x="155" y="49" fill="#000">garrafa</text>
+<text x="155" y="53" fill="#000">ao sol</text>
+<!-- churrasqueira dentro de casa -->
+<path d="M4 58 H166" fill="none" stroke="#999" stroke-width="0.35" stroke-dasharray="1.5 1.5"/>
+<path d="M60 96 V72 L85 61 L110 72 V96 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M56 96 H114" fill="none" stroke="#000" stroke-width="0.5"/>
+<g transform="translate(85 86)">
+<rect x="-9" y="-6" width="18" height="5" rx="1" fill="#555" stroke="#000" stroke-width="0.45"/>
+<path d="M-9 -6.5 H9" fill="none" stroke="#000" stroke-width="0.6"/>
+<path d="M-6 -1 L-8 10 M6 -1 L8 10 M0 -1 V10" fill="none" stroke="#000" stroke-width="0.5"/>
+</g>
+<use href="#fQ45-x" transform="translate(85 79) scale(1.3)"/>
+<text x="38" y="74" fill="#000">churrasqueira</text>
+<text x="38" y="78" fill="#000">dentro de casa</text>
+<text x="132" y="72" text-anchor="start" fill="#000">carvão e brasa:</text>
+<text x="132" y="76" text-anchor="start" fill="#000">só ao ar livre,</text>
+<text x="132" y="80" text-anchor="start" fill="#000">nunca para</text>
+<text x="132" y="84" text-anchor="start" fill="#000">aquecer a casa</text>
+<!-- rodape -->
+<rect x="4" y="101" width="162" height="17" rx="1.5" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<text x="85" y="108" fill="#000">Dor de cabeça, tontura, enjoo perto de carvão aceso? <tspan font-weight="bold">192 na hora</tspan>;</text>
+<text x="85" y="114" fill="#000">apague a chama, abra e leve todos para o ar livre.</text>
+</g>
+</svg>

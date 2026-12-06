@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80" font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fQ21-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<g id="fQ21-pia" stroke="#000" stroke-width="0.5" stroke-linejoin="round">
+<path d="M8,48 L66,48 L60,40 L14,40 Z" fill="#fff"/>
+<ellipse cx="34" cy="44" rx="13" ry="2.8" fill="#ddd"/>
+<path d="M8,48 L66,48 L66,60 L8,60 Z" fill="#fff"/>
+<path d="M34,40 L34,30 Q34,27 37,27 L43,27 L43,30" fill="none" stroke-width="1.1"/>
+<rect x="31.5" y="38.5" width="5" height="2" fill="#555"/>
+</g>
+<g id="fQ21-mao" stroke="#000" stroke-width="0.5" stroke-linejoin="round">
+<path d="M70,16 L62,24 L66,28 L73,20 Z" fill="#999"/>
+<path d="M62,24 Q55,27 51,33 Q49,37 52,38 L60,38 Q64,36 66,28 Z" fill="#ddd"/>
+<path d="M52,38 L51,35 M55,38 L54,34.5 M58,38 L57.5,35" fill="none" stroke-width="0.35"/>
+</g>
+</defs>
+<g stroke="#000" stroke-width="0.5">
+<rect x="1" y="1" width="70" height="78" rx="2" fill="#fff"/>
+<rect x="77" y="1" width="70" height="78" rx="2" fill="#fff"/>
+</g>
+<path d="M71.5,40 L76,40" stroke="#000" stroke-width="0.6" fill="none" marker-end="url(#fQ21-seta)"/>
+<g font-weight="700" font-size="4.6" fill="#000">
+<text x="5" y="8.5">1. LIMPAR</text>
+<text x="81" y="8.5">2. DESINFETAR</text>
+</g>
+<!-- quadro 1 -->
+<use href="#fQ21-pia"/>
+<path d="M49,44.5 L61,44.5 L60,47 L48,47 Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<g fill="#fff" stroke="#000" stroke-width="0.35">
+<circle cx="47" cy="45" r="1.3"/><circle cx="45.5" cy="46.5" r="1"/><circle cx="48" cy="47" r="0.9"/>
+<circle cx="62.5" cy="44.5" r="1.2"/><circle cx="63.5" cy="46.3" r="0.9"/>
+</g>
+<use href="#fQ21-mao" transform="translate(-2,7)"/>
+<g font-size="3.2" fill="#000">
+<text x="5" y="16">água e sabão,</text>
+<text x="5" y="20">esfregando</text>
+<text x="5" y="27">luva</text>
+<text x="5" y="68">espuma de sabão</text>
+<text x="44" y="68">pano</text>
+</g>
+<g stroke="#555" stroke-width="0.35" fill="none">
+<path d="M12,26 L50,36"/>
+<path d="M25,64.5 L45,47.5"/>
+<path d="M50,64.5 L54,47"/>
+</g>
+<!-- quadro 2 -->
+<use href="#fQ21-pia" transform="translate(76,0)"/>
+<path d="M126,43 Q129,42 132,43 Q135,44 138,43 L139.5,46.5 Q136.5,47.5 133.5,46.5 Q130.5,45.5 127.5,46.5 Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M129,44.8 L136,44.8" stroke="#fff" stroke-width="0.4" fill="none"/>
+<g font-size="3.2" fill="#000">
+<text x="81" y="66">pia já limpa: passe o pano molhado</text>
+<text x="81" y="70">na solução e deixe molhada</text>
+</g>
+<path d="M131,63 L133,47.5" stroke="#555" stroke-width="0.35" fill="none"/>
+<path d="M137,20 L137,12 A8,8 0 0 1 144.6,17.5 Z" fill="#ddd"/>
+<circle cx="137" cy="20" r="8" fill="none" stroke="#000" stroke-width="0.6"/>
+<path d="M137,12.8 L137,14.2 M144.2,20 L142.8,20 M137,27.2 L137,25.8 M129.8,20 L131.2,20" stroke="#000" stroke-width="0.4"/>
+<path d="M137,20 L137,14.5 M137,20 L142,18.2" stroke="#000" stroke-width="0.6" stroke-linecap="round" fill="none"/>
+<circle cx="137" cy="20" r="0.8" fill="#000"/>
+<g font-size="3.2" fill="#000">
+<text x="81" y="17">espere o tempo</text>
+<text x="81" y="21">do rótulo,</text>
+<text x="81" y="26.5" font-weight="700" font-size="3.8">ou 5 min</text>
+</g>
+<!-- borrifador riscado -->
+<g stroke="#000" stroke-width="0.5" stroke-linejoin="round">
+<rect x="152" y="43" width="12" height="23" rx="1.5" fill="#fff"/>
+<rect x="155" y="39" width="6" height="4" fill="#ddd"/>
+<path d="M153,33 L165,33 L167,35 L165,37 L153,37 Z" fill="#999"/>
+<path d="M156,37 L154,42 L156,42 L158,37" fill="#555"/>
+</g>
+<path d="M149,29 L167,69 M167,29 L149,69" stroke="#000" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+<text x="158" y="75" font-size="3.2" fill="#000" text-anchor="middle">não borrife</text>
+</svg>

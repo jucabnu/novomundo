@@ -26,10 +26,11 @@ Um PR que quebre qualquer uma delas não entra, por melhor que seja o texto.
     - soro de reidratação: envelope do SUS, depois colher-medida, e nunca colher de cozinha.
 6. **Ninguém desce em poço, cisterna, fossa, vala ou buraco fundo**, nem para socorrer. Nenhum "teste de chama" para ver se o ar está bom ou para identificar material.
 7. **Fogo:** nenhum combustível líquido (gasolina, álcool, querosene) para acender ou avivar; nunca ensinar a fazer queimada.
+    - **Química:** nada de explosivo, produção de gás ou de substância perigosa, combustível ou veneno caseiro; misturas perigosas só como proibição, sem quantidade nem modo de fazer; nenhum "teste" por cheiro, língua, pele ou chama.
 8. **Texto original.** Fontes servem como base de fatos. Não copie nem traduza trechos longos, tabelas ou figuras de ninguém: muitas fontes oficiais têm licença que não permite adaptação (CC BY-NC, CC BY-ND). Escreva com suas palavras e cite.
 9. **Linguagem simples**, para leigos. Explique o porquê antes do passo a passo.
 10. **Os selos não mudam sem prova.** Um capítulo só passa de "Documentado" a "Testado" com uma reprodução registrada (procedimento, materiais, medidas, fotos).
-11. **Vocabulário:** a obra é uma **cartilha**, dividida em **partes** e **capítulos**. Os códigos são estáveis: A = Água, S = Saúde, F = Fogo, B = Abrigo, C = Alimento, E = Energia, R = Comunicação e rádio. As figuras seguem o padrão `fig-A2-3.svg` = Fig. A2.3.
+11. **Vocabulário:** a obra é uma **cartilha**, dividida em **partes** e **capítulos**. Os códigos são estáveis: A = Água, S = Saúde, F = Fogo, B = Abrigo, C = Alimento, E = Energia, R = Comunicação e rádio, Q = Química. As figuras seguem o padrão `fig-A2-3.svg` = Fig. A2.3.
 
 ## Forma dos arquivos
 

@@ -17,7 +17,7 @@ Ao fim deste capítulo, você vai saber:
 
 - **limpar e cobrir** um corte, um arranhão ou um furo, só com água limpa, sabão e pano limpo;
 - reconhecer os **sinais de infecção** que mandam procurar o serviço de saúde, e os sinais de infecção grave que mandam ligar **192**;
-- saber **quando não fechar** uma ferida e por quê;
+- **quando não fechar** uma ferida e por quê;
 - **resfriar** uma queimadura, o que **nunca** passar nela e como saber se ela é **grave**;
 - o primeiro cuidado com queimadura por **produto químico** e por **choque elétrico**;
 - entender **quem precisa de vacina ou soro contra o tétano** depois de uma ferida, e o esquema de vacinas do SUS;
@@ -38,9 +38,7 @@ Este capítulo serve para:
 
 O que este capítulo **não** faz:
 
-- não ensina a **costurar, colar, cortar, furar, drenar** nem a **tirar objeto encravado**;
-- não ensina a tratar **queimadura grande**: ensina a reconhecer e a pedir socorro;
-- não dá **dose** de nenhum remédio, nem de analgésico. Para dor, **siga a bula ou o profissional de saúde**;
+- não ensina **costurar, drenar, tirar objeto encravado** nem tratar **queimadura grande**, e não dá **dose** de remédio (seção 15.1);
 - não substitui o serviço de saúde. **Quem decide vacina, soro e antibiótico é o serviço.**
 
 ---
@@ -111,7 +109,7 @@ Estes tempos estão nas fontes. São **mínimos**, sem contar o tempo de buscar 
 |---|---|---|
 | Resfriar queimadura por calor | cerca de **20 minutos** de água corrente fria | [OMS, queimaduras 2026] |
 | Lavar queimadura por produto químico | **pelo menos 30 minutos** de água corrente | [MS, queimaduras 2012] |
-| Lavar o olho atingido por produto | cerca de **15 minutos** | [SAMU-SP, 2022] |
+| Lavar o olho atingido por produto | cerca de **15 minutos**; soda cáustica, cal ou lixívia: **pelo menos 20, sem parar** | [SAMU-SP, 2022]; passo 19 |
 | Lavar mordida ou arranhão de animal | **pelo menos 15 minutos**, com água e sabão | [OMS, raiva 2026] |
 | Olhar a ferida | **a cada 24 horas** | [CDC, feridas 2017] |
 | Observar o cão ou o gato que mordeu | **10 dias** | [MS, NT 8/2022] |
@@ -297,7 +295,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 
 > **Nota sobre o tempo.** A SBP diz pelo menos 20 minutos [SBP, queimaduras 2024]; a IFRC, até a dor passar [IFRC, 2020]. Esta cartilha segue os 30 minutos do Ministério da Saúde, o tempo mais longo.
 
-19. **Produto no olho:** lave **do canto de dentro para o de fora**, por cerca de **15 minutos**, sem deixar a água de um olho cair no outro, e **não cubra** o olho [SAMU-SP, 2022]. Se ainda doer, continue lavando [IFRC, 2020] e procure atendimento.
+19. **Produto no olho:** lave **do canto de dentro para o de fora**, por cerca de **15 minutos**, sem deixar a água de um olho cair no outro, e **não cubra** o olho [SAMU-SP, 2022]. **Soda cáustica, cal ou lixívia** (água de cinza): **pelo menos 20 minutos, sem parar** [IsoLab, cal 2001; Embrapa, sabão 2014]; para a lixívia, requisito desta cartilha. Se ainda doer, continue lavando [IFRC, 2020] e procure atendimento.
 
 ### Parte 5 — Choque elétrico
 
@@ -412,7 +410,7 @@ Em casa, não há exame que prove que a ferida está limpa ou que a pessoa está
 ## 13. Manutenção e armazenamento
 
 - **Caderneta de vacinação:** guarde a de cada pessoa da casa num saco plástico fechado, junto com a ficha da ferida (seção 11), e tenha uma foto de cada uma (requisito desta cartilha). Confira se o **dT** de cada adulto foi tomado nos últimos 10 anos e, se não, procure o posto **antes** de uma ferida acontecer [MS, tétano 2024].
-- **Material do capítulo:** mantenha juntos, num lugar seco e longe de crianças, o que a seção 6 lista: sabão, panos limpos guardados em saco fechado, compressa e curativo de pacote fechado, luvas, filme plástico, uma garrafa de água tratada. **Requisito desta cartilha:** respeite a validade impressa nos pacotes; não achamos fonte sobre por quanto tempo um pano limpo continua próprio para curativo.
+- **Material do capítulo:** mantenha juntos, num lugar seco e longe de crianças, o que a seção 6 lista, com os panos limpos em saco fechado. **Requisito desta cartilha:** respeite a validade impressa nos pacotes; não achamos fonte sobre por quanto tempo um pano limpo continua próprio para curativo.
 - **Cães e gatos da casa:** vacina contra a raiva **todo ano** [MS, raiva s.d.]. Depois de uma mordida, a vacina do animal é uma das primeiras coisas que se confere [SAMU-SP, 2022].
 - **Prevenção de queimadura em casa:** a lista completa está no Cap. F4, seção 13.1.
 
@@ -451,7 +449,7 @@ Em casa, não há exame que prove que a ferida está limpa ou que a pessoa está
 - **Sinais de infecção da ferida:** não achamos fonte brasileira para leigos; vêm da Cruz Vermelha (IFRC) e do CDC.
 - **Primeiros socorros do Ministério da Saúde para queimadura, escritos para leigos:** não achamos versão atual. Usamos a cartilha de 2012, feita para profissionais, e o SAMU-SP.
 - **Tempo ideal de resfriamento:** a própria OMS diz que ainda é incerto; os estudos que ela cita não foram lidos por nós.
-- **Produtos químicos específicos** (soda cáustica, cal, cimento, ácido de bateria) e **queimadura por raio:** nenhuma fonte para leigos com conduta própria. Ficam na regra geral do passo 18 e no Disque-Intoxicação.
+- **Soda ou cal no olho:** os 20 minutos do passo 19 vêm de ficha de segurança e da Embrapa, não de fonte de saúde. **Cimento, ácido de bateria e raio:** sem conduta própria para leigos; ficam no passo 18 e no Disque-Intoxicação.
 - **Curativo improvisado:** só a IFRC fala de filme plástico de cozinha; nenhuma fonte brasileira diz que pano usar nem se é preciso fervê-lo.
 - **Água para lavar ferida quando não há água tratada:** não achamos fonte que autorize água sanitária ou outro produto na ferida. Por isso o texto manda tratar a água antes (Cap. A2).
 - **Fontes do CDC sobre tétano:** bloqueadas no acesso. O esquema veio do Ministério da Saúde, que basta para o Brasil.
@@ -484,6 +482,11 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 - Organização Mundial da Saúde. "Rabies" (fact sheet). 17 set. 2026. https://www.who.int/news-room/fact-sheets/detail/rabies; © OMS, só citar — [OMS, raiva 2026]
 - Federação Internacional da Cruz Vermelha e do Crescente Vermelho (IFRC). *International first aid, resuscitation, and education guidelines 2020* (seções "Cuts and grazes", "Burns", "Mammal bites"). 2020. https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf; cópia só para uso não comercial — [IFRC, 2020]
 - Centers for Disease Control and Prevention (CDC, EUA). "Emergency Wound Care After a Natural Disaster" (fact sheet). 26 out. 2017 (página de 24 abr. 2024). https://www.cdc.gov/natural-disasters/communication-resources/emergency-wound-care-after-a-natural-disaster-factsheet.html; obra do governo dos EUA, nota de uso do CDC a confirmar — [CDC, feridas 2017]
+
+**Fichas de segurança e extensão rural (só para o tempo de lavar o olho com soda ou cal, passo 19; não são fonte de saúde)**
+
+- IsoLab. *FISPQ — Óxido de cálcio* (cal virgem). Ed. 098, 26 nov. 2001. Hospedada pela Embrapa Gado de Corte: https://cloud.cnpgc.embrapa.br/wp-content/igu/fispq/laboratorios/%c3%93xido%20de%20c%c3%a1lcio.pdf; "proibido reproduzir sem autorização" — [IsoLab, cal 2001] (= [FISPQ-CAO] do Cap. Q4)
+- Embrapa Pantanal (Catella, A. C.; Galvani, F.). *Fabricação de sabão líquido caseiro* (folder). Corumbá, out. 2014. https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1003225/1/FOL179.pdf; licença não declarada — [Embrapa, sabão 2014] (= [EMBRAPA-2014] do Cap. Q3)
 
 ---
 
@@ -558,3 +561,13 @@ Números, tempos, listas de sinais e o Quadro 4 do tétano conferidos contra o d
 ### Ajuste do editor (2026-12-05)
 
 - O número 0800 722 6001 não aparece na cartilha do MS sobre queimaduras [MS, queimaduras 2012], relida no fechamento da Parte de Comunicação. As duas menções passam a remeter ao Cap. A1, seção 10.1, onde o número tem fonte (Anvisa, Ministério da Justiça, SBP).
+
+### Decisões do autor 2026-12-06
+
+Decisão 2 da Parte de Química (`editorial/Q-INDICE.md`): olho atingido por produto químico.
+
+- **Busca de fonte oficial de saúde com 20 min (exigida pelo CONTRIBUTING para mudar a Parte de Saúde): não achada.** Lidas: IFRC 2020 (seção "Burns", "Chemical burn to eye": lavar já, com água limpa, tirar a lente; pele e olho "until the pain eases", sem número); AHA e Cruz Vermelha Americana 2024 (resumo: só o título "Chemical exposures to the eye"; texto completo bloqueado); Resuscitation Council UK 2025 (página de primeiros socorros sem olho químico); ERC 2021 e 2025 (PDF e artigo bloqueados). MS: nenhuma publicação para leigos com tempo para olho; a cartilha de 2012 dá 30 min para queimadura química sem falar de olho. Resultados de busca com 20 min (Mayo Clinic, Better Health) não são fonte oficial e não foram usados.
+- **Caminho adotado (alternativo do autor):** o passo 19 **mantém os ~15 min** [SAMU-SP, 2022] e ganha "soda cáustica, cal ou lixívia: pelo menos 20 minutos, sem parar" com a ficha da cal [IsoLab, cal 2001] e a Embrapa 2014 para a soda; para a lixívia, requisito desta cartilha. Tabela da seção 5 e seção 15.2 alinhadas; duas obras novas na seção 16. Q1 a Q4 usam 20 min.
+- **Cortes para caber:** seção 2 (lista do que não faz, que repetia a 15.1), seção 13 (lista de material, que repetia a seção 6), seção 1 ("saber" repetido). Contagem: 5.858 → **5.860**.
+- Pendente: se o texto completo do ERC 2025 (doi 10.1016/j.resuscitation.2025.110752, tópico novo "Eye injury from chemical exposure") ou da AHA/Cruz Vermelha 2024 (doi 10.1161/CIR.0000000000001281) der tempo, trocar a base dos 20 min por ele.
+

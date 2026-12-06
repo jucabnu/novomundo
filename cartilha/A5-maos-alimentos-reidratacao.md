@@ -434,7 +434,7 @@ Nada foi testado pela equipe. A tabela só diz o que fazer com segurança.
 - **Panos de cozinha:** limpos e trocados todo dia [OMS, 2006].
 - **Envelopes de SRO:** em lugar fresco, seco e protegido da luz [SES-SP/FURP, 2022; OMS/UNICEF, 2006]; confira a validade (requisito desta cartilha).
 - **Colher-medida:** guardada só para o soro (requisito desta cartilha).
-- **Álcool em gel:** fora do alcance de crianças e animais, longe de calor e de chama [FDA, 2023].
+- **Álcool em gel:** fora do alcance de crianças e animais, longe de calor e de chama [FDA, 2023]. A regra do Cap. F4, seção 13.1, vale para o álcool **líquido** acima de 45 %; o gel para mãos pode ficar em casa, usado com adulto por perto.
 
 ---
 
@@ -689,3 +689,8 @@ Respostas do autor às decisões pendentes da Parte de Alimento (`editorial/C-IN
 - **Decisão 1:** na Parte 5, entre a "ordem segura" e o aviso antes dos passos 19 a 25, novo aviso: "Antes do soro. Criança com sinais de desnutrição (Cap. C4, Parte 6): o soro é decisão do serviço de saúde; leve já ou ligue 192 [Ministério da Saúde, 2005]". Fonte nova na seção 16, bloco "Desnutrição": manual da desnutrição grave do MS, p. 51 (a mesma [MS-DESNUT] do Cap. C4).
 - **Remissão inversa (passo 16, geladeira sem energia):** "Plano para a geladeira parada: Cap. C1, Parte 7; guardar comida sem geladeira: Cap. C2." Sem repetir conteúdo.
 - **Contagem:** **5.723** (era 5.683); abaixo do teto, nada cortado.
+
+### Decisões do autor 2026-12-06
+
+- Decisão 4 da Parte de Química (`editorial/Q-INDICE.md`): seção 13 ganhou uma frase alinhando o gel (≥ 60 %) com o Cap. F4, seção 13.1, agora "álcool **líquido** acima de 45 %" (restrição ao líquido como requisito desta cartilha, com base na lista da SBP que aceita o gel com supervisão de adulto). Contagem: 5.723 → **5.751**.
+

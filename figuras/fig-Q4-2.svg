@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<path id="fQ42-x" d="M-7 -7 L7 7 M7 -7 L-7 7" fill="none" stroke="#000" stroke-width="0.6"/>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.5">
+<!-- pessoa -->
+<g stroke="#000" stroke-width="0.45">
+<path d="M43 30 L38 34 L34 66 L39 67 L42 42 Z M61 30 L66 34 L70 66 L65 67 L62 42 Z" fill="#ddd"/>
+<path d="M42 62 L41 96 L51 96 L52 66 L53 96 L63 96 L62 62 Z" fill="#999"/>
+<path d="M43 29 L61 29 L63 64 L41 64 Z" fill="#ddd"/>
+<path d="M48.5 24 L55.5 24 L55.5 29.5 L48.5 29.5 Z" fill="#ddd"/>
+<circle cx="52" cy="17" r="7" fill="#ddd"/>
+<rect x="44.5" y="13.5" width="15" height="5" rx="1.5" fill="#fff" stroke-width="0.6"/>
+<path d="M52 14 V18" fill="none" stroke-width="0.4"/>
+<path d="M46 19.5 Q52 28 58 19.5 Z" fill="#fff"/>
+<rect x="33" y="64" width="7" height="10" rx="2" fill="#555"/>
+<rect x="64" y="64" width="7" height="10" rx="2" fill="#555"/>
+<path d="M40 92 L52 92 L52 104 L37 104 Q37 99 40 99 Z M52 92 L64 92 L67 99 Q67 104 67 104 L52 104 Z" fill="#555"/>
+</g>
+<!-- chamadas -->
+<g fill="none" stroke="#555" stroke-width="0.35">
+<path d="M44.5 16 H33"/><path d="M47 22 L33 26"/><path d="M38 46 H33"/><path d="M41 80 H33"/>
+<path d="M71 70 H76"/><path d="M66 100 H76"/>
+</g>
+<g text-anchor="end">
+<text x="32" y="17" fill="#000">óculos fechados</text>
+<text x="32" y="27" fill="#000">máscara contra pó</text>
+<text x="32" y="47" fill="#000">manga comprida</text>
+<text x="32" y="81" fill="#000">calça comprida</text>
+</g>
+<text x="77" y="71" fill="#000">luva de borracha</text>
+<text x="77" y="101" fill="#000">bota</text>
+<!-- riscados -->
+<g transform="translate(89 18)">
+<ellipse cx="0" cy="1" rx="5.5" ry="3.2" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<path d="M-5.5 1 Q0 -5 5.5 1" fill="none" stroke="#000" stroke-width="0.45"/>
+<use href="#fQ42-x"/>
+</g>
+<text x="89" y="31" text-anchor="middle" fill="#000">lente de contato</text>
+<g transform="translate(89 44)">
+<rect x="-6" y="-2" width="12" height="7" rx="1" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<rect x="-6.5" y="-4.5" width="13" height="2.5" rx="0.8" fill="#999" stroke="#000" stroke-width="0.45"/>
+<use href="#fQ42-x"/>
+</g>
+<text x="89" y="57" text-anchor="middle" fill="#000">creme</text>
+<!-- balde sobre estrado -->
+<path d="M110 2 V116" fill="none" stroke="#999" stroke-width="0.35" stroke-dasharray="1.5 1.5"/>
+<path d="M120 20 L160 20 L156 70 L124 70 Z" fill="#fff" stroke="#000" stroke-width="0.55"/>
+<path d="M127 24 L153 24 L152 66 L128 66 Z" fill="none" stroke="#999" stroke-width="0.35" stroke-dasharray="1.2 1"/>
+<rect x="117.5" y="15" width="45" height="5" rx="1.2" fill="#555" stroke="#000" stroke-width="0.5"/>
+<rect x="135" y="12.5" width="10" height="3" rx="1" fill="#555" stroke="#000" stroke-width="0.4"/>
+<rect x="124" y="35" width="32" height="18" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="140" y="42.5" text-anchor="middle" font-size="3.8" font-weight="700" fill="#000">CAL: QUEIMA,</text>
+<text x="140" y="48.5" text-anchor="middle" font-size="3.8" font-weight="700" fill="#000">NÃO MOLHAR</text>
+<g fill="#ddd" stroke="#000" stroke-width="0.45">
+<rect x="116" y="70" width="48" height="3"/>
+<rect x="118" y="73" width="6" height="4"/><rect x="137" y="73" width="6" height="4"/><rect x="156" y="73" width="6" height="4"/>
+<rect x="116" y="77" width="48" height="2.5"/>
+</g>
+<text x="140" y="86" text-anchor="middle" fill="#000">saco original fechado,</text>
+<text x="140" y="90.5" text-anchor="middle" fill="#000">balde tampado, sobre estrado</text>
+<g transform="translate(130 106)">
+<path d="M-1.5 -12 H1.5 V-10 Q4 -8 4 -5 V9 Q4 10 3 10 H-3 Q-4 10 -4 9 V-5 Q-4 -8 -1.5 -10 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<rect x="-4" y="-1" width="8" height="4" fill="#ddd" stroke="none"/>
+<use href="#fQ42-x" transform="scale(1.4)"/>
+</g>
+<text x="139" y="105" fill="#000">nunca em</text>
+<text x="139" y="109.5" fill="#000">garrafa PET</text>
+</g>
+</svg>

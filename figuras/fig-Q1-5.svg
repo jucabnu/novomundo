@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<g id="fQ15-fr" stroke="#000" stroke-width="0.5"><path d="M-4.5 8V-3Q-4.5 -5 -2 -6V-8H2V-6Q4.5 -5 4.5 -3V8Z" fill="#fff"/><rect x="-3.2" y="-1" width="6.4" height="5" fill="#ddd"/></g>
+<g id="fQ15-x" stroke="#000" stroke-width="1" stroke-linecap="round"><path d="M-8 -8L8 8M8 -8L-8 8" fill="none"/></g>
+<g id="fQ15-big" stroke="#000" stroke-width="0.5"><path d="M-7 12V-4Q-7 -7 -3 -8.5V-11H3V-8.5Q7 -7 7 -4V12Z" fill="#fff"/><rect x="-3.6" y="-13" width="7.2" height="2.4" fill="#555"/><rect x="-5.5" y="-1" width="11" height="8" fill="#ddd"/></g>
+</defs>
+<rect width="170" height="120" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" text-anchor="middle" font-size="2.9">
+<!-- centro -->
+<rect x="47" y="33" width="76" height="50" rx="3" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<use href="#fQ15-big" x="68" y="52"/>
+<text x="68" y="71">água sanitária</text>
+<path d="M96 48H114L112 66H98Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M97 52H113L112 66H98Z" fill="#ddd" stroke="none"/>
+<path d="M96 48H114L112 66H98Z" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M96.5 48Q105 38 113.5 48" fill="none" stroke="#000" stroke-width="0.5"/>
+<text x="105" y="71">balde de água</text>
+<path d="M77 57H94" stroke="#000" stroke-width="0.6" fill="none"/>
+<circle cx="77" cy="57" r="0.9" fill="#000"/><circle cx="94" cy="57" r="0.9" fill="#000"/>
+<text x="85" y="79" font-size="3.6" font-weight="700">SÓ COM ÁGUA, NADA ALÉM</text>
+<!-- em volta, riscados -->
+<use href="#fQ15-fr" x="22" y="14"/><use href="#fQ15-x" x="22" y="14"/><text x="22" y="27">vinagre</text>
+<circle cx="62" cy="14" r="6" fill="#ddd" stroke="#000" stroke-width="0.5"/><path d="M62 8V20M56 14H68M57.8 9.8L66.2 18.2M66.2 9.8L57.8 18.2" stroke="#999" stroke-width="0.35" fill="none"/><use href="#fQ15-x" x="62" y="14"/><text x="62" y="27">limão</text>
+<use href="#fQ15-fr" x="108" y="14"/><use href="#fQ15-x" x="108" y="14"/><text x="108" y="27">limpa-vidro</text>
+<use href="#fQ15-fr" x="148" y="14"/><use href="#fQ15-x" x="148" y="14"/><text x="148" y="27">limpador de vaso</text>
+<use href="#fQ15-fr" x="24" y="56"/><use href="#fQ15-x" x="24" y="56"/><text x="24" y="69">desentupidor</text>
+<use href="#fQ15-fr" x="146" y="56"/><use href="#fQ15-x" x="146" y="56"/><text x="146" y="69">removedor de ferrugem</text>
+<use href="#fQ15-fr" x="35" y="96"/><use href="#fQ15-x" x="35" y="96"/><text x="35" y="109">álcool</text>
+<use href="#fQ15-fr" x="85" y="96"/><use href="#fQ15-x" x="85" y="96"/><text x="85" y="109">água oxigenada</text>
+<rect x="130.5" y="89" width="9" height="15" rx="1" fill="#fff" stroke="#000" stroke-width="0.5"/><rect x="133" y="86" width="4" height="3" fill="#555" stroke="#000" stroke-width="0.4"/><rect x="131.5" y="94" width="7" height="5" fill="#ddd" stroke="none"/><use href="#fQ15-x" x="135" y="96"/><text x="135" y="109">inseticida</text>
+<text x="85" y="117" font-size="3.6" font-weight="700">nenhum destes junto com a água sanitária</text>
+</g>
+</svg>

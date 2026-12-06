@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="114mm" viewBox="0 0 170 114">
+<defs>
+<pattern id="fQ25-hach" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#555" stroke-width="0.5"/></pattern>
+<g id="fQ25-luva">
+<rect x="-4.5" y="-17" width="9" height="6" rx="0.8" fill="#999" stroke="#000" stroke-width="0.45"/>
+<path d="M-4,-11 L-4.6,-3 Q-4.6,1.2 0,1.2 Q4.6,1.2 4.6,-3 L4,-11 Z" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<path d="M-4.4,-7.5 Q-8,-6.5 -7.4,-3.2 Q-6.4,-2.4 -4.5,-4.2" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<path d="M-1.6,1 L-1.6,-3 M1.4,1 L1.4,-3" fill="none" stroke="#000" stroke-width="0.35"/>
+</g>
+<g id="fQ25-quadro"><rect width="83" height="54" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.5"/><line x1="3" y1="46" x2="80" y2="46" stroke="#000" stroke-width="0.4"/></g>
+</defs>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<rect width="170" height="114" fill="#fff"/>
+<use href="#fQ25-quadro" x="1" y="1"/>
+<use href="#fQ25-quadro" x="86" y="1"/>
+<use href="#fQ25-quadro" x="1" y="59"/>
+<use href="#fQ25-quadro" x="86" y="59"/>
+
+<!-- 1 recolher -->
+<text x="4" y="7" font-size="3.8" font-weight="700">1. Recolha com papel</text>
+<text x="4" y="11.5" font-size="3.2">e ponha no saco plástico; feche o saco</text>
+<path d="M12,45.5 Q10,41 15,40.5 Q18,38.5 23,40 Q29,39.5 29,43 Q30,45.5 26,46 L13,46 Z" fill="url(#fQ25-hach)" stroke="#555" stroke-width="0.4"/>
+<path d="M20,39 L30,37.5 L31,41 L21,42.5 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<use href="#fQ25-luva" transform="translate(27,37) rotate(-60)"/>
+<text x="19" y="51" font-size="3.2" text-anchor="middle">papel</text>
+<text x="4" y="18" font-size="3.2" fill="#555">de luvas</text>
+<!-- saco -->
+<path d="M50,46 L48,33 Q50,28.5 57,27.5 L58,25 L60,25 L61,27.5 Q68,28.5 70,33 L68,46 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M56,22 L59,25 L62,22" fill="none" stroke="#000" stroke-width="0.5"/>
+<path d="M52,32 L52,43 M66,32 L66,43" fill="none" stroke="#999" stroke-width="0.35"/>
+<text x="59" y="51" font-size="3.2" text-anchor="middle">saco fechado</text>
+<line x1="34" y1="32" x2="45" y2="32" stroke="#000" stroke-width="0.45" marker-end="url(#fQ25-seta)"/>
+<marker id="fQ25-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+
+<!-- 2 lavar -->
+<text x="89" y="7" font-size="3.8" font-weight="700">2. Lave com água e sabão</text>
+<text x="89" y="11.5" font-size="3.2">a área e um pouco em volta</text>
+<ellipse cx="115" cy="45" rx="17" ry="1.6" fill="none" stroke="#555" stroke-width="0.4" stroke-dasharray="1.2 1"/>
+<rect x="104" y="40" width="14" height="5" rx="1" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<use href="#fQ25-luva" transform="translate(112,40) rotate(-20)"/>
+<path d="M140,24 L156,24 L154,45 L142,45 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M140,24 Q148,15 156,24" fill="none" stroke="#000" stroke-width="0.4"/>
+<line x1="140.6" y1="29" x2="155.4" y2="29" stroke="#999" stroke-width="0.35"/>
+<rect x="158" y="40.5" width="8" height="5" rx="1.2" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<text x="148" y="51" font-size="3.2" text-anchor="middle">água</text>
+<text x="162" y="51" font-size="3.2" text-anchor="middle">sabão</text>
+<text x="111" y="51" font-size="3.2" text-anchor="middle">esfregue</text>
+
+<!-- 3 desinfetar -->
+<text x="4" y="65" font-size="3.8" font-weight="700">3. Passe a água sanitária diluída</text>
+<text x="4" y="69.5" font-size="3.2">deixe molhado; depois, água e sabão</text>
+<rect x="12" y="98" width="20" height="5" rx="1" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<use href="#fQ25-luva" transform="translate(22,98) rotate(-15)"/>
+<path d="M40,84 L40,81 L42,79.5 L42,78 L45,78 L45,79.5 L47,81 L47,84 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<rect x="38.5" y="84" width="10" height="20" rx="1" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="39.3" y="88" width="8.4" height="9" fill="#ddd" stroke="#000" stroke-width="0.3"/>
+<text x="43.5" y="109" font-size="3.2" text-anchor="middle">solução</text>
+<text x="22" y="109" font-size="3.2" text-anchor="middle">pano</text>
+<!-- relogio -->
+<circle cx="64" cy="87" r="7.5" fill="#fff" stroke="#000" stroke-width="0.55"/>
+<path d="M64,87 L64,81.5 M64,87 L64,83.5 A3.5,3.5 0 0 1 67.5,87 Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<text x="64" y="100" font-size="4" font-weight="700" text-anchor="middle">5 min</text>
+<text x="64" y="109" font-size="3.2" text-anchor="middle">pelo menos</text>
+<!-- oculos -->
+<path d="M52,74.5 Q52,72.5 54,72.5 L59,72.5 Q60.5,72.5 61,74 Q61.5,72.5 63,72.5 L68,72.5 Q70,72.5 70,74.5 L70,77 Q70,78.5 68,78.5 L64,78.5 Q62,78.5 61,76.5 Q60,78.5 58,78.5 L54,78.5 Q52,78.5 52,77 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<text x="73" y="77" font-size="3.2" fill="#555">óculos</text>
+
+<!-- 4 maos -->
+<text x="89" y="65" font-size="3.8" font-weight="700">4. Tire as luvas e lave as mãos</text>
+<text x="89" y="69.5" font-size="3.2">na pia, com água e sabão</text>
+<path d="M92,88 L132,88 L129,96 L95,96 Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="92" y="96" width="40" height="8" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M110,88 L110,77 Q110,74 113,74 L119,74 L119,77 L113,77 L113,88" fill="#ddd" stroke="#000" stroke-width="0.45"/>
+<path d="M102,85 Q100,80 104,79 L112,80 Q116,81 115,84 L108,86 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<path d="M124,85 Q126,80 122,79 L116,80.5 Q113,82 115.5,84.5 L119,86 Z" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<rect x="123" y="84.5" width="7" height="3.5" rx="1" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<text x="112" y="109" font-size="3.2" text-anchor="middle">água e sabão</text>
+<!-- gel riscado -->
+<path d="M148,81 L148,78 L151,78 L151,76 L156,76 L156,77 L152,77 L152,78 L153,78 L153,81 Z" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<rect x="142" y="81" width="17" height="19" rx="1.2" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="150.5" y="88.5" font-size="2.9" font-weight="700" text-anchor="middle">ÁLCOOL</text>
+<text x="150.5" y="92" font-size="2.9" font-weight="700" text-anchor="middle">EM GEL</text>
+<line x1="140" y1="74" x2="161" y2="103" stroke="#000" stroke-width="1.3"/>
+<line x1="161" y1="74" x2="140" y2="103" stroke="#000" stroke-width="1.3"/>
+<text x="150.5" y="109" font-size="3.2" text-anchor="middle">não basta</text>
+</g>
+</svg>

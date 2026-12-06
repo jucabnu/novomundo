@@ -15,7 +15,8 @@ Ordem por prioridade de vida.
 6. Energia (E1–E3): v0.3 publicada
    - E4 Baterias e pilhas: v0.1 em produção desde 2026-12-05 (pilhas, lítio, carregar com segurança, chumbo-ácido, descarte). Decisão do autor 2026-12-05 (R-INDICE, decisão 4). E1 a E3 e R1 a R3 já remetem ao "Cap. E4" (ajuste do editor 2026-12-05); pilhas comuns do rádio continuam no R2, Parte 2, e no R3, Parte 8.
 7. Comunicação (R1–R4): v0.1 em produção desde 2026-12-05 — R1 plano de comunicação da família, R2 receber alertas e notícias, R3 rádio: princípios rudimentares (ondas, antena, alcance, faixas e o que é legal), R4 falar pelo rádio e sinais sem eletricidade
-8. Depois: Química, Ferramentas, Ciência
+8. Química (Q1–Q4): v0.1 em produção desde 2026-12-05 — Q1 Produtos químicos em casa: ler, guardar e nunca misturar; Q2 Limpar e desinfetar com pouco: sabão, água sanitária e álcool; Q3 Sabão de óleo usado: transformar o óleo da fritura em sabão de limpeza, sem fogo e sem álcool; Q4 Cal, cinza e carvão: usos e cuidados. Índice e decisões: `editorial/Q-INDICE.md`; figuras: `editorial/Q-FIGURAS.md`.
+9. Depois: Ferramentas, Ciência
 
 Nota editorial: a "regra dos 3" (3 h sem abrigo, 3 dias sem água, 3 semanas sem comida) é ditado popular, não entra como número na cartilha.
 

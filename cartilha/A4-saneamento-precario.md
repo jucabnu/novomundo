@@ -272,7 +272,7 @@ Nos primeiros dias, a OMS descreve soluções rápidas, que só pedem ferramenta
 
 20. **Só fezes, urina e papel** vão para a fossa [Funasa, 2019]. **Nada de lixo** nem de água de banho, de cozinha ou de roupa [Sphere, 2018] (Partes 9 e 10). Absorventes e outro material de menstruação vão num **recipiente com tampa** dentro da casinha [Sphere, 2018] e depois para o lixo (Parte 9).
 
-21. **Depois de cada uso**, jogue **uma caneca de terra, cinza ou serragem** no furo, contra o cheiro e as moscas [OMS, 2018]. De vez em quando, umas **folhas** deixam o conteúdo mais poroso [OMS, 2018]. A Funasa cita também **cal** [Funasa, 2019]; esta cartilha não tem fonte sobre o manuseio seguro da cal e **não a ensina** (seção 15).
+21. **Depois de cada uso**, jogue **uma caneca de terra, cinza ou serragem** no furo, contra o cheiro e as moscas [OMS, 2018]. De vez em quando, umas **folhas** deixam o conteúdo mais poroso [OMS, 2018]. A Funasa cita também **cal** [Funasa, 2019]; nesta cartilha, a cal fica **fora da latrina** (**Cap. Q4, passo 24**).
 
 22. **Tampe o furo** e feche a porta.
 
@@ -478,7 +478,7 @@ A distância segura **depende do solo** [Sphere, 2018; OMS, 2018; Eawag, 2014]. 
 - **Enterrar os sacos** de fezes (passo 4) e a **distância** da área de defecação até a água.
 
 **Segurança**
-- **Tamanho seguro do furo** para criança; **manuseio da cal**. "Criança pequena nunca sozinha" e "não suba na casinha" são requisitos desta cartilha.
+- **Tamanho seguro do furo** para criança. "Criança pequena nunca sozinha" e "não suba na casinha" são requisitos desta cartilha.
 - **Resgate** de quem caiu na fossa: não achamos página federal que junte o 193 e o 192 para esse caso, nem fonte para quando ninguém atende. Não ensinamos baixar corda a quem caiu: não há fonte.
 - **Latrina suspensa:** estrutura e prevenção de queda.
 - **Fralda descartável com fezes:** destino seguro com fonte; a regra dos 30 m para a vala que a recebe é requisito nosso.
@@ -707,3 +707,7 @@ Pedido do autor: trazer o texto ao leitor para dentro do teto de 6 000 palavras 
 - **15.2 (itens mantidos, texto enxugado):** "Cavar com gente dentro" remete à Parte 3 e ao A1, 9.7 (os 1,25 m ficam na Parte 3); "Resgate" perdeu a frase que repetia o 193/192; "Tirar a laje" perdeu "Afastar as pessoas... é requisito desta cartilha", que continua marcado no aviso antes dos passos 25 a 28.
 
 **Efeito em outros registros:** a nota da v0.2 (revisão) que fala em "seção 8 (duas vezes)" para a ordem 193/192 agora vale para uma vez. O `A-INDICE.md` (tabela da seção 2 e pendência do A4) precisa ser atualizado para 5 972; não foi alterado aqui.
+
+### Decisões do autor 2026-12-06
+
+- Decisão 12 da Parte de Química (`editorial/Q-INDICE.md`): a regra da latrina continua **sem cal**. O passo 21 deixa de dizer que a cartilha "não tem fonte sobre o manuseio seguro da cal" (o Cap. Q4 agora tem as fichas) e passa a remeter ao **Cap. Q4, passo 24**; o item "manuseio da cal" saiu da seção 15.2. Contagem: 5.972 → **5.964**.

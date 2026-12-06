@@ -327,7 +327,7 @@ Passo a passo: Cap. A2, seção 9, Parte 3B. Esta parte põe a **fervura** em pr
 4. Ligue **na hora** para o **CIATox** do seu estado ou para o **Disque-Intoxicação, 0800 722 6001** (seção 10.1) e siga o que eles disserem [Anvisa, 2016; SBP, 2024].
 5. Leve a pessoa ao serviço de saúde mais próximo, **com a embalagem ou o rótulo do produto** [Anvisa, 2016; SBP, 2024].
 
-**Se o produto caiu na pele ou nos olhos:** **lave imediatamente com bastante água**, **tire a roupa molhada** com o produto e, **se a irritação continuar**, procure atendimento levando o rótulo [Anvisa, 2016; SBP, 2024].
+**Se o produto caiu na pele ou nos olhos:** **lave imediatamente com bastante água**, **tire a roupa molhada** com o produto e, **se a irritação continuar**, procure atendimento levando o rótulo [Anvisa, 2016; SBP, 2024]. Por quanto tempo lavar: **Cap. Q1, passo 35** (Cap. S2, Parte 4).
 
 **Se alguém respirou o gás** (por exemplo, de uma mistura de produtos): leve a pessoa para um **lugar arejado** e procure o serviço de saúde ou o CIATox, com o rótulo [Anvisa, 2016].
 
@@ -471,7 +471,7 @@ Desenhos originais, sem copiar figuras de nenhuma fonte.
 **Sobre o hipoclorito e a água sanitária**
 - **Dose de água sanitária de supermercado para beber:** nenhuma fonte federal lida dá essa dose. A norma da Anvisa só permite esse uso quando o rótulo o indica, com diluição e tempo do próprio rótulo [Anvisa, 2016].
 - **O tamanho da gota** varia, e as fontes brasileiras não concordam sobre quantos mililitros têm 2 gotas. Nenhuma fonte lida diz se o frasco do SUS tem bico gotejador.
-- **Primeiros socorros:** não achamos texto próprio do frasco do SUS; as regras da seção 9.5 são as do rótulo da **água sanitária** [Anvisa, 2016], que tem a mesma substância. Nenhuma fonte lida diz **por quanto tempo** lavar o olho.
+- **Primeiros socorros:** não achamos texto próprio do frasco do SUS; as regras da seção 9.5 são as do rótulo da **água sanitária** [Anvisa, 2016], que tem a mesma substância. O tempo de lavar o olho fica no Cap. Q1, passo 35.
 - **Equipamento de proteção** para mexer com cloro concentrado (como o usado em poço e caixa-d'água) não tem fonte lida.
 
 **Sobre outros riscos**
@@ -681,3 +681,8 @@ Conferi os números novos contra os dossiês `pesquisa/02-rodada2-*.md` e os de 
 - **Seção 9.6, comida da enchente:** "Detalhes no Cap. A5" virou "Detalhes no Cap. A5; geladeira parada: Cap. C1, Parte 7; horta alagada: Cap. C3, Parte 10" (remissão inversa pedida no fechamento da Parte C).
 - **Para pagar:** 9.6, "Na enchente, os canos de água costumam quebrar. Por isso a água da torneira" → "Os canos costumam quebrar na enchente: a água da torneira"; 3.1, "A OMS diz o mesmo" juntado à frase anterior ("A norma e a OMS a usam como sinal..."); 3.3, "no mundo (o JMP)" → "(JMP)" e "E mesmo" → "Mesmo"; 4.1, "com a letra F" → "com F". Nenhuma instrução ou aviso saiu.
 - **Contagem:** **5.984** (sem mudança).
+
+### Decisões do autor 2026-12-06
+
+- Decisão 10 da Parte de Química (`editorial/Q-INDICE.md`): seção 9.5 ganhou a remissão "Por quanto tempo lavar: Cap. Q1, passo 35 (Cap. S2, Parte 4)" (olho: pelo menos 20 min sem parar, decisão 2). A lacuna das Limitações ("nenhuma fonte diz por quanto tempo lavar o olho") passou a remeter ao Q1, passo 35. Contagem: 5.984 → **5.998**.
+

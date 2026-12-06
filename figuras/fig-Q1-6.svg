@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="80mm" viewBox="0 0 170 80">
+<defs>
+<marker id="fQ16-seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker>
+<g id="fQ16-ad" fill="#555" stroke="none"><circle cx="0" cy="-21" r="2.8"/><path d="M-4 -17H4L5 -6H3L2.5 0H0.6L0 -7L-0.6 0H-2.5L-3 -6H-5Z"/></g>
+</defs>
+<rect width="170" height="80" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" text-anchor="middle">
+<line x1="2" y1="66" x2="128" y2="66" stroke="#000" stroke-width="0.6"/>
+<!-- casa -->
+<path d="M4 34L29 16L54 34Z" fill="#ddd" stroke="#000" stroke-width="0.6"/>
+<rect x="8" y="34" width="42" height="32" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="13" y="40" width="11" height="9" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M18.5 40V49M13 44.5H24" stroke="#000" stroke-width="0.35" fill="none"/>
+<rect x="34" y="48" width="10" height="18" fill="#999" stroke="#000" stroke-width="0.5"/>
+<path d="M44 48L49 50V64L44 66Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="29" y="74" font-size="2.9">não volte para dentro</text>
+<!-- caminho -->
+<path d="M52 58H72" stroke="#000" stroke-width="0.5" stroke-dasharray="1.5 1.2" fill="none" marker-end="url(#fQ16-seta)"/>
+<text x="62" y="54" font-size="2.9">saia já</text>
+<!-- familia -->
+<use href="#fQ16-ad" x="82" y="66"/>
+<use href="#fQ16-ad" x="92" y="66"/>
+<use href="#fQ16-ad" x="101" y="66" transform="translate(101 66) scale(0.68) translate(-101 -66)"/>
+<g fill="#555"><rect x="107" y="57" width="10" height="4.5" rx="1.5"/><path d="M107.5 60H109V66H107.5ZM115 60H116.5V66H115Z"/><circle cx="118.5" cy="55.5" r="2.3"/><path d="M119.5 55H122.5V57H119.5Z"/></g><path d="M107.5 58L105 54" stroke="#555" stroke-width="0.8" fill="none"/>
+<text x="98" y="74" font-size="2.9">lá fora, longe da casa</text>
+<!-- vento -->
+<path d="M126 22H80" stroke="#000" stroke-width="0.6" fill="none" marker-end="url(#fQ16-seta)"/>
+<path d="M126 28H90" stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#fQ16-seta)"/>
+<text x="104" y="17" font-size="3.6" font-weight="700">vento</text>
+<text x="104" y="34" font-size="2.9">fique do lado de onde vem o vento</text>
+<!-- telefone -->
+<rect x="132" y="12" width="35" height="58" rx="3" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="134.5" y="17" width="30" height="46" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<circle cx="149.5" cy="66.5" r="1.6" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<text x="149.5" y="24" font-size="2.9">falta de ar,</text><text x="149.5" y="27.5" font-size="2.9">chiado, desmaio</text>
+<text x="149.5" y="36" font-size="7" font-weight="700">192</text>
+<line x1="137" y1="40" x2="162" y2="40" stroke="#999" stroke-width="0.35"/>
+<text x="149.5" y="46" font-size="2.9">tosse, ardor, enjoo</text>
+<text x="149.5" y="53" font-size="3.4" font-weight="700">0800 722 6001</text>
+<text x="149.5" y="58.5" font-size="2.9">diga quais produtos</text>
+</g>
+</svg>

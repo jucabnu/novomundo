@@ -285,7 +285,7 @@ Para quem já tem cisterna, caixa ou tambor recebendo chuva. **Construir** está
 
 26. **Lave** com água e um pouco de sabão e **enxágue bem** [MS, 2016].
 
-27. **Prepare a solução:** **2 colheres de sopa** de água sanitária (2 % a 2,5 %) em **1 litro de água** [MS, 2016]. A Secretaria de Saúde de São Paulo dá essa medida como **30 mL** [SES-SP, s.d.].
+27. **Prepare a solução:** **2 colheres de sopa** de água sanitária (2 % a 2,5 %) em **1 litro de água** [MS, 2016]. A Secretaria de Saúde de São Paulo dá essa medida como **30 mL** [SES-SP, s.d.]. **Não confunda** com a medida de limpar superfícies, que é outra: **Cap. Q2, Parte 3**.
 
 28. **Jogue no recipiente, tampe e sacuda**, para molhar toda a parte de dentro [MS, 2016].
 
@@ -719,3 +719,8 @@ Respostas do autor às decisões pendentes da Parte de Alimento (`editorial/C-IN
 
 - **Decisão 4 (litros por pessoa):** o número fica no Cap. C1, passo 3. No passo 19 (Parte 5), uma frase de remissão: "Quanto guardar por pessoa e por dia, e o estoque de comida: Cap. C1, Parte 1 (passo 3)". Cobre também a remissão inversa A3 → C1 (estoque e água). Nenhum número novo neste capítulo.
 - **Contagem:** **5.860** (era 5.842); abaixo do teto, nada cortado.
+
+### Decisões do autor 2026-12-06
+
+- Decisão 5 da Parte de Química (`editorial/Q-INDICE.md`): as duas medidas de colher ficam como estão (aqui, galão de água de beber [MS, 2016]; no Cap. Q2, Parte 3, superfície [Anvisa, NT 47/2020]), cada uma com uma frase "não confunda" remetendo à outra. Acrescentada ao passo 27. Contagem: 5.860 → **5.875**.
+

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="120mm" viewBox="0 0 170 120">
+<defs>
+<g id="fQ32-x"><path d="M-8,-7L8,7M8,-7L-8,7" fill="none" stroke="#000" stroke-width="0.9"/></g>
+</defs>
+<rect x="0" y="0" width="170" height="120" fill="#fff"/>
+<!-- chao lavavel -->
+<rect x="0" y="108" width="170" height="8" fill="#ddd"/>
+<path d="M0,108H170" fill="none" stroke="#000" stroke-width="0.5"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3">
+<text x="4" y="9" font-weight="bold">Quintal aberto, sem chuva e sem vento forte</text>
+<text x="4" y="14">Chão que se lava com mangueira</text>
+</g>
+<!-- pessoa: silhueta com EPI -->
+<g stroke="#000" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M43,104V71H54V104Z" fill="#999"/>
+<path d="M48.5,74V104" fill="none" stroke-width="0.4"/>
+<path d="M42,104H49V108H42ZM49.5,104H57V108H49.5Z" fill="#000"/>
+<path d="M45,42H52Q56,43 56,48V72H42V47Q42,43 45,42Z" fill="#999"/>
+<path d="M50,42L53,46V90H45V74L49,70V46Z" fill="#fff"/>
+<path d="M44,45Q41,58 43,70" fill="none" stroke="#000" stroke-width="3.6"/>
+<path d="M44,45Q41,58 43,70" fill="none" stroke="#999" stroke-width="2.6"/>
+<path d="M53,46L60,58L65,68" fill="none" stroke="#000" stroke-width="3.6"/>
+<path d="M53,46L60,58L65,68" fill="none" stroke="#999" stroke-width="2.6"/>
+<path d="M63.5,66L68,70.5L65,72.5L62,68.5Z" fill="#000"/>
+<path d="M41.6,68.5L45,69L44.6,74.5L41.4,74.2Z" fill="#000"/>
+<rect x="46.5" y="38.5" width="4" height="4" fill="#999"/>
+<circle cx="48.5" cy="34" r="5.5" fill="#999"/>
+<circle cx="42.5" cy="32.5" r="2.4" fill="#555"/>
+<path d="M44,33.3H54.6V36.4H49Q45,36.4 44,34.8Z" fill="#000"/>
+</g>
+<!-- mesa firme -->
+<g stroke="#000" stroke-width="0.5" stroke-linejoin="round">
+<rect x="64" y="71" width="40" height="3" fill="#555"/>
+<path d="M67,74H70V108H67ZM98,74H101V108H98Z" fill="#999"/>
+<rect x="72" y="75.5" width="25" height="14" fill="#fff"/>
+<path d="M75,75.5V77M94,75.5V77" fill="none" stroke-width="0.8"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" text-anchor="middle">
+<text x="84.5" y="81" font-size="3.6" font-weight="bold">192</text>
+<text x="84.5" y="84.6" font-size="2.9">Disque-Intoxicação</text>
+<text x="84.5" y="88" font-size="2.9" font-weight="bold">0800 722 6001</text>
+<text x="84" y="65" font-size="3.3">mesa firme, na</text>
+<text x="84" y="68.6" font-size="3.3">altura da cintura</text>
+<text x="84.5" y="95" font-size="3.3">telefones à vista</text>
+</g>
+<!-- torneira e mangueira aberta -->
+<g stroke="#000" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round">
+<rect x="113" y="78" width="4" height="30" fill="#ddd"/>
+<path d="M117,81H121V84" fill="none" stroke-width="1"/>
+<path d="M121,84Q123,96 116,100Q110,103 108,103" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M121,84Q123,96 116,100Q110,103 108,103" fill="none" stroke="#999" stroke-width="0.8"/>
+<path d="M104,102H108V104.5H104Z" fill="#000"/>
+<path d="M103.5,104V107.5M102,104V107M105,105V107.6" fill="none" stroke="#555" stroke-width="0.35"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3" text-anchor="middle">
+<text x="115" y="70.5">mangueira</text><text x="115" y="74.5">aberta</text>
+</g>
+<!-- rotulos do EPI -->
+<g fill="none" stroke="#555" stroke-width="0.35">
+<path d="M33,27L40.4,31M33,37H44.5M33,53H42M35,61L47,63M33,75H41.5M33,90H43.5M33,106H42"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3" text-anchor="end">
+<text x="32" y="28">cabelo preso</text>
+<text x="32" y="36">óculos de proteção</text>
+<text x="32" y="39.8">fechados dos lados</text>
+<text x="32" y="54">manga comprida</text>
+<text x="34" y="62">avental</text>
+<text x="32" y="76">luva de borracha</text>
+<text x="32" y="91">calça</text>
+<text x="32" y="107">calçado fechado</text>
+</g>
+<!-- linha tracejada e lado de fora -->
+<path d="M126,40V114" fill="none" stroke="#000" stroke-width="0.5" stroke-dasharray="2 1.5"/>
+<g stroke="#000" stroke-width="0.5" stroke-linejoin="round">
+<circle cx="138" cy="82.5" r="3.5" fill="#999"/>
+<path d="M135,87H141V97H140V108H136V97H135Z" fill="#999"/>
+<path d="M150,97H162L164,95L166,96L164,99V108H162V102H153V108H151V101L149,99Z" fill="#999"/>
+<path d="M150,97L148,95" fill="none"/>
+</g>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3" text-anchor="middle">
+<text x="148" y="66">crianças e animais</text>
+<text x="148" y="70">do lado de fora</text>
+<text x="148" y="74">da linha</text>
+</g>
+<!-- panela de aluminio riscada -->
+<rect x="129" y="18" width="38" height="32" rx="1.5" fill="#fff" stroke="#999" stroke-width="0.4"/>
+<g stroke="#000" stroke-width="0.5" stroke-linejoin="round">
+<path d="M138,24H156V32Q156,34 154,34H140Q138,34 138,32Z" fill="#ddd"/>
+<path d="M156,26H163" fill="none" stroke-width="1.2" stroke-linecap="round"/>
+</g>
+<use href="#fQ32-x" x="148" y="29"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3.3" text-anchor="middle">
+<text x="148" y="42">panela de alumínio:</text>
+<text x="148" y="46">não usar</text>
+</g>
+</svg>

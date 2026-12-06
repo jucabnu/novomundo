@@ -447,6 +447,7 @@ Os limites de cada método estão na seção 3.3 e na seção 9, Parte 0. Além 
 - **Tamanho da gota** (0,1 mL ou 0,08 mL para 2 gotas, conforme a fonte [SES-SP, s.d.; Funasa, 2019]).
 - **Volumes grandes** (tambor, caixa-d'água): as medidas em colher e copinho das fontes não concordam entre si [Funasa, 2019; SES-SP, s.d.]. A caixa-d'água está no Cap. A3.
 - **Vela com carvão ativado:** não achamos fonte técnica que diga se ela segura o cloro pingado em cima. Mais um motivo para pingar embaixo (passo 8).
+- **Carvão no filtro caseiro:** carvão de churrasco não é ativado, e nem o ativado deixa a água segura; filtro caseiro de carvão, nunca: **Cap. Q4, passo 27**.
 - **Água fria** e **água clorada depois de 24 h:** sem fonte brasileira. "Prefira ferver" e "ferva antes de beber" são escolhas nossas entre métodos com fonte.
 - **Ordem ferver → clorar → sol** e **ferver para bebês, gestantes e imunidade baixa:** escolhas mais cautelosas entre fontes que divergem (Parte 3).
 - **Conta-gotas do frasco do SUS:** o documento de compra do Ministério não descreve tampa nem gotejador [MS/DLOG, 2026], e não achamos a bula. A regra "não pingou gota a gota, ferva" é requisito nosso.
@@ -665,3 +666,7 @@ Conferi os números contra os dossiês `pesquisa/02-rodada2-*.md` e contra `02-I
 - **D1 (diarreia em enchente):** seção 8 ganhou, logo abaixo do Plano A, o item em destaque "⚠ Em enchente: se houver serviço de saúde funcionando, procure-o já com 3 ou mais evacuações líquidas em 24 horas" [MS, enchentes 2026; SES-GO, s.d.]. O Plano A do MS continua como instrução geral. Fonte: folheto federal de enchentes, "três ou mais episódios de diarreia, em um intervalo de 24 horas, procure atendimento médico" (dossiê `pesquisa/02-rodada2-enchente-agua-fumaca.md`, [MS-ENCH]), e folder SES-GO (dossiê `pesquisa/02-02b-fontes.md`, mesmo critério). Entrada [MS, enchentes 2026] acrescentada à seção 16, com a mesma chave e URL do A1. O A2 não tinha nota própria sobre o critério de 3 em 24 h; a linha "Dec. 1" da v0.2 acima ("o critério SES-GO não entra neste capítulo") fica superada. Não há outra menção a conduta de diarreia no texto (seção 3.3 só cita o *Cryptosporidium*).
 - **D6 (Fig. A2.3):** rodapé da figura `fig-A2-3.svg` "Depois, desinfete" → "Sem cloro, desinfete depois"; legenda da seção 10 ajustada igual. Renderizado e conferido (xmllint ok). Os "Depois, desinfete" dos passos 2, 5 e do quadro antes do passo 6 (decantar e coar) não mudaram: a decisão trata só do filtro.
 - **D5 (fechamento, editor de fechamento):** a nota da seção 8 "o Cap. E1, seção 9.2, usa cerca de 10 minutos" ficou errada depois que o E1 passou a 20 min [OMS]; foi trocada por remissão "O mesmo tempo vale no Cap. E1, seção 9.2", como no A5. Fecha o item 3 da lista v0.2 acima.
+
+### Decisões do autor 2026-12-06
+
+- Decisão 12 da Parte de Química (`editorial/Q-INDICE.md`): seção 15.2 ganhou um item curto sobre **carvão no filtro caseiro**, remetendo ao **Cap. Q4, passo 27** (carvão de churrasco não é ativado; nem o ativado deixa a água segura; filtro caseiro de carvão, nunca). As fontes ficam no Q4 [MSU-AC; OMS-GDWQ]. Contagem: 5.784 → **5.811**.

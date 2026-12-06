@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="115mm" viewBox="0 0 170 115">
+<defs>
+<g id="fQ14-fr" stroke="#000" stroke-width="0.5"><path d="M-6 20V4Q-6 1-3 0V-3H3V0Q6 1 6 4V20Z" fill="#fff"/><rect x="-3.6" y="-5" width="7.2" height="2.4" fill="#555"/><rect x="-4.5" y="7" width="9" height="8" fill="#ddd"/></g>
+<g id="fQ14-cad" stroke="#000" stroke-width="0.5"><path d="M-2.6 0V-3Q-2.6 -6 0 -6Q2.6 -6 2.6 -3V0" fill="none" stroke-width="0.9"/><rect x="-4" y="0" width="8" height="6.5" rx="1" fill="#555"/><circle cx="0" cy="3" r="0.9" fill="#fff" stroke="none"/></g>
+</defs>
+<rect width="170" height="115" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" text-anchor="middle">
+<line x1="4" y1="109" x2="166" y2="109" stroke="#000" stroke-width="0.6"/>
+<path d="M4 109l3 3M14 109l3 3M24 109l3 3M34 109l3 3M44 109l3 3M54 109l3 3M64 109l3 3M74 109l3 3M84 109l3 3M94 109l3 3M104 109l3 3M114 109l3 3M124 109l3 3M134 109l3 3M144 109l3 3M154 109l3 3" stroke="#999" stroke-width="0.35" fill="none"/>
+<!-- armario dos produtos -->
+<rect x="8" y="5" width="84" height="80" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="8" y="44" width="84" height="2" fill="#999" stroke="#000" stroke-width="0.4"/>
+<rect x="8" y="83" width="84" height="2" fill="#999" stroke="#000" stroke-width="0.4"/>
+<text x="50" y="10" font-size="3.6" font-weight="700">ÁCIDOS</text>
+<use href="#fQ14-fr" x="23" y="16.5"/><use href="#fQ14-fr" x="50" y="16.5"/><use href="#fQ14-fr" x="77" y="16.5"/>
+<text x="23" y="41.5" font-size="2.9">vinagre forte</text><text x="50" y="41.5" font-size="2.9">limpador de vaso</text><text x="77" y="41.5" font-size="2.9">desentupidor</text>
+<text x="50" y="50" font-size="3.6" font-weight="700">ÁGUA SANITÁRIA</text>
+<use href="#fQ14-fr" x="30" y="56.5"/>
+<text x="30" y="80.5" font-size="2.9">água sanitária</text>
+<path d="M62 68H76L74.5 79H63.5Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M64 71H67M64 74H67M64 77H67" stroke="#000" stroke-width="0.35" fill="none"/>
+<text x="69" y="62" font-size="2.9">copo de medida:</text><text x="69" y="65.5" font-size="2.9" font-weight="700">só para isso</text>
+<!-- cadeado -->
+<rect x="92" y="38" width="5" height="3" fill="#999" stroke="#000" stroke-width="0.4"/>
+<use href="#fQ14-cad" x="97" y="42"/>
+<text x="50" y="93" font-size="3.6" font-weight="700">alto e trancado com cadeado</text>
+<text x="50" y="98" font-size="2.9">um vazamento de cima não junta com o de baixo</text>
+<!-- outro armario -->
+<rect x="116" y="5" width="48" height="50" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<rect x="116" y="53" width="48" height="2" fill="#999" stroke="#000" stroke-width="0.4"/>
+<rect x="120" y="36" width="10" height="17" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<path d="M120 40H130" stroke="#000" stroke-width="0.35"/>
+<rect x="133" y="42" width="7" height="11" rx="1" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="134" y="40" width="5" height="2" fill="#999" stroke="#000" stroke-width="0.35"/>
+<path d="M144 36H153V32H158V53H144Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="147" y="44" width="8" height="7" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M151 45.5V49.5M149 47.5H153" stroke="#000" stroke-width="0.6"/>
+<text x="125" y="33" font-size="2.9">comida</text><text x="136.5" y="38" font-size="2.9">bebida</text><text x="151" y="29.5" font-size="2.9">remédio</text>
+<text x="140" y="12" font-size="3.6" font-weight="700">OUTRO ARMÁRIO</text>
+<text x="140" y="63" font-size="3.6" font-weight="700">separado dos produtos</text>
+<text x="140" y="68" font-size="2.9">comida e remédio da família</text>
+</g>
+</svg>

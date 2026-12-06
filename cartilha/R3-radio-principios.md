@@ -253,7 +253,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 
 32. **Tire as pilhas do rádio guardado.** Rádio que vai ficar muito tempo parado fica **sem pilhas**, para não vazar (requisito desta cartilha). Pilha **vazada**: não toque com a mão (requisito desta cartilha).
 
-33. **Bateria de lítio e carregador: outro capítulo.** Rádio com bateria recarregável e carregamento por placa solar ou cabo: **Parte de Energia**, no capítulo de baterias, previsto (seção 15.1).
+33. **Bateria de lítio e carregador: outro capítulo.** Rádio com bateria recarregável e carregamento por placa solar ou cabo: **Cap. E4**, Partes 3 e 4 (seção 15.1).
 
 34. **Nunca carregue no carro ou no gerador em lugar fechado.** Motor ligado solta monóxido de carbono (Cap. A1, seção 9.8). Sinais em alguém por perto: **192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha; Cap. F4 e Cap. B3, seção 8).
 
@@ -328,7 +328,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 - **Subir em telhado, escada ou torre:** as fontes de radioamador admitem subir em torre com treino e ajudante [NCVEC-TECH, T0B02, T0B03; CPSC-1978]; esta cartilha não, em tempo algum.
 - **Afastar com vara a pessoa que levou choque:** consta em fonte estrangeira [RSGB-SAFE]; esta cartilha manda **não chegar perto** e ligar **193** (Cap. S2, Parte 5).
 - **Ouvir polícia, bombeiro ou aviação:** não achamos regra clara sobre só ouvir (seção 15.2).
-- **Baterias de lítio, carregadores e placa solar:** ficaram fora da Parte de Energia (Caps. E1 a E3) e vão para o capítulo de baterias, previsto.
+- **Baterias de lítio, carregadores e placa solar:** estão no Cap. E4.
 - **Consertar rádio:** abrir o aparelho tem risco de choque [ARRL-ELEC].
 
 ### 15.2 Lacunas de fonte
@@ -442,3 +442,5 @@ Decisões da lista do `editorial/R-INDICE.md`, seção 5 (ver "DECISÕES DO AUTO
 - **11 (frase literal do art. 5º da Res. 680):** mantida.
 - **Ato 926 x Ato 3.448/2026:** lido o Ato 3.448 no portal de legislação da Anatel. Ele aprova os requisitos **operacionais** do serviço, não tem artigo de revogação e cita o Ato 926 como referência (item 2.11) e como a norma de faixas, emissões e potências (item 7.5). A página do Ato 926 no mesmo portal não traz marca de revogação. A citação [ANATEL-926] (itens 4.2, 5.1, 5.2, 6.4) fica; nova chave [ANATEL-3448-ATO] na 15.2; a entrada [ANATEL-3448] (manual da prova) deixou de dizer "não lido".
 - **Contagem:** 5.655 → **5.684**.
+
+**Ajuste do editor 2026-12-05: remissão ao E4.** Passo 33: "Cap. E4, Partes 3 e 4"; 15.1: "estão no Cap. E4". A Parte 8 (pilhas comuns do rádio) fica como está. Contagem: 5.694 → **5.678**.

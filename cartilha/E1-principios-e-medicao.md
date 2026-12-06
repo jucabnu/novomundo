@@ -18,7 +18,7 @@ Este é o capítulo de fundamentos da Parte de Energia. Ele não ensina a montar
 
 Aqui você vai entender como um ímã em movimento produz eletricidade, usar o **multímetro**, calcular **potência**, contar a **rotação**, preencher a **ficha de registro** e conhecer as **regras de segurança** e os **números de emergência** que valem para toda esta parte. Leia este capítulo antes do E2 e do E3; os dois remetem a ele pelo número da seção, assim: "(ver Cap. E1, seção 6.3)".
 
-Os geradores desta parte são de **baixa tensão**. Eles não ligam nada da tomada e não substituem a rede elétrica. Carregar bateria ou celular com um gerador manual **não** é tratado nesta parte; o assunto fica para o capítulo de baterias, previsto. Como poupar a carga do celular e do rádio na crise: Cap. R1, Parte 7, e Cap. R2, Parte 2.
+Os geradores desta parte são de **baixa tensão**. Eles não ligam nada da tomada e não substituem a rede elétrica. Carregar bateria ou celular com um gerador manual **não** é ensinado nesta cartilha: Cap. E4, seção 8.1. Como poupar a carga do celular e do rádio na crise: Cap. R1, Parte 7, e Cap. R2, Parte 2.
 
 ---
 
@@ -438,7 +438,7 @@ O CIATox é o **Centro de Informação e Assistência Toxicológica**. Anote ant
 
 - **Ninguém construiu nem testou** os geradores desta parte, e o texto não teve revisão técnica. Os seus resultados podem ser diferentes dos números das fontes. Anote-os na ficha (seção 8).
 - **Não há número de potência elétrica** para nenhum dos dois geradores. Nenhuma fonte que lemos mediu isso (seção 7).
-- **Gerador manual não guarda energia.** A carga só funciona enquanto você gira. Guardar energia em bateria fica para o capítulo de baterias, previsto.
+- **Gerador manual não guarda energia.** A carga só funciona enquanto você gira. Ligar gerador em bateria não é ensinado: Cap. E4, seção 8.1.
 
 **Da medição:**
 
@@ -611,3 +611,5 @@ Parte de Comunicação (`editorial/R-INDICE.md`, decisão 4 e remissões inversa
 
 - **Seção 1 e 15:** "capítulo de baterias" virou "capítulo de baterias, previsto" (registrado como E4 no `PLANO-PARTES.md`); a seção 1 remete ao Cap. R1, Parte 7, e ao Cap. R2, Parte 2, para poupar a carga do celular e do rádio.
 - **Contagem:** 5.311 → **5.333**.
+
+**Ajuste do editor 2026-12-05: remissão ao E4.** Seções 1 e 15: "capítulo de baterias, previsto" virou "Cap. E4, seção 8.1" (o E4 proíbe ligar gerador caseiro em bateria). Contagem: 5.333 → **5.328**.

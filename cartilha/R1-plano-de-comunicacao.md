@@ -34,7 +34,7 @@ No desastre, a família pode **não estar junta**: um no trabalho, outro na esco
 
 O plano serve para enchente, deslizamento, vendaval, falta longa de energia ou qualquer crise em que a família se separe. Ele **não depende de internet**: a parte mais importante fica escrita em papel.
 
-O que este capítulo **não** faz: ensinar rádio (Caps. R2 a R4), rota de fuga e preparo da casa (Cap. B1), carregar bateria com gerador ou painel solar (capítulo de baterias da Parte de Energia, previsto) e primeiros socorros (Caps. S1 e S2).
+O que este capítulo **não** faz: ensinar rádio (Caps. R2 a R4), rota de fuga e preparo da casa (Cap. B1), carregar bateria com gerador ou painel solar (Cap. E4, Parte 4) e primeiros socorros (Caps. S1 e S2).
 
 ---
 
@@ -54,7 +54,7 @@ Sem rede, o celular não liga. Sem bateria, ele não serve nem como agenda. O pl
 
 ### 3.4 Monóxido: o perigo de carregar com o motor ligado
 
-O motor do carro e o gerador soltam **monóxido de carbono**, um gás sem cheiro que mata. O CDC manda **nunca** ligar carro dentro de garagem colada à casa, **nem com a porta aberta** [CDC-CO]. Quem liga o carro na garagem "só para carregar o celular" corre esse risco (Parte 7).
+O motor do carro e o gerador soltam **monóxido de carbono**, um gás sem cheiro que mata. O CDC manda **nunca** ligar carro dentro de garagem colada à casa, **nem com a porta aberta** [CDC-CO] (Parte 7).
 
 ### 3.5 Palavras deste capítulo
 
@@ -112,7 +112,7 @@ Não há fonte que classifique a dificuldade. O que cada parte exige:
 | Agenda do celular | **Cartão de contatos no papel** | O celular pode ficar sem bateria (requisito desta cartilha) |
 | Alerta por SMS 40199 | WhatsApp (61) 2034-4611, Telegram "Defesa Civil Alertas", TV por assinatura | Todos gratuitos [GOVBR-ALERTA] |
 | Celular para avisar os vizinhos | Apito, sino, carro de som, sirene, porta em porta | O sinal do celular pode sumir [MMA-DESL; MMA-INUND] |
-| Tomada para carregar | Carregador portátil carregado antes | [FEMA-TECH]; outras formas, no capítulo de baterias, previsto |
+| Tomada para carregar | Carregador portátil carregado antes | [FEMA-TECH]; outras formas: Cap. E4, Parte 4 |
 | Carro ligado para carregar | Só com o carro **ao ar livre** | Nunca em garagem, nem de porta aberta [CDC-CO] (Parte 7) |
 
 ---
@@ -123,7 +123,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 
 - **Emergência se resolve ligando**, não por mensagem: **190** (polícia), **192** (SAMU), **193** (bombeiros), **199** (Defesa Civil) [ANATEL-SUP]. A mensagem de texto é para a família e os vizinhos [ANATEL-RGST].
 - **Diga o endereço** com rua, número, bairro, cidade e um ponto de referência, mesmo que o celular mostre onde você está [ESDEC-RJ]. A operadora só informa a localização "respeitadas as limitações tecnológicas" [ANATEL-RGST] (requisito desta cartilha: não conte com isso).
-- **Nunca ligue o carro** dentro de garagem ou de qualquer lugar fechado, **nem com a porta aberta**, para carregar o celular ou se aquecer [CDC-CO] (requisito desta cartilha estender a qualquer lugar fechado). Gerador, só ao ar livre e longe de janelas (Cap. A1, seção 9.8; Cap. F4).
+- **Nunca ligue o carro** dentro de garagem ou de qualquer lugar fechado, **nem com a porta aberta**, para carregar o celular ou se aquecer [CDC-CO] (requisito desta cartilha estender a qualquer lugar fechado). Ninguém fica dentro dele ligado (passo 27). Gerador, só ao ar livre e longe de janelas (Cap. A1, seção 9.8; Cap. F4).
 - **Ninguém sobe** em telhado, laje, muro, escada, árvore ou poste para "pegar sinal" (requisito desta cartilha; mesma regra do Cap. B1, seção 8). Se não há sinal, siga o plano no papel.
 - **Ninguém volta** para dentro da área de risco para procurar parente ou buscar o celular. Indique o lugar aos bombeiros (Cap. B1, seção 8).
 - **Não saia procurando a família** pelas ruas alagadas ou com risco de deslizamento: vá ao ponto de encontro combinado (requisito desta cartilha).
@@ -132,7 +132,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 
 ### Quando PARAR
 
-- Você está carregando o celular no carro e alguém sente **dor de cabeça, tontura, enjoo, fraqueza ou sonolência estranha**: pode ser monóxido: **192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha; Cap. F4, seção 8; Cap. B3, seção 8; Cap. A1, seção 9.8).
+- Você está carregando o celular no carro e alguém sente **dor de cabeça, tontura, enjoo, fraqueza ou sonolência estranha**: pode ser monóxido: **192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha; Cap. F4, seção 8).
 - Você saiu para procurar alguém e o caminho tem **água correndo**, lama descendo ou fio caído: **pare e volte** (Cap. B1, passo 26) e mande notícia ao contato fora da cidade.
 - A ligação não completa depois de algumas tentativas: **pare de insistir**, mande **mensagem curta** e poupe a bateria [FEMA-TECH] (requisito desta cartilha: não fique ligando sem parar).
 
@@ -245,11 +245,11 @@ As ligações para os **serviços públicos de emergência** são **gratuitas**,
 
 25. **Modo avião, só por períodos.** A FEMA também cita o **modo avião** [FEMA-TECH]. Mas o alerta da Defesa Civil chega **pela rede** do celular [ANATEL-DCA; GOVBR-ALERTA]; com o modo avião ligado, conte que ele **não chega**, nem mensagem ou ligação (dedução desta cartilha, seção 15.2). Requisito desta cartilha: use o modo avião **só por períodos**, desligue-o de tempos em tempos para receber mensagens e alertas e **não o use em dia de alerta ou de chuva forte**.
 
-26. **Tenha energia de reserva.** Um **carregador portátil** carregado em casa e outro no carro, se houver carro [FEMA-TECH]. Como carregar baterias com gerador manual ou painel solar fica para o **capítulo de baterias da Parte de Energia**, previsto (os Caps. E1 a E3 não tratam disso).
+26. **Tenha energia de reserva.** Um **carregador portátil** carregado em casa e outro no carro, se houver carro [FEMA-TECH]. Carregar sem luz (placa solar, carro) e por que não usar gerador manual: **Cap. E4, Parte 4**.
 
 > **⚠ Antes do passo 27.** O motor do carro solta **monóxido de carbono**, gás sem cheiro que mata. **Nunca** ligue o carro dentro de garagem, **nem com a porta aberta** [CDC-CO], nem em qualquer outro lugar fechado (requisito desta cartilha). Suspeita de monóxido: **192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha). Ver **Cap. F4, seção 8**, e **Cap. B3, seção 8**.
 
-27. **Carregar no carro, só com o carro ao ar livre.** Se for preciso usar o carro para carregar o celular, ele fica **ao ar livre**, longe de portas e janelas da casa (requisito desta cartilha). Ninguém dorme dentro do carro ligado (requisito desta cartilha).
+27. **Carregar no carro, só com o carro ao ar livre**, longe de portas e janelas da casa. **Ninguém fica dentro dele** parado e ligado, nem para esperar nem para dormir: até um pequeno vazamento no escapamento junta monóxido dentro do carro [CDC-CO] (requisitos desta cartilha; Cap. E4, passo 20).
 
     > **Nota.** O CDC aceita ligar o carro em garagem **separada** da casa, com a porta aberta [CDC-CO]. Esta cartilha não aceita: **só ao ar livre**.
 
@@ -300,7 +300,7 @@ As ligações para os **serviços públicos de emergência** são **gratuitas**,
 - [ ] O **CEP** foi cadastrado no 40199 e chegou a resposta (passo 13) [GOVBR-ALERTA].
 - [ ] O número da Defesa Civil foi **conferido na prefeitura** (passo 15) [SGB-MASSA].
 - [ ] O carregador portátil está **carregado** (passos 22 e 26) [FEMA-TECH].
-- [ ] Ninguém da casa liga o carro em **garagem ou lugar fechado** (passo 27) [CDC-CO].
+- [ ] Ninguém da casa liga o carro em **garagem ou lugar fechado**, nem fica dentro dele ligado (passo 27) [CDC-CO].
 - [ ] Cada família da rua tem uma **dupla de vizinho** (passo 29) [ESDEC-RJ].
 - [ ] O plano foi **revisto** no último ano (passo 37) [MMA-DESL].
 
@@ -327,7 +327,7 @@ As ligações para os **serviços públicos de emergência** são **gratuitas**,
 
 - **Uma vez por ano, no mínimo:** revisar o plano, trocar os cartões e conferir os números [MMA-DESL]; mandar mensagem de teste ao contato fora da cidade (requisito desta cartilha).
 - **Quando mudar algo:** telefone, escola, trabalho, endereço ou contato fora da cidade, refaça os cartões na hora (requisito desta cartilha).
-- **Carregador portátil:** mantenha carregado [FEMA-TECH]. Como guardar baterias fica para o capítulo de baterias, previsto.
+- **Carregador portátil:** mantenha carregado [FEMA-TECH]. Como guardar baterias: Cap. E4, Parte 2.
 - **Contatos no celular:** mantenha atualizados [FEMA-TECH], mas a cópia que vale é a do papel.
 - **Cartões:** em saquinho fechado, longe de umidade; se molhou ou apagou, refaça (requisito desta cartilha).
 
@@ -349,7 +349,7 @@ As ligações para os **serviços públicos de emergência** são **gratuitas**,
 - **Transmitir por rádio** neste capítulo: rádio é assunto dos **Caps. R2 a R4**, e transmitir exige faixa de uso livre ou licença.
 - **Subir em lugar alto para pegar sinal:** ninguém sobe em telhado, laje, muro, escada, árvore ou poste (seção 8).
 - **Ligar carro ou gerador em lugar fechado**, nem de porta aberta, mesmo em garagem separada da casa, que o CDC aceita [CDC-CO] (passo 27).
-- **Carregar celular com gerador manual ou painel solar:** os Caps. E1 a E3 não tratam disso, e não lemos fonte; fica para o capítulo de baterias, previsto.
+- **Carregar celular com gerador manual ou painel solar:** este capítulo não trata disso; ver Cap. E4, passos 19 e 21.
 - **Mandar mensagem para o 190, 192 ou 193:** a regra da Anatel não garante [ANATEL-RGST].
 
 ### 15.2 Lacunas de fonte
@@ -462,3 +462,16 @@ Decisões da lista do `editorial/R-INDICE.md`, seção 5 (ver "DECISÕES DO AUTO
 - **7 (Disque-Intoxicação):** 0800 722 6001 no cartão (passo 11). Fonte relida em 2026-12-05: a página da SBP traz o número; nova chave [SBP-INTOX], a mesma do C4. A cartilha do MS usada pelo S2 [MS, queimaduras 2012] foi relida e **não** traz o número (pendência para o S2). Saiu a lacuna correspondente da 15.2.
 - **8 (em bloco):** "mensagem passa melhor" [FEMA-TECH] e modo avião como dedução, aceitos como estão. **199:** lido o Ato Anatel 43.151/2004 (reprodução LegisWeb; DOU não conferido): o Anexo põe o 199 (Defesa Civil) entre os "Serviços Públicos de Emergência", com 190, 192 e 193. Seção 8 e 15.2 ajustadas, nova chave [ANATEL-43151]; "ligue assim mesmo" continua. Não conferido se o Anexo foi atualizado depois de 2004.
 - **Contagem:** 5.379 → **5.347** (`contar_palavras.py`).
+
+**Ajuste do editor 2026-12-05: remissão ao E4.** "Capítulo de baterias, previsto" virou: seção 2 e tabela da seção 7, "Cap. E4, Parte 4"; passo 26, "Cap. E4, Parte 4" (placa solar, carro, por que não gerador manual); seção 13, "Cap. E4, Parte 2"; 15.1, "Cap. E4, passos 19 e 21". Contagem: 5.347 → **5.321**. Pendente (revisão do E4): levar ao passo 27 o "ninguém fica dentro do carro parado e ligado" do E4, passo 20.
+
+### Decisões do autor 2026-12-05 (Cap. E4)
+
+Decisão 3 da lista do Cap. E4 (`editorial/E-INDICE.md`, "Cap. E4", "DECISÕES DO AUTOR (2026-12-05)"): alinhar ao E4, passo 20.
+
+- **Passo 27:** "ninguém dorme dentro do carro ligado" virou "**ninguém fica dentro dele** parado e ligado, nem para esperar nem para dormir", com o motivo do CDC (um pequeno vazamento no escapamento junta monóxido dentro do carro) e remissão ao Cap. E4, passo 20. Título e primeira frase do passo fundidos (repetiam "ao ar livre").
+- **Seção 8** (resumo) e **seção 11** (lista de conferência): a mesma regra, curta, com remissão ao passo 27.
+- **Fonte:** a chave do E4 é a mesma [CDC-CO], já presente na seção 16 com o mesmo endereço; página relida em 2026-12-05 (título "Carbon Monoxide (CO) Poisoning Basics", revisada em 26 out. 2026; a frase do vazamento no escapamento está nela). Nenhuma chave nova.
+- **Cortes:** seção 3.4 perdeu a frase "Quem liga o carro na garagem..." (repetia o resto da seção, que remete à Parte 7); "Quando PARAR" ficou com uma remissão ao F4 em vez de três (B3 e A1 seguem no aviso antes do passo 27 e em "Antes de começar").
+- **Figura:** a descrição da Fig. R1.5 (seção 10) não põe ninguém dentro do carro; nada mudado.
+- **Contagem:** 5.321 → **5.316** (`contar_palavras.py`).

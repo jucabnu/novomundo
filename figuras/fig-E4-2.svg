@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="116mm" viewBox="0 0 170 116">
+<defs>
+<g id="fE42-pote"><rect x="0" y="3.5" width="16" height="18" rx="2" fill="#fff" stroke="#000" stroke-width="0.5"/><rect x="-1" y="0" width="18" height="4" rx="0.8" fill="#555" stroke="#000" stroke-width="0.4"/><rect x="1" y="8.5" width="14" height="6" fill="#fff" stroke="#000" stroke-width="0.35"/></g>
+<g id="fE42-cel"><rect x="0" y="0" width="4" height="10" rx="0.5" fill="#fff" stroke="#000" stroke-width="0.4"/><rect x="1.2" y="-1" width="1.6" height="1" fill="#fff" stroke="#000" stroke-width="0.4"/></g>
+<g id="fE42-x" stroke="#000" stroke-width="1.4" stroke-linecap="round" fill="none"><path d="M0 0L36 32M36 0L0 32"/></g>
+</defs>
+<rect x="0" y="0" width="170" height="116" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000" font-size="3" text-anchor="middle">
+<!-- (a) -->
+<rect x="1" y="1" width="168" height="64" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="4" y="8" text-anchor="start" font-size="3.6" font-weight="bold">(a) Certo: prateleira alta, à sombra</text>
+<rect x="3" y="44" width="164" height="2" fill="#999" stroke="#000" stroke-width="0.4"/>
+<path d="M18 46V50L26 46ZM144 46V50L152 46Z" fill="#999" stroke="#000" stroke-width="0.4"/>
+<use href="#fE42-pote" x="6" y="22.5"/>
+<use href="#fE42-pote" x="26" y="22.5"/>
+<text x="14" y="35.5" font-size="2.9" font-weight="bold">NOVAS</text>
+<text x="34" y="35.5" font-size="2.9" font-weight="bold">USADAS</text>
+<rect x="50" y="23" width="18" height="21" rx="1" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<circle cx="59" cy="25.5" r="1" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<rect x="52" y="29" width="14" height="13.5" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<use href="#fE42-cel" x="54" y="31.5"/><use href="#fE42-cel" x="60" y="31.5"/>
+<rect x="85" y="28" width="6" height="16" rx="0.8" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="84.3" y="25" width="7.4" height="4.5" fill="#555" stroke="#000" stroke-width="0.4"/>
+<text x="93.5" y="27" text-anchor="start" font-size="2.9">fita</text>
+<rect x="114" y="16" width="11" height="28" rx="2" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="115.5" y="26" width="8" height="15" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M117.5 28.5v10M121.5 28.5v10" stroke="#ddd" stroke-width="1.2" fill="none"/>
+<rect x="127" y="31" width="7" height="13" rx="0.8" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<rect x="146" y="36" width="16" height="8" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<circle cx="149" cy="40" r="0.6" fill="#555"/><circle cx="151" cy="40" r="0.6" fill="#555"/>
+<text x="24" y="53">potes tampados</text>
+<text x="59" y="53">pilhas novas</text><text x="59" y="57">na embalagem</text>
+<text x="88" y="53">recarregável no aparelho</text><text x="88" y="57">parado: fita no +</text>
+<text x="121" y="53">aparelho guardado:</text><text x="121" y="57">compartimento vazio</text>
+<text x="154" y="53">carregador portátil</text><text x="154" y="57">longe de papel</text><text x="154" y="61">e de pano</text>
+<g transform="translate(0 -6)">
+<rect x="1" y="74" width="168" height="47" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="4" y="81" text-anchor="start" font-size="3.6" font-weight="bold">(b) Errado</text>
+<path d="M8 86H40V107Q24 117 8 107Z" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M8 90Q24 95 40 90" fill="none" stroke="#555" stroke-width="0.4"/>
+<use href="#fE42-cel" transform="translate(14 95) rotate(-70)"/>
+<use href="#fE42-cel" transform="translate(16 103) rotate(-100)"/>
+<circle cx="31" cy="98" r="3.5" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<circle cx="34" cy="105" r="3" fill="#ddd" stroke="#000" stroke-width="0.4"/>
+<circle cx="13" cy="106" r="1.8" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<path d="M14.8 106H25M22 106v2M24 106v1.6" fill="none" stroke="#000" stroke-width="0.4"/>
+<use href="#fE42-x" x="6" y="84"/>
+<text x="46" y="94" text-anchor="start">pilhas soltas no bolso</text>
+<text x="46" y="98.5" text-anchor="start">junto com moedas</text>
+<text x="46" y="103" text-anchor="start">e chaves</text>
+<circle cx="96" cy="88" r="3" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M96 82.5v1.5M96 92v1.5M90.5 88h1.5M100 88h1.5M92.1 84.1l1.1 1.1M98.8 90.8l1.1 1.1M92.1 91.9l1.1-1.1M98.8 85.2l1.1-1.1" stroke="#000" stroke-width="0.4" fill="none"/>
+<path d="M104 104L116 84" stroke="#555" stroke-width="0.6" fill="none"/>
+<path d="M104 104H130V114H101Q101 107 104 104Z" fill="#ddd" stroke="#000" stroke-width="0.5"/>
+<rect x="110" y="100.5" width="14" height="3.5" rx="0.8" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<use href="#fE42-x" x="93" y="84"/>
+<text x="135" y="94" text-anchor="start">carregador portátil</text>
+<text x="135" y="98.5" text-anchor="start">no painel do carro</text>
+<text x="135" y="103" text-anchor="start">ao sol</text>
+</g></g>
+</svg>

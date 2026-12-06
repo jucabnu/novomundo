@@ -322,9 +322,9 @@ Em toda crise chega **informação demais**, e parte dela é falsa ou enganosa: 
 - **Transmitir.** Este capítulo é só de escuta. Transmitir exige faixa livre ou licença e fica para o Cap. R3.
 - **Escutar outros serviços** (polícia, bombeiros, aviação, rádios de empresa, conversas de radioamador). A lei lida garante a recepção livre da **radiodifusão** [LEI-4117]; sobre só ouvir os outros serviços não achamos regra clara, e por isso não ensinamos (requisito desta cartilha). **Divulgar** conversa de rádio dirigida a outros é crime [CP-151, § 1º, II].
 - **Antena externa, fio esticado, subir para pegar sinal.** Risco de queda, de raio e de rede elétrica, sem ganho garantido.
-- **Carregar rádio ou celular com gerador, carro, painel solar ou geradores caseiros.** Os geradores dos Caps. E2 e E3 não carregam nada; baterias e carga solar ficam para o capítulo de baterias, previsto.
+- **Carregar rádio ou celular com gerador, carro, painel solar ou geradores caseiros.** Os geradores dos Caps. E2 e E3 não carregam nada; baterias e carga solar: Cap. E4, Parte 4.
 - **Medir pilha com multímetro.** O fabricante dá o método, mas ele exige uma carga de teste; não entra aqui.
-- **Pilha recarregável e carregador.** Fica para o capítulo de baterias, previsto.
+- **Pilha recarregável e carregador.** Ver Cap. E4, passos 8 e 15.
 - **Tabela de cores de alerta.** A norma federal não usa cores; cada estado pode ter a sua (passo 6).
 
 ### 15.2 Lacunas de fonte
@@ -435,3 +435,5 @@ Decisões da lista do `editorial/R-INDICE.md`, seção 5 (ver "DECISÕES DO AUTO
 - **5 (Portaria MIDR 2.458/2026):** tentativa de leitura no DOU em 2026-12-05: in.gov.br devolveu página de bloqueio anti-robô e pdf.in.gov.br não resolveu. Ficam as fontes secundárias (reprodução integral em lex.com.br, reportagens); a 15.2 diz isso. Nenhuma divergência a corrigir na Parte 4. O B1, passo 20, passou a usar os mesmos cinco níveis com a mesma chave [MIDR-2458].
 - **9 (EBC) e 10 (rádio do carro):** mantidos como estão.
 - **Contagem:** 5.151 → **5.174**.
+
+**Ajuste do editor 2026-12-05: remissão ao E4.** Seção 15.1: carga solar e baterias, "Cap. E4, Parte 4"; pilha recarregável e carregador, "Cap. E4, passos 8 e 15". Contagem: 5.174 → **5.171**.

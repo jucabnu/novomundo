@@ -43,7 +43,7 @@ CONTATO = "@JHVSys"
 import os
 # INTERNA=1 inclui partes ainda sem revisão profissional (Saúde) e marca o PDF como rascunho interno.
 INTERNA = os.environ.get("INTERNA") == "1"
-VERSAO = "v0.6-interna" if INTERNA else "v0.6"
+VERSAO = "v0.7-interna" if INTERNA else "v0.7"
 DATA = "5 de dezembro de 2026"
 APRESENTACAO = RASC / "00-apresentacao.md"
 SAIDA = OUT / ("interno" if INTERNA else "") / f"O-Novo-Mundo_Cartilha_{VERSAO}.pdf"
@@ -93,11 +93,12 @@ PARTES = [
              ("C4", RASC / "C4-alimentacao-em-crise.md"),
          ]),
     dict(cod="E", nome="Energia e eletricidade",
-         resumo="Entender como o movimento vira eletricidade, medir com segurança e montar dois geradores manuais de baixa tensão.",
+         resumo="Entender como o movimento vira eletricidade, medir com segurança, montar dois geradores manuais de baixa tensão e guardar, carregar e descartar pilhas e baterias sem risco.",
          capitulos=[
              ("E1", RASC / "E1-principios-e-medicao.md"),
              ("E2", RASC / "E2-gerador-de-bancada.md"),
              ("E3", RASC / "E3-gerador-motor-de-passo.md"),
+             ("E4", RASC / "E4-baterias-e-pilhas.md"),
          ]),
     dict(cod="R", nome="Comunicação e rádio",
          resumo="Combinar antes como a família se encontra e se avisa, receber alertas quando a rede cai, entender o rádio e o que é legal transmitir, falar pelo rádio e sinalizar sem eletricidade.",

@@ -34,7 +34,7 @@ O que dá para fazer com este gerador:
 - **sentir no braço** que a eletricidade custa esforço: o eixo fica mais pesado quando o circuito puxa corrente (ver Cap. E1, seção 3.3);
 - **comparar**, com números anotados, como a tensão muda quando você gira mais rápido ou mais devagar.
 
-O que **não** dá para fazer: ligar qualquer aparelho de tomada, carregar celular ou recarregar pilhas e baterias. A recarga de baterias será tratada no capítulo de baterias, previsto, não aqui.
+O que **não** dá para fazer: ligar qualquer aparelho de tomada, carregar celular ou recarregar pilhas e baterias. Recarga de baterias: Cap. E4, Partes 3 e 4; ligar este gerador nelas é proibido (Cap. E4, seção 8.1).
 
 ---
 
@@ -370,7 +370,7 @@ Nada foi testado pela equipe. Onde a fonte não dá a causa, a tabela só diz o 
 
 - **Motor DC comum com engrenagens** (projeto da Wentworth, seção 3.4). Engrenagens precisam de proteção que impeça o contato, nunca retirada durante o uso [OSHA, 2002]. **Esta cartilha não ensina a montar engrenagens.**
 - **Juntar as duas bobinas numa saída só.** Não documentado (seção 15). Mantenha as pontes separadas.
-- **Carregar bateria, celular ou pilha.** Fica para o capítulo de baterias, previsto. Nunca ligue bateria, celular ou pilha direto neste gerador.
+- **Carregar bateria, celular ou pilha.** Ver Cap. E4, seção 8.1. Nunca ligue bateria, celular ou pilha direto neste gerador.
 
 ---
 
@@ -546,3 +546,5 @@ Parte de Comunicação (`editorial/R-INDICE.md`, decisão 4):
 
 - Seções 2 e 15: "capítulo de baterias" virou "capítulo de baterias, previsto" (E4 no `PLANO-PARTES.md`).
 - **Contagem:** 5.199 → **5.201**.
+
+**Ajuste do editor 2026-12-05: remissão ao E4.** Seção 2: recarga de baterias no "Cap. E4, Partes 3 e 4", e ligar este gerador nelas é proibido (Cap. E4, seção 8.1); seção 15: "Ver Cap. E4, seção 8.1". Contagem: 5.201 → **5.205**.

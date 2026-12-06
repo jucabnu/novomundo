@@ -120,3 +120,82 @@ Nenhum apontamento crítico ou alto foi rejeitado.
 - Quais aparelhos têm motor de passo e onde ele fica. Motores de 5 e 8 fios. Junção das duas pontes. Capacitor. Conferência da ponte com multímetro.
 - Riscos da fonte de alimentação, da lâmpada e do vidro do scanner e da tinta dos cartuchos.
 - Idade mínima.
+
+## Cap. E4 (v0.1, 2026-12-05)
+
+### Sumário
+
+`cartilha/E4-baterias-e-pilhas.md`. Selo **Documentado** (nada testado). 16 seções do padrão. Passos 1–40 em nove Partes: 1 conhecer (cinco tipos, rótulo); 2 guardar; 3 carregar com energia; 4 carregar quando falta luz (carregador portátil, placa solar pronta, carro só ao ar livre, gerador caseiro não); 5 sinais de perigo do lítio (sem fumaça × com fumaça); 6 pilha vazada; 7 bateria de botão e criança; 8 chumbo-ácido (carro, moto, nobreak); 9 descartar. Figuras E4.1 a E4.6 (`editorial/E-FIGURAS.md`). 23 chaves de fonte, todas na seção 16; [NFPA-LI] e [CBMRS-IT1] ficaram fora (não lidas).
+
+### Contagem (`python3 ferramentas/contar_palavras.py`, 2026-12-05)
+
+| Capítulo | Texto do leitor até "Limitações" | Teto |
+|---|---|---|
+| E4 | **5.959** (primeira gravação 7.235; 5.888 após o enxugamento; 5.903 após a revisão de coerência; 5.959 após a de fatos e segurança) | 6.000 |
+
+Margem de 41 palavras: qualquer acréscimo ao texto do leitor exige corte equivalente. Remissões nos outros capítulos (ajuste do editor 2026-12-05): E1 5.333 → 5.328; E2 4.622 → 4.621; E3 5.201 → 5.205; R1 5.347 → 5.321; R2 5.174 → 5.171; R3 5.694 → 5.678. Nenhum passou de 6.000.
+
+### Números-chave, com fonte e divergência
+
+| Número | Onde | Fonte | Divergência / nota |
+|---|---|---|---|
+| Alcalina ≈ 1,5 V; recarregável ≈ 1,2 V | passo 1; 14 | [EN-ALK-HB]; [EN-NIMH-HB] | — |
+| Alcalina perde ≈ 3% da carga por ano a 20 °C | seção 2 | [EN-ALK-HB] | — |
+| Recarregável parada perde 20% a 50% em seis meses | seção 5 | [EN-NIMH-FAQ] | — |
+| Guarda: alcalina −40 °C a 50 °C; recarregável 0 °C a 30 °C | passo 5, nota | [EN-ALK-HB]; [EN-NIMH-HB] | Energizer dá faixa mais larga para NiMH; ficou a mais estreita |
+| Carga de lítio só entre 0 °C e 40 °C | passo 13 | [USFA-BAT] | Única faixa usada para carga |
+| Bateria de botão: complicação grave se não retirada em até 2 h, mesmo sem sintoma | 3.5; passo 30 | [SBP-CE] | Mel na ida ao hospital (SBP, NCPC): só em nota, sem dose; "não dar nada" |
+| Chumbo-ácido: 30% a 35% do produto é ácido sulfúrico; não expor a mais de 60 °C | 3.4; passo 32 | [INTELBRAS-FISPQ] | Ficha de bateria estacionária; falta uma automotiva brasileira |
+| Hidrogênio acima de 3,8% no ar pode explodir | 3.4 | [MOURA-VRLA] | Só como fato; 1% e 3,8% como regra foram cortados |
+| Chumbo-ácido dura 3 a 5 anos; recarregável 2 a 5 anos | 13 | [SINIR-LR]; [EN-NIMH-HB] | — |
+| Carro: só ao ar livre | passo 20 | [CDC-CO] + requisito | CDC aceita garagem separada com porta aberta; cartilha não (nota) |
+| Carregar só com alguém acordado, todo lítio | passo 12 | [CPSC-MICRO; LFB-CARGA; CBMPR-CARREG] + requisito | LFB: "nunca" para patinete/bicicleta, "melhor não" para celular (nota) |
+| Ácido engolido: nada pela boca | passo 36 | [INTELBRAS-FISPQ] + requisito | FISPQ proíbe só para quem está desmaiado |
+| Lavar a pele | passo 27 | [EN-ALK-SDS]; Cap. S2 | Energizer 15 min × S2 30 min: remissão ao S2, sem número no E4 |
+| Descarte da recarregável | passo 40, nota | [EN-NIMH-HB] | Fabricante manda descarregar antes; cartilha não (risco de curto) |
+| Polo corroído | 8.2 | [MOURA-VRLA] | Moura ensina palha de aço; cartilha não ensina |
+| Base legal | 8.1; Parte 9 | CONAMA 401, arts. 4º, 9º, 10, 14, 19, 22; PNRS, arts. 33 e 47 | Vigência da CONAMA 401 não conferida na base do CONAMA |
+
+### Cortes (sem fonte ou por regra da cartilha)
+
+Tensão da célula de lítio e da bateria de carro; Wh do rótulo; 70 °C e 130 °C da Anatel (ensaio, não uso); 1% e 3,8% de hidrogênio como regra; 6 e 3 meses de guarda do nobreak; −6 °C de congelamento; 0800 da Green Eletron e telefones dos EUA; dose de mel e sucralfato; neutralizar ácido (vinagre, limão); "ácido na água"; respiração artificial da FISPQ; palha de aço nos polos; "descarregar antes de descartar"; resistor de 10 Ω para medir pilha; NR-10; números do CBMERJ. Partida auxiliar ("chupeta"), inversor em bateria de carro, apagar fogo de lítio (extintor ou água) e células 18650: só em 8.1 ou 15.1, como proibição ou limite.
+
+### Conferências do editor de fechamento
+
+- Busca por "manual", "fascículo", "18650", "extintor", "mel" e "chupeta" no E4: "manual" só em título de obra de terceiros (seção 16); "18650" só em 8.1 e 15.1 (proibição); "extintor" só na nota do passo 24 e na legenda da Fig. E4.4 (não usar); "mel" só no Registro editorial (no texto, nota sem dose nem nome); "chupeta" só em 15.1 (limite). Nenhum "fascículo".
+- Remissões "capítulo de baterias, previsto" trocadas por "Cap. E4" com Parte ou passo em E1, E2, E3, R1, R2 e R3 (decisão 5 do redator, executada). O R4 não tem remissão no texto do leitor (só no Registro, histórica): nada a mudar. Os Registros antigos de cada capítulo ficaram como histórico.
+- `PLANO-PARTES.md`: E4 marcado "v0.1 em produção desde 2026-12-05".
+
+### DECISÕES PENDENTES DO AUTOR
+
+Resolvidas antes: decisão 3 do redator (frase única do monóxido, sem "Desligue o motor."), já decidida no R1; decisão 5 (remissões), executada nesta passada.
+
+1. **[MAIOR IMPACTO] Bateria de carro vazando (passo 35):** caixa sem tampa é requisito desta cartilha entre a FISPQ (saco com areia seca) e a Moura (recipiente fechado proibido). Recomendação: manter e buscar ficha brasileira de bateria automotiva antes de publicar.
+2. **[MAIOR IMPACTO] Carregar só com alguém acordado, também o celular (passo 12):** mais rígido que os bombeiros de Londres. Recomendação: manter (regra simples e mais cautelosa).
+3. **[MAIOR IMPACTO] R1, passo 27:** levar o "ninguém fica dentro do carro parado e ligado" do E4, passo 20. Recomendação: sim; o R1 está em 5.321 palavras.
+4. **[MAIOR IMPACTO] Publicar com as lacunas da 15.2?** Vigência da CONAMA 401, SDS da Energizer no site do fabricante, Portaria Inmetro 145/2022, bombeiro brasileiro sobre lítio, regra da Anatel para carregador portátil. Recomendação: conferir ao menos a vigência da CONAMA 401 (base de seis passos) antes do PDF; o resto pode ficar declarado na 15.2.
+5. **Fita isolante nos polos no descarte (passo 38):** sem fonte direta. Recomendação: manter como requisito desta cartilha (já declarado na 15.2).
+6. **Passo 6:** na fonte, a fita no polo positivo da recarregável é alternativa a tirar a pilha do aparelho, não regra geral de guarda. Recomendação: reescrever a frase nesse sentido, sem acrescentar palavras.
+7. **Green Eletron** citada só pelo nome, sem site nem telefone (passo 37). Recomendação: manter assim.
+8. **Tabela indentada no passo 1:** renderiza no `gerar_pdf.py`, segundo o redator. Recomendação: conferir o visual no PDF de prova.
+
+### Pronto para figuras e PDF?
+
+**Figuras: sim** (especificação na `E-FIGURAS.md`; não depende das decisões, salvo a 6, que só muda o rótulo da Fig. E4.2). **PDF de prova: sim. PDF para publicar: depois das decisões 1 a 4.**
+
+### DECISÕES DO AUTOR (2026-12-05)
+
+Aplicadas em `cartilha/E4-baterias-e-pilhas.md` e `cartilha/R1-plano-de-comunicacao.md` (detalhe em "Decisões do autor 2026-12-05" no Registro editorial de cada um).
+
+1. **Passo 35:** caixa plástica **sem tampa**, **ao ar livre**, longe de chama e faísca (requisito desta cartilha), com nota da divergência Intelbras (saco com areia seca) × Moura (proíbe guardar em recipiente fechado). Busca única por FISPQ/FDS brasileira de bateria automotiva (Moura, Heliar, Pioneiro): **nada encontrado**; lacuna da 15.2 mantida, com a data.
+2. **Carregar lítio só com alguém acordado** (passo 12): mantido.
+3. **R1, passo 27:** alinhado ao E4, passo 20 ("ninguém fica dentro dele parado e ligado, nem para esperar nem para dormir", com o motivo do CDC); a mesma regra, curta, nas seções 8 e 11 do R1. Chave [CDC-CO] já estava na seção 16 do R1 (mesmo endereço); o título na seção 16 do E4 foi corrigido para o da página.
+4. **CONAMA 401/2008: vigente.** Base de atos normativos do CONAMA, consulta de 2026-12-05: "Revoga a Resolução nº 257, de 1999. Alterada pela Resolução nº 424, de 2010."; a 424 só revoga o parágrafo único do art. 16 (não citado). Nenhum ato posterior sobre pilhas e baterias. Citações e passos sem mudança; 15.2 e seção 16 dizem a data. **Decreto nº 10.936/2022** lido: não fala em pilhas; art. 4º (dever do consumidor de disponibilizar para devolução) entrou como [DEC-10936] no passo 37; art. 90 (advertência e multa de R$ 50 a R$ 500 ao consumidor reincidente) não entrou no texto.
+5. **Fita isolante nos polos no descarte** (passo 38): requisito desta cartilha, sem mudança.
+6. **Passo 6 reescrito:** fita no polo positivo só para a recarregável que fica no aparelho parado, em vez de sair dele (passo 7). Tabela da seção 6 e descrição da **Fig. E4.2** na seção 10 ajustadas: **o desenho muda** (aparelho parado com recarregável e fita no polo positivo, no lugar de "pilha com fita no polo"); `E-FIGURAS.md` **não** foi editada.
+7. **Green Eletron:** só o nome.
+8. **Tabela do passo 1:** sem mudança; conferir no PDF de prova.
+
+**Contagem (`contar_palavras.py`):** E4 5.959 → **5.979**; R1 5.321 → **5.316**. Ambos ≤ 6.000. Cortes por repetição: E4 seção 5 (remissão ao R2 já na seção 11), passo 7, passo 20 (vazamento no escapamento já no aviso), passo 35 (título e frase fundidos); R1 seção 3.4 (frase repetida), "Quando PARAR" (remissões), passo 27 (título e frase fundidos).
+
+**PDF para publicar:** decisões 1 a 4 resolvidas. Lacunas que seguem declaradas na 15.2: FISPQ automotiva brasileira, SDS da Energizer no site do fabricante, Portaria Inmetro 145/2022, bombeiro brasileiro sobre lítio, regra da Anatel para carregador portátil.

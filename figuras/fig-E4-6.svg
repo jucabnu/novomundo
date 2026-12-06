@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="124mm" viewBox="0 0 170 124">
+<defs>
+<marker id="fE46-seta" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#000"/></marker>
+<g id="fE46-loja"><rect x="0" y="4" width="17" height="13" fill="#fff" stroke="#000" stroke-width="0.5"/><path d="M-1,4 L1,0 H16 L18,4 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/><rect x="6" y="9" width="5" height="8" fill="#999"/></g>
+<g id="fE46-x" stroke="#000" stroke-width="1.4" stroke-linecap="round"><line x1="-8" y1="-8" x2="8" y2="8"/><line x1="8" y1="-8" x2="-8" y2="8"/></g>
+<g id="fE46-aa"><rect x="0" y="1" width="4" height="12" rx="0.5" fill="#fff" stroke="#000" stroke-width="0.4"/><rect x="-0.3" y="-0.5" width="4.6" height="2.8" fill="#555"/></g>
+</defs>
+<rect width="170" height="124" fill="#fff"/>
+<g font-family="'Source Sans 3', 'Archivo Narrow', Helvetica, Arial, sans-serif" fill="#000">
+<!-- adulto de luvas e oculos -->
+<g transform="translate(14 74) scale(1.5)"><circle cy="-23" r="2.8" fill="#555"/><path d="M-3.5,-19.5 h7 l1.8,10 h-1.6 l-0.2,-1 v10.5 h-2.4 v-8 h-2.2 v8 h-2.4 v-10.5 l-0.2,1 h-1.6 z" fill="#555"/>
+<rect x="-2.6" y="-23.8" width="5.2" height="1.4" rx="0.5" fill="#fff" stroke="#000" stroke-width="0.25"/>
+<circle cx="-4.6" cy="-8.6" r="1.5" fill="#fff" stroke="#000" stroke-width="0.3"/><circle cx="4.6" cy="-8.6" r="1.5" fill="#fff" stroke="#000" stroke-width="0.3"/></g>
+<g font-size="3" text-anchor="middle"><text x="14" y="79">de luvas</text><text x="14" y="83">(e óculos no</text><text x="14" y="87">chumbo-ácido)</text></g>
+<g stroke="#000" stroke-width="0.45" marker-end="url(#fE46-seta)" fill="none"><path d="M22,58 L30,14"/><path d="M22,59 L32,40"/><path d="M22,61 L31,66"/><path d="M22,62 L31,88"/>
+<path d="M65,14 H78"/><path d="M65,40 H78"/><path d="M65,66 H78"/><path d="M65,90 H78"/></g>
+<!-- 1 pilhas e carregador portatil -->
+<use href="#fE46-aa" x="33" y="7"/><use href="#fE46-aa" x="39" y="7"/>
+<rect x="47" y="8" width="15" height="11" rx="1.5" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<rect x="60.5" y="11" width="2.6" height="5" fill="#555"/>
+<text x="48" y="25" font-size="2.9" fill="#555" text-anchor="middle">fita nos polos</text>
+<rect x="81" y="5" width="17" height="18" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<rect x="85" y="8" width="9" height="1.6" fill="#000"/>
+<text x="89.5" y="17" font-size="2.9" text-anchor="middle">coletor</text>
+<g font-size="3.4"><text x="102" y="13" font-weight="bold">caixa coletora da loja</text><text x="102" y="18">devolva: é dever seu</text></g>
+<!-- 2 litio inchada sozinha no pote -->
+<path d="M36,31 V46 Q36,48 38,48 H52 Q54,48 54,46 V31" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<path d="M40,41.5 C42,37.5 48,37.5 50,41.5 Z" fill="#ddd" stroke="#000" stroke-width="0.35"/>
+<rect x="39" y="41.5" width="12" height="3" rx="0.5" fill="#fff" stroke="#000" stroke-width="0.4"/>
+<text x="45" y="52" font-size="2.9" fill="#555" text-anchor="middle">lítio inchada, sozinha</text>
+<use href="#fE46-loja" x="81" y="32"/>
+<g font-size="3.4"><text x="102" y="39" font-weight="bold">assistência técnica</text><text x="102" y="44" font-weight="bold">ou loja</text></g>
+<!-- 3 chumbo-acido em pe na caixa sem tampa -->
+<rect x="38" y="60" width="17" height="14" fill="#999" stroke="#000" stroke-width="0.45"/>
+<rect x="41" y="58" width="3" height="2" fill="#000"/><rect x="49" y="58" width="3" height="2" fill="#000"/>
+<path d="M34,57 V76 H59 V57" fill="none" stroke="#000" stroke-width="0.6"/>
+<text x="46.5" y="80" font-size="2.9" fill="#555" text-anchor="middle">em pé, caixa sem tampa</text>
+<use href="#fE46-loja" x="81" y="58"/>
+<g font-size="3.4"><text x="102" y="65" font-weight="bold">loja que vende bateria</text><text x="102" y="70">carro, moto, nobreak</text></g>
+<!-- 4 pote USADAS na prateleira -->
+<rect x="37" y="84" width="17" height="11" rx="1" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<rect x="36" y="82" width="19" height="2.5" rx="0.6" fill="#555"/>
+<text x="45.5" y="91.5" font-size="2.9" font-weight="bold" text-anchor="middle">USADAS</text>
+<rect x="33" y="95" width="26" height="1.5" fill="#555"/>
+<g font-size="3.4"><text x="81" y="89" font-weight="bold">sem coleta: guarde</text><text x="81" y="94">seco e tampado, até haver coleta</text></g>
+<!-- nunca -->
+<line x1="3" y1="100" x2="167" y2="100" stroke="#999" stroke-width="0.35"/>
+<text x="3" y="111" font-size="4" font-weight="bold">Nunca:</text>
+<g transform="translate(40 110)"><rect x="-6" y="-6" width="12" height="1.6" fill="#555"/><path d="M-5,-4 L-4,6 H4 L5,-4 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/><use href="#fE46-x"/></g>
+<g transform="translate(75 110)"><path d="M-6,6 L6,2 M-6,2 L6,6" stroke="#555" stroke-width="1.4"/><path d="M0,-6 C4,-2 4,1 0,3 C-4,1 -4,-2 0,-6 Z" fill="#ddd" stroke="#000" stroke-width="0.4"/><use href="#fE46-x"/></g>
+<g transform="translate(110 110)" fill="none" stroke="#555" stroke-width="0.6"><path d="M-7,-3 q1.75,-2 3.5,0 t3.5,0 t3.5,0 t3.5,0"/><path d="M-7,1 q1.75,-2 3.5,0 t3.5,0 t3.5,0 t3.5,0"/><path d="M-7,5 q1.75,-2 3.5,0 t3.5,0 t3.5,0 t3.5,0"/><use href="#fE46-x"/></g>
+<g transform="translate(145 110)"><rect x="-6" y="-5" width="12" height="10" fill="#ddd" stroke="#000" stroke-width="0.4"/><path d="M-3,-5 V5 M0,-5 V5 M3,-5 V5" stroke="#000" stroke-width="0.6"/><use href="#fE46-x"/></g>
+<g font-size="3.2" text-anchor="middle"><text x="40" y="122">lixo comum</text><text x="75" y="122">fogueira</text><text x="110" y="122">rio</text><text x="145" y="122">bueiro</text></g>
+</g>
+</svg>

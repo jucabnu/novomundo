@@ -4,6 +4,8 @@ Lista única, consolidada em 2026-12-06 depois da rodada de pendências das quat
 
 ## Precisa de pessoa
 
+Roteiros para cada revisor: [`revisao/`](revisao/README.md).
+
 - Revisão da Parte de Saúde por profissional de saúde (S1 a S4; trechos de saúde em A1, A5, C4).
 - Revisão da Parte de Fogo por bombeiro (F1 a F4; B1, B3 e E4 nos trechos de fogo e monóxido).
 - Revisão da Parte de Comunicação por radioamador (R1 a R4).

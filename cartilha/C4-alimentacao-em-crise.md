@@ -182,7 +182,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 - alguém **desmaia**, tem **convulsão** ou **falta de ar** depois de comer planta ou comida suspeita [SBP-INTOX];
 - a criança está **mole, parada, fria** ou não consegue beber (passo 30; Cap. A5, Parte 4).
 
-**Ligue para o CIATox, 0800 722 6001**, se alguém comeu planta desconhecida ou tem sinais de intoxicação [SBP-INTOX] (passo 39).
+**Ligue para o Disque-Intoxicação, 0800 722 6001**, se alguém comeu planta desconhecida ou tem sinais de intoxicação [SBP-INTOX] (passo 39).
 
 **Vá ao serviço de saúde já se:**
 
@@ -327,7 +327,7 @@ A lista abaixo é **tradução desta cartilha** dos sinais do manual de hospital
 
 39. **Pare e ligue.** Se alguém comeu planta desconhecida ou suspeita, ou passou mal depois de comer, com **vômito**, **muita saliva**, **sono** ou confusão, **dificuldade de respirar**, **vermelhidão ou lesão na pele, na boca ou nos lábios** ou mudança súbita de comportamento [SBP-INTOX]:
     - **desmaio, convulsão ou falta de ar:** ligue **192** na hora [SBP-INTOX];
-    - nos outros casos, ligue para o **CIATox, 0800 722 6001** [SBP-INTOX], e diga **o que** a pessoa comeu e **quanto** [SBP-INTOX];
+    - nos outros casos, ligue para o **Disque-Intoxicação, 0800 722 6001** [SBP-INTOX], e diga **o que** a pessoa comeu e **quanto** [SBP-INTOX];
     - requisito desta cartilha: leve ao atendimento **um pedaço da planta** ou da comida, num saco, sem que ninguém mais toque nela com a mão nua.
 
 40. **Depois, tire a planta de perto.** Não traga para casa muda de planta **tóxica ou desconhecida** [SBP-INTOX]. Requisito desta cartilha: se uma planta fez alguém passar mal, ninguém da casa come dela de novo.
@@ -368,7 +368,7 @@ Não há aparelho em casa que diga se a comida "basta". O que dá para conferir:
 | Só tem composto lácteo ou leite comum para bebê de 3 meses | Não é fórmula. Serviço de saúde já | [MS-GUIA2A, p. 144; IFE-OG, 5.15] |
 | O avô come pouco e por último | Sirva-o primeiro e ajude-o | [SPHERE18, p. 167] (passos 12 e 13) |
 | A criança está magra e com os pés inchados | Serviço de saúde já; nada de remédio, vitamina ou comida forçada | [MS-DESNUT, p. 25, 51, 61–62] |
-| Comeu taioba e a boca coçou | Pare de comer; CIATox **0800 722 6001**; falta de ar: **192** | [EMBRAPA-HT, p. 130; SBP-INTOX] |
+| Comeu taioba e a boca coçou | Pare de comer; Disque-Intoxicação **0800 722 6001**; falta de ar: **192** | [EMBRAPA-HT, p. 130; SBP-INTOX] |
 
 ---
 
@@ -504,3 +504,7 @@ Respostas do autor às decisões pendentes da Parte de Alimento (`editorial/C-IN
 
 - **Legenda da Fig. C4.1:** "panela de feijão de molho" → "vasilha", como no desenho e na spec. Registro v0.1: "Caps. C1 a C3 citados só pelo número" riscado como superado.
 - Contagem: **5.992** (sem mudança).
+
+### Ajuste do editor 2026-12-06 (roteiros de revisão)
+
+- Passo 39, seção 8 e tabela 12: o 0800 722 6001 passou a ser chamado de **Disque-Intoxicação** (serviço da Anvisa), como no A1, seção 10.1. Antes estava como "CIATox", que é o centro estadual.

@@ -3,7 +3,7 @@
 **Parte de Ciência — Ciência prática · Capítulo N2**
 Selo: **Documentado** · Versão: **v0.1, 2026-12-06**
 
-> **O que quer dizer o selo "Documentado".** Tudo o que este capítulo afirma vem de fontes publicadas: o Observatório Nacional (ON), o decreto e a lei brasileiros dos fusos horários e o decreto que encerrou o horário de verão, dois guias de orientação do Exército dos Estados Unidos e a transcrição de um terceiro, um material didático da Universidade Federal Fluminense (UFF), um texto do Departamento de Astronomia da Universidade Federal do Rio Grande do Sul (UFRGS), a agência espacial dos Estados Unidos (NASA), o observatório naval dos Estados Unidos (USNO), a agência de oceanos e atmosfera dos Estados Unidos (NOAA) e o serviço geológico britânico (BGS). **Ninguém da equipe testou estes passos.** Onde não achamos fonte, não inventamos: dizemos o que o passo **precisa cumprir**, marcado como **requisito desta cartilha**, ou registramos a falta na seção 15 ("Limitações"). Quando as fontes discordam, o passo a passo segue a orientação **mais cautelosa**, e a outra aparece numa nota curta. Os desenhos deste capítulo são **nossos**. A lista de fontes está na seção 16.
+> **O que quer dizer o selo "Documentado".** Tudo o que este capítulo afirma vem de fontes publicadas: o Observatório Nacional (ON), o decreto e a lei brasileiros dos fusos horários e o decreto que encerrou o horário de verão, dois guias de orientação do Exército dos Estados Unidos e a transcrição de um terceiro, um material didático da Universidade Federal Fluminense (UFF), um da Olimpíada Brasileira de Astronomia (OBA), um livro do Museu da Vida (Fiocruz), um texto do Departamento de Astronomia da Universidade Federal do Rio Grande do Sul (UFRGS), a agência espacial dos Estados Unidos (NASA), o observatório naval dos Estados Unidos (USNO), a agência de oceanos e atmosfera dos Estados Unidos (NOAA) e o serviço geológico britânico (BGS). **Ninguém da equipe testou estes passos.** Onde não achamos fonte, não inventamos: dizemos o que o passo **precisa cumprir**, marcado como **requisito desta cartilha**, ou registramos a falta na seção 15 ("Limitações"). Quando as fontes discordam, o passo a passo segue a orientação **mais cautelosa**, e a outra aparece numa nota curta. Os desenhos deste capítulo são **nossos**. A lista de fontes está na seção 16.
 >
 > **Nunca olhe para o Sol.** Nem de relance, nem em eclipse, nem com óculos escuros, chapa de raio X, filme, vidro escuro, celular, câmera, lente ou binóculo. Pode causar **dano permanente à visão** [ON-ECL23; NASA-ECL]. Em todos os passos com Sol, você olha **para o chão**, para a sombra.
 >
@@ -227,9 +227,9 @@ Este é o **resumo**; cada aviso volta **antes do passo** (seção 9).
 
 19. **Escolha uma noite limpa.** Vá ao lugar escolhido, apague a lanterna e espere alguns minutos para a vista se acostumar ao escuro (requisito desta cartilha). Perto do horizonte, as estrelas ficam fracas e somem antes de se pôr, por causa do ar [USA-AV0664]: procure mais para o alto.
 
-20. **Ache o Cruzeiro do Sul.** São **quatro estrelas brilhantes** em forma de cruz, e uma quinta, mais fraca, perto delas [FM3-05.70; USA-AV0664]. Ao lado dele há **duas estrelas muito brilhantes**, as **guias**, que ajudam a achá-lo [FM3-05.70].
+20. **Ache o Cruzeiro do Sul.** São **quatro estrelas brilhantes** em forma de cruz, e uma quinta, mais fraca, perto delas [FM3-05.70; USA-AV0664]. Ao lado dele há **duas estrelas muito brilhantes**, as **guias**, que ajudam a achá-lo [FM3-05.70]: são alfa e beta do Centauro, e apontam para a cruz [FIOCRUZ-CONST; OBA-PLAN]. Ele aparece fácil no começo da noite de **fevereiro a junho** [FIOCRUZ-CONST]; **setembro e outubro** são meses ruins para vê-lo, mais ainda perto do equador [OBA-PLAN].
 
-21. **Não confunda com o Falso Cruzeiro.** Há outra cruz no céu, **maior, menos brilhante e com as estrelas mais espaçadas**, que não aponta para o polo [USA-AV0664]. O Cruzeiro verdadeiro tem as duas guias por perto [FM3-05.70].
+21. **Não confunda com o Falso Cruzeiro.** Há outra cruz no céu, **maior, menos brilhante e com as estrelas mais espaçadas** [USA-AV0664]. O Cruzeiro verdadeiro tem as duas guias por perto [FM3-05.70].
 
 22. **Prolongue a haste maior.** A haste maior da cruz vai da estrela de cima até a estrela do **pé**. A partir do pé, siga a mesma direção, para longe da cruz, por **umas 4 vezes e meia** o comprimento dessa haste [UFF-CRUZ]. O ponto aonde você chega fica numa região **sem estrela visível**: é o **polo celeste sul** [USA-AV0664; UFF-CRUZ]. O ponto é **aproximado**.
 
@@ -323,7 +323,7 @@ Este é o **resumo**; cada aviso volta **antes do passo** (seção 9).
 - [ ] A linha leste-oeste foi feita **duas vezes, em dias diferentes**, e as duas caíram perto uma da outra (passos 5 a 13) [USA-GTA-WAY].
 - [ ] O meio-dia do Sol na sua casa está anotado no caderno, com a data (passo 16).
 - [ ] As estacas do Cruzeiro, conferidas de dia, apontam perto da pedra S da cruz (passo 24) [FM3-05.70].
-- [ ] A contagem dos dias bate com a Lua Cheia seguinte, com um dia de diferença no máximo (passos 32 e 33) [UFRGS-LUA].
+- [ ] A contagem dos dias bate com a Lua Cheia seguinte, com até dois dias de diferença, porque a Cheia a olho é incerta (passos 32 e 33; folga desta cartilha) [UFRGS-LUA].
 - [ ] O desvio da bússola está anotado, com a data e o lugar (passos 36 e 37) [NOAA-WMM].
 
 ---
@@ -376,7 +376,7 @@ Este é o **resumo**; cada aviso volta **antes do passo** (seção 9).
 
 - **Para onde o Sol nasce e se põe em cada estação** (quantos graus ao norte ou ao sul do leste): nenhum número lido. Por isso o capítulo diz só "aproximado". Também não lemos fonte que diga que o Sol nasce exatamente a leste no equinócio.
 - **Os 4 minutos por grau** de longitude (seção 3.3) e o "uma hora mais tarde" do horário de verão (passo 17) são contas nossas.
-- **Cruzeiro do Sul:** o número 4 e meia vem de um material didático de mestrado da UFF, ligado ao planisfério da Olimpíada Brasileira de Astronomia (OBA), mas não publicado pela OBA [UFF-CRUZ]; as guias, só de uma transcrição do FM 3-05.70 [FM3-05.70]. Faltam fontes da OBA, do CDCC-USP ou de planetário, os nomes das guias e em que meses o Cruzeiro fica escondido.
+- **Cruzeiro do Sul:** o número 4 e meia vem só de um material de mestrado da UFF [UFF-CRUZ]; o material da OBA e o do Museu da Vida lidos não dão o número nem descrevem o Falso Cruzeiro.
 - **FM 3-05.70:** o PDF oficial não abriu; lemos uma transcrição. Falta ver se o ATP 3-50.21, que o substituiu, mudou algo.
 - **Datas das estações:** vêm do observatório naval dos Estados Unidos [USNO-SEAS]; o Anuário do ON de 2026 não foi achado.
 - **Bússola longe de ferro e ímã** e a distância segura: sem fonte; ficou como requisito. As páginas de declinação do ON não abriram.
@@ -409,6 +409,8 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 
 **Estrelas, Lua e estações**
 
+- Barroso Jr., J. *Planisfério rotativo OBA 08 para o hemisfério sul: dicas de utilização*. Olimpíada Brasileira de Astronomia e Astronáutica, 2008. https://sistema.oba.org.br/sisglob/sisglob_arquivos/pasta_downloads/2009/materiais/pacoteplanisferio/Dicas_de_utiliza%C3%A7%C3%A3o_planisferio.pdf; licença não declarada (só o fato) — [OBA-PLAN]
+- Colonese, P. H. (org.). *Constelações de outubro* (Os Mensageiros das Estrelas: constelações, v. 1), cap. "Cruzeiro do Sul, ponteiro do Polo Sul Celeste" e cap. do Centauro. Rio de Janeiro: Fiocruz, Casa de Oswaldo Cruz, Museu da Vida, 2020. ISBN 978-65-87465-06-7. https://museudavida.fiocruz.br/images/Publicacoes_Educacao/PDFs/OMEConstela2020vol1.pdf; licença não declarada (só o fato) — [FIOCRUZ-CONST]
 - Gomes, A. R. *Miniplanetário do Planisfério Celeste Sul para ensino de Astronomia no ensino médio* (produto educacional de mestrado). Universidade Federal Fluminense, 2016/2018. https://app.uff.br/riuff/bitstream/handle/1/6061/Alexander%20Gomes%20Produto%20Final.pdf; licença não declarada (só o fato) — [UFF-CRUZ]
 - Saraiva, M. F. O.; Amador, C. B.; Kemper, É.; Goulart, P.; Muller, A. *As fases da Lua numa caixa de papelão*. IF-UFRGS, 16 jan. 2007. https://ppgenfis.if.ufrgs.br/mef008/artigosensinoast/fasesdalua.pdf; licença não declarada (só o fato) — [UFRGS-LUA]
 - NASA Science. *Moon Phases*. Atualizado em 3 ago. 2026. https://science.nasa.gov/moon/moon-phases/; obra do governo dos EUA — [NASA-LUA]
@@ -480,3 +482,11 @@ Decisões da Parte de Ciência (`editorial/N-INDICE.md`, seção 5, 1 a 12): **t
 - **6 (nomes das guias):** passo 20 perdeu "Alfa e Beta do Centauro"; a falta dos nomes continua na 15.2.
 - **7 (em bloco):** 4 min por grau (conta nossa) e faixa de 12° a 22° mantidos. **Lei 12.876 lida no planalto.gov.br em 2026-12-06** (texto integral): ela só reescreve as alíneas "b" (−3 h), "c" (−4 h) e inclui a "e" (−5 h: Acre e oeste do Amazonas) do art. 2º do **Decreto 2.784/1913**, e revoga a Lei 11.662/2008. O fuso de **−2 h** (Fernando de Noronha e ilha da Trindade) é a alínea "a" do decreto de 1913, redação original, conferida no texto compilado do planalto.gov.br. **Quatro fusos confirmados.** Seção 3.1 cita agora [DEC-2784; LEI-12876]; nova entrada [DEC-2784] na seção 16; o quadro do selo diz "o decreto e a lei". O "Não corrigido" do fechamento sobre o primeiro fuso está resolvido.
 - **Contagem:** 5.914 → **5.895**.
+
+### Rodada de pendências 2026-12-06
+
+- **Guias e meses do Cruzeiro, resolvido:** fontes lidas: OBA, *Planisfério rotativo OBA 08: dicas de utilização* (Barroso Jr., 2008), e Museu da Vida/Fiocruz, *Constelações de outubro* (2020). As guias são as duas estrelas brilhantes do Centauro, alfa e beta, e apontam para o Cruzeiro. O Cruzeiro aparece fácil no começo da noite de fevereiro a junho; setembro e outubro são meses ruins para vê-lo, mais ainda perto do equador. Isso entrou no passo 20, com as chaves novas [OBA-PLAN] e [FIOCRUZ-CONST]; o selo e a 15.2 foram atualizados. A decisão 6 (sem nomes) foi revertida porque agora há fonte.
+- **"Falso Cruzeiro... não aponta para o polo" (passo 21):** nenhuma fonte lida diz isso, e a parte foi **cortada**. A descrição da cruz maior, menos brilhante e mais espaçada continua [USA-AV0664].
+- **Teste dos passos 32 e 33:** "um dia de diferença no máximo" virou "até dois dias", porque a Cheia a olho é incerta (folga desta cartilha).
+- **Não resolvido:** o "4 e meia" continua só com [UFF-CRUZ], porque nem a OBA nem a Fiocruz lidas dão esse número. A cópia do planetário de Buenos Aires não abriu.
+- **Contagem:** 5.895 → **5926**.

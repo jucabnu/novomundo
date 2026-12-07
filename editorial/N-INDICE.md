@@ -80,7 +80,7 @@
 | Litro de água ≈ 1 kg | só ideia, **só para água**; definição abandonada em 1964 | BIPM-SI | — | N1 |
 | Calibrar o passo | percurso de **100 a 600 m**, **3 vezes** (3×: requisito) | FM21-26 | passo simples × duplo: "sempre do mesmo jeito" | N1 |
 | Pacote de 1 kg | **aproximado**; não usar lata, frios, carne, pão | INMETRO-PRE; INMETRO-P248 | tolerância de 15 g **fora** (vigência não confirmada; decisão 9) | N1 |
-| Pêndulo | até **10°**; **≈ 1 m → ≈ 1 s por balanço**; 1/6 do fio (conta nossa) | UFMG-PEND | OpenStax: até ~15° | N1 |
+| Pêndulo | até **10°**; **≈ 1 m → ≈ 1 s por balanço**; 1/6 do fio (conta nossa) | UFMG-PEND | — (OpenStax retirada em 2026-12-06) | N1 |
 | Fervura | ~**100 °C** ao nível do mar; ~**93 °C** a ~2.200 m; **não se usa para conferir termômetro** | USGS-YVO | — (decisão 8) | N1 |
 | Febre pela mão | acerta **84 %** com febre, **76 %** sem; ~**1 em 6** passa (conta nossa) | GRANETO-1996 (só resumo) | autores: "informação útil" | N1 |
 | Termômetro de mercúrio | venda proibida; guardar inteiro | ANVISA-RDC922; Q1 passo 45 | — | N1, N3 |
@@ -100,8 +100,8 @@
 | Raio | cai a **> 5 km**, às vezes **16–24 km** da chuva (conversão nossa); trovão até **~25 km**; **30 min** depois do último trovão; **s ÷ 3 = km**, só já abrigado | NWS-MYTH; INPE-RAIOS; NWS-OUT; NWS-SAFE | ABR: agachar sem abrigo (nota; decisão 10) | N3 |
 | Tomada com raio | **só antes** dos trovões; nada de banho nem torneira | NWS-IN | — (B1, passo 18, alinhado em 2026-12-06) | N3, B1 |
 | Umidade e calor | ar seco **< 30 %**; onda de calor **≥ 5 dias** com máxima **≥ 5 °C** acima da média; granizo **≥ 5 mm** | SP-UMID; INMET-GLOSS | — | N3 |
-| Alavanca | força × braço = força × braço; 4× o braço → ¼ da força, 4× o caminho (conta nossa) | OSX-CP2E; USFS-RIG | — | N4 |
-| Roldana | fixa só muda a direção; N trechos → 1/N da força, N vezes a corda | OSX-CP2E; CCOHS-HOIST; USFS-RIG | — | N4 |
+| Alavanca | força × braço = força × braço; 4× o braço → ¼ da força, 4× o caminho (conta nossa) | NAVY-BM; USFS-RIG | — | N4 |
+| Roldana | fixa só muda a direção; N trechos → 1/N da força, N vezes a corda | NAVY-BM; CCOHS-HOIST; USFS-RIG | — | N4 |
 | Caminhoneiro | ≈ **o dobro** da mão | T3, Parte 7 (BSA-10NOS) | — | N4 |
 | Rampa | quanto mais suave, melhor; **sem ângulo** para arrastar | USFS-RIG | OIT: 5–8° **só para carrinho** | N4 |
 | Rolos | só no **plano**; sempre **2 embaixo** (requisito) | CCOHS-LEV; USFS-RIG | CCOHS aceita rampa com freio | N4 |
@@ -160,25 +160,27 @@
 ## 6. Pendências
 
 **Leituras que faltam (antes da v1.0)**
-- **N1:** Portarias 615/2023 e 248/2008 e RDC 922/2024 no DOU; licenças do CBEF, UFMG e CDCC; ano do Doc. 239 da Embrapa; artigo completo de Graneto e Soglin.
-- **N2:** PDF oficial do FM 3-05.70 e o ATP 3-50.21; material da OBA, CDCC-USP ou planetário (Cruzeiro, guias, meses de visibilidade); Anuário do ON 2026; página de declinação do ON; fonte oftalmológica brasileira. (Lei 12.876 e Decreto 2.784 lidos em 2026-12-06.)
-- **N3:** folheto e página "Proteção" do ELAT/INPE; critérios das cores do INMET; escala do Cemaden; Cemaden Educação; licenças do *Atlas* da OMM e do e-book do Cemaden.
+- **N1:** ~~RDC 922/2024~~ (feito 2026-12-06: Anvisa Legis, vigente, DOU 24/09/2024); Portarias 615/2023 e 248/2008 seguem pendentes (sem fonte oficial acessível: in.gov.br barra robô, PDF do QGUM no gov.br/inmetro deu 404); licenças do CBEF, UFMG e CDCC; ano do Doc. 239 da Embrapa; artigo completo de Graneto e Soglin.
+- **N2:** PDF oficial do FM 3-05.70 e o ATP 3-50.21; ~~material da OBA ou planetário (Cruzeiro, guias, meses de visibilidade)~~ (feito 2026-12-06: [OBA-PLAN] e [FIOCRUZ-CONST]; o "4 e meia" segue só com a UFF); Anuário do ON 2026; página de declinação do ON; fonte oftalmológica brasileira. (Lei 12.876 e Decreto 2.784 lidos em 2026-12-06.)
+- **N3:** folheto e página "Proteção" do ELAT/INPE (2026-12-06: segue pendente; página com erro 500, cópia do folheto 404); ~~critérios das cores do INMET~~ (feito 2026-12-06 para amarelo e laranja de chuva, [INMET-API]; vermelho não lido); escala do Cemaden; Cemaden Educação; licenças do *Atlas* da OMM e do e-book do Cemaden.
 - **N4:** fontes brasileiras para leigo (Fundacentro, Senar, Embrapa); OIT em português; manual do NIOSH; CLT arts. 390 e 405; fonte de saúde sobre dor nas costas; fonte de segurança de sarilho; passo a passo escrito de corda de contenção em rampa.
+
+- ~~**OpenStax** (N1, N4; decisão 12)~~ (feito 2026-12-06: N4 passou a [NAVY-BM], *Basic Machines*, NAVEDTRA 14037, domínio público; no N1 saiu a nota dos 15°).
 
 **Coerência com outras partes**
 - **Feito em 2026-12-06:** B1, passo 18 (decisão 4); R4, aviso antes do passo 42 (decisão 5); B1, passo 20, e R2, passo 6, com as cores do INMET (decisão 10).
 - **Saúde:** dor nas costas, pauta da próxima rodada da Parte de Saúde (decisão 11).
 
 **Antes de imprimir**
-- `ferramentas/gerar_pdf.py` **ainda não lista a Parte N**: acrescentar o bloco `cod="N"`, nome "Ciência prática", com N1 a N4, e um aviso em `FALTA` ("A Parte de Ciência não foi revisada por especialista. Nunca olhe para o Sol. Ouviu trovão, entre."). Não alterado neste fechamento.
+- ~~Parte N no `gerar_pdf.py`~~ (já listada, conferido 2026-12-06); ~~falta o aviso em `FALTA`~~ **feito 2026-12-06** (editor de consolidação: aviso da Parte de Ciência acrescentado em `FALTA`). Texto original do item: acrescentar o bloco `cod="N"`, nome "Ciência prática", com N1 a N4, e um aviso em `FALTA` ("A Parte de Ciência não foi revisada por especialista. Nunca olhe para o Sol. Ouviu trovão, entre."). Não alterado neste fechamento.
 - Unificar chaves da mesma obra entre partes: [MIDR-2458] (B1, R2, citada pelo N3 por remissão); [CCOHS-MMH] (N4) e as chaves CCOHS do T1/T2; [USFS-RIG] (T3, N4, mesma URL a conferir); [FM21-26] e os guias do Exército no R4, se houver.
 - Encomendar as figuras (`N-FIGURAS.md`): **as 24 podem começar** (N4.4 só com a subida). Trocar as descrições da seção 10 pelas legendas finais.
 
 **Não corrigido (baixo, registrado nos capítulos)**
-- N1: a garrafa marcada vai de meio em meio litro e o pluviômetro do N3 pede mL (sem conflito de segurança).
-- N2: "Falso Cruzeiro (...) não aponta para o polo" sem fonte; o teste "um dia de diferença no máximo" (passos 32 e 33) é apertado.
-- N3: "estaca com fita adesiva ou arame" (seção 6.2) não está escrito assim nas fontes (pode virar requisito na v0.2).
-- N4: "guardados deitados" (seção 13) atribuído ao T1, seção 13, que só diz "lugar seco".
+- ~~N1: a garrafa marcada vai de meio em meio litro e o pluviômetro do N3 pede mL~~ (feito 2026-12-06: N1, passo 14, manda usar copo medidor ou garrafa lacrada pequena).
+- ~~N2: "Falso Cruzeiro (...) não aponta para o polo" sem fonte; o teste "um dia de diferença"~~ (feito 2026-12-06: trecho cortado; teste com até dois dias).
+- ~~N3: "estaca com fita adesiva ou arame"~~ (feito 2026-12-06: virou requisito desta cartilha).
+- ~~N4: "guardados deitados" atribuído ao T1~~ (feito 2026-12-06: "deitados e longe da passagem" virou requisito).
 
 **Não corrigido de propósito**
 - **"Manual"** aparece só como **adjetivo** ("transporte manual de cargas", N4, seção 5) ou em **nome de obra de terceiros** e URL (*OSHA Technical Manual*, *Manual handling at work*, "o manual do NIOSH", pastas "MManuals" do Internet Archive). A cartilha nunca é chamada de manual.

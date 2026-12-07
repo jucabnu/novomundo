@@ -33,7 +33,7 @@ O que **não** cabe: decidir sozinho se a família sai de casa por causa do núm
 
 ### 3.1 O aviso fala do tempo; o alerta fala do seu lugar
 
-O INMET faz a **previsão** e emite **avisos** de tempo severo: chuva intensa, tempestade, vendaval, **baixa umidade do ar** e **onda de calor**. O aviso diz a área e a severidade, sai com **até cinco dias** de antecedência e é atualizado **todo dia** [INMET-AVISO]. Ele usa **três cores**: **amarelo**, perigo potencial; **laranja**, perigo; **vermelho**, grande perigo [INMET-AVISO].
+O INMET faz a **previsão** e emite **avisos** de tempo severo: chuva intensa, tempestade, vendaval, **baixa umidade do ar** e **onda de calor**. O aviso diz a área e a severidade, sai com **até cinco dias** de antecedência e é atualizado **todo dia** [INMET-AVISO]. Ele usa **três cores**: **amarelo**, perigo potencial; **laranja**, perigo; **vermelho**, grande perigo [INMET-AVISO]. No aviso de chuva intensa, amarelo é **20 a 30 mm por hora** ou até **50 mm no dia**; laranja, **30 a 60 mm por hora** ou **50 a 100 mm no dia** [INMET-API]. O critério do vermelho não foi lido.
 
 A Defesa Civil pega esse aviso e olha o **risco de cada lugar**: o rio, a encosta, as casas mais frágeis. Só então manda o **alerta**, que já diz **o que fazer** [INMET-AVISO]. O alerta tem **cinco níveis** (baixo, moderado, alto, severo e extremo), explicados no **Cap. R2, Parte 4**. A norma federal desses níveis **não usa cores** (Cap. R2). Por isso, o amarelo, o laranja e o vermelho do jornal são do INMET. **Quem manda se preparar ou sair é o alerta** (Cap. B1, passo 20).
 
@@ -75,8 +75,6 @@ O INMET guarda os termômetros numa **casinha branca de venezianas**, para que *
 
 ### 3.8 Palavras deste capítulo
 
-- **Aviso (INMET):** previsão de tempo severo, em três cores.
-- **Alerta (Defesa Civil):** risco no seu lugar e o que fazer, em cinco níveis.
 - **Cumulonimbo:** a nuvem de tempestade.
 - **Granizo:** pedra de gelo que cai da nuvem; a partir de **5 mm** de diâmetro se chama granizo [INMET-GLOSS].
 - **Pluviômetro:** aparelho que mede a chuva em milímetros.
@@ -131,7 +129,7 @@ Os materiais do roteiro do Cemaden [CEMADEN-EBOOK]:
 
 Esta cartilha prefere **pedrinhas com água** ou **areia molhada**: a fonte aceita os dois e eles não pedem luva (requisito desta cartilha). Quem usar cimento usa **luva** e não mexe na massa com a mão nua (requisito desta cartilha).
 
-Para firmar a garrafa: um **suporte** que a segure em pé contra vento e animal, como uma estaca com a garrafa presa por **fita adesiva** ou arame [CEMADEN-EBOOK; CAPES-PLUV]. O guia do eduCAPES usa **haste, parafuso e porca** e **fita adesiva transparente** sobre a escala [CAPES-PLUV].
+Para firmar a garrafa: um **suporte** que a segure em pé contra vento e animal [CEMADEN-EBOOK; CAPES-PLUV], como uma estaca com a garrafa presa por **fita adesiva** ou arame (requisito desta cartilha). O guia do eduCAPES usa **haste, parafuso e porca** e **fita adesiva transparente** sobre a escala [CAPES-PLUV].
 
 ### 6.3 Para o caderno do tempo
 
@@ -378,7 +376,7 @@ Nenhuma outra variação entra nesta versão.
 
 - **ELAT (INPE):** a página "Proteção" e o folheto contra raios **não abriram** (erro do servidor e endereço inexistente). Nada do ELAT entra por leitura direta; a conduta vem do serviço dos EUA e de uma reportagem que cita o ELAT. Ler antes da v1.0.
 - **Número de mortes por raio no Brasil:** não lido.
-- **Critérios das cores do INMET** (quanta chuva ou vento em cada cor) e a **escala de alerta do Cemaden**: não lidos.
+- **Critérios das cores do INMET:** lidos só o amarelo e o laranja de chuva, nos avisos ativos de 6 dez. 2026 [INMET-API]; o vermelho e a **escala de alerta do Cemaden**: não lidos.
 - **Limiar de chuva para deslizamento:** o único lido é de um bairro de Santos, num exercício escolar; não serve para outros lugares.
 - **Funil do pluviômetro** e **site Cemaden Educação:** não lidos.
 - **Barômetro** ("pressão caindo, chuva vindo"), **tabela de umidade** e **escala de ar seco** atribuída à OMS: sem fonte lida.
@@ -403,6 +401,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 
 **Tempo, nuvens e avisos**
 
+- INMET. Avisos meteorológicos ativos (serviço de dados do portal de avisos), campo "riscos" dos avisos de Chuvas Intensas e Tempestade, graus Perigo Potencial e Perigo. Consultado em 6 dez. 2026. https://apiprevmet3.inmet.gov.br/avisos/ativos; dado público — [INMET-API]
 - INMET. *Aviso meteorológico ou Alerta? Entenda a diferença*. 23 out. 2026. https://portal.inmet.gov.br/noticias/aviso-meteorol%C3%B3gico-e-alerta-entenda-a-diferenca; licença não declarada — [INMET-AVISO]
 - INMET. *Glossário*. Sem data. https://portal.inmet.gov.br/glossario/granizo; licença não declarada — [INMET-GLOSS]
 - World Meteorological Organization. *International Cloud Atlas*, verbete Cumulonimbus (seções 2.3.10.1, 2.3.10.6, 2.3.10.7 e 2.3.10.8). 2017. https://cloudatlas.wmo.int/en/cumulonimbus-cb.html; © WMO (só fatos) — [WMO-CB]
@@ -475,3 +474,10 @@ Decisões da Parte de Ciência (`editorial/N-INDICE.md`, seção 5, 1 a 12): **t
 - **4 (B1, passo 18):** o B1 foi alinhado a este capítulo (tomada só antes dos trovões; nada de banho nem torneira [NWS-IN]; remissão às Partes 6 e 7). A nota do passo 26 sobre a divergência do B1 saiu.
 - **10 (em bloco):** agachar só em nota, pluviômetro na altura alcançada do chão e celular fora do carregador, mantidos. "As cores do jornal são do INMET" [INMET-AVISO] levado ao B1 (passo 20) e ao R2 (passo 6), com remissão à seção 3.1.
 - **Contagem:** 5.994 → **5.947**.
+
+### Rodada de pendências 2026-12-06
+
+- **Seção 6.2:** "fita adesiva ou arame" agora está marcado como requisito desta cartilha. O suporte contra vento e animal continua com as fontes.
+- **Cores do INMET, resolvido em parte:** fonte lida: o serviço de dados do INMET com os avisos ativos de 6 dez. 2026 (apiprevmet3.inmet.gov.br/avisos/ativos), campo "riscos". Nos avisos de chuva intensa e de tempestade, o Perigo Potencial (amarelo) é chuva de 20 a 30 mm/h ou até 50 mm/dia, e o Perigo (laranja) é de 30 a 60 mm/h ou de 50 a 100 mm/dia. Isso entrou na seção 3.1 com a chave nova [INMET-API]. O vermelho não estava ativo nesse dia e não foi lido: o texto diz isso e não dá número. Para caber, saíram do glossário 3.8 as entradas "Aviso" e "Alerta", que repetiam a 3.1.
+- **Não resolvido:** o ELAT/INPE. A página "Proteção" deu erro 500, a cópia do folheto num site de jornal deu 404 e o portal do CCST só tem artigos. A posição do corpo sem abrigo segue como está e a 15.2 não mudou.
+- **Contagem:** 5.950 → **5980**.

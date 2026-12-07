@@ -158,7 +158,7 @@ Este é o **resumo**. Cada aviso também aparece **dentro do passo**, antes dele
 **Alimentos e cozinha**
 - Quem está com diarreia ou vômito **evita preparar comida** até **48 horas** depois de os sintomas passarem; se não houver outra pessoa, lava as mãos com água e sabão antes e muitas vezes durante o preparo [OMS, 2006].
 - **Comida que tocou água de enchente ou lama vai para o lixo**, mesmo enlatada ou fechada. **Nunca prove para testar** [Ministério da Saúde, 2026b] (passo 16).
-- **Fogo dentro de casa.** Nunca use carvão, churrasqueira, fogareiro de acampamento ou lampião dentro de casa, barraca ou trailer [CDC, 2026a; CDC, 2026b]. O Ministério da Saúde também orienta não aquecer a casa com carvão e manter o ambiente ventilado [Ministério da Saúde, guia 2025]. Eles soltam **monóxido de carbono**, um gás que intoxica. Os sintomas parecem gripe: dor de cabeça, tontura, fraqueza, enjoo, vômito, dor no peito e confusão; quem está dormindo ou bebeu pode morrer sem sentir nada [CDC, 2026a]. **Suspeita: ligue 192 (SAMU) na hora** [CDC, 2026b; Ministério da Saúde, s.d.a]. A fumaça de fogão a lenha ou carvão também adoece: a OMS estima **2,9 milhões de mortes por ano** pela poluição do ar dentro de casa e recomenda boa ventilação [OMS, 2025].
+- **Fogo dentro de casa.** Nunca use carvão, churrasqueira, fogareiro de acampamento ou lampião dentro de casa, barraca ou trailer [CDC, 2026a; CDC, 2026b]. O Ministério da Saúde também orienta não aquecer a casa com carvão e manter o ambiente ventilado [Ministério da Saúde, guia 2025]. Eles soltam **monóxido de carbono**, um gás que intoxica. Os sintomas parecem gripe: dor de cabeça, tontura, fraqueza, enjoo, vômito, dor no peito e confusão; quem está dormindo ou bebeu pode morrer sem sentir nada [CDC, 2026a]. Na suspeita: **192 na hora** [CDC, 2026b; Ministério da Saúde, s.d.a]; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha). A fumaça de fogão a lenha ou carvão também adoece: a OMS estima **2,9 milhões de mortes por ano** pela poluição do ar dentro de casa e recomenda boa ventilação [OMS, 2025].
 - **Panela no fogo.** Use as bocas de trás do fogão e vire o cabo da panela para dentro [MMFDH, 2022]. Crianças longe do fogo e de líquido quente [OMS, 2026b].
 
 **Queimadura com água ou comida quente** [OMS, 2026b; MMFDH, 2022]
@@ -451,7 +451,7 @@ Nada foi testado pela equipe. A tabela só diz o que fazer com segurança.
 - **O soro caseiro** não tem potássio nem citrato [SBP, 2017]: serve para **prevenir**, não para tratar. **A colher-medida teve 70 % de soros com sal perigoso e só 9,8 % adequados** num estudo feito com agentes de saúde, não com leigos [Carmo et al., 2012]. O estudo usou copos de 165 mL; não sabemos se isso pesou no resultado (hipótese, não afirmação).
 - **O envelope do SUS:** não existe um rótulo federal único. O SUS compra de fabricantes diferentes, e o Ministério da Saúde comprou em 2024 envelopes com fórmula diferente da padrão da OMS [Ministério da Saúde, 2024b]. Lojas e bulas citam envelopes para 1 litro e para 250 mL, mas não conferimos as bulas oficiais. Por isso a instrução é sempre "a água que o **seu** envelope pede".
 - **Alimentos sem geladeira:** além dos limites de 2 horas (1 hora no calor) e da geladeira desligada, nenhuma fonte lida diz por quanto tempo a comida aguenta com outros jeitos de esfriar (água fria, buraco no chão) [OMS, 2006].
-- **Monóxido de carbono:** a única fonte brasileira oficial achada (Ministério da Saúde, guia 2025) trata só do aquecimento com carvão; o resto vem do CDC (EUA). As páginas lidas não mandam "sair para o ar livre"; por isso a instrução fica só em ligar 192 (a mesma do Cap. A1, seção 9.8).
+- **Monóxido de carbono:** a única fonte brasileira oficial achada (Ministério da Saúde, guia 2025) trata só do aquecimento com carvão; o resto vem do CDC (EUA). Levar todos para o ar livre só aparece em orientação estadual (SAMU de Santa Catarina, 2024) e fica como requisito desta cartilha, na mesma frase do Cap. A1, seção 9.8.
 
 **O que esta cartilha ainda não documenta**
 
@@ -694,3 +694,7 @@ Respostas do autor às decisões pendentes da Parte de Alimento (`editorial/C-IN
 
 - Decisão 4 da Parte de Química (`editorial/Q-INDICE.md`): seção 13 ganhou uma frase alinhando o gel (≥ 60 %) com o Cap. F4, seção 13.1, agora "álcool **líquido** acima de 45 %" (restrição ao líquido como requisito desta cartilha, com base na lista da SBP que aceita o gel com supervisão de adulto). Contagem: 5.723 → **5.751**.
 
+### Rodada de pendências 2026-12-06
+
+- **Monóxido (coerência):** seção 8, "Suspeita: ligue 192 (SAMU) na hora" passou à frase única da cartilha ("Na suspeita: **192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha)"). Limitação reescrita: a retirada para o ar livre só tem fonte estadual (SES-SC/SAMU 2024, ver Cap. A1, seção 12) e fica como requisito.
+- Contagem: 5.751 → **5.768**.

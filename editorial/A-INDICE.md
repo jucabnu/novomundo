@@ -215,12 +215,12 @@ Os valores são **idênticos** em todos os capítulos onde aparecem. "Nota" é a
 
 **Harmonização fora da Parte de Água**
 - ~~E1, seção 9.2: queimadura com ~10 min~~ **resolvido (D5, 2026-12-02):** E1 usa ~20 min (OMS); MS/BVS 2004 e SAMU-SP em nota.
-- **E-INDICE e E1, seção 9.1:** incluir o 193 para resgate, se o E1 listar telefones.
+- **E-INDICE e E1, seção 9.1:** incluir o 193 para resgate, se o E1 listar telefones. *(2026-12-06: segue pendente; é da frente de Energia, repassado no retorno.)*
 
 **Leituras que faltam**
 - Página **federal** que junte 193 (salvamento) e 192 (clínico) para queda em poço, fossa ou cisterna; publicação da Fundacentro; NIOSH 90-103 e 94-103 completas.
-- Primeiros socorros próprios do frasco do SUS (bula Lafepe); conta-gotas do frasco; tempo de lavagem do olho.
-- Fonte brasileira oficial sobre monóxido de carbono.
+- Primeiros socorros próprios do frasco do SUS (bula Lafepe); conta-gotas do frasco; tempo de lavagem do olho. *(2026-12-06: tempo do olho buscado de novo em fonte oficial de saúde, sem achar; ver S2. O resto não foi tentado.)*
+- Fonte brasileira oficial sobre monóxido de carbono. *(2026-12-06: achada só fonte **estadual**, SES-SC/SAMU 2024 via Conass, que manda levar ao ar livre; citada nas Limitações do A1, do A5 e do S3. Frase única mantida; falta fonte federal. A2 e A5 alinhados à frase única.)*
 - Método **oficial** para o nível mais alto do lençol; variação sazonal (Embrapa).
 - Prazo de guarda da água fervida e da tratada ao sol; como distinguir PET de PVC.
 - Como saber, sem dispositivo, que as primeiras águas já saíram; ABNT NBR 15527 (origem dos 2 mm).
@@ -230,10 +230,10 @@ Os valores são **idênticos** em todos os capítulos onde aparecem. "Nota" é a
 - Fonte para "afaste as pessoas da boca do buraco" (A4, seção 8 e aviso antes dos passos 25 a 28, hoje rotulada como requisito da cartilha).
 - Dose de cloro ou cal para desinfetar a laje e como levantá-la sem equipe treinada (A4, 15.2; D8).
 - Fonte que diga se a área do telhado se mede pela inclinação ou na projeção (A3, 15.2; D3).
-- Dados brasileiros (SINAN); vigência da Portaria 888/2021; uT × NTU; revisão do Sphere.
+- Dados brasileiros (SINAN); ~~vigência da Portaria 888/2021~~ (feito 2026-12-06: Saudelegis sem revogação; MS 2024 e SES-MG mai/2026 a tratam como vigente; DOU não pesquisado); uT × NTU (pendente: Portaria e guia MS 2024 não dão equivalência); revisão do Sphere (pendente: em curso, site 403).
 
 **Antes de imprimir**
-- Reconfirmar o Disque-Intoxicação **0800 722 6001** e o CIATox/SC.
+- ~~Reconfirmar o Disque-Intoxicação **0800 722 6001** e o CIATox/SC~~ (feito 2026-12-06: 0800 722 6001 no guia MS/SVSA 2026 de intoxicação por chumbo e na NT 365/2025; 0800 643 5252 na página do CIATox/SC; chaves novas no A1).
 - Reabrir no navegador as páginas lidas só por ferramenta de resumo (CDC, Pastoral, FDA).
 - Confirmar licenças: CAWST, WSP, SHARE, cópia TAMU da NIOSH, PDF do MDS, SES-PR, EWB Austrália, DEW Point e regra única para a SODIS.
 - Unificar as chaves de citação da mesma obra entre capítulos, na diagramação. Exemplos: [OMS-GSH, 2018] no A1 = [OMS, 2018] no A4; [MS, 2023] = [Ministério da Saúde, 2023].

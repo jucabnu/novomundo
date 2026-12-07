@@ -39,11 +39,11 @@ Ferramenta manual também machuca. Ela vai "do machado à chave de boca", e os m
 
 ### 3.1 Três jeitos de multiplicar a força da mão
 
-*Explicação desta cartilha, sem fonte de física lida e sem números (seção 15.2).*
+*Física de um curso da Marinha dos EUA, de domínio público [NAVY-BM]; exemplos marcados são nossos.*
 
-- **Alavanca.** Uma barra que gira em volta de um ponto de apoio. Quanto mais longe do apoio você faz força, menos força precisa fazer, mas mais longe a sua mão tem de andar. A unha do martelo que arranca prego, o pé de cabra e o cabo do alicate são alavancas.
-- **Cunha.** Uma peça fina de um lado e grossa do outro. Empurrada para a frente, ela abre para os lados. O fio do estilete, os dentes do serrote, a lâmina da enxada e a ponta do prego são cunhas.
-- **Rosca (parafuso).** Uma rampa enrolada em volta de um eixo. Cada volta da chave faz o parafuso avançar só um pouco, e por isso ele aperta com muita força e não se solta sozinho com facilidade.
+- **Alavanca.** Uma barra que gira em volta de um ponto de apoio. Quanto mais longe do apoio você faz força, menos força precisa fazer, mas mais longe a sua mão tem de andar. A unha do martelo que arranca prego, o pé de cabra e o alicate são alavancas [NAVY-BM].
+- **Cunha.** Uma peça fina de um lado e grossa do outro. Empurrada para a frente, ela abre para os lados. Faca, machado e formão são cunhas [NAVY-BM]; o estilete, o serrote, a enxada e a ponta do prego também (*exemplos nossos*).
+- **Rosca (parafuso).** Uma rampa enrolada em volta de um eixo. Cada volta faz o parafuso avançar só um pouco, e por isso ele aperta com muita força [NAVY-BM]. Que ele não se solta sozinho com facilidade é explicação nossa.
 
 ### 3.2 Por que a ferramenta em mau estado é perigosa
 
@@ -130,7 +130,7 @@ Ela manda guardar o kit em **uma ou duas caixas fáceis de carregar** [READY-KIT
 Estes itens **não aparecem** nas listas de kit lidas. Entram como **requisito desta cartilha**, cada um com o motivo:
 
 - **Chave de fenda e chave Phillips**, de dois ou três tamanhos cada: para tirar e pôr parafuso de dobradiça, tampa e móvel sem usar faca ou estilete no lugar delas, o que a fonte proíbe [CCOHS-GERAL].
-- **Alicate universal**, o de corte lateral, que **segura, corta e descasca** fio [CCOHS-ALIC]. Ele atende o "alicate" do Ready.gov [READY-KIT].
+- **Alicate universal**, o de corte lateral, que **segura e corta arame** [CCOHS-ALIC]. Ele atende o "alicate" do Ready.gov [READY-KIT].
 - **Parafusos** de alguns tamanhos, para refazer o que soltou.
 - **Pé de cabra**: para alavancar tábua e arrancar prego grande. Existe para que a chave de fenda **nunca** seja usada como alavanca [CCOHS-GERAL].
 - **Estilete com trava**: para cortar fita, lona e papelão. A **trava** segura a lâmina para dentro quando não está cortando.
@@ -446,7 +446,7 @@ Nenhuma outra variação entra nesta versão.
 - **Protetor de ouvido:** nenhuma fonte lida diz quando usar em trabalho manual.
 - **Óleo:** as fontes falam só em **óleo leve de máquina** e graxa. Óleo de cozinha ou outro óleo caseiro: sem fonte.
 - **Trocar cabo:** só a Cruz Vermelha ensina, e só para alguns itens [IFRC-KIT]. Esta versão não ensina; afiar está no **Cap. T2**.
-- **Alavanca, cunha e rosca (seção 3.1):** explicação nossa, sem fonte de física lida.
+- **Alavanca, cunha e rosca (seção 3.1):** os exemplos marcados como nossos não estão na fonte lida.
 - **Antes de cavar:** não lemos fonte brasileira sobre a quem pedir a localização de cabos e canos enterrados.
 
 ---
@@ -473,6 +473,10 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 - MTE. NR-12, Segurança no trabalho em máquinas e equipamentos, última modificação pela Portaria MTE 344/2024. https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-12-atualizada-2025.pdf. Usado só o item 12.17.3 — [NR-12]
 - MTE. NR-31, trabalho na agricultura, pecuária, silvicultura, exploração florestal e aquicultura, item 31.11, última modificação pela Portaria MTE 342/2024. https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-31-atualizada-2024-2.pdf — [NR-31]
 - MTE. Página oficial da NR-10 (Segurança em instalações e serviços em eletricidade): texto da Portaria SEPRT 915/2019 vigente até 31/05/2027; nova redação da Portaria MTE 737/2026 a partir de 01/06/2027. https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/norma-regulamentadora-no-10-nr-10. Lida só a vigência — [NR-10-PAG]
+
+**Física das ferramentas**
+
+- U.S. Navy, Naval Education and Training Professional Development and Technology Center. *Basic Machines*, NAVEDTRA 14037, caps. 1, 4 e 5. 1994. Lido na reprodução integral da CED Engineering (curso M03-035): https://www.cedengineering.com/userfiles/M03-035%20-%20Basic%20Machines%20-%20Part%201%20-%20US.pdf; cap. 1 conferido em https://www.constructionknowledge.net/public_domain_documents/Div_1_General/Basic_Skills/Levers_Basic%20Machines%20NAVEDTRA%2014037%201994.pdf; domínio público (governo dos EUA) — [NAVY-BM]
 
 **Trabalho rural e kits de emergência**
 
@@ -532,3 +536,10 @@ Editor de fechamento. **Fig. T1.6:** "caixa fechada no alto" virou "caixa fechad
 ### Decisões do autor 2026-12-06
 
 O autor aceitou a recomendação ("Rec.") de todas as decisões pendentes da Parte de Ferramentas (`editorial/T-INDICE.md`, seção 5, decisões 1 a 12). Neste capítulo, **sem mudança no texto**: (1) a nota do passo 9, a seção 12 e as seções 15.1 e 15.2 ("a cartilha não ensina trocar cabo") agora batem com o T4, que deixou de ensinar (Parte 6 retirada); (11) aceitos como estão os itens de kit sem fonte como requisito, a seção 3.1 sem fonte, o protetor de ouvido sem número e "dor no peito, 192"; OpenStax para a 3.1 fica para a rodada 2. Contagem: **5.937** (igual).
+
+### Rodada de pendências 2026-12-06
+
+- **Seção 3.1 (alavanca, cunha, rosca), resolvido:** fonte lida: *Basic Machines*, NAVEDTRA 14037, U.S. Navy, 1994 (domínio público), na reprodução da CED Engineering, com o cap. 1 conferido numa segunda cópia. Ela traz o pé de cabra, o alicate e a unha do martelo como alavancas, faca, machado e formão como cunhas, e o parafuso como rampa enrolada que aperta com muita força. O que a fonte não diz (estilete, serrote, enxada, prego; "não se solta sozinho") ficou marcado como nosso. Nova chave [NAVY-BM]; a lacuna da 15.2 foi reescrita. A OpenStax não entrou.
+- **Seção 6.2, alicate:** "segura, corta e descasca fio" passou a "segura e corta arame" (sugestão do `T-INDICE.md`, para não convidar a mexer em fio).
+- **Antes de cavar:** sem fonte brasileira sobre a quem pedir a localização de cabos e canos. Fica pendente; o texto já manda não cavar na dúvida.
+- **Contagem:** 5.937 → **5946**.

@@ -320,7 +320,7 @@ Em toda crise chega **informação demais**, e parte dela é falsa ou enganosa: 
 ### 15.1 O que esta cartilha não ensina, e por quê
 
 - **Transmitir.** Este capítulo é só de escuta. Transmitir exige faixa livre ou licença e fica para o Cap. R3.
-- **Escutar outros serviços** (polícia, bombeiros, aviação, rádios de empresa, conversas de radioamador). A lei lida garante a recepção livre da **radiodifusão** [LEI-4117]; sobre só ouvir os outros serviços não achamos regra clara, e por isso não ensinamos (requisito desta cartilha). **Divulgar** conversa de rádio dirigida a outros é crime [CP-151, § 1º, II].
+- **Escutar outros serviços** (polícia, bombeiros, aviação, rádios de empresa, conversas de radioamador). A lei lida garante a recepção livre da **radiodifusão** [LEI-4117]; sobre só ouvir os outros serviços não achamos regra clara, e a Lei Geral de Telecomunicações põe a **recepção** na definição de telecomunicação [LEI-9472, art. 60, § 1º]; por isso não ensinamos (requisito desta cartilha). **Divulgar** conversa de rádio dirigida a outros é crime [CP-151, § 1º, II].
 - **Antena externa, fio esticado, subir para pegar sinal.** Risco de queda, de raio e de rede elétrica, sem ganho garantido.
 - **Carregar rádio ou celular com gerador, carro, painel solar ou geradores caseiros.** Os geradores dos Caps. E2 e E3 não carregam nada; baterias e carga solar: Cap. E4, Parte 4.
 - **Medir pilha com multímetro.** O fabricante dá o método, mas ele exige uma carga de teste; não entra aqui.
@@ -341,7 +341,7 @@ Em toda crise chega **informação demais**, e parte dela é falsa ou enganosa: 
 - **Celular com rádio FM:** sem fonte sobre quais aparelhos tocam FM sem rede.
 - **Boatos:** nenhuma fonte brasileira de órgão público lida; a base é a OMS e a norma de alertas. "Ouvir mais uma fonte" é adaptação nossa.
 - **TV 3.0:** a fonte, de abril de 2026, anuncia o início para junho; não confirmamos que começou. Também não lemos as diretrizes técnicas do alerta na TV nem sabemos se a Defesa Civil já a usa.
-- **Portaria MIDR 2.458/2026:** lida em reprodução integral num site jurídico. Em 5/12/2026 o site do Diário Oficial bloqueou a leitura automática; falta conferir lá.
+- **Portaria MIDR 2.458/2026:** lida em reprodução integral num site jurídico. O próprio ministério aponta a página dela no Diário Oficial, mas em 5 e 6/12/2026 o site do Diário Oficial bloqueou a leitura automática; falta conferir lá.
 - **Telefones 190, 192, 193 e 199:** não reconferidos aqui; a fonte e as ressalvas estão no **Cap. R1, passo 15 e seção 15.2** (o 199 pode ser outro na cidade).
 
 ---
@@ -352,10 +352,10 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 
 **Normas brasileiras**
 
-- Ministério da Integração e do Desenvolvimento Regional. *Portaria MIDR nº 2.458, de 30 de julho de 2026* (difusão de alertas pela Idap; níveis e canais). DOU 3 ago. 2026, Ed. Extra-A; arts. 2º, 6º, 12 a 17, 23, 27 e 28. Lida em reprodução integral: https://www.lex.com.br/portaria-midr-no-2-458-de-30-de-julho-de-2026/; ato oficial — [MIDR-2458]
+- Ministério da Integração e do Desenvolvimento Regional. *Portaria MIDR nº 2.458, de 30 de julho de 2026* (difusão de alertas pela Idap; níveis e canais). DOU 3 ago. 2026, Ed. Extra-A; arts. 2º, 6º, 12 a 17, 23, 27 e 28. Lida em reprodução integral: https://www.lex.com.br/portaria-midr-no-2-458-de-30-de-julho-de-2026/. Página no DOU, indicada pelo MIDR em https://www.gov.br/mdr/pt-br/acesso-a-informacao/legislacao/gm (não aberta: bloqueio anti-robô): https://www.in.gov.br/web/dou/-/portaria-midr-n-2.458-de-30-de-julho-de-2026-722992232; ato oficial — [MIDR-2458]
 - Brasil. *Lei nº 4.117, de 27 de agosto de 1962* (Código Brasileiro de Telecomunicações), art. 6º, "d". https://www.planalto.gov.br/ccivil_03/leis/l4117compilada.htm; texto de lei — [LEI-4117]
-- Brasil. *Lei nº 9.472, de 16 de julho de 1997* (Lei Geral de Telecomunicações), arts. 211 e 215, I (confirma que a Lei 4.117 segue valendo para a radiodifusão). https://www.planalto.gov.br/ccivil_03/leis/l9472.htm; texto de lei — [LEI-9472]
-- Presidência da República. *Decreto-Lei nº 2.848, de 7 de dezembro de 1940* (Código Penal), art. 151, § 1º, II (violação de comunicação radioelétrica), texto compilado. https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm; ato oficial, só paráfrase — [CP-151]
+- Brasil. *Lei nº 9.472, de 16 de julho de 1997* (Lei Geral de Telecomunicações), arts. 60, § 1º (telecomunicação inclui a recepção), 211 e 215, I (confirma que a Lei 4.117 segue valendo para a radiodifusão). https://www.planalto.gov.br/ccivil_03/leis/l9472.htm; texto de lei — [LEI-9472]
+- Presidência da República. *Decreto-Lei nº 2.848, de 7 de dezembro de 1940* (Código Penal), art. 151, § 1º, II (violação de comunicação radioelétrica), texto compilado, letra conferida em 2026-12-06. https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm; ato oficial, só paráfrase — [CP-151]
 - Conselho Nacional do Meio Ambiente. *Resolução CONAMA nº 401, de 4 de novembro de 2008* (texto compilado, alterada pela Res. 424/2010), arts. 4º, 14, 19 e 22. DOU 5 nov. 2008. Lida na cópia da Poli-USP: https://www.poli.usp.br/wp-content/uploads/2018/10/CONAMA_RES_CONS_2008_401.pdf; ato oficial — [CONAMA-401]
 - Ibama. "Pilhas e baterias". Portal gov.br, 29 nov. 2022, atualizada 17 set. 2025 (confirma a vigência da CONAMA 401). https://www.gov.br/ibama/pt-br/assuntos/emissoes-e-residuos/residuos/pilhas-e-baterias; CC BY-ND 3.0, só fatos — [IBAMA-PILHAS]
 
@@ -446,3 +446,10 @@ Decisões da Parte de Ciência (`editorial/N-INDICE.md`, seção 5, 1 a 12): **t
 - **10:** passo 6 ganhou "as cores do jornal (amarelo, laranja, vermelho) são do aviso do INMET, que fala do tempo, não do nível do alerta [INMET-AVISO] (Cap. N3, seção 3.1)". Saiu a remissão antiga "(como a do RS, Cap. B1, passo 20)": o B1 já não usa a escala do RS desde 2026-12-05.
 - **Seção 16:** nova entrada [INMET-AVISO], a mesma do N3.
 - **Contagem:** 5.171 → **5.189**.
+
+### Rodada de pendências 2026-12-06
+
+- **Portaria MIDR 2.458/2026 no DOU: NÃO RESOLVÍVEL AGORA.** A página "Legislação — GM" do MIDR (gov.br/mdr, baixada em 2026-12-06) liga a portaria ao endereço oficial no DOU (`in.gov.br/web/dou/-/portaria-midr-n-2.458-de-30-de-julho-de-2026-722992232`), o que confirma número e data. A busca do DOU, a leitura da edição Extra-A de 3/8/2026 e a página do ato devolveram a página de bloqueio da Imprensa Nacional; novas tentativas automáticas foram barradas. Reprodução Lex segue como fonte; 15.2 e seção 16 dizem isso e trazem o endereço do DOU. Falta uma pessoa abrir no navegador e conferir arts. 6º, 12 a 16.
+- **Letra do Código Penal, art. 151, § 1º, II: CONFIRMADA** no texto compilado do Planalto, baixado em 2026-12-06: "quem indevidamente divulga, transmite a outrem ou utiliza abusivamente comunicação telegráfica ou radioelétrica dirigida a terceiro [...]". A paráfrase da 15.1 está certa; a pendência "reconferir a letra antes do PDF público" (rodada 2, item 2) está cumprida.
+- **LGT sobre escutar:** texto compilado do Planalto: art. 60, § 1º, define telecomunicação como "a transmissão, emissão ou recepção"; nenhum artigo diz se o leigo pode só ouvir polícia, bombeiro ou aviação. A 15.1 cita o art. 60, § 1º como motivo a mais para não ensinar; "não ensinamos" continua requisito desta cartilha.
+- Contagem: 5.189 → **5.214**.

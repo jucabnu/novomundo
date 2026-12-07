@@ -338,7 +338,7 @@ Diarreia e vômito em casa, e quando ir ao serviço de saúde: **Cap. A5, Parte 
 ## 10. Desenhos e esquemas
 
 - **Fig. C1.1 — As duas prateleiras do estoque** (passos 2 a 7). À esquerda, a mochila "3 dias": lata, biscoito, fruta seca, água e abridor. À direita, a prateleira "2 semanas": em cima, os prontos para comer; embaixo, arroz, feijão e farinha em potes fechados, com panela e galão de água: "pede água e fogo".
-- **Fig. C1.2 — Onde está a validade** (passos 14 e 15). Um rótulo de pacote ampliado, com três setas: "VAL 03/2027" marcado "é esta que vale"; "FAB 03/2026" marcado "data de fabricação"; "LOTE" marcado "número da produção". Ao lado, um pote com etiqueta escrita à mão: nome, data em que foi aberto, validade depois de aberto.
+- **Fig. C1.2 — Onde está a validade** (passos 14, 15 e 20). Um rótulo de pacote ampliado, com três setas: "VAL 03/2027" marcado "é esta que vale"; "FAB 03/2026" marcado "data de fabricação"; "LOTE" marcado "número da produção". Ao lado, um pote com etiqueta escrita à mão: nome, data em que saiu da embalagem, validade depois de aberto.
 - **Fig. C1.3 — Lata boa, lata para o lixo** (passo 16). Uma lata lisa com sinal de certo. Em volta, com X: estufada, amassada na lateral e na borda, enferrujada, vazando, e uma aberta espirrando espuma.
 - **Fig. C1.4 — A prateleira que gira** (passos 17 a 23). Latas e potes com a validade escrita grande; seta "vence antes, na frente"; uma mão tira da frente. Prateleira acima do chão, rato do lado de fora com X.
 - **Fig. C1.5 — Geladeira parou: o relógio** (passos 27 a 31). Geladeira e freezer de porta fechada, com um relógio em cada um: "geladeira: 4 horas", "freezer cheio: 48 horas", "freezer pela metade: 24 horas". Embaixo, um pacote com cristais de gelo ("congelar de novo ou cozinhar logo") e um mole, sem gelo ("lixo"). Uma colher riscada com X: "nunca prove".
@@ -526,3 +526,7 @@ Respostas do autor às decisões pendentes da Parte de Alimento (`editorial/C-IN
 
 ### Ajuste do editor (2026-12-05)
 - Saiu da seção 16 a Anvisa RDC 727/2022 (rotulagem): texto oficial não lido e não citado no texto ao leitor. Fica como pendência de leitura.
+
+### Rodada de pendências 2026-12-06
+
+- **Legenda da Fig. C1.2 (seção 10)** alinhada ao desenho e à spec: passos "14, 15 e 20" (a etiqueta do pote é o passo 20) e "data em que saiu da embalagem" (como no passo 20 e no desenho; antes, "data em que foi aberto"). Contagem: 5.993 → **5.995**.

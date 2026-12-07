@@ -419,7 +419,6 @@ A coluna da direita diz o que fazer com segurança.
 - **E se não houver como chegar ao hospital?** **Nenhuma** fonte lida diz o que fazer quando não há acesso ao soro nem ao serviço de saúde, seja na dengue com sinal de alarme, na picada de cobra ou na leptospirose grave. Todas mandam ir já, e esta cartilha **não inventa conduta**. Se o serviço estiver longe, **saia o quanto antes**, ligue 192 ou 193 e siga a Parte 5 no caminho.
 - **Torniquete que já foi colocado.** O passo 32 é um requisito desta cartilha e **precisa de revisão de um profissional de saúde**.
 - **Instituto Butantan:** as páginas sobre acidentes, soros, escorpião e enchentes não puderam ser abertas.
-- **Disque-Intoxicação 0800 722 6001:** o número vem do Cap. A1, seção 10.1. Nesta pesquisa não foi lida uma fonte oficial nova com o número e o horário.
 - **Sinais de alarme no bebê e na criança pequena com dengue** e **cuidados da gestante com dengue:** o guia profissional trata desses casos, mas ainda não foram extraídos.
 - **Febre amarela, malária, Oropouche, lagarta (taturana), abelha, lacraia e água-viva:** fora deste capítulo.
 
@@ -529,3 +528,9 @@ Contagem ao leitor (`ferramentas/contar_palavras.py`): 6.091 → 5.931. Só saí
 12. **Seção 12:** "Nada foi testado pela equipe" (dito no selo).
 13. **15.1:** "Por isso os desenhos da seção 10 são só silhuetas" (dito na seção 10).
 14. **15.2:** "o soro só existe no hospital" (seção 3.3) e, no item do torniquete, a explicação de fontes que o passo 32 já dá.
+
+### Rodada de pendências 2026-12-06
+
+- **Disque-Intoxicação 0800 722 6001: reconfirmado** em fonte oficial atual (MS/SVSA, guia de intoxicação por chumbo, 2026, "Atendimento 24 horas"; chave no Cap. A1, seção 10.1). A limitação da 15 saiu; o item 5 das pendências fica feito.
+- **Instituto Butantan:** butantan.gov.br segue em 403 (2026-12-06). Pendente.
+- Contagem: 5.931 → **5.904**.

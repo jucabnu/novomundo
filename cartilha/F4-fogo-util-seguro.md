@@ -441,7 +441,7 @@ Desenhos originais, em preto e branco. Nenhuma figura das fontes é reproduzida.
 - **Tempo para a cinza esfriar:** só achamos fonte municipal dos EUA; não usamos.
 - **Fonte brasileira para a sequência completa** de "pare, deite, cubra o rosto e role" e para o plano de fuga: usamos os Bombeiros da Bahia e as fontes dos EUA.
 - **Por que correr piora o fogo na roupa:** só achamos a explicação numa página antiga, que não relemos.
-- **Sociedade Brasileira de Queimaduras e cartilha do Ibama sobre manejo do fogo (2026):** não lidas nesta versão.
+- **Sociedade Brasileira de Queimaduras:** não lida nesta versão. (A cartilha do Ibama sobre a Lei 14.944/2024 é lida no Cap. F3.)
 - **Detector de fumaça:** não pesquisado.
 - **Disjuntor** (Parte 6): nenhuma fonte popular brasileira lida; requisito desta cartilha.
 
@@ -505,7 +505,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 - exigências técnicas da queima controlada (aceiro, horário, vento) não transcritas, por decisão editorial: não viram instrução;
 - pano sobre panela em chamas (CBMMG) e álcool em gel para acender (D-Lab): citados só em nota, não adotados.
 
-**Requisitos desta cartilha criados neste capítulo:** 1 metro livre (arredondado dos 3 pés da USFA); recomendar o extintor ABC; base que não balança e entrada de ar no fogo econômico; fogo de cozinhar "do outro lado do quintal" em relação a poço e fossa; nada de fogueira aberta na estiagem, com vento ou fumaça; não carregar panela fervendo; não carregar panela em chamas e não espiar sob a tampa; saída às costas ao usar extintor; pano molhado sem atrasar a saída; ponto de encontro fixo; treino noturno; não entrar para buscar quem falta; querosene trancado e rotulado; troca da mangueira com bolhas.
+**Requisitos desta cartilha criados neste capítulo:** 1 metro livre (arredondado dos 3 pés da USFA); recomendar o extintor ABC; base que não balança e entrada de ar no fogo econômico; ~~fogo de cozinhar "do outro lado do quintal" em relação a poço e fossa~~ (superado na revisão cética: todo fogo aberto no chão segue os 30 m do Cap. F3); nada de fogueira aberta na estiagem, com vento ou fumaça; não carregar panela fervendo; não carregar panela em chamas e não espiar sob a tampa; saída às costas ao usar extintor; pano molhado sem atrasar a saída; ponto de encontro fixo; treino noturno; não entrar para buscar quem falta; querosene trancado e rotulado; troca da mangueira com bolhas.
 
 **Remissões no lugar de repetir:** Cap. A2, Parte 3 (fervura); A1 9.7 e 9.8; A4, Parte 9 (lixo); A5, Parte 3; S2, Parte 3, passos 11 a 16; S3, passos 30 a 32; F2, Partes 3 e 5, seções 3.3, 3.4 e 6.3; F3, seções 3.4 e 6.2, Partes 1, 2, 5 e 6.
 
@@ -550,3 +550,8 @@ Revisor de fatos e segurança. Conferidos contra o dossiê todos os números (15
 - **Decisão 4 da Parte de Química (`editorial/Q-INDICE.md`): alcance da regra dos 45 %.** Relida a página da SBP [SBP, queimaduras 2024] no texto baixado: a lista de prevenção diz só "álcool acima de 45 %", **sem** distinguir líquido de gel, e na mesma lista aceita o uso de álcool em gel com supervisão de adulto, longe do fogo, quando não há água e sabão. A seção 13.1 passa a dizer "álcool **líquido** acima de 45 %", com a restrição ao líquido marcada como requisito desta cartilha, e permite o gel de mãos e superfícies (Cap. A5: ≥ 60 %; Cap. Q2: 70 %), longe de chama e de criança, com adulto por perto. Coerente com o A5 (seção 13) e o Q2 (passo 21, álcool opcional).
 - **Cortes para caber:** seção 2 (o que o capítulo não ensina, que repetia a 15.1), nota sobre acender (encurtada, mesmo conteúdo), linha "Cada item tem fonte" da 13.1 e o último item da seção 1 (fundido no anterior). Contagem: 5.987 → **5.988**.
 
+### Rodada de pendências 2026-12-06
+
+- **F4 × F3 (Ibama):** seção 15.2 dizia que a cartilha do Ibama sobre manejo do fogo não foi lida, mas o F3 a lê ([IBAMA-PNMIF], ✅ no dossiê do F3). A linha passou a falar só da Sociedade Brasileira de Queimaduras e remete ao F3 para a cartilha do Ibama. O F4 não usa a obra; nenhuma instrução mudou.
+- **Registro v0.1:** o requisito "fogo de cozinhar do outro lado do quintal" foi riscado como superado (a revisão cética trocou pelos 30 m do F3).
+- Contagem: 5.988 → **5.992** palavras.

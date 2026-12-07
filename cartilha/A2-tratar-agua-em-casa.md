@@ -165,7 +165,7 @@ Os primeiros socorros abaixo são os da norma da água sanitária, que tem o mes
 - **Alguém engoliu o produto puro:** **não provoque vômito** [Anvisa, 2016]; **não dê leite, água nem outro líquido** sem orientação [SBP, 2024]; ligue para o **CIATox** do seu estado ou para o **Disque-Intoxicação 0800 722 6001** e leve a pessoa ao atendimento **com a embalagem ou o rótulo** [Anvisa, 2016]. Desmaio, convulsão ou falta de ar: **192 (SAMU)**. Ver Cap. A1, seções 9.5 e 10.1.
 - **Alguém respirou gás** de mistura de produtos: leve para lugar arejado e procure o serviço de saúde ou o CIATox [Anvisa, 2016].
 - **Queimadura ao ferver:** água corrente fria, **não gelada**, por cerca de **20 minutos**; tire anéis e relógio logo, mas **não puxe roupa grudada**; cubra com pano limpo. **Nada de gelo, óleo, manteiga ou pasta de dente**; não estoure bolhas. Não resfrie o corpo todo, sobretudo de bebê ou idoso [OMS, Queimaduras, 2026]. Atendimento urgente se for no **rosto, mãos, pés ou genitais**, se for grande ou funda [OMS, Queimaduras, 2026] e, em criança, se for maior que uma **bolinha de pingue-pongue** [MMFDH, 2022]. O mesmo tempo vale no Cap. E1, seção 9.2.
-- **Dor de cabeça, tontura, fraqueza, enjoo, vômito ou confusão** perto de fogo de carvão, fogareiro ou gerador em lugar fechado pode ser intoxicação por **monóxido de carbono**; os sinais parecem gripe, e quem está dormindo pode morrer sem sentir [CDC, CO, 2026]. **Ligue 192 na hora** [CDC, 2026; MS, SAMU, s.d.].
+- **Dor de cabeça, tontura, fraqueza, enjoo, vômito ou confusão** perto de fogo de carvão, fogareiro ou gerador em lugar fechado pode ser intoxicação por **monóxido de carbono**; os sinais parecem gripe, e quem está dormindo pode morrer sem sentir [CDC, CO, 2026]. Na suspeita: **192 na hora** [CDC, 2026; MS, SAMU, s.d.]; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha).
 - **Alguém caiu em poço ou cisterna:** ligue **193 (Bombeiros)** [Gov. PR, s.d.; CBMBA, 2021]. **Ninguém desce atrás** (Cap. A1, seção 9.7).
 - **Diarreia:** siga em casa o **Plano A do Ministério da Saúde** (Cap. A5, seção 9, Partes 4 e 5). Leve **imediatamente** ao serviço de saúde se não melhorar em 2 dias ou se houver sinal de alerta, como vômitos repetidos, sangue nas fezes, menos urina ou muita sede [MS, 2026].
 - **⚠ Em enchente:** se houver serviço de saúde funcionando, **procure-o já com 3 ou mais evacuações líquidas em 24 horas**, sem esperar os 2 dias [MS, enchentes 2026; SES-GO, s.d.].
@@ -670,3 +670,8 @@ Conferi os números contra os dossiês `pesquisa/02-rodada2-*.md` e contra `02-I
 ### Decisões do autor 2026-12-06
 
 - Decisão 12 da Parte de Química (`editorial/Q-INDICE.md`): seção 15.2 ganhou um item curto sobre **carvão no filtro caseiro**, remetendo ao **Cap. Q4, passo 27** (carvão de churrasco não é ativado; nem o ativado deixa a água segura; filtro caseiro de carvão, nunca). As fontes ficam no Q4 [MSU-AC; OMS-GDWQ]. Contagem: 5.784 → **5.811**.
+
+### Rodada de pendências 2026-12-06
+
+- **Monóxido (coerência):** a seção 8 dizia só "Ligue 192 na hora". Passou à frase única da cartilha: "Na suspeita: **192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha)", com as mesmas chaves. Fica superado o item 4 do registro antigo ("Leve todos para fora não entrou").
+- Contagem: 5.811 → **5.826**.

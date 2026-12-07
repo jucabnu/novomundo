@@ -475,7 +475,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 
 ### v0.1 (2026-12-03)
 
-**Base:** dossiê `pesquisa/B-B1-fontes.md` (13 fontes, todas ✅; [MCID-PERIF] só como reforço). Remissões conferidas no repositório: Cap. A1, seções 9.6, 9.7 e 9.8; Cap. F4, passos 16 a 18 (botijão e vazamento); Cap. S2, Parte 5 (choque); Cap. S3, Parte 7; Cap. S4, Partes 4 a 6 (passo 43 = limpeza depois de enchente); Cap. A3, Partes 7 e 9. Caps. B2 e B4 citados como futuros. Gravado em partes. Texto ao leitor (seções 1 a 15, pelo `contar_palavras.py`): cerca de 6.000 palavras, no teto; cortes de tamanho no glossário, na seção 2, nas figuras e nas tabelas 7 e 12.
+**Base:** dossiê `pesquisa/B-B1-fontes.md` (13 fontes, todas ✅; [MCID-PERIF] só como reforço). Remissões conferidas no repositório: Cap. A1, seções 9.6, 9.7 e 9.8; Cap. F4, passos 16 a 18 (botijão e vazamento); Cap. S2, Parte 5 (choque); Cap. S3, Parte 7; Cap. S4, Partes 4 a 6 (passo 43 = limpeza depois de enchente); Cap. A3, Partes 7 e 9. ~~Caps. B2 e B4 citados como futuros.~~ (Superado: escritos e remissões conferidas; `editorial/B-INDICE.md`, seção 7.) Gravado em partes. Texto ao leitor (seções 1 a 15, pelo `contar_palavras.py`): cerca de 6.000 palavras, no teto; cortes de tamanho no glossário, na seção 2, nas figuras e nas tabelas 7 e 12.
 
 **Divergências resolvidas pela regra da mais cautelosa** (com nota no texto):
 
@@ -496,7 +496,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 - Achar fonte brasileira para "portas e janelas que emperram" (IPT, Defesa Civil SP ou MG) e a cartilha "Comunidade mais segura" (SGB 2023).
 - Ler as escalas de alerta do INMET e do Cemaden e o significado de "severo" e "extremo"; hoje o passo 20 usa o RS como exemplo.
 - Conferir se o 40199 aceita mais de um CEP.
-- Ajustar as remissões aos Caps. B2 e B4 quando existirem.
+- ~~Ajustar as remissões aos Caps. B2 e B4 quando existirem.~~ Feito (`editorial/B-INDICE.md`, seção 7).
 
 **Decisões que dependem do autor:**
 
@@ -564,3 +564,10 @@ Decisões da Parte de Ciência (`editorial/N-INDICE.md`, seção 5, 1 a 12): **t
 - **Seção 16:** novas entradas [NWS-IN] e [INMET-AVISO], as mesmas do N3.
 - **Para caber:** a seção 1 deixou de repetir a lista dos sinais de deslizamento (remete à seção 3.2 e ao passo 21, onde a lista continua inteira).
 - **Contagem:** 5.968 → **5.997**.
+
+### Rodada de pendências 2026-12-06
+
+- **[MIDR-2458] (passo 20):** releitura da reprodução integral (lex.com.br) do art. 12 (cinco níveis; severo com no máximo duas horas de antecedência; extremo = evacuação ou abrigo imediatos) e do art. 13, §§ 2º e 3º (TV por assinatura e DCA só severo e extremo). O passo 20 e o passo 14 **conferem**; nada mudou. A publicação no DOU de 3 ago. 2026 é confirmada por nota de escritório de advocacia (Pause Perin) com link ao in.gov.br, mas a página do DOU de novo não abriu (conexão encerrada, duas tentativas). Pendência do DOU mantida (seção 15.2).
+- **Fig. B1.5:** acrescentados os rótulos "— arrasta a maioria dos carros" (30 cm) e "— arrasta caminhonete e caminhão" (60 cm), iguais à seção 3.3; spec em `editorial/B-FIGURAS.md` atualizada. Renderizada e conferida.
+- **Registro:** "Caps. B2 e B4 citados como futuros" e "ajustar remissões" riscados como feitos.
+- Texto ao leitor não mudou: **5.997** palavras.

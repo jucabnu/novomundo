@@ -223,7 +223,7 @@ Este é o **resumo**; cada aviso volta **antes do passo** (seção 9).
 
 13. **Passe para a garrafa que vai marcar.** Ponha a garrafa vazia **no chão ou na mesa reta**. Despeje nela a água da referência, devagar, até a última gota. Abaixe-se e olhe com o **olho na altura da água** (requisito desta cartilha; ler na altura dos olhos, como no Cap. N3).
 
-14. **Marque e repita.** Faça um risco com caneta permanente ou fita na linha da água e escreva "1 L". Esvazie e **repita** a transferência: se a água parar na mesma marca, está pronto; se não, refaça (requisito desta cartilha). Marque **meio litro** do mesmo jeito, usando o copo medidor, se tiver.
+14. **Marque e repita.** Faça um risco com caneta permanente ou fita na linha da água e escreva "1 L". Esvazie e **repita** a transferência: se a água parar na mesma marca, está pronto; se não, refaça (requisito desta cartilha). Marque **meio litro** do mesmo jeito, usando o copo medidor, se tiver. A garrafa marcada não mede menos que isso: para o pluviômetro de pote, que pede mL (**Cap. N3, seção 14**), use copo medidor ou garrafa lacrada pequena de volume escrito (requisito desta cartilha).
 
 15. **Para um balde ou um tambor,** encha com a garrafa marcada, contando os litros, e risque por dentro a linha a cada tanto. Anote no caderno: "balde verde = 12 L até o risco" (exemplo nosso). A caixa-d'água tem o volume dela no Cap. A3.
 
@@ -254,8 +254,6 @@ Este é o **resumo**; cada aviso volta **antes do passo** (seção 9).
 24. **Monte o pêndulo.** Amarre o peso na ponta do barbante fino e pendure. Meça **do ponto de apoio até o meio do peso**: com cerca de **1 m**, cada balanço (só a ida) leva cerca de **1 s** (seção 3.5; conta nossa) [UFMG-PEND].
 
 25. **Solte de pertinho.** Afaste o peso para o lado **no máximo cerca de 1/6 do comprimento do fio** (cerca de 17 cm num fio de 1 m), sem empurrar. Isso dá cerca de 10° (conta nossa). Até 10°, o tempo do balanço não muda com o tamanho dele [UFMG-PEND].
-
-    > **Nota.** Um livro de física aceita até cerca de 15° [OPENSTAX-UP1]. A cartilha fica com os 10° da UFMG, mais cautelosos.
 
 26. **Confira contra o relógio.** Conte **30 balanços** e veja no cronômetro quanto tempo levou; repita três vezes (requisito desta cartilha). Se deu mais de 30 s, encurte um pouco o fio; se deu menos, alongue. Anote o comprimento final no caderno. O pêndulo para sozinho em pouco tempo: serve para contar minutos, não horas.
 
@@ -398,9 +396,8 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 **Tempo e temperatura**
 
 - Departamento de Física da UFMG. Roteiro "Pêndulo simples". Sem data. https://www.fisica.ufmg.br/wp-content/uploads/sites/4/2020/05/Pendulo_Simples.pdf; licença não declarada — [UFMG-PEND]
-- Moebs, W.; Ling, S. J.; Sanny, J. *University Physics, Volume 1*, seção 15.4. OpenStax, 2016. https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums; CC BY-NC-SA 4.0, **só conferência de fato** (nenhum texto, figura ou exemplo usado) — [OPENSTAX-UP1]
 - Hurwitz, S. "How hot are Yellowstone's boiling waters?". USGS, Yellowstone Volcano Observatory, 11 jul. 2022. https://www.usgs.gov/observatories/yvo/news/how-hot-are-yellowstones-boiling-waters-some-are-hotter-others; domínio público nos EUA — [USGS-YVO]
-- Anvisa. Resolução RDC nº 922, de 19 set. 2024. Lida em agregador: https://www.normasbrasil.com.br/norma/resolucao-922-2024_464898.html; ato oficial — [ANVISA-RDC922]
+- Anvisa. Resolução RDC nº 922, de 19 set. 2024, publicada no DOU de 24 set. 2024, Seção 1. Lida na base oficial Anvisa Legis, situação "Vigente" em 6 dez. 2026: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00000922&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=1696&cod_modulo=134&pesquisa=true; ato oficial — [ANVISA-RDC922]
 - Graneto, J. W.; Soglin, D. F. "Maternal screening of childhood fever by palpation". *Pediatric Emergency Care*, 12(3):183–4, 1996 (PMID 8806141). Só o resumo — [GRANETO-1996]
 
 **Testar uma ideia**
@@ -453,3 +450,11 @@ Conferidos contra o dossiê todos os números (SI, 1964, 1979, 100 m a 600 m, 12
 ### Fechamento 2026-12-06
 
 Editor de fechamento: nenhuma mudança no texto. Grep de termos proibidos (manual, fascículo, telhado, escada, poço, olhar o Sol, içar, chama) só acha proibição ou limite, e "chama" do verbo chamar. Remissões externas (A1, A2, A5, C3, N3, N4, Q1, R2, S2, S3, S4, T3, T4) conferidas por script contra os títulos de Parte, seção e passo. Figuras em `editorial/N-FIGURAS.md`; decisões consolidadas em `editorial/N-INDICE.md`, seção 5.
+
+### Rodada de pendências 2026-12-06
+
+- **OpenStax:** saiu. Foi retirada a nota do passo 25 ("um livro de física aceita até cerca de 15°"), junto com a entrada [OPENSTAX-UP1] na seção 16. A instrução continua com os 10° da UFMG, sem divergência. A D1 do registro v0.1 não vale mais.
+- **RDC 922/2024:** lida na base oficial Anvisa Legis, com situação "Vigente" e publicação no DOU de 24 set. 2024. O art. 1º proíbe a fabricação, a importação, a comercialização e o uso em serviço de saúde dos termômetros de coluna de mercúrio. O passo 27 confere com isso, e a entrada da seção 16 foi atualizada.
+- **Meio litro × mL (N3):** acrescentado ao passo 14 que a garrafa marcada não mede menos de meio litro e que o pluviômetro de pote do Cap. N3, seção 14, pede copo medidor ou garrafa lacrada pequena (requisito desta cartilha).
+- **Não resolvido:** as Portarias Inmetro 615/2023 e 248/2008 não foram achadas em fonte oficial (o in.gov.br barra robô, o PDF do Quadro Geral no gov.br/inmetro deu 404 e a busca só devolve agregadores). As duas seguem 🟡: a 615 só reforça a vírgula decimal, que também vem de [INMETRO-SI], e a 248 não dá número no texto.
+- **Contagem:** 5.894 → **5927**.

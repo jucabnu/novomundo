@@ -461,7 +461,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 - Conferir a paginação do Sphere no PDF oficial.
 - Ler o "Shelter Kit" da IFRC e o "Shelter after disaster" para outros modelos e para os esteios.
 - Procurar fonte brasileira (Defesa Civil, MDS) sobre lona e barraca em família.
-- Conferir os números de passo do Cap. B1 e B4 citados quando forem escritos.
+- ~~Conferir os números de passo do Cap. B1 e B4 citados quando forem escritos.~~ Feito (`editorial/B-INDICE.md`, seção 7).
 
 **Decisões que dependem do autor:**
 
@@ -484,3 +484,7 @@ Sem correção, para o autor: o passo 12 generaliza o ACNUR ("clima incerto, use
 ### Decisões do autor 2026-12-06
 
 O autor aceitou a recomendação ("Rec.") de todas as decisões pendentes da Parte de Ferramentas (`editorial/T-INDICE.md`, seção 5, decisões 1 a 12). Neste capítulo: (12) passo 36 ganhou "e fita por cima (**Cap. T4, passo 36**)", alinhado com o T4 (costura **e** fita no rasgo). Para compensar, a seção 13 deixou de repetir a lista do material de conserto (remete à seção 6.4). A chave [IFRC-OXFAM-PS] daqui passa a ser a única da obra (T4 e B4 trocaram). Contagem: 5.975 → **5.977**.
+
+### Rodada de pendências 2026-12-06
+
+- Registro limpo: "conferir os números de passo do B1 e B4" riscado como feito (`editorial/B-INDICE.md`, seção 7). Texto ao leitor não mudou.

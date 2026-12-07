@@ -445,10 +445,9 @@ Em casa, não há exame que prove que a ferida está limpa ou que a pessoa está
 
 ### 15.2 Lacunas de fonte
 
-- **Nota Técnica Conjunta nº 35/2026 do Ministério da Saúde, sobre raiva:** não conseguimos baixá-la. Ela pode ter mudado o que a Parte 7 diz. Até ser lida, a base é a Nota Técnica 8/2022 e o Guia de Vigilância de 2024, que concordam entre si.
 - **Sinais de infecção da ferida:** não achamos fonte brasileira para leigos; vêm da Cruz Vermelha (IFRC) e do CDC.
 - **Primeiros socorros do Ministério da Saúde para queimadura, escritos para leigos:** não achamos versão atual. Usamos a cartilha de 2012, feita para profissionais, e o SAMU-SP.
-- **Tempo ideal de resfriamento:** a própria OMS diz que ainda é incerto; os estudos que ela cita não foram lidos por nós.
+- **Tempo ideal de resfriamento:** a própria OMS diz que ainda é incerto; o ILCOR manda resfriar já com água corrente, sem fixar tempo [ILCOR, primeiros socorros 2025]. Os 20 minutos são da OMS.
 - **Soda ou cal no olho:** os 20 minutos do passo 19 vêm de ficha de segurança e da Embrapa, não de fonte de saúde. **Cimento, ácido de bateria e raio:** sem conduta própria para leigos; ficam no passo 18 e no Disque-Intoxicação.
 - **Curativo improvisado:** só a IFRC fala de filme plástico de cozinha; nenhuma fonte brasileira diz que pano usar nem se é preciso fervê-lo.
 - **Água para lavar ferida quando não há água tratada:** não achamos fonte que autorize água sanitária ou outro produto na ferida. Por isso o texto manda tratar a água antes (Cap. A2).
@@ -481,6 +480,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 - Organização Mundial da Saúde. "Burns" (fact sheet). 21 out. 2026. https://www.who.int/news-room/fact-sheets/detail/burns; © OMS, só citar — [OMS, queimaduras 2026]
 - Organização Mundial da Saúde. "Rabies" (fact sheet). 17 set. 2026. https://www.who.int/news-room/fact-sheets/detail/rabies; © OMS, só citar — [OMS, raiva 2026]
 - Federação Internacional da Cruz Vermelha e do Crescente Vermelho (IFRC). *International first aid, resuscitation, and education guidelines 2020* (seções "Cuts and grazes", "Burns", "Mammal bites"). 2020. https://www.ifrc.org/sites/default/files/2022-02/EN_GFARC_GUIDELINES_2020.pdf; cópia só para uso não comercial — [IFRC, 2020]
+- International Liaison Committee on Resuscitation (ILCOR). *2025 International Consensus on First Aid Science With Treatment Recommendations* (tópico FA 7371, duração do resfriamento de queimadura). 2025. https://www.ilcor.org/uploads/FA-2025-COSTR-Full-Chapter.pdf; © AHA, ERC e ILCOR, só citar — [ILCOR, primeiros socorros 2025]
 - Centers for Disease Control and Prevention (CDC, EUA). "Emergency Wound Care After a Natural Disaster" (fact sheet). 26 out. 2017 (página de 24 abr. 2024). https://www.cdc.gov/natural-disasters/communication-resources/emergency-wound-care-after-a-natural-disaster-factsheet.html; obra do governo dos EUA, nota de uso do CDC a confirmar — [CDC, feridas 2017]
 
 **Fichas de segurança e extensão rural (só para o tempo de lavar o olho com soda ou cal, passo 19; não são fonte de saúde)**
@@ -571,3 +571,9 @@ Decisão 2 da Parte de Química (`editorial/Q-INDICE.md`): olho atingido por pro
 - **Cortes para caber:** seção 2 (lista do que não faz, que repetia a 15.1), seção 13 (lista de material, que repetia a seção 6), seção 1 ("saber" repetido). Contagem: 5.858 → **5.860**.
 - Pendente: se o texto completo do ERC 2025 (doi 10.1016/j.resuscitation.2025.110752, tópico novo "Eye injury from chemical exposure") ou da AHA/Cruz Vermelha 2024 (doi 10.1161/CIR.0000000000001281) der tempo, trocar a base dos 20 min por ele.
 
+### Rodada de pendências 2026-12-06
+
+- **NT Conjunta nº 35/2026 (raiva): lida** (PDF baixado do gov.br/saude, SEI 25000.019757/2026-45). Trata do soro antirrábico VINRAB 1000 UI para o serviço de saúde: indicação, momento, técnica. Remete às NT 8/2022 e 134/2022 como **vigentes** e ao Guia de Vigilância 2024. Confirma, para o leitor: profilaxia mesmo em quem já foi vacinado (reforço), e que cão doméstico saudável e observável pode dispensar soro e vacina a critério do serviço (bate com o passo 28). **A Parte 7 não muda.** A lacuna da 15.2 saiu.
+- **ILCOR 2025, resfriamento de queimadura: lido** (CoSTR de primeiros socorros, FA 7371, PDF em ilcor.org). Recomenda resfriar já com água corrente; "a specific duration of cooling cannot be recommended"; vigiar criança pequena por resfriamento excessivo. Sem conflito com o passo 12 (20 min, OMS) nem com o aviso de não esfriar o bebê. 15.2 ganhou a frase e a chave [ILCOR, primeiros socorros 2025].
+- **Olho com produto químico, 20 min por fonte oficial de saúde: NÃO ACHADA de novo.** Lidos: ERC 2025 para leigos (*Guidelines 2025 for Everyone*, erc.edu, sem olho químico); RCUK 2025 first aid (sem olho químico); ILCOR 2025 CoSTR completo (sem tópico de olho químico) e scoping review ILCOR FA 7445 (ataque cáustico: irrigar já com muita água, sem tempo). ERC 2025 completo (Resuscitation, 403) e AHA/Cruz Vermelha Americana 2024 (Circulation, 403) seguem bloqueados. Fontes com 20 min (Mayo, Better Health Vic., St John WA) não são oficiais de saúde pelo CONTRIBUTING; Alberta Health dá 30 min. **Passo 19 mantido.**
+- Contagem: 5.860 → **5.822**.

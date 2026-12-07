@@ -12,7 +12,7 @@
 ## Regras gerais (valem para todas as figuras)
 
 - A4 **preto e branco**: traço, hachura, retícula leve. Nada depende de cor. As **cores do aviso do INMET** (N3.2) aparecem **escritas por extenso** ("amarelo", "laranja", "vermelho") em faixas de hachura diferente, nunca como cor.
-- **Desenhos originais.** Não copiar, traçar nem redesenhar figuras de nenhuma fonte: roteiros da UFMG, da USP (CDCC) e do *Caderno Brasileiro de Ensino de Física* (balança de Roberval), guias do Inmetro, documentos da Embrapa, guias do Exército dos EUA (FM 21-26, GTA 05-02-013, AV0664, FM 3-05.70), material da UFF e da UFRGS, folheto do Observatório Nacional (CC BY-ND: **nem adaptar**), páginas da NASA e do USNO, *Atlas Internacional de Nuvens* da OMM (© OMM; **nenhuma foto de nuvem como base**), e-book do Cemaden, guia do eduCAPES, cartaz da Prefeitura de São Paulo, páginas do NWS e do INPE (CC BY-ND), guia do Serviço Florestal dos EUA, CCOHS, OSHA, HSE, OIT e **livros da OpenStax** (licença NC-SA com veto a uso em IA: **nenhuma figura, nenhum exemplo, nem como referência visual**).
+- **Desenhos originais.** Não copiar, traçar nem redesenhar figuras de nenhuma fonte: roteiros da UFMG, da USP (CDCC) e do *Caderno Brasileiro de Ensino de Física* (balança de Roberval), guias do Inmetro, documentos da Embrapa, guias do Exército dos EUA (FM 21-26, GTA 05-02-013, AV0664, FM 3-05.70), material da UFF e da UFRGS, folheto do Observatório Nacional (CC BY-ND: **nem adaptar**), páginas da NASA e do USNO, *Atlas Internacional de Nuvens* da OMM (© OMM; **nenhuma foto de nuvem como base**), e-book do Cemaden, guia do eduCAPES, cartaz da Prefeitura de São Paulo, páginas do NWS e do INPE (CC BY-ND), guia do Serviço Florestal dos EUA, CCOHS, OSHA, HSE, OIT curso *Basic Machines* da Marinha dos EUA (domínio público, mas os desenhos continuam nossos) e **livros da OpenStax** (saíram das fontes em 2026-12-06; licença NC-SA com veto a uso em IA: **nem como referência visual**).
 - **Céu e estrelas são esquemáticos.** Cruzeiro do Sul, guias, Falso Cruzeiro, polo, fases e posição da Lua são **desenhos de ideia, com rótulos**, sem pretender ser carta celeste exata: nada de posição real de estrela, magnitude, constelação vizinha ou céu de uma data. Legenda fixa no canto das figuras de céu: "**esquema, não é mapa do céu**".
 - **O Sol** aparece só como **círculo pequeno com raios curtos, num canto**, para marcar de que lado está. **Ninguém olha para ele**: toda pessoa perto do Sol está **de costas ou de lado** para ele, olhando para o chão (N2, seção 8; N3, cabeçalho).
 - **Nenhuma marca nem logotipo:** nada de marca de garrafa, refrigerante, arroz, termômetro, celular, bússola, carrinho, ferramenta ou corda; nada de logo do INMET, da Defesa Civil, do Cemaden, do Inmetro, da Embrapa ou de órgão estrangeiro. Embalagens e rótulos são **inventados e genéricos** ("arroz 1 kg").
@@ -159,7 +159,7 @@ Nenhum número de altura ou distância da nuvem.
 *Legendas curtas na seção 10 do capítulo. Toda carga **no chão** ou à altura de um calço; ninguém embaixo, na frente ou abaixo dela; quem trabalha de **luvas e calçado firme**.*
 
 **Fig. N4.1 — Três jeitos de montar a alavanca** (seção 3.3 e passo 25). Meia página:
-- três quadros, cada um com **triângulo no apoio**, seta da **mão** e seta da **carga**: pé de cabra arrancando prego (**apoio no meio**); carrinho de mão (**apoio na roda, carga no meio**); pá (**mão no meio**) [OSX-PHYS; OSX-CP2E: **só o fato**, desenho nosso];
+- três quadros, cada um com **triângulo no apoio**, seta da **mão** e seta da **carga**: pé de cabra arrancando prego (**apoio no meio**); carrinho de mão (**apoio na roda, carga no meio**); pá (**mão no meio**) [NAVY-BM para as três classes; a pá como exemplo é nossa; desenho nosso];
 - embaixo, uma barra sobre um apoio com **braço de força** e **braço de carga** marcados por chaves, **sem número**, e a legenda "**mão anda mais, faz menos força**" [USFS-RIG];
 - remissão discreta: "**a balança do Cap. N1 usa a mesma regra**".
 
@@ -182,8 +182,8 @@ Nenhum número de altura ou distância da nuvem.
 - faixa hachurada **abaixo e na frente** da carga: "**ninguém aqui**" [USFS-RIG]; nenhuma pessoa empurrando de baixo.
 
 **Fig. N4.5 — Roldana fixa e roldana que anda** (seção 3.6 e passos 28 e 29). Meia página, **tudo no chão**, vista de cima:
-- à esquerda: roldana presa a uma **estaca no chão**, mudando a direção do puxão; carga arrastada pelo chão; legenda "**força igual, só muda a direção**" [OSX-CP2E; CCOHS-HOIST];
-- à direita: roldana **presa à carga**, corda voltando a um ponto fixo; os **dois trechos** que puxam a carga numerados "1" e "2"; legenda "**metade da força, o dobro de corda**" [USFS-RIG; OSX-PHYS];
+- à esquerda: roldana presa a uma **estaca no chão**, mudando a direção do puxão; carga arrastada pelo chão; legenda "**força igual, só muda a direção**" [NAVY-BM; CCOHS-HOIST];
+- à direita: roldana **presa à carga**, corda voltando a um ponto fixo; os **dois trechos** que puxam a carga numerados "1" e "2"; legenda "**metade da força, o dobro de corda**" [USFS-RIG; NAVY-BM];
 - faixa larga tracejada dos lados da corda: "**se soltar, pode voar para os lados**" [USFS-RIG];
 - riscado, sem pessoa: **roldana pendurada em galho de árvore** com carga no ar.
 

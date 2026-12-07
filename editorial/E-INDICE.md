@@ -101,10 +101,10 @@ Nenhum apontamento crítico ou alto foi rejeitado.
 
 - **Wentworth** (E3, bibliografia): ano e congresso do artigo [PENDENTE].
 - **Kingbright WP7113ID:** data da revisão V.14A diverge entre os dossiês; a bibliografia traz só o ano.
-- **193:** só fonte estadual (PR) e SAMU-SP; falta página federal.
+- ~~**193:** só fonte estadual (PR) e SAMU-SP; falta página federal.~~ **Feito 2026-12-06:** Ato Anatel 43.151/2004 (reprodução; DOU não conferido) no E1, 9.1 e 10.
 - **0800 722 6001:** fonte do Ministério da Justiça; o texto não afirma horário nem cobertura.
 - **RMS:** definido sem a relação matemática com o pico, que não foi lida em fonte desta rodada.
-- **CPSC 2022:** "estima 26 600" conferido só pelo dossiê; o site bloqueou o download na revisão.
+- ~~**CPSC 2022:** "estima 26 600" conferido só pelo dossiê; o site bloqueou o download na revisão.~~ **Feito 2026-12-06:** comunicado 22-219 lido; E1 seção 4 agora diz "7 mortes, duas fora dos EUA".
 - **Cata-vento (E2 passo 9):** a sequência das fotos foi conferida pelo revisor do E2, não pelo editor; o ilustrador precisa de uma figura própria, sem medidas.
 - **Faixa de frequência da escala CA** de multímetros baratos (E1, Limitações).
 - **Equivalência brasileira dos óculos** (CA/NR-6) não lida.
@@ -199,3 +199,10 @@ Aplicadas em `cartilha/E4-baterias-e-pilhas.md` e `cartilha/R1-plano-de-comunica
 **Contagem (`contar_palavras.py`):** E4 5.959 → **5.979**; R1 5.321 → **5.316**. Ambos ≤ 6.000. Cortes por repetição: E4 seção 5 (remissão ao R2 já na seção 11), passo 7, passo 20 (vazamento no escapamento já no aviso), passo 35 (título e frase fundidos); R1 seção 3.4 (frase repetida), "Quando PARAR" (remissões), passo 27 (título e frase fundidos).
 
 **PDF para publicar:** decisões 1 a 4 resolvidas. Lacunas que seguem declaradas na 15.2: FISPQ automotiva brasileira, SDS da Energizer no site do fabricante, Portaria Inmetro 145/2022, bombeiro brasileiro sobre lítio, regra da Anatel para carregador portátil.
+
+**Rodada de pendências 2026-12-06 (E4; detalhe no Registro do E4):**
+- ~~Portaria Inmetro 145/2022~~ **feito**: lida em reprodução LegisWeb; vigente desde 2/5/2022; bateria de nobreak fora do escopo (passo 2, 15.2, [INMETRO-145]).
+- Bombeiros brasileiros sobre lítio: **parcial**: CBMDF (tomada do carro energizada com o carro desligado; passo 20, [CBMDF-CARRO]); CBMRS IT 001/2025 é para carregador de carro elétrico em prédio (não entrou). Nenhum CBM ensina apagar fogo de lítio: segue pendente.
+- FISPQ brasileira de bateria automotiva: **segue pendente** (3ª busca sem resultado; pedir ao SAC do fabricante).
+- CONAMA 401/2008: confirmada vigente (2026-12-05), sem mudança.
+- Contagens: E1 **5.366**; E4 **5.994**.

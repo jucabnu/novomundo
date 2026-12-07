@@ -194,7 +194,7 @@
 
 **Leituras que faltam (antes da v1.0)**
 - **C1:** postagem original da Defesa Civil (6 nov. 2026; 72 h, 2 L, 6 meses); texto oficial da RDC 727/2022; NT 56/2024 no original; USDA/FSIS (enlatado, amassado na borda); Defesas Civis de SC, RS, PR e Cruz Vermelha Brasileira.
-- **C2:** vigência da RDC 81/2003 e da Portaria 304/1999; guias de secador da Embrapa (2004) e do IAPAR; prazo de ovos (MAPA, Portaria 612/2023); literalidade de [MS-BOTU-PAG]; sinais de botulismo no *Guia de Vigilância em Saúde* atual; [MAPA-FICHA31] completa (🟡).
+- **C2:** vigência da RDC 81/2003 (busca de 2026-12-06: nenhum ato revogador achado, mas a base da Anvisa não foi consultada; segue pendente) e da Portaria 304/1999; guias de secador da Embrapa (2004) e do IAPAR; prazo de ovos (MAPA, Portaria 612/2023); literalidade de [MS-BOTU-PAG]; sinais de botulismo no *Guia de Vigilância em Saúde* atual; [MAPA-FICHA31] completa (🟡).
 - **C3:** [EMB-COMP05] no Infoteca (lida em cópia da UFV); Embrapa Mandioca (brava × mansa); Embrapa Arroz e Feijão; calendários por região e semiárido; Emater; FAO; MS sobre caramujo-africano; Tabela 3 do CT 54.
 - **C4:** Guia de 2 anos, p. 93 em diante (introdução alimentar); técnica do copo; Caderneta da Criança (sinais leigos de desnutrição); Rede BLH; Sinitox/CIATox (levar a planta).
 
@@ -206,7 +206,8 @@
 
 **Antes de imprimir**
 - Unificar as chaves de citação da mesma obra entre capítulos na diagramação: [GUIA-2014] (C1) = [MS-GUIA14] (C4); [GUIA-CRIANCA] (C1, cópia da BVS) = [MS-GUIA2A] (C4, cópia do IFF/Fiocruz); [ANVISA-BP] já é a mesma entrada no C1 e no C2.
-- Limpar os registros: C2 v0.1 e C4 v0.1 ainda dizem "C1, C3 e C4 ainda não existem" / "Caps. C1 a C3 citados só pelo número"; as remissões já foram conferidas (seção 7).
+- ~~Limpar os registros: C2 v0.1 e C4 v0.1 ainda dizem "C1, C3 e C4 ainda não existem" / "Caps. C1 a C3 citados só pelo número".~~ Feito em 2026-12-06.
+- ~~Legendas C1.2, C2.1, C2.2 e C4.1 divergindo da spec.~~ Feito em 2026-12-06: legendas da seção 10 e `C-FIGURAS.md` alinhadas ao desenho (C1.2 passos 14, 15 e 20, "saiu da embalagem"; C2.1 tomate e figo, "fora desta versão"; C2.2 "recolher toda tarde", "tela própria para alimento"; C4.1 "vasilha", rótulo "salgadinho e refrigerante").
 - Encomendar as 23 figuras (`C-FIGURAS.md`) e trocar as descrições da seção 10 pelas legendas finais.
 - `ferramentas/gerar_pdf.py` já lista a Parte C (alteração ainda não commitada); a versão impressa ainda diz **v0.4**: subir para v0.5 quando o autor decidir.
 

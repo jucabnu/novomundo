@@ -4,7 +4,7 @@
 
 Ela ensina o que mantém as pessoas vivas e de pé quando os serviços param: tornar a água segura para beber, agir numa emergência de saúde, acender e usar o fogo com segurança, proteger a casa e improvisar abrigo, guardar, conservar e plantar comida, produzir e medir energia, cuidar de pilhas e baterias, se comunicar quando a rede cai, inclusive pelo rádio, lidar com produtos químicos de casa sem se ferir, usar ferramentas, cordas e nós, e medir, ler o céu e o tempo e mover peso com segurança. Cada capítulo explica o porquê antes do passo a passo, traz os avisos antes do passo perigoso e diz com todas as letras o que não sabemos.
 
-> **Edição preliminar v0.10.** Todo o conteúdo tem o selo **Documentado**: vem de fontes publicadas e lidas (órgãos de saúde, Corpos de Bombeiros, universidades, normas), mas **ninguém da equipe construiu nem testou os projetos**.
+> **Edição preliminar v0.11.** Todo o conteúdo tem o selo **Documentado**: vem de fontes publicadas e lidas (órgãos de saúde, Corpos de Bombeiros, universidades, normas), mas **ninguém da equipe construiu nem testou os projetos**.
 > - **A Parte de Saúde não foi revisada por um profissional de saúde.** Ela não substitui um curso de primeiros socorros nem o atendimento. Em emergência, ligue **192** primeiro.
 > - **A Parte de Fogo não foi revisada por um bombeiro.** Em incêndio, saia e ligue **193**.
 > - **A Parte de Comunicação não foi revisada por um radioamador nem pela Anatel.** As regras de transmissão mudam; confira antes de comprar ou usar um rádio.
@@ -76,6 +76,6 @@ O PDF sai em `pdf/`.
 - **Texto e figuras:** [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE). Copie, imprima, traduza, adapte e distribua, inclusive para fins comerciais, citando a fonte.
 - **Código em `ferramentas/`:** [MIT](ferramentas/LICENSE).
 
-**Como citar:** Juliano H. S. Vieira. *O Novo Mundo: cartilha de autonomia, sobrevivência e reconstrução*. Edição preliminar v0.10, 2026. CC BY 4.0.
+**Como citar:** Juliano H. S. Vieira. *O Novo Mundo: cartilha de autonomia, sobrevivência e reconstrução*. Edição preliminar v0.11, 2026. CC BY 4.0.
 
 Editor: **Juliano H. S. Vieira | @JHVSys**

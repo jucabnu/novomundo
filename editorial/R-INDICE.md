@@ -183,7 +183,7 @@
 - **A1, F4, B3:** só se a decisão 3 mudar a frase única.
 
 **Antes de imprimir**
-- `ferramentas/gerar_pdf.py` **ainda não lista a Parte R**: acrescentar o bloco `cod="R"`, nome "Comunicação e rádio", com R1 a R4, e um aviso em `FALTA` ("A Parte de Comunicação não foi revisada por um radioamador nem pela Anatel"). Não alterado neste fechamento.
+- ~~`ferramentas/gerar_pdf.py` **ainda não lista a Parte R**~~ (**feito**: o script já tem o bloco `cod="R"`, conferido em 2026-12-06): acrescentar o bloco `cod="R"`, nome "Comunicação e rádio", com R1 a R4, e um aviso em `FALTA` ("A Parte de Comunicação não foi revisada por um radioamador nem pela Anatel"). Não alterado neste fechamento.
 - Unificar chaves da mesma obra entre capítulos: [ANATEL-RGST] (R1, R3) é a mesma entrada; [LGT] (R3) = [LEI-9472] (R2); [READY-KIT] (R2) aparece também na Parte C.
 - Encomendar as 24 figuras (`R-FIGURAS.md`) e trocar as descrições da seção 10 pelas legendas finais.
 
@@ -191,6 +191,17 @@
 - "Gerador **manual**" (R1, passos 26 e 15.1) é o adjetivo do objeto (de manivela), não o nome da obra; "*Alkaline Handbook* (manual técnico)", *Prova online — Manual de instruções do candidato*, *ARES Field Resources Manual*, *Aeronautical Information Manual*, "CAMISurvivalManual" são nomes ou descrições de obras de terceiros.
 - R3, seção 8 "Quando PROCURAR AJUDA" continua citando A1 10.1 e B4 17 para os telefones (também valem); o "Antes de começar" agora aponta o R1, passo 15.
 - R2, Fig. R2.2: a explicação da AM noturna é dos EUA [FCC-AMNOITE]; o fenômeno físico vale, a regra de potência não (R2 15.2).
+
+**Rodada de pendências 2026-12-06 (detalhe nos Registros):**
+- ~~Letra do CP, art. 151~~ **feito**: conferida no Planalto (§ 1º, II e IV); R2 15.1 e R3 15.2 ajustados.
+- ~~LGT sobre só escutar~~ **feito**: não há regra expressa; art. 60, § 1º põe a recepção na definição de telecomunicação. "Não sintonize" segue requisito desta cartilha.
+- ~~R4: datas de [FAA-CAMI] e [MS-SAMU]~~ **feito** (seção 16).
+- **R2: Portaria MIDR 2.458/2026 no DOU:** segue pendente; o MIDR aponta o endereço no DOU (agora na seção 16), mas o in.gov.br barra leitura automática. Precisa de pessoa no navegador.
+- **R4: Salvamar/Marinha:** segue pendente: marinha.mil.br barra robô (Cloudflare). Buscas indicam o 185 (Ato Anatel 881/2008) e aviso de indisponibilidade em RS e SC; nada entrou sem leitura.
+- **R4: DECEA (AIP GEN 3.6), fôlder do CBMSC no site oficial, RENER (Portaria 307/2009):** seguem pendentes (AISWEB por script; fôlder não achado; nenhuma revogação achada).
+- **R3: cartilha da Anatel sobre radioamador e Ato 3.448/2026:** segue pendente (captcha no gov.br).
+- **R1: Ato 43.151/2004:** relido em outra reprodução (NormasBrasil), igual; DOU segue não conferido.
+- Contagens: R2 **5.214**; R3 **5.716**; R4 **5.997** (sem mudança no texto ao leitor); R1 não tocado.
 
 ---
 

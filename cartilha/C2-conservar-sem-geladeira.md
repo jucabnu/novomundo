@@ -321,8 +321,8 @@ Para pendurar na cozinha (fontes nas seções 6.6 e 8): **nunca** faça conserva
 
 Desenhos próprios, sem copiar figura de nenhuma fonte.
 
-- **Fig. C2.1 — A linha do ácido** (seção 3.3; passos 18 e 31). Régua com uma linha no meio: à esquerda, "ácido": fruta, geleia; à direita, "pouco ácido, conserva caseira nunca": carne, peixe, leite, palmito, legume, pequi, em vidros riscados com X; o tomate sobre a linha, com "?".
-- **Fig. C2.2 — Duas telas ao sol e o secador fechado** (passos 8 a 12). Tela sobre tijolos, chapa por baixo, segunda tela por cima; tela de cerca riscada com X. Ao lado, corte de caixa com tampa de vidro e fundo de metal, inclinada ao sol. Uma lua: "recolher à noite".
+- **Fig. C2.1 — A linha do ácido** (seção 3.3; passos 18 e 31). Régua com uma linha no meio: à esquerda, "ácido": fruta, geleia; à direita, "pouco ácido, conserva caseira nunca": carne, peixe, leite, palmito, legume, pequi, em vidros riscados com X; tomate e figo sobre a linha, com "fora desta versão".
+- **Fig. C2.2 — Duas telas ao sol e o secador fechado** (passos 8 a 12). Tela sobre tijolos, chapa por baixo, segunda tela por cima; tela de cerca riscada com X. Ao lado, corte de caixa com tampa de vidro e fundo de metal, inclinada ao sol. Uma lua: "recolher toda tarde".
 - **Fig. C2.3 — O teste do pote** (passos 14 a 16). Três vidros: "sacuda todo dia"; embaçado, "volte a secar"; limpo, "pode guardar", ao lado de porções.
 - **Fig. C2.4 — Geleia: banho-maria e tampa vedada** (passos 22 a 24). Vidros cobertos por 2,5 cm de água; espaço de 0,6 cm no alto do vidro; tampa de lado, funda ("vedou") e reta ou estufada ("não vedou"); vidro de boca para baixo riscado com X.
 - **Fig. C2.5 — O pote que vai para o lixo** (passos 5 e 31 a 34). Lata estufada, vidro embaçado, bolhas; mãos de luva pondo o pote fechado em dois sacos; colher e panela riscadas ("não prove, não ferva"); quadro: "alguém passou mal? 192, e guarde o pote".
@@ -437,7 +437,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 
 ### v0.1 (2026-12-03)
 
-**Base:** dossiê `pesquisa/C-C2-fontes.md` (rodada 1; 16 chaves, 15 ✅ e 1 🟡 [MAPA-FICHA31]). OMS *Five Keys* não relida: remetida ao A5. Remissões conferidas no repositório: A1 9.6; A5 seção 3.3, Parte 1, Parte 3 (passos 10 a 16), Parte 4; S4 Partes 4 e 6; F4 Partes 2 e 3; B1 seção 6.1 ("alimento que não estraga", sem lista: nada a alinhar). C1, C3 e C4 ainda não existem: remissões por nome do plano (`editorial/PLANO-PARTES.md`). Gravado em partes e enxugado para caber no teto. Texto ao leitor (seções 1 a 15), pela ferramenta: **5.925** palavras.
+**Base:** dossiê `pesquisa/C-C2-fontes.md` (rodada 1; 16 chaves, 15 ✅ e 1 🟡 [MAPA-FICHA31]). OMS *Five Keys* não relida: remetida ao A5. Remissões conferidas no repositório: A1 9.6; A5 seção 3.3, Parte 1, Parte 3 (passos 10 a 16), Parte 4; S4 Partes 4 e 6; F4 Partes 2 e 3; B1 seção 6.1 ("alimento que não estraga", sem lista: nada a alinhar). ~~C1, C3 e C4 ainda não existem: remissões por nome do plano (`editorial/PLANO-PARTES.md`).~~ (Superado: escritos e remissões conferidas; `editorial/C-INDICE.md`, seção 7.) Gravado em partes e enxugado para caber no teto. Texto ao leitor (seções 1 a 15), pela ferramenta: **5.925** palavras.
 
 **Divergências resolvidas pela regra da mais cautelosa:**
 
@@ -500,3 +500,9 @@ Respostas do autor às decisões pendentes da Parte de Alimento (`editorial/C-IN
 - **Decisão 12 (C2 em bloco):** chucrute e compota fora; nenhuma dose de água sanitária para fruta; palmito só com fabricante na tampa; ovo trincado ao lixo: aceitos como estão.
 - **Remissão inversa:** o Cap. A5, passo 16, agora remete a este capítulo (guardar comida sem geladeira).
 - **Contagem:** **5.989** (era 5.991).
+
+### Rodada de pendências 2026-12-06
+
+- **Legendas da seção 10** alinhadas ao desenho: Fig. C2.1 passa a dizer "tomate e figo sobre a linha, com 'fora desta versão'" (antes, só o tomate com "?"); Fig. C2.2, "recolher toda tarde" (antes, "à noite"; o passo 12 e o desenho dizem "toda tarde"). Spec `editorial/C-FIGURAS.md` ajustada.
+- Registro v0.1: "C1, C3 e C4 ainda não existem" riscado como superado.
+- Contagem: 5.989 → **5.993**.

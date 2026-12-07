@@ -223,7 +223,7 @@ Este é o **resumo**. Cada aviso aparece também antes do passo (seção 9).
 
 **Volta da ribeira.** Para que serve: **arrastar** pelo chão um galho grosso ou uma tora **já caídos** [SCOUTLIFE-RIB; BSA-10NOS]. Força que sobra: cerca de **três quartos** [USFS-RIG].
 
-> **⚠ Antes dos passos 21 e 22.** Só para galho ou tora **que já estão no chão**. **Não use corda para derrubar árvore** nem para puxar galho que ainda está preso no alto (seção 15.1). Ninguém **na frente** da tora nem **na linha da corda**; arraste **devagar**, em terreno plano, sem tranco [CI-1401]. A volta da ribeira **só segura enquanto é puxada**; quando para de puxar, ela solta [SCOUTLIFE-RIB].
+> **⚠ Antes dos passos 21 e 22.** Só para galho ou tora **que já estão no chão**. **Não use corda para derrubar árvore** nem para puxar galho que ainda está preso no alto (seção 15.1). Ninguém **na frente** da tora nem **na linha da corda**; arraste **devagar**, em terreno plano, sem tranco [CI-1401]. Quem puxa fica **de lado**, fora do caminho da tora (requisito desta cartilha; Fig. T3.5). A volta da ribeira **só segura enquanto é puxada**; quando para de puxar, ela solta [SCOUTLIFE-RIB].
 
 21. **Dar a volta da ribeira.** Passe o chicote **em volta da tora**, dê a volta **em torno do firme** e **torça o chicote em volta do próprio pedaço de corda que abraça a tora**, encostado nela, **três vezes ou mais**. Puxe o firme para a volta apertar contra a tora [SCOUTLIFE-RIB] (Fig. T3.5).
 
@@ -241,7 +241,7 @@ Este é o **resumo**. Cada aviso aparece também antes do passo (seção 9).
 
 > **⚠ Antes dos passos 25 e 26.** O caminhoneiro põe **muita força** na corda. **Ninguém na linha** da corda nem atrás da estaca [CI-1401]. **Não estique demais**: a lona rasga e a corda molhada **encolhe** ao secar [Cap. B2, passo 17; NAVY-BU]. Puxe **devagar**, sem tranco [CI-1401], de luva.
 
-25. **Passe pela estaca e volte pela alça.** Passe a ponta solta **em volta do ponto B** e traga-a de volta, **por dentro da aselha**. Puxe a ponta devagar, para longe de B: a corda entre A e B **estica** (Fig. T3.5).
+25. **Passe pela estaca e volte pela alça.** Passe a ponta solta **em volta do ponto B** e traga-a de volta, **por dentro da aselha**. Puxe a ponta devagar, **de volta na direção de B**: a corda entre A e B **estica** (Fig. T3.5).
 
 26. **Trave.** Com a corda esticada, aperte com a mão onde a ponta passa pela aselha para não perder o esticado, e **arremate com dois cotes ou mais** [BSA-10NOS], dados em volta das duas pernas da corda logo abaixo da aselha (descrição nossa). Deixe sobra de 10 cm (passo 7).
 
@@ -283,7 +283,7 @@ Este é o **resumo**. Cada aviso aparece também antes do passo (seção 9).
 - **Fig. T3.2 — Oito e nó direito** (passos 7 a 10). O oito em três quadros, segurando a ponta num ilhós de lona. O nó direito em três quadros, com um arremate de cada lado e a régua "10 cm"; ao lado, o nó torto, de pontas atravessadas, com X.
 - **Fig. T3.3 — Nó de escota e lais de guia** (passos 11 a 16). Corda grossa em U e fina, mais clara, dando a volta; pontas do mesmo lado (visto) e opostas (X). Lais de guia em quatro quadros, até a alça pronta num mourão baixo, ponta curta por dentro.
 - **Fig. T3.4 — Volta do fiel e volta redonda com dois cotes** (passos 17 a 20). Volta do fiel numa vara deitada, com a barra diagonal e o cote; volta redonda com dois cotes num mourão.
-- **Fig. T3.5 — Volta da ribeira e caminhoneiro** (passos 21 a 27). Tora caída com a corda torcida três vezes, pessoa puxando de lado. Corda presa no mourão A, aselha no meio, volta na estaca B e de volta pela aselha, dois cotes; faixa tracejada marcando a "linha da corda", onde ninguém fica.
+- **Fig. T3.5 — Volta da ribeira e caminhoneiro** (passos 21 a 27). Tora caída com a corda torcida três vezes; visto de cima, a pessoa puxa de lado, fora da frente da tora. Corda presa no mourão A com volta e meia e dois cotes, aselha no meio, volta na estaca B e de volta pela aselha, seta "puxe para B", dois cotes; faixa tracejada marcando a "linha da corda", onde ninguém fica.
 - **Fig. T3.6 — Cuidar e descartar** (passos 32 a 36). Quina com papelão (visto) e sem (X); dois chicotes de cada lado do corte, faca sobre tábua; corda em voltas largas num pino, à sombra; corda condenada em pedaços curtos; isqueiro na ponta com X.
 
 ---
@@ -432,3 +432,11 @@ Editor de fechamento. Nenhuma mudança no texto. Na especificação (`editorial/
 ### Decisões do autor 2026-12-06
 
 O autor aceitou a recomendação ("Rec.") de todas as decisões pendentes da Parte de Ferramentas (`editorial/T-INDICE.md`, seção 5, decisões 1 a 12). Neste capítulo: (4) **caminhoneiro** mantido na v0.1, mas **só para lona, varal e carga baixa** (introdução da Parte 7), com a frase de que **o passo a passo é desta cartilha**, não de fonte; o passo 29 virou "Carga baixa, no carrinho ou na carroceria", rente ao piso, nunca empilhada alto nem pendurada (tirado "no carro"). Passo a passo escrito: rodada 2; se não houver, sai antes da v1.0. (8) **Volta da ribeira** mantida como está (tora já caída, terreno plano); na v0.2, dizer onde fica quem puxa. (9) **Corda condenada:** destruir sem reaproveitar (passo 36: "corte em pedaços curtos e jogue fora; não reaproveite, nem como amarrilho"; seção 13 alinhada); Fig. T3.6 com a legenda "destruir, não reaproveitar" em `T-FIGURAS.md`. Contagem: 5.693 → **5.716**.
+
+### Rodada de pendências 2026-12-06
+
+Editor de consolidação, depois da refação das Figs. T3.2 a T3.5 (conferidas por traçado e polinômio de Jones; falta conferência humana).
+- **Passo 25 (correção):** dizia "puxe a ponta para longe de B". Puxada para o lado de A, a ponta só atravessa a aselha e não há o efeito de roldana que o próprio texto descreve [BSA-10NOS]. Agora: "de volta na direção de B", igual à seta da Fig. T3.5. O passo a passo segue sendo desta cartilha.
+- **Aviso antes dos passos 21 e 22:** "Quem puxa fica de lado, fora do caminho da tora (requisito desta cartilha)", cumprindo a decisão 8 ("dizer onde fica quem puxa") e casando com o quadro "visto de cima" da Fig. T3.5.
+- **Seção 10, Fig. T3.5:** legenda alinhada ao desenho novo (volta e meia no mourão A, pessoa de lado vista de cima, seta "puxe para B").
+- Contagem: 5.716 → **5.753** (ver `contar_palavras.py`).

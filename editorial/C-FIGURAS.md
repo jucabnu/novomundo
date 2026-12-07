@@ -7,7 +7,7 @@
   - **C1.5:** a "boca fechada com X" saiu; o "nunca prove" vira **colher riscada com X**, sem rosto nem boca.
   - **C4.5:** saiu a "criança de costas com nádegas e coxas magras". Vira **contorno esquemático de corpo, sem rosto e sem idade**, com os lugares a olhar marcados; a criança aparece só **no colo** de um adulto em silhueta.
   - **C4.6:** a taioba vai como **folha genérica** dentro da panela, para ninguém usar o desenho para reconhecer a planta (C4, nota do passo 36).
-- **Ajustes só nesta especificação** (a seção 10 não precisa mudar): C2.1, o tomate sobre a linha leva "fora desta versão" no lugar de "?"; C3.3, "fezes" vai como **palavra** dentro de um quadro riscado, sem desenho.
+- **Ajustes desta especificação** (em 2026-12-06 a legenda da seção 10 do C2 foi alinhada a eles): C2.1, o tomate sobre a linha leva "fora desta versão" no lugar de "?"; C3.3, "fezes" vai como **palavra** dentro de um quadro riscado, sem desenho.
 
 ## Regras gerais (valem para todas as figuras)
 
@@ -35,7 +35,7 @@ Sem número de quilos nem de latas. Prateleira **fora do chão** (requisito dest
 
 **Fig. C1.2 — Onde está a validade** (passos 14, 15 e 20). Um terço de página:
 - rótulo de pacote **inventado**, ampliado, com três setas: "**VAL 03/2027**" → "é esta que vale"; "**FAB 03/2026**" → "data de fabricação"; "**LOTE**" → "número da produção" [PBH-ROTULO] (datas: exemplo nosso);
-- ao lado, um **pote com etiqueta escrita à mão**: nome do produto, data em que saiu da embalagem, validade depois de aberto [ANVISA-BP].
+- ao lado, um **pote com etiqueta escrita à mão** (título "etiqueta escrita à mão"), com três campos: "nome do produto:", "saiu da embalagem em:", "validade depois de aberto:" [ANVISA-BP].
 
 Nenhuma marca, nenhum rótulo real.
 
@@ -69,13 +69,13 @@ Sem cota de temperatura (4 °C fica no texto).
 
 **Fig. C2.1 — A linha do ácido** (seção 3.3; passos 18 e 31). Um terço de página. Régua horizontal com uma linha vertical no meio, marcada "**pH 4,6**" [USDA-G1, p. 1-7; MS-BOTU06, p. 57]:
 - **à esquerda, "ácido"**: fruta, pote de geleia [USDA-G1, p. 1-7];
-- **à direita, "pouco ácido: conserva caseira, nunca"**: carne, peixe, leite, palmito, legume, pequi, cada um num **vidro riscado com X** [USDA-G1, p. 1-7; EMB-PALMITO09, p. 46; MS-BOTU06, p. 11];
-- **sobre a linha**: tomate e figo, com a etiqueta "**fora desta versão**" (seção 15).
+- **à direita, "POUCO ÁCIDO: conserva caseira, nunca"** (as duas faixas em caixa alta, como no desenho): carne, peixe, leite, palmito, legume, pequi, cada um num **vidro riscado com X** [USDA-G1, p. 1-7; EMB-PALMITO09, p. 46; MS-BOTU06, p. 11];
+- **sobre a linha**: tomate e figo, um abaixo do outro, com a etiqueta "**fora desta versão**" (seção 15). A legenda da seção 10 do C2 diz o mesmo desde 2026-12-06 (antes trazia "?" e só o tomate).
 
 Picles e chucrute **não** aparecem do lado ácido.
 
 **Fig. C2.2 — Duas telas ao sol e o secador fechado** (passos 8 a 12; aviso antes do passo 9). Meia página, dois quadros:
-- **(a) Tela aberta:** fruta em pedaços numa tela sobre **tijolos**, **chapa de metal por baixo** sem tocar a fruta, **segunda tela por cima** [NCHFP-SOL]. Ao lado, **tela de cerca (arame zincado) riscada com X** [NCHFP-SOL]. Caixa: "dia **quente, seco e com vento**: pelo menos ~29 °C e umidade abaixo de 60 %" [NCHFP-SOL]. Uma **lua** com seta para dentro de casa: "recolher toda tarde" [NCHFP-SOL].
+- **(a) Tela aberta:** fruta em pedaços numa tela rotulada "**tela própria para alimento**" sobre **tijolos**, **chapa de metal por baixo** sem tocar a fruta, **segunda tela por cima** [NCHFP-SOL]. Ao lado, **tela de cerca (arame zincado) riscada com X** [NCHFP-SOL]. Caixa: "dia **quente, seco e com vento**: pelo menos ~29 °C e umidade abaixo de 60 %" [NCHFP-SOL]. Uma **lua** com seta para uma casinha: "recolher toda tarde" (igual ao passo 12; a legenda da seção 10 dizia "à noite" até 2026-12-06) [NCHFP-SOL].
 - **(b) Secador fechado:** corte de uma caixa com **tampa de vidro**, fundo de metal escuro e tela por dentro, inclinada ao sol [EMB-SOLAR15, p. 2]. **Sem medidas** (não lidas, seção 15.2); as temperaturas do teste da Embrapa ficam no texto.
 
 Nenhuma carne ou legume na tela.
@@ -162,8 +162,8 @@ Nenhuma criança perto das lesmas. Sem cal na cena.
 
 **Fig. C4.1 — O prato de quem tem pouco** (passos 4 a 8). Um terço de página:
 - três pratos: **arroz com feijão**, **tutu**, **farinha com fruta** [MS-GUIA14, p. 30–31]; um **ovo pequeno** ao lado: "**um pouco já completa**" [MS-GUIA14, p. 31];
-- **pacote de salgadinho e lata de refrigerante genéricos, riscados com X** [MS-GUIA14, p. 50];
-- **feijão de molho** numa vasilha, seta "**jogue fora a água**" [MS-GUIA14, p. 67].
+- **pacote de salgadinho e lata de refrigerante genéricos, riscados com X**, com o rótulo único "salgadinho e refrigerante" [MS-GUIA14, p. 50];
+- **feijão de molho** numa vasilha (a legenda dizia "panela" até 2026-12-06), seta "**jogue fora a água**" [MS-GUIA14, p. 67].
 
 Sem gramas, sem calorias, sem medida de prato.
 

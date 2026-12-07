@@ -61,8 +61,8 @@ Caixa no canto: "Treine de dia e de noite. Revise pelo menos uma vez por ano" [M
 
 **Fig. B1.5 — Água correndo derruba** (aviso antes do passo 26; seção 3.3). Um terço de página. **Régua de água** vertical ao lado de uma rua com setas de correnteza, **sem ninguém na água**:
 - marca "**15 cm** — derruba um adulto" [NWS-TADD; READY-FLOOD];
-- marca "**30 cm**" com um **carro** (só o carro, vazio) [NWS-TADD; READY-FLOOD];
-- marca "**60 cm**" com uma **caminhonete** (vazia) [NWS-TADD];
+- marca "**30 cm**" com um **carro** (só o carro, vazio) e o rótulo "arrasta a maioria dos carros" [NWS-TADD; READY-FLOOD];
+- marca "**60 cm**" com uma **caminhonete** (vazia) e o rótulo "arrasta caminhonete e caminhão" [NWS-TADD];
 - ao lado, **corte da rua** com o asfalto **cedido por baixo** da água [NWS-TADD; READY-FLOOD].
 
 Rodapé: "**Não atravesse.** Volte e use a outra rota." Nota pequena: "Números dos EUA; não são limite seguro." Sem slogan de campanha.

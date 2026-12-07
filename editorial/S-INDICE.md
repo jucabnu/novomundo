@@ -186,14 +186,18 @@
 **Leituras que faltam (antes da v1.0)**
 - **S1:** diretriz completa da AHA 2025; Guia Prático de engasgo da SBP 2025; diretriz da SBC posterior a 2019; material da Cruz Vermelha Brasileira; material do MS para leigos sobre RCP, engasgo e sangramento; URL do PDF do MS/SAMU 2016; versão da licença CC da SBC 2019.
 - **S1, 15.2:** exceção "pressão, exceto na cabeça" do SAMU-SP; quando parar a RCP sem socorro; torniquete por horas.
-- **S2:** Nota Técnica Conjunta nº 35/2026 (raiva), que pode mudar a Parte 7; ILCOR 2025 sobre resfriamento de queimadura; nota de uso de conteúdo do CDC; fonte brasileira para leigos sobre sinais de infecção e curativo improvisado.
+- **S2:** ~~Nota Técnica Conjunta nº 35/2026 (raiva)~~ (feito 2026-12-06: lida; trata do soro para o serviço, confirma NT 8/2022 vigente, Parte 7 não muda); ~~ILCOR 2025 sobre resfriamento de queimadura~~ (feito 2026-12-06: sem tempo fixo; 20 min da OMS mantidos; frase na 15.2); fonte oficial de saúde para 20 min no olho com produto químico (2026-12-06: não achada; ERC 2025 completo e AHA/Cruz Vermelha 2024 bloqueados, 403); nota de uso de conteúdo do CDC; fonte brasileira para leigos sobre sinais de infecção e curativo improvisado.
 - **S3:** IFRC e ERC 2025 (os números de resfriamento e geladura vêm da IFRC 2020); redação exata do CDC, da OPAS e do UNICEF (lidos só por extrator); NT 18/2023 pelo código do SEI; OMS sobre frio; Defesa Civil nacional.
-- **S4:** Instituto Butantan (403); sinais de alarme da dengue no bebê e na gestante (guia profissional, não extraídos).
+- **S4:** Instituto Butantan (403; de novo em 2026-12-06); sinais de alarme da dengue no bebê e na gestante (guia profissional, não extraídos).
 
 **Antes de imprimir**
-- Reconfirmar o Disque-Intoxicação **0800 722 6001** em fonte oficial atual (o S4 não achou fonte nova).
+- ~~Reconfirmar o Disque-Intoxicação **0800 722 6001** em fonte oficial atual~~ (feito 2026-12-06: guia MS/SVSA 2026, 24 horas; chave no A1, 10.1; limitação do S4 retirada).
 - Unificar as chaves de citação da mesma obra entre capítulos na diagramação: [Ministério da Saúde, leptospirose, s.d.] (A1, S4) e [MS, leptospirose FAQ 2026]; [IFRC, 2020] em S1, S2 e S3 é a mesma obra.
 - Encomendar as 24 figuras (`S-FIGURAS.md`) e trocar as descrições da seção 10 pelas legendas finais.
+
+**Pauta da próxima rodada da Saúde**
+- **Dor nas costas** ao erguer e carregar peso (decisão 11 do N-INDICE, N4). Só pauta: nenhum capítulo escrito. Precisa de fonte oficial de saúde (MS, OMS, OPAS) para leigo; o N4 também pede fonte para isso.
+- **Monóxido:** a SES-SC/SAMU (2024) manda levar ao ar livre; o autor decide se o "(requisito desta cartilha)" da frase única pode citar fonte estadual.
 
 **Não corrigido de propósito**
 - S1, passo 24: "logo abaixo da linha dos mamilos" para a RCP do bebê vem da SBP sobre engasgo; a ERC diz "metade de baixo do osso do peito". As duas apontam o mesmo lugar.

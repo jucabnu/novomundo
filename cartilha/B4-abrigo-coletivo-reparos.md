@@ -457,7 +457,7 @@ Nenhuma fonte lida traz teste para o morador. Os testes abaixo são **requisito 
 - Conferir o texto literal do CDC (FLOOD e RETURN) no navegador; a cópia baixada era só a casca da página.
 - Conferir se a Portaria Interministerial 2/2012 segue valendo para idosos e pessoas com deficiência depois da 2ª ed. do protocolo (2025).
 - Achar a data das duas páginas do Governo do RS.
-- Conferir as remissões ao Cap. B1 quando ele fechar (o B1 está em produção; hoje remeto só a 6.1, 6.2 e ao capítulo em geral).
+- ~~Conferir as remissões ao Cap. B1 quando ele fechar (o B1 está em produção; hoje remeto só a 6.1, 6.2 e ao capítulo em geral).~~ Feito (ver abaixo e `editorial/B-INDICE.md`, seção 7).
 - Tentar ler o caderno MDS/UNICEF de gestão de abrigos (2025) e o material da SEDEC-RJ, que podem trazer uma lista oficial do que levar.
 
 **Decisões que dependem do autor:**
@@ -510,3 +510,7 @@ Parte de Comunicação (`editorial/R-INDICE.md`, remissões inversas):
 ### Decisões do autor 2026-12-06
 
 O autor aceitou a recomendação ("Rec.") de todas as decisões pendentes da Parte de Ferramentas (`editorial/T-INDICE.md`, seção 5, decisões 1 a 12). Neste capítulo: (12) seção 7, linha "Costura no rasgo", ganhou "Costura **e** fita: Cap. T4, passo 36"; chave [IFRC-OXFAM-PLAST] → **[IFRC-OXFAM-PS]** em todo o texto e na seção 16 (mesma obra do B2; a URL do B4 foi mantida). Para compensar, a seção 13 remete à seção 7 em vez de repetir a fita. Contagem: 5.950 → **5.951**.
+
+### Rodada de pendências 2026-12-06
+
+- Registro limpo: "conferir as remissões ao Cap. B1" riscado como feito. Texto ao leitor não mudou.

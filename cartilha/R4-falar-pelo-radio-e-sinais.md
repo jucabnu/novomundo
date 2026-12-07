@@ -429,7 +429,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 
 **Governo federal**
 
-- Ministério da Saúde, Secretaria de Atenção Especializada à Saúde. "SAMU 192". Portal gov.br, data de atualização não registrada. https://www.gov.br/saude/pt-br/composicao/saes/samu-192; CC BY-ND 3.0, só fatos — [MS-SAMU]
+- Ministério da Saúde, Secretaria de Atenção Especializada à Saúde. "SAMU 192". Portal gov.br, sem data na página (rodapé ©2025; conferida em 2026-12-06: "é gratuito", "24 horas por dia e 07 dias por semana"). https://www.gov.br/saude/pt-br/composicao/saes/samu-192; CC BY-ND 3.0, só fatos — [MS-SAMU]
 - Ministério da Integração Nacional. *Portaria nº 302, de 24 de outubro de 2001* (cria a RENER), DOU 26/10/2001, e *Portaria nº 307, de 22 de julho de 2009* (Norma de Ativação e Execução dos Serviços da RENER). https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/informacoes-uteis/portaria_302_cria_a_rener_24102001.pdf; ato normativo, citado por artigo e item; vigência a conferir — [MI-RENER]
 
 **Governos estadual e municipal**
@@ -442,7 +442,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 - American Radio Relay League (ARRL). *ARES Field Resources Manual*, rev. 10. 2019, p. 3, 19, 32, 33, 39, 61, 62 e 90. https://arrl.org/files/file/Public%20Service/ARES/ARESFieldResourcesManual_rev10-2019.pdf; licença não declarada, tratada como direitos reservados, só fatos — [ARRL-ARES-FRM]
 - Federal Emergency Management Agency (FEMA). *General Message (ICS 213)*, v3, formulário e instruções. Sem data. https://training.fema.gov/emiweb/is/icsresource/assets/ics%20forms/ics%20form%20213,%20general%20message%20(v3).pdf; governo federal dos EUA, formulário redesenhado do zero — [FEMA-ICS213]
 - Federal Aviation Administration (FAA). *Aeronautical Information Manual*, cap. 6, seção 2, item 6-2-6, e figura "Ground-Air Visual Code for Use by Survivors". Edição vigente em 2026-12-05. https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_2.html; governo federal dos EUA, figura redesenhada — [FAA-AIM-SAR]
-- FAA, Civil Aerospace Medical Institute (CAMI). *Basic Survival Skills for Aviation* (OK-06-033). Data a conferir. https://www.faa.gov/pilots/training/airman_education/media/CAMISurvivalManual.pdf; governo federal dos EUA, só fatos — [FAA-CAMI]
+- FAA, Civil Aerospace Medical Institute (CAMI). *Basic Survival Skills for Aviation* (OK-06-033). Sem data impressa (PDF criado em 2012, alterado em 2024; o texto cita estatística de 2008 e trata 2009 como futuro). https://www.faa.gov/pilots/training/airman_education/media/CAMISurvivalManual.pdf; governo federal dos EUA, só fatos — [FAA-CAMI]
 - U.S. National Park Service (NPS). "Outdoor Emergency Plan". Atualizada 21 jun. 2023. https://www.nps.gov/articles/gtgemergencyplan.htm; governo federal dos EUA, só fatos — [NPS-PLAN]
 
 ---
@@ -522,3 +522,13 @@ Decisões da Parte de Ciência (`editorial/N-INDICE.md`, seção 5, 1 a 12): **t
 - **5 (espelho):** o aviso antes do passo 42 começa com "**Nunca olhe para o Sol ao mirar**; ver **Cap. N2, seção 8**". Os dois "requisito desta cartilha" do aviso viraram um só.
 - **Para caber (teto de 6.000):** passo 40 deixou de repetir "poupa a voz" e passo 42 deixou de repetir "não gasta pilha" (os dois fatos estão nas seções 2 e 3). Nenhuma instrução ou aviso saiu.
 - **Contagem:** 5.997 → **5.997**.
+
+### Rodada de pendências 2026-12-06
+
+- **Datas de [FAA-CAMI] e [MS-SAMU]: RESOLVIDO.** FAA-CAMI: PDF baixado do site da FAA; sem data impressa; metadados: criado em 3/2/2012, alterado em 9/10/2024; o texto cita estatística AFRCC de 2008 e o fim do 121,5 MHz em 2009 no futuro. MS-SAMU: página sem "publicado/atualizado", rodapé ©2025; confirma "gratuito" e "24 horas por dia e 07 dias por semana" (o passo da seção 8 está certo). Só a seção 16 mudou.
+- **Salvamar (Marinha): NÃO RESOLVÍVEL AGORA.** Todas as páginas de marinha.mil.br (cpm/185, salvamarbrasil, com1dn) devolvem desafio Cloudflare (403) a leitura automática. Pelas buscas (não lidas como fonte): o número **185** foi autorizado pelo Ato Anatel nº 881/2008 para emergência marítima e fluvial, 24 horas; páginas regionais avisam que o 185 pode estar **indisponível em RS e SC**, com números alternativos. Por isso **nada entrou no texto**. Precisa de pessoa no navegador; importante para SC. Ver também R1 (para conferir se o 185 entra no passo 15).
+- **DECEA (código terra-ar, AIP GEN 3.6): NÃO RESOLVÍVEL AGORA.** A página de publicações do AISWEB monta os links do AIP por script; o PDF não foi alcançado. O código no chão segue da FAA.
+- **Fôlder do CBMSC no site oficial: NÃO RESOLVIDO.** Busca no documentoscbmsc.cbm.sc.gov.br não achou o fôlder; segue a cópia do portal ND+.
+- **RENER (Portaria 307/2009): NÃO RESOLVIDO.** Busca não achou revogação nem portaria substituta; nenhum texto oficial de situação lido. Mantida "vigência a conferir".
+- **Cartilha da Anatel sobre radioamador e Ato 3.448/2026:** o gov.br devolveu teste anti-robô (captcha) em vez do PDF.
+- **Palavras do leitor:** sem mudança (5.997).

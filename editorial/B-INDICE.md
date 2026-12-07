@@ -188,7 +188,7 @@
 ## 6. Pendências
 
 **Leituras que faltam (antes da v1.0)**
-- **B1:** fonte brasileira para "portas e janelas que emperram" (IPT, Defesa Civil SP ou MG); cartilha "Comunidade mais segura" (SGB 2023, não abriu); escalas de alerta do INMET e do Cemaden e o sentido de "severo" e "extremo"; se o 40199 aceita mais de um CEP.
+- **B1:** fonte brasileira para "portas e janelas que emperram" (IPT, Defesa Civil SP ou MG); cartilha "Comunidade mais segura" (SGB 2023, não abriu); ~~sentido de "severo" e "extremo"~~ (Portaria MIDR 2.458, art. 12, relida em reprodução integral em 2026-12-06: passo 20 confere; DOU ainda não abriu, pendente); escalas do INMET e do Cemaden; se o 40199 aceita mais de um CEP.
 - **B2:** Sphere no PDF oficial (lido em cópia da UNICEF; conferir paginação); "Shelter Kit" da IFRC e "Shelter after disaster" (outros modelos e esteios); fonte brasileira (Defesa Civil, MDS) sobre lona e barraca em família.
 - **B3:** página do CDC sobre plástico na janela (🟡; decisão 7); material da Defesa Civil (RS, SC, PR) sobre casa no calor e no frio; Embrapa e universidades sobre habitação popular; versão da OMS/Europa mais nova que 2011.
 - **B4:** Portaria Interministerial 2/2012 ainda vale para idosos e pessoas com deficiência depois do protocolo de 2025?; datas das páginas do Governo do RS ([RS-VENDAVAL], [RS-NAORETORNAR] 🟡); caderno MDS/UNICEF de gestão de abrigos (2025) e material da SEDEC-RJ; fonte oficial do Ligue 180 (decisão 12).
@@ -199,7 +199,8 @@
 
 **Antes de imprimir**
 - Unificar as chaves de citação da mesma obra entre capítulos na diagramação: [SPHERE] (B2) = [SPHERE-2018] (B4); [IFRC-OXFAM-PS] (B2) = [IFRC-OXFAM-PLAST] (B4) (mesmo guia de 2007, URLs diferentes); [RS-VEND] (B1) = [RS-VENDAVAL] (B4). [JOINVILLE] (B1, deslizamentos) e [DC-JOINVILLE] (B4, vendavais) são fôlderes **diferentes**.
-- Limpar os registros: B1 ainda diz "Caps. B2 e B4 citados como futuros" e lista "ajustar remissões aos Caps. B2 e B4"; B2 lista "conferir os números de passo do B1 e B4"; B4 lista "conferir remissões ao B1". As três estão feitas (seção 7 abaixo).
+- ~~Limpar os registros: B1 ainda diz "Caps. B2 e B4 citados como futuros" e lista "ajustar remissões aos Caps. B2 e B4"; B2 lista "conferir os números de passo do B1 e B4"; B4 lista "conferir remissões ao B1".~~ Feito em 2026-12-06 (riscados nos registros).
+- ~~Fig. B1.5 sem o rótulo "arrasta" nos 30 e 60 cm.~~ Feito em 2026-12-06 (SVG e spec).
 - Encomendar as 24 figuras (`B-FIGURAS.md`) e trocar as descrições da seção 10 pelas legendas finais.
 
 **Não corrigido de propósito**

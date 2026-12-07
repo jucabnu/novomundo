@@ -382,7 +382,7 @@ Não há outras variações com fonte lida.
 ### 15.2 Lacunas de fonte
 
 - **Medida em mL para superfícies:** a única medida federal lida é em **colher de sopa**, de uma nota de 2020 escrita para a COVID-19 [ANVISA-NT47]. Não convertemos para mL no texto.
-- **Vigência:** não confirmamos no portal da Anvisa se a NT 47/2020 e a RDC 110/2016 seguem em vigor, nem se a RDC 691/2022 mudou depois de 2024. O fim da venda do álcool líquido 70 % em 30/04/2024 foi lido só em notícia.
+- **Vigência:** não confirmamos no portal da Anvisa se a NT 47/2020 e a RDC 110/2016 seguem em vigor, nem se a RDC 691/2022 mudou depois de 2024. A data de 30/04/2024 vem de nota do governo federal com a Anvisa [AGGOV-ALCOOL], não da norma.
 - **"Água fria":** nenhuma fonte lida diz; ver a nota do passo 13.
 - **Tempo de contato sem rótulo:** os 5 minutos do passo 17 vêm do CDC para vômito e diarreia [CDC-NORO]; não achamos número brasileiro. Também não há número brasileiro para o álcool.
 - **Vômito, fezes e sangue em casa:** só fontes dos Estados Unidos e da OMS; nenhuma do Ministério da Saúde ou da Anvisa.
@@ -408,6 +408,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 - Anvisa, Diretoria Colegiada. *Resolução RDC nº 110, de 6 de setembro de 2016* (água sanitária), arts. 4º, 6º e 8º. https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2016/rdc0110_06_09_2016.pdf; ato oficial — [ANVISA-RDC110]
 - Anvisa e DPDC. *Consumo e Saúde: Água sanitária: conheça um pouco mais sobre esse saneante*, ano 5, n. 26, mar. 2012. https://bibliotecadigital.anvisa.gov.br/jspui/bitstream/anvisa/168/1/Consumo%20e%20saude_agua%20sanitaria_conheca%20um%20pouco%20mais%20sobre%20esse%20saneante.pdf; publicação oficial — [ANVISA-2012]
 - Anvisa, Diretoria Colegiada. *Resolução RDC nº 691, de 13 de maio de 2022* (álcool etílico), arts. 2º, 4º, 5º, 9º e 10. DOU nº 93, 18 maio 2022, Seção 1, p. 186. Cópia da SES-SP: https://ses.sp.bvs.br/wp-content/uploads/2022/05/U_RS-MS-ANVISA-RDC-691_130522.pdf; ato oficial — [ANVISA-RDC691]
+- Agência Gov (EBC), via Anvisa. *Venda de álcool 70 graus líquido é proibida a partir desta quarta (30)*. 30 abr. 2024. https://agenciagov.ebc.com.br/noticias/202404/alcool-liquido-70-prazo-para-esgotamento-de-estoques-se-encerrou-em-29-de-abril; notícia do governo federal, só fatos — [AGGOV-ALCOOL]
 - Anvisa. *To disinfect produce, use water and a proper solution specifically designed for food* (série Sem Desinformação). 13 nov. 2026. https://www.gov.br/anvisa/en/updates/to-disinfect-produce-use-water-and-a-proper-solution-specifically-designed-for-food; lida em extração automática, versão em inglês — [ANVISA-VINAGRE]
 - Ministério da Saúde. *Leptospirose* (Saúde de A a Z), seção Prevenção. S.d. https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/l/leptospirose; CC BY-ND 3.0 (só fatos) — [MS-LEPTO]
 
@@ -497,3 +498,9 @@ Decisões do autor sobre a Parte de Química (`editorial/Q-INDICE.md`, seção 5
 - **Decisão 5 (colheres):** a nota do passo 12 diz "não confunda" com a medida do galão de água de beber (Cap. A3, Parte 6); o A3, passo 27, tem a frase que remete a este capítulo. A Fig. Q2.2 mantém "não é para água de beber".
 - **Decisão 11:** mantidos "hipoclorito a 2,5 %" com a nota, os 5 min sem rótulo e o [CDC-FLOOD].
 - **Cortes para caber:** seção 14 (galão: o enxágue e o "Ministério da Saúde" ficam no A3, Parte 6). Contagem: 5.986 → **5.983**.
+
+### Rodada de pendências 2026-12-06
+
+- **Ato que encerrou a venda do álcool líquido 70 %: RESOLVIDO.** Agência Gov (EBC), "via Anvisa", 30/4/2024: o prazo de esgotamento terminou em 29/4; a venda ao público fica proibida a partir de 30/4/2024; a proibição está "consolidada" na **RDC 691/2022** (a de 2002 já vedava); a **RDC 766/2022** só tinha liberado o líquido de forma excepcional na pandemia; seguem permitidos gel, lenço impregnado e aerossol, e o líquido abaixo de 54 °GL; motivo: queimaduras extensas (o líquido se espalha antes e durante a combustão). Nada contradiz a seção 3 nem o passo 21; a nota não cita "espuma", que fica com a [ANVISA-RDC691] como já estava. Mudou: 15.2 (a data agora tem fonte oficial) e nova chave [AGGOV-ALCOOL]. A nota traz uma incoerência interna ("quarta (30)" no título, "terça-feira, 30 de abril" no corpo; 30/4/2024 foi terça): sem efeito no texto.
+- **Vigência da NT 47/2020, RDC 110/2016 e RDC 691/2022 no portal da Anvisa: NÃO RESOLVIDO.** Busca não chegou à base Anvisalegis; material da Anvisa (webinar) diz que a RDC 691 entrou em vigor em 1/6/2022 e revogou a RDC 46/2002; sem marca de revogação achada. 15.2 mantém a lacuna.
+- Contagem: 5.983 → **5.985**.

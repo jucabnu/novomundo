@@ -411,7 +411,7 @@ Sinais de que o cuidado está funcionando. Nada aqui substitui o serviço de sa�
 
 - **Resfriar sem termômetro** e **imersão segura em casa** (acordada, segurada, cabeça fora d'água): nenhuma fonte lida; são **requisitos desta cartilha**.
 - **Quanto beber no calor** quem tem ordem médica para beber pouco líquido: sem fonte.
-- **Na suspeita de monóxido de carbono, "levar para o ar livre"**: sem fonte, como no Cap. A1; fica como requisito desta cartilha, depois do 192.
+- **Na suspeita de monóxido de carbono, "levar para o ar livre"**: só achamos fonte estadual [SES-SC, CO 2024], como no Cap. A1; fica como requisito desta cartilha, depois do 192.
 - **Edições de 2025** das diretrizes da IFRC e do Conselho Europeu de Ressuscitação: não lidas. Os números de resfriamento e de geladura vêm da edição de 2020 e precisam ser conferidos.
 - **OMS sobre frio**, **Defesa Civil nacional** e o **guia de 22 dicas do Ministério da Saúde (2023)**: não localizados.
 - **Páginas do CDC, da OPAS e do UNICEF**: a redação exata ainda será conferida.
@@ -433,6 +433,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 - Ministério da Saúde/SAPS. *Nota Técnica nº 24/2026 — população em situação de rua no frio intenso*. 25 jun. 2026. https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-24-2026-coasv-cgaeq-desf-saps-ms.pdf. Licença não declarada (ato oficial) — [MS, NT 24/2026]
 - Prefeitura de São Paulo/COVISA. *Informe Técnico 02/2024 — Cuidados com a Saúde em períodos de Baixas Temperaturas*. 1 jul. 2024. https://prefeitura.sp.gov.br/cidade/secretarias/upload/saude/informe_tecnico_baixas_temperaturas_01_07_24.pdf. Licença não declarada (só citação) — [SMS-SP, 2024]
 
+- Secretaria de Estado da Saúde de Santa Catarina (republicado pelo Conass). "Ameaça invisível: SAMU orienta sobre cuidados emergenciais envolvendo a inalação de monóxido de carbono". 3 jan. 2024. https://www.conass.org.br/ameaca-invisivel-samu-orienta-sobre-cuidados-emergenciais-envolvendo-a-inalacao-de-monoxido-de-carbono/ — [SES-SC, CO 2024]
 **Organismos internacionais**
 
 - Organização Mundial da Saúde. *Climate change, heat and health* (fact sheet). 31 jul. 2026. https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health. © OMS (só citação) — [OMS, calor 2026]
@@ -502,3 +503,8 @@ Revisor-corretor de fatos e segurança. Números, tempos e listas conferidos con
 ### Decisões do autor 2026-12-03
 
 - **Monóxido (decisão 4 da Parte de Abrigo, `editorial/B-INDICE.md`):** a seção 8 ("Quando PARAR") passou a ter a frase única dos Caps. A1 (9.8), F4 (seção 8) e B3: "**192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha)". A seção 15.2 deixou de dizer que a instrução é só "ligue 192": a retirada para o ar livre segue sem fonte e fica como requisito. Fica superado o item 2 da lista de decisões da v0.1 ("trocado por ligue 192").
+
+### Rodada de pendências 2026-12-06
+
+- **Monóxido:** a 15.2 dizia "sem fonte" para levar ao ar livre. Achada fonte estadual (SES-SC/SAMU, 2024, republicada pelo Conass): retirar as vítimas para área aberta e acionar o SAMU. Limitação reescrita com [SES-SC, CO 2024]; a frase única da seção 8 não mudou.
+- Contagem: 5.153 → **5.155**.

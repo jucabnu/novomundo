@@ -336,7 +336,7 @@ A lista abaixo é **tradução desta cartilha** dos sinais do manual de hospital
 
 ## 10. Desenhos e esquemas
 
-- **Fig. C4.1 — O prato de quem tem pouco** (passos 4 a 8). Pratos lado a lado: arroz com feijão, tutu, farinha com fruta; um ovo pequeno, "um pouco já completa". Salgadinho e refrigerante riscados; panela de feijão de molho com a seta "jogue fora a água".
+- **Fig. C4.1 — O prato de quem tem pouco** (passos 4 a 8). Pratos lado a lado: arroz com feijão, tutu, farinha com fruta; um ovo pequeno, "um pouco já completa". Salgadinho e refrigerante riscados; vasilha de feijão de molho com a seta "jogue fora a água".
 - **Fig. C4.2 — Quem come primeiro** (passos 11 a 14). Família em volta da panela: as primeiras colheres vão para a criança, a gestante, a mãe com o bebê, o idoso e a pessoa em cadeira de rodas; um adulto ajuda o idoso a comer.
 - **Fig. C4.3 — Até 6 meses, só o peito** (passos 15 a 18). Mãe amamentando à sombra, sol ao fundo: "no calor, mais vezes no peito". Riscados: copo de água, chá, coco, mamadeira, caixa de leite, papinha.
 - **Fig. C4.4 — Fórmula: água, relógio e copo** (passos 22 a 25). Sequência: mãos lavadas; panela nas bocas de trás, relógio "5 min", sem criança perto; relógio "até 15 min" e o pó na água; gotas no dorso da mão; copo. Mamadeira e "composto lácteo" riscados.
@@ -440,7 +440,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 
 ### v0.1 (2026-12-03)
 
-**Base:** dossiê `pesquisa/C-C4-fontes.md` (rodada 1; 8 chaves, todas ✅). Remissões conferidas no texto do repositório: Cap. A1, seção 9.6; Cap. A2, seção 9, Parte 3 (5 min de fervura, igual ao do MS para a fórmula); Cap. A5, Partes 1, 3 (passos 10, 13, 14, 16), 4 e 5 (aviso antes dos passos 19 a 25; passo 27); Cap. F4, Partes 2 e 3; Cap. S4, Parte 6 (passo 39); Cap. B1, seção 6.1 (só "alimento que não estraga", sem conflito); Cap. B3, passo 21; Cap. B4, Partes 3 a 5. Caps. C1 a C3 citados só pelo número (ainda não escritos). Gravado em partes. Texto ao leitor (seções 1 a 15), pela ferramenta: **5.952** palavras.
+**Base:** dossiê `pesquisa/C-C4-fontes.md` (rodada 1; 8 chaves, todas ✅). Remissões conferidas no texto do repositório: Cap. A1, seção 9.6; Cap. A2, seção 9, Parte 3 (5 min de fervura, igual ao do MS para a fórmula); Cap. A5, Partes 1, 3 (passos 10, 13, 14, 16), 4 e 5 (aviso antes dos passos 19 a 25; passo 27); Cap. F4, Partes 2 e 3; Cap. S4, Parte 6 (passo 39); Cap. B1, seção 6.1 (só "alimento que não estraga", sem conflito); Cap. B3, passo 21; Cap. B4, Partes 3 a 5. ~~Caps. C1 a C3 citados só pelo número (ainda não escritos).~~ (Superado: escritos e remissões conferidas; `editorial/C-INDICE.md`, seção 7.) Gravado em partes. Texto ao leitor (seções 1 a 15), pela ferramenta: **5.952** palavras.
 
 **Divergências resolvidas pela regra da mais cautelosa** (com nota no texto):
 
@@ -499,3 +499,8 @@ Respostas do autor às decisões pendentes da Parte de Alimento (`editorial/C-IN
 - **Decisão 8 ("levar um pedaço da planta", 🟡):** fica como requisito no PDF interno; confirmar no CIATox ou no Sinitox antes do público.
 - **Decisão 12 (leites depois dos 6 meses como informação):** aceita; introdução alimentar na rodada 2.
 - **Contagem:** **5.992** (era 5.993).
+
+### Rodada de pendências 2026-12-06
+
+- **Legenda da Fig. C4.1:** "panela de feijão de molho" → "vasilha", como no desenho e na spec. Registro v0.1: "Caps. C1 a C3 citados só pelo número" riscado como superado.
+- Contagem: **5.992** (sem mudança).

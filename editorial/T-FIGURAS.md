@@ -125,7 +125,7 @@ Nenhuma faca à mostra em lugar público (passo 41 fica só no texto).
 - **Desenho nosso, do zero**, feito a partir das palavras dos passos 8 a 27. O ilustrador confere cada quadro **dando o nó numa corda de verdade**, seguindo só o texto, antes de desenhar; o desenho final é conferido contra a "conferência" de cada passo (passos 10, 12, 15, 18, 20, 22, 24, 27).
 - **Passo a passo**, um quadro por movimento, com seta mostrando para onde vai a ponta.
 - Em **todo quadro**, as duas pontas com etiqueta: "**ponta**" (a que trabalha) e "**firme**" (a que leva a força). Na T3.1 a etiqueta é "**ponta (chicote)**", para casar com a seção 3.5.
-- Corda desenhada **grossa**, com **hachura em diagonal** que mostra a torção, para o leitor ver o que passa **por cima** e o que passa **por baixo**; nos cruzamentos, a corda de baixo **interrompida**.
+- Corda desenhada **grossa**, como faixa lisa (contorno preto, miolo branco; a ponta que trabalha em cinza-claro), para o leitor ver o que passa **por cima** e o que passa **por baixo**; nos cruzamentos, a corda de baixo **interrompida**. Sem hachura de torção (técnica adotada em 2026-12-06 nas T3.2 a T3.5, para os cruzamentos ficarem legíveis no tamanho de impressão).
 - Nenhum nó em volta de pessoa, de pescoço ou de corpo; nenhum nó em galho alto.
 
 **Fig. T3.1 — Conhecer e conferir a corda** (passos 1 a 5). Meia página:

@@ -171,7 +171,7 @@
 - **A2 × [MS-ENCH]:** o folder do MS de 2026 aceita água sanitária comum na água de beber; o A2 só aceita pelo rótulo. Registrar a divergência no A2 (achado do redator do Q2; fora desta parte).
 
 **Antes de imprimir**
-- `ferramentas/gerar_pdf.py` **ainda não lista a Parte Q**: acrescentar o bloco `cod="Q"`, nome "Química do dia a dia", com Q1 a Q4, e um aviso em `FALTA` ("A Parte de Química não foi revisada por um químico nem por um centro de intoxicação. Em intoxicação, ligue 192 ou 0800 722 6001."). Não alterado neste fechamento.
+- ~~`ferramentas/gerar_pdf.py` **ainda não lista a Parte Q**~~ (**feito**: o script já tem o bloco `cod="Q"`, conferido em 2026-12-06): acrescentar o bloco `cod="Q"`, nome "Química do dia a dia", com Q1 a Q4, e um aviso em `FALTA` ("A Parte de Química não foi revisada por um químico nem por um centro de intoxicação. Em intoxicação, ligue 192 ou 0800 722 6001."). Não alterado neste fechamento.
 - Unificar chaves da mesma obra entre partes: [ANVISA-2012] (Q1, Q2) = "Anvisa, 2012" (A1, A3); [ANVISA-RDC110] (Q2) = "Anvisa, 2016" (A1, A2); [MS-LEPTO] (Q2) = "Ministério da Saúde, leptospirose" (A1); [SBP-IE] = "SBP, 2024" (A1); [OMS-GDWQ] (Q4) = "OMS, 2026" (A2); [MS-GUIA25] (Q4) = "Ministério da Saúde, guia 2025" (A1); [FUNASA-2019] (Q4) = "Funasa, 2019" (A3, A4).
 - Encomendar as 23 figuras (`Q-FIGURAS.md`) e trocar as descrições da seção 10 pelas legendas finais.
 
@@ -179,6 +179,12 @@
 - "Manual" só aparece em nome de obra de terceiros: *Manual de Produtos Químicos* da CETESB (Q3, seção 16) e *Manual de Saneamento* da Funasa (Q4, seção 16).
 - "Forno industrial" (Q4, seção 3.1) descreve de onde vem a cal, sem ensinar nada; "limpa-forno" (Q1, passo 21) é produto que reage com a água sanitária.
 - O teste "sem tocar" da cinza é o do **F3, passo 26** (costas da mão por cima da cinza de fogueira), já aprovado na Parte de Fogo; o Q4 só remete e a Fig. Q4.4 não o desenha. Nada de teste com cal.
+
+**Rodada de pendências 2026-12-06 (detalhe no Registro do Q2):**
+- ~~Q2: ato que encerrou a venda do álcool líquido 70 %~~ **feito**: nota da Agência Gov com a Anvisa (30/4/2024): proibição consolidada na RDC 691/2022; a RDC 766/2022 era a exceção da pandemia. Nova chave [AGGOV-ALCOOL] na 15.2.
+- **Q2: vigência da NT 47/2020, RDC 110/2016 e RDC 691/2022:** segue pendente (base Anvisalegis não alcançada).
+- **Q3: ficha [CETESB-NaOH] no site da CETESB:** segue pendente (sistemasinter devolveu erro 500; só a cópia da Unipampa).
+- Contagem: Q2 **5.985**.
 
 ---
 

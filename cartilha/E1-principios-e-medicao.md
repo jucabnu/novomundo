@@ -126,7 +126,7 @@ O perigo elétrico sério está na rede da casa, e esta parte não trabalha com 
 - Os objetos que as crianças mais engolem são moedas e baterias; os ímãs vêm depois. **Entre os ímãs, os casos mais frequentes e mais graves envolvem neodímio**, que tem atração muito mais forte [SBP, 2022].
 - Se uma criança engole **dois ou mais ímãs**, ou **um ímã e um objeto de metal** (porca, parafuso, clipe), eles se atraem **através da parede do intestino**. Isso pode furar o intestino, causar infecção e levar à morte. A Sociedade Brasileira de Pediatria classifica esses casos como **urgência** [SBP, 2022].
 - **Mesmo um ímã só**, no esôfago ou no estômago, a SBP manda retirar com urgência [SBP, 2022].
-- A agência de segurança do consumidor dos EUA (CPSC) **estima** cerca de **26 600 atendimentos** em pronto-socorro por ímãs engolidos nos EUA de 2010 a 2021, e registra **7 mortes** [CPSC, 2022].
+- A agência de segurança do consumidor dos EUA (CPSC) **estima** cerca de **26 600 atendimentos** em pronto-socorro por ímãs engolidos nos EUA de 2010 a 2021, e sabe de **7 mortes**, duas fora dos EUA [CPSC, 2022].
 
 **O que fazer:**
 
@@ -395,7 +395,7 @@ Copie ou imprima e preencha à mão. Use uma ficha para cada gerador e cada dia 
 | Serviço | Número | Para quê |
 |---|---|---|
 | **SAMU** | **192** | Emergência médica [Ministério da Saúde, s.d.]. |
-| **Corpo de Bombeiros** | **193** | Fogo, fumaça, contato com fio de alta tensão. Gratuito em todo o país [Governo do Paraná, s.d.; SAMU-SP, 2022]. |
+| **Corpo de Bombeiros** | **193** | Fogo, fumaça, contato com fio de alta tensão. Código nacional do Corpo de Bombeiros [Anatel, 2004]. Gratuito em todo o país [Governo do Paraná, s.d.; SAMU-SP, 2022]. |
 | **CIATox do seu estado** | Lista oficial por estado no site do Ministério da Saúde | Intoxicação por produto químico. Em Santa Catarina: **0800 643 5252**, ligação gratuita, 24 horas [Ministério da Saúde, 2025; Governo de SC, 2025]. |
 | **Disque-Intoxicação** | **0800 722 6001** | Serviço da Anvisa indicado pelo governo federal para intoxicações [Ministério da Justiça, 2025]. |
 
@@ -454,7 +454,7 @@ O CIATox é o **Centro de Informação e Assistência Toxicológica**. Anote ant
 - **Distância segura entre um marca-passo e os discos do Cap. E2 ou o motor do Cap. E3:** não documentada. A tabela do órgão suíço não traz essas peças (seção 4.3).
 - **Equivalência brasileira dos óculos de segurança** (Certificado de Aprovação, NR-6): não lida. A regra da seção 4.4 vem da norma dos EUA.
 - O 0800 do Disque-Intoxicação foi conferido numa nota do Ministério da Justiça, não numa página da Anvisa. Esta cartilha **não afirma** horário nem cobertura nacional para esse número; use também o CIATox do seu estado.
-- O número 193 foi conferido em fonte estadual (Paraná) e no manual do SAMU de São Paulo; não achamos página federal.
+- O número 193 foi conferido no ato da Anatel que distribui os códigos, lido numa reprodução do texto de 2004 (não no Diário Oficial). A gratuidade vem de fonte estadual (Paraná) e do manual do SAMU de São Paulo; a regra federal está no Cap. R1, seção 8.
 
 ---
 
@@ -501,6 +501,7 @@ Formato: autor; instituição; título; data; endereço. Entre parênteses, como
 
 - Ministério da Saúde. *SAMU 192*. s.d. (rodapé ©2025). https://www.gov.br/saude/pt-br/composicao/saes/samu-192 (verificada) — **[Ministério da Saúde, s.d.]**
 - Governo do Estado do Paraná. *Acionar Corpo de Bombeiros — 193*. s.d. https://www.parana.pr.gov.br/servicos/Seguranca/Bombeiros/Acionar-Corpo-de-Bombeiros-193-0A30a4rk (verificada) — **[Governo do Paraná, s.d.]**
+- Anatel. *Ato nº 43.151, de 15 de março de 2004* (designa os códigos de acesso aos serviços de utilidade pública; Anexo, "Serviços Públicos de Emergência": 193, Corpo de Bombeiros). DOU 17/3/2004. Lido em reprodução: https://www.normasbrasil.com.br/norma/ato-43151-2004_615.html (DOU não conferido); a mesma obra é [ANATEL-43151] no Cap. R1 — **[Anatel, 2004]**
 - Lopes, C. O. Prefeitura de São Paulo, SMS, SAMU-192. *Manual de Primeiros Socorros para Leigos*. 2022. https://prefeitura.sp.gov.br/documents/d/saude/manual_primeiros_socorros_para_leigos-pdf (verificada) — **[SAMU-SP, 2022]**
 - OMS. *Burns* (fact sheet). 21 out. 2026. https://www.who.int/news-room/fact-sheets/detail/burns — **[OMS, Queimaduras, 2026]**
 - Ministério da Saúde, Biblioteca Virtual em Saúde. *Dicas em Saúde: Queimaduras*. maio 2004. https://bvsms.saude.gov.br/bvs/dicas/54queimaduras.html (verificada) — **[Ministério da Saúde/BVS, 2004]**
@@ -613,3 +614,9 @@ Parte de Comunicação (`editorial/R-INDICE.md`, decisão 4 e remissões inversa
 - **Contagem:** 5.311 → **5.333**.
 
 **Ajuste do editor 2026-12-05: remissão ao E4.** Seções 1 e 15: "capítulo de baterias, previsto" virou "Cap. E4, seção 8.1" (o E4 proíbe ligar gerador caseiro em bateria). Contagem: 5.333 → **5.328**.
+
+### Rodada de pendências 2026-12-06
+
+- **193 com fonte federal: RESOLVIDO.** Ato Anatel nº 43.151/2004, Anexo, "Serviços Públicos de Emergência": 193 = Corpo de Bombeiros (lido na reprodução NormasBrasil em 2026-12-06; é a mesma reprodução LegisWeb usada no R1 como [ANATEL-43151]; DOU de 17/3/2004 não conferido, in.gov.br barra robô). O ato não fala de gratuidade: "gratuito" segue com PR e SAMU-SP, e a seção 10 remete ao R1, seção 8 (RGST, arts. 125 e 143). Tabela 9.1, seção 10 e Fontes ajustadas; nova chave **[Anatel, 2004]** (no estilo autor-ano deste capítulo).
+- **CPSC 2022 (26 600): RESOLVIDO.** Comunicado 22-219 (7/9/2022) aberto no site da CPSC em 2026-12-06: "CPSC estimates 26,600 magnet ingestions were treated in hospital ERs from 2010 through 2021"; "CPSC is aware of seven deaths", das quais duas fora dos EUA. Seção 4: "registra 7 mortes" virou "sabe de 7 mortes, duas fora dos EUA".
+- Contagem: 5.328 → **5.366**.

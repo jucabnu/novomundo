@@ -3,7 +3,7 @@
 **Parte: Energia e eletricidade · Capítulo E4**
 Selo: **Documentado** · Versão: **v0.1** · Data: **2026-12-05**
 
-> **Selo "Documentado".** O que este capítulo manda guardar, carregar ou fazer vem de fontes publicadas, citadas entre colchetes e listadas na seção 16: a Anatel, o CONAMA, a Lei de Resíduos Sólidos, o Ministério do Meio Ambiente, o Inmetro, o Corpo de Bombeiros do Paraná, a Sociedade Brasileira de Pediatria, fabricantes (Energizer, Moura, Intelbras), os bombeiros de Londres e agências dos Estados Unidos (CPSC, USFA, OSHA, CDC, Ready.gov, centro de toxicologia de Washington). **Ninguém da equipe testou estes passos.** Onde não achamos fonte, não inventamos: dizemos o que o passo **precisa cumprir**, marcado como **requisito desta cartilha**, ou registramos a falta na seção 15. Quando as fontes discordam, o passo a passo segue a orientação **mais cautelosa**, e a outra aparece numa nota curta.
+> **Selo "Documentado".** O que este capítulo manda guardar, carregar ou fazer vem de fontes publicadas, citadas entre colchetes e listadas na seção 16: a Anatel, o CONAMA, a Lei de Resíduos Sólidos, o Ministério do Meio Ambiente, o Inmetro, os Corpos de Bombeiros do Paraná e do Distrito Federal, a Sociedade Brasileira de Pediatria, fabricantes (Energizer, Moura, Intelbras), os bombeiros de Londres e agências dos Estados Unidos. **Ninguém da equipe testou estes passos.** Onde não achamos fonte, não inventamos: dizemos o que o passo **precisa cumprir**, marcado como **requisito desta cartilha**, ou registramos a falta na seção 15. Quando as fontes discordam, o passo a passo segue a orientação **mais cautelosa**, e a outra aparece numa nota curta.
 >
 > **Leia antes o Cap. E1**, seção 4 (regras de segurança de toda a Parte de Energia). Carregar o celular e poupar a bateria dele: **Cap. R1, Parte 7**. Pilhas do rádio: **Cap. R2, Parte 2**, e **Cap. R3, Parte 8**. Incêndio em casa: **Cap. F4, Parte 8**. Produto químico na pele ou no olho: **Cap. S2, Parte 4**. Mochila de saída: **Cap. B1, seção 6.1**. Telefones de emergência: **Cap. R1, passo 15**.
 
@@ -184,7 +184,7 @@ Os avisos vêm **antes** do passo.
     - a palavra **"recarregável"**: sem ela, a pilha **nunca** vai ao carregador [EN-ALK-HB];
     - o aviso em **português** e o **símbolo de destinação**, que a embalagem tem de trazer, com a orientação de devolver ao revendedor ou à assistência técnica [CONAMA-401, art. 14];
     - no **carregador e na bateria de celular**, o selo de **homologação da Anatel** [ANATEL-USO; CBMPR-CARREG];
-    - na **bateria de carro**, o **selo do Inmetro**: ela tem certificação obrigatória [INMETRO-OF5].
+    - na **bateria de carro**, o **selo do Inmetro**: ela tem certificação obrigatória; a de nobreak, não [INMETRO-145; INMETRO-OF5].
 
     > **Nota.** Não achamos regra de selo do Inmetro para pilha (seção 15.2).
 
@@ -247,7 +247,7 @@ Os avisos vêm **antes** do passo.
 
 > **⚠ Antes do passo 20.** O motor do carro solta **monóxido de carbono**. Nunca ligue o carro em garagem colada à casa, **nem com a porta aberta** [CDC-CO], nem em coberta ou outro lugar fechado (requisito desta cartilha). Até um pequeno vazamento no escapamento junta monóxido **dentro** do carro [CDC-CO]. Suspeita de monóxido: **192 na hora**; apague a chama, abra e leve todos para o ar livre (requisito desta cartilha).
 
-20. **Carro, só ao ar livre.** Se for preciso carregar no carro, ele fica **ao ar livre**, longe de portas e janelas da casa, com os vidros abertos, e **ninguém fica dentro dele** parado e ligado, nem para esperar nem para dormir (requisitos desta cartilha; Cap. R1, passo 27). Os bombeiros do Paraná orientam **ligar o carro primeiro** e só depois conectar o celular [CBMPR-CARREG]. Quando der, carregue durante uma viagem que já ia acontecer (requisito desta cartilha).
+20. **Carro, só ao ar livre.** Se for preciso carregar no carro, ele fica **ao ar livre**, longe de portas e janelas da casa, com os vidros abertos, e **ninguém fica dentro dele** parado e ligado, nem para esperar nem para dormir (requisitos desta cartilha; Cap. R1, passo 27). Os bombeiros do Paraná orientam **ligar o carro primeiro** e só depois conectar o celular [CBMPR-CARREG]. Terminou, **tire o carregador da tomada do carro**: ela fica energizada mesmo com o carro desligado, e já houve incêndio que começou nela [CBMDF-CARRO]. Quando der, carregue durante uma viagem que já ia acontecer (requisito desta cartilha).
 
     > **Nota.** O CDC aceita ligar o carro em garagem **separada** da casa, com a porta aberta [CDC-CO]. Esta cartilha não aceita: **só ao ar livre**.
 
@@ -377,7 +377,7 @@ Causas tiradas das fontes indicadas; nada foi testado pela equipe.
 ## 13. Manutenção e armazenamento
 
 - Compartimentos abertos **a cada poucos meses** [EN-ALK-HB]; gaste primeiro as mais velhas [EN-NIMH-HB].
-- Recarregáveis paradas: carregue antes de usar [EN-NIMH-FAQ]; duram de **dois a cinco anos** [EN-NIMH-HB]. Chumbo-ácido: em geral **três a cinco anos** [SINIR-LR].
+- Recarregáveis duram de **dois a cinco anos** [EN-NIMH-HB]; paradas, carregue antes de usar (seção 5).
 - Cabo e plugue dos carregadores conferidos; danificado, não use [ANATEL-USO].
 
 ---
@@ -402,10 +402,10 @@ Causas tiradas das fontes indicadas; nada foi testado pela equipe.
 
 ### 15.2 Lacunas de fonte
 
-- **Fogo de lítio, patinete e bateria de botão no Brasil:** não lemos orientação de Corpo de Bombeiros brasileiro sobre lítio nem fonte brasileira sobre bateria no nariz ou ouvido; Ministério da Saúde e Anvisa não foram buscados.
-- **Selo do carregador portátil:** não lemos se ele precisa de homologação da Anatel. **Selo em pilha comum:** não achamos regra do Inmetro. A portaria do Inmetro da bateria de carro (nº 145/2022) não foi lida; só o ofício que a cita.
+- **Fogo de lítio e bateria de botão no Brasil:** nenhum Corpo de Bombeiros brasileiro lido ensina o leigo a agir no fogo de lítio; não lemos fonte brasileira sobre bateria no nariz ou ouvido; Ministério da Saúde e Anvisa não foram buscados.
+- **Selo do carregador portátil:** não lemos se ele precisa de homologação da Anatel. **Selo em pilha comum:** não achamos regra do Inmetro. A Portaria Inmetro nº 145/2022 foi lida numa reprodução, não no DOU.
 - **Placa solar:** nenhuma fonte oficial lida; o passo 19 é todo requisito desta cartilha.
-- **Tomada do carro com o motor desligado:** não lemos se descarrega a bateria do carro, nem em quanto tempo.
+- **Tomada do carro com o motor desligado:** segue energizada [CBMDF-CARRO]; não lemos se descarrega a bateria, nem em quanto tempo.
 - **Fita isolante nos polos antes do descarte:** só há fonte para guarda e para não deixar metal nos polos; no descarte, é requisito desta cartilha.
 - **Bateria de carro:** usamos fichas de bateria estacionária e de nobreak, de mesma química; falta uma brasileira de bateria automotiva (nova busca em 2026-12-05, sem resultado).
 - **Ponto de coleta:** o site da entidade gestora não abriu e o telefone dela não foi conferido; por isso não o publicamos.
@@ -425,8 +425,10 @@ Formato: autor ou instituição; título; data; endereço; licença; chave de ci
 - Presidência da República. *Decreto nº 10.936, de 12 de janeiro de 2022* (regulamenta a PNRS), arts. 4º, 18 e 90. https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/D10936.htm; ato oficial — [DEC-10936]
 - Ministério do Meio Ambiente / SINIR. *14 anos PNRS – Logística Reversa* (apresentação). Nov. 2024. https://portal-api.sinir.gov.br/wp-content/uploads/2024/11/Apresentac%CC%A7a%CC%83o-14-anos-PNRS_Logistica-Reversa.pdf; publicação governamental — [SINIR-LR]
 - Inmetro, Diretoria de Avaliação da Conformidade. *Ofício Circular nº 5/2026/Dconf* (baterias automotivas chumbo-ácido, Portaria Inmetro nº 145/2022). 6 mar. 2026. https://www.gov.br/inmetro/pt-br/assuntos/acreditacao-reconhecimento-bpl/comunicados/dicor-alerta/2026/oficio-circular-5-2026-dconf-inmetro.pdf; ato oficial — [INMETRO-OF5]
+- Inmetro. *Portaria nº 145, de 28 de março de 2022* (Regulamentos Técnicos da Qualidade e Requisitos de Avaliação da Conformidade para Componentes Automotivos, consolidado), art. 1º, §§ 1º, VIII, 4º e 7º, X, e arts. 6º, 7º, 16 e 17. DOU 31 mar. 2022; em vigor desde 2 maio 2022. Lida em reprodução: https://www.legisweb.com.br/legislacao/?id=429565 (DOU não conferido; retificação no DOU de 11/12/2024 registrada pela reprodução); ato oficial — [INMETRO-145]
 - Anatel. *Orientações para uso Seguro de Telefones Celulares e seus Acessórios*. Publicado em 15 abr. 2021, modificado em 3 set. 2026. https://www.gov.br/anatel/pt-br/regulado/certificacao-de-produtos/orientacoes-para-uso-seguro-de-telefones-celulares-e-seus-acessorios; CC BY-ND 3.0 — [ANATEL-USO]
 - Agência Estadual de Notícias do Paraná, com o Corpo de Bombeiros Militar do Paraná. *Corpo de Bombeiros alerta para riscos de acidentes com carregadores de celular*. 20 out. 2025. https://www.parana.pr.gov.br/aen/Noticia/Corpo-de-Bombeiros-alerta-para-riscos-de-acidentes-com-carregadores-de-celular; licença não declarada — [CBMPR-CARREG]
+- Agência Brasília (Governo do Distrito Federal), com o Corpo de Bombeiros Militar do DF. *Bombeiros dão dicas para carregar celular no carro de forma segura*. 13 jul. 2024, atualizada em 26 out. 2026. https://agenciabrasilia.df.gov.br/w/bombeiros-dao-dicas-para-carregar-celular-no-carro-de-forma-segura; licença não declarada — [CBMDF-CARRO]
 - Prefeitura de Porto Alegre, DMLU. *Pilhas e Baterias*. Sem data. https://prefeitura.poa.br/dmlu/pilhas-e-baterias; página municipal, lida em parte — [POA-DMLU]
 
 **Saúde**
@@ -534,3 +536,15 @@ Lista em `editorial/E-INDICE.md`, "Cap. E4" (ver "DECISÕES DO AUTOR (2026-12-05
 8. **Tabela do passo 1:** sem mudança.
 
 Outros cortes: seção 5 perdeu a remissão à conferência trimestral do R2, repetida na seção 11 (agora "(seção 11)"). Contagem: 5.959 → **5.979** (`contar_palavras.py`).
+
+### Rodada de pendências 2026-12-06
+
+Downloads em `scratchpad/pendencias-dl/energia-comunicacao-quimica/` (fora do repositório).
+
+1. **Portaria Inmetro nº 145/2022: RESOLVIDO.** Lida na reprodução LegisWeb (id 429565; o DOU barra robô). Em vigor desde 2/5/2022 (art. 17), revogou a Portaria 239/2012 (art. 16); certificação obrigatória (art. 6º) e selo só após registro (art. 7º); escopo: bateria chumbo-ácido de veículo rodoviário M, N e L (§ 4º); **fora**: baterias náuticas, aeronáuticas e **estacionárias (nobreak, solar)** e as de 6 V e 8 V (§ 7º, X). A reprodução registra retificação no DOU de 11/12/2024 e a agenda regulatória Dconf 2026-2027 prevê revisão. Mudou: passo 2 ("a de nobreak, não"), 15.2 e nova chave [INMETRO-145].
+2. **Bombeiros brasileiros sobre lítio: PARCIAL.** Lido: CBMDF (Agência Brasília): incêndio que começou na tomada de 12 V do carro; a tomada fica energizada com o carro desligado; tirar o carregador quando não usa. Entrou no passo 20 e na 15.2 (nova chave [CBMDF-CARRO]); o selo do Inmetro para carregador veicular citado pela matéria **não** entrou (o E4 usa a Anatel; conferir regra antes). Lido também o Informativo Técnico CBMRS nº 001/2025 (22/10/2025): trata de carregador de **carro elétrico em edificação** (afastar 5 m de combustível, extintor, brigada); não é orientação ao morador; não entrou. Nenhum CBM lido ensina o leigo a apagar fogo de lítio: nota do passo 24 mantida. Notícias do CBMERJ só em imprensa (não lidas como fonte).
+3. **FISPQ brasileira de bateria automotiva: NÃO RESOLVIDO.** Duas buscas novas (Moura, Heliar/Clarios, Pioneiro): só fichas estacionárias (Intelbras), de outros fabricantes (EnerSys, Tecnium, Discover) e uma ficha de transporte de resíduo de bateria (CBC, ONU 2794). Precisa de pedido ao SAC do fabricante. Passo 35 sem mudança.
+4. **CONAMA 401/2008: CONFIRMADO SEM MUDANÇA** (consulta de 2026-12-05 à base do CONAMA; nenhuma alteração nova a registrar).
+5. Selo do capítulo: "os Corpos de Bombeiros do Paraná e do Distrito Federal"; a lista entre parênteses das agências dos EUA saiu (está na seção 16).
+
+Cortes para caber: seção 13 perdeu o "três a cinco anos" do chumbo-ácido e o "carregue antes de usar" (já na seção 5). Contagem: 5.979 → **5.994**.

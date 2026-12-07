@@ -181,15 +181,15 @@
 - Nada pendente na Parte de Fogo. (F1 escrito, F2 3.1 voltou a remeter a ele, figuras F1.1 a F1.4 em `F-FIGURAS.md`.)
 
 **Leituras que faltam (antes da v1.0)**
-- **F1:** URLs oficiais de [SP-IT02-2019] (lida em cópia hospedada fora do site do CCB), [CBMSC-FLOR-2017] e [CBMMG-IT16]; USDA Forest Service e NWCG (não buscados); fonte para cor da chama do gás e para o mecanismo óleo + água; fonte popular brasileira para "desligue a energia" (decisão 13). [CBMMG-EXT] foi relida na revisão do F1: fechada.
-- **F2:** FM 3-05.70 oficial (pederneira, lente, fósforo); texto da RDC 691/2022; Sociedade Brasileira de Queimaduras (site não carregou).
-- **F3:** documento primário do CBMPE (1,5 m; 5 m) e material próprio do CBMDF (30 m); material da Defesa Civil sobre fogueira doméstica; páginas do USFS, NWCG e Cal Fire (não abriram).
+- **F1:** ~~URLs oficiais de [CBMSC-FLOR-2017] e [CBMMG-IT16]~~ feito em 2026-12-06 (site do CBMSC; IT 16 já na **3ª ed.**, Portaria 61/2020, classes iguais). [SP-IT02-2019]: segue pendente; o CB-PMESP passou à **edição 2025** das ITs (Portaria CCB-003/800/2025, vigor em 20 mar. 2025, lido no parecer 001/CBMRS/DSPCI/2025); a IT 02/2025 não foi achada; ler e trocar a chave; USDA Forest Service e NWCG (não buscados); fonte para cor da chama do gás e para o mecanismo óleo + água; fonte popular brasileira para "desligue a energia" (decisão 13). [CBMMG-EXT] foi relida na revisão do F1: fechada.
+- **F2:** FM 3-05.70 oficial (pederneira, lente, fósforo) — tentado em 2026-12-06: não há cópia no armypubs.army.mil achada por busca; a cópia da FAS do ATP 3-50.21 (2018) devolveu página anti-robô (HTTP 202, vazia) e a da LSU do FM 3-05.70, página HTML; segue pendente (abrir num navegador); texto da RDC 691/2022; Sociedade Brasileira de Queimaduras (site não carregou).
+- **F3:** documento primário do CBMPE (1,5 m; 5 m) e material próprio do CBMDF (30 m) — buscados em 2026-12-06 (sites cbm.df.gov.br, sds.pe.gov.br e imprensa): nenhum documento dos Bombeiros com esses números; os 30 m seguem só na Agência Brasília (GDF), que é página oficial; segue pendente; material da Defesa Civil sobre fogueira doméstica; páginas do USFS, NWCG e Cal Fire (não abriram).
 - **F4:** princípios da Aprovecho (2005); publicação da Embrapa sobre fogão econômico; fonte brasileira para "pare, deite, role" e plano de fuga; detector de fumaça.
-- **F4 × F3, coerência de fonte:** o F4, seção 15.2, diz que a cartilha do Ibama sobre manejo do fogo não foi lida, mas o F3 a lê e cita como [IBAMA-PNMIF]. Alinhar a frase do F4 (ela pode passar a usar a fonte).
+- ~~**F4 × F3, coerência de fonte:**~~ feito em 2026-12-06 (a 15.2 do F4 remete ao F3). O F4, seção 15.2, diz que a cartilha do Ibama sobre manejo do fogo não foi lida, mas o F3 a lê e cita como [IBAMA-PNMIF]. Alinhar a frase do F4 (ela pode passar a usar a fonte).
 
 **Antes de imprimir**
 - Unificar as chaves de citação da mesma obra entre capítulos na diagramação: [CBMBA] (F2) = [CBMBA-DOM] (F3, F4); [NPS-2017] (F2) = [NPS-CAMP] (F3); [USFA-CARD] (F3) = [USFA-LAREIRA] (F4; o F3 diz "sem data", o F4 diz 2019); [SBP-2014] e [SBP, queimaduras 2024] são obras diferentes.
-- Registro editorial do F4 ainda lista, entre os requisitos, "fogo de cozinhar do outro lado do quintal", superado pela revisão cética (agora 30 m). Interno; limpar na próxima rodada.
+- ~~Registro editorial do F4 ainda lista, entre os requisitos, "fogo de cozinhar do outro lado do quintal", superado pela revisão cética (agora 30 m).~~ Riscado no registro em 2026-12-06.
 - Encomendar as 22 figuras (`F-FIGURAS.md`) e trocar as descrições da seção 10 pelas legendas finais.
 
 **Não corrigido de propósito**

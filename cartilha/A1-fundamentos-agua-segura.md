@@ -396,8 +396,8 @@ Ferver água para uma família inteira envolve panela grande, fogo e líquido mu
 | **SAMU** | **192** | Emergência médica [Ministério da Saúde, s.d.]. |
 | **Bombeiros** | **193** | Resgate, inclusive de quem caiu em poço, cisterna ou fossa (seção 9.7) [Gov. PR, s.d.; CBMBA, 2021; MS, enchentes 2026]. |
 | **Defesa Civil** | **199** | Enchente e desastre [MS, enchentes 2026]. |
-| **CIATox do seu estado** | Lista oficial por estado no site do Ministério da Saúde | Intoxicação por produto químico, inclusive hipoclorito e água sanitária. Em Santa Catarina: **0800 643 5252**, gratuito, 24 horas [Ministério da Saúde, 2025; Governo de SC, 2025]. |
-| **Disque-Intoxicação** | **0800 722 6001** | Serviço da Anvisa para intoxicações [Ministério da Justiça, 2025; Anvisa, 2012; SBP, 2024]. |
+| **CIATox do seu estado** | Lista oficial por estado no site do Ministério da Saúde | Intoxicação por produto químico, inclusive hipoclorito e água sanitária. Em Santa Catarina: **0800 643 5252**, gratuito, 24 horas [Ministério da Saúde, 2025; Governo de SC, 2025; CIATox/SC, 2026]. |
+| **Disque-Intoxicação** | **0800 722 6001** | Serviço da Anvisa para intoxicações, 24 horas [MS, chumbo 2026; Ministério da Justiça, 2025; Anvisa, 2012; SBP, 2024]. |
 
 **Anote agora**, num papel guardado junto com o hipoclorito, o número do CIATox (Centro de Informação e Assistência Toxicológica) do seu estado.
 
@@ -476,10 +476,10 @@ Desenhos originais, sem copiar figuras de nenhuma fonte.
 
 **Sobre outros riscos**
 - **Resgate em poço ou fossa:** não há fonte lida sobre o que fazer de fora enquanto o socorro não chega, nem sem telefone. As fontes do 193 para esse caso são estaduais.
-- **Monóxido de carbono:** a fonte brasileira lida (Ministério da Saúde, guia 2025) só manda evitar carvão para aquecer e manter ventilação; nenhuma manda levar a pessoa para fora, o que é requisito desta cartilha.
+- **Monóxido de carbono:** a fonte federal lida só manda evitar carvão e ventilar; levar todos para o ar livre só tem fonte estadual [SES-SC, CO 2024] e segue como requisito desta cartilha.
 - **Sem serviço de saúde ao alcance:** nenhuma fonte lida orienta o que fazer com desidratação, intoxicação ou leptospirose.
 - **Soro com colher-medida:** o único estudo brasileiro lido (seção 10.3) foi feito com agentes de saúde, não com leigos [Carmo et al., 2012].
-- **Vigência da Portaria 888/2021:** não conferimos se houve alterações depois de 2021.
+- **Portaria 888/2021:** sem alteração achada até 2026; o Diário Oficial não foi pesquisado.
 - **Revisão do manual Sphere:** foi anunciada uma nova edição; os números usados são da edição de 2018.
 
 ---
@@ -562,6 +562,9 @@ Formato: autor ou instituição; título; data; endereço. Todas foram lidas pel
 - Ministério da Saúde. *SAMU 192*. s.d. https://www.gov.br/saude/pt-br/composicao/saes/samu-192 — [Ministério da Saúde, s.d.]
 - Ministério da Saúde. *CIATox* (lista de centros por estado). Atualizada em 13 jun. 2025. https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/ciatox — [Ministério da Saúde, 2025]
 - Governo de Santa Catarina, DIVE/SUV. *Alerta nº 0008/2025*. 2 out. 2025. https://lacen.saude.sc.gov.br/arquivos/NA_0008_2025-DIVE_SUV.pdf — [Governo de SC, 2025]
+- Ministério da Saúde/SVSA. *Guia de orientações para a prevenção da intoxicação por chumbo*. 2026 (p. com o Disque-Intoxicação, 0800 722 6001, 24 horas). https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2026/guia-de-orientacoes-para-a-prevencao-da-intoxicacao-por-chumbo.pdf; CC BY-NC-SA 4.0 — [MS, chumbo 2026]
+- CIATox/SC (SES-SC, UFSC/HU). Página inicial, plantão 24 h 0800 643 5252. Consultada em 2026-12-06. https://www.ciatox.sc.gov.br/ — [CIATox/SC, 2026]
+- Secretaria de Estado da Saúde de Santa Catarina (republicado pelo Conass). "Ameaça invisível: SAMU orienta sobre cuidados emergenciais envolvendo a inalação de monóxido de carbono". 3 jan. 2024. https://www.conass.org.br/ameaca-invisivel-samu-orienta-sobre-cuidados-emergenciais-envolvendo-a-inalacao-de-monoxido-de-carbono/ — [SES-SC, CO 2024]
 - Ministério da Justiça e Segurança Pública. *Nota oficial: Governo Federal estabelece protocolo de ação diante de intoxicações por metanol*. 29 set. 2025. — [Ministério da Justiça, 2025]
 
 ---
@@ -686,3 +689,12 @@ Conferi os números novos contra os dossiês `pesquisa/02-rodada2-*.md` e os de 
 
 - Decisão 10 da Parte de Química (`editorial/Q-INDICE.md`): seção 9.5 ganhou a remissão "Por quanto tempo lavar: Cap. Q1, passo 35 (Cap. S2, Parte 4)" (olho: pelo menos 20 min sem parar, decisão 2). A lacuna das Limitações ("nenhuma fonte diz por quanto tempo lavar o olho") passou a remeter ao Q1, passo 35. Contagem: 5.984 → **5.998**.
 
+### Rodada de pendências 2026-12-06
+
+- **Disque-Intoxicação 0800 722 6001 (seção 10.1): reconfirmado.** Lido no *Guia de orientações para a prevenção da intoxicação por chumbo* (MS/SVSA, 2026, "Atendimento 24 horas") e na Nota Técnica Conjunta 365/2025 do MS (metanol). Chave nova [MS, chumbo 2026] e "24 horas" na tabela.
+- **CIATox/SC 0800 643 5252: reconfirmado** na página do CIATox/SC (plantão 24 h), lida em 2026-12-06. Chave nova [CIATox/SC, 2026].
+- **Vigência da Portaria 888/2021: confirmada sem mudança no texto.** Saudelegis (BVS-MS) sem nota de revogação ou alteração; o guia do MS de 2024 para implementar a norma e o boletim da SES-MG de maio de 2026 a tratam como vigente. O DOU não foi pesquisado (in.gov.br barra robô). Limitação reescrita.
+- **Monóxido, fonte brasileira:** achada orientação estadual (SES-SC/SAMU, 3 jan. 2024, republicado pelo Conass (lido em 2026-12-06): retirar as vítimas, levar a área aberta, abrir janelas e portas se não der, desligar a fonte, acionar o SAMU. Fonte estadual, não federal). Limitação atualizada com [SES-SC, CO 2024]. **A frase única da seção 9.8 não mudou** (regra da cartilha); fica ao autor decidir se o "(requisito desta cartilha)" pode citar a fonte estadual.
+- **uT × NTU:** a Portaria 888 (Saudelegis) e o guia MS 2024 usam "uT" sem dar equivalência; segue pendente.
+- **Sphere:** revisão em curso, sem nova edição achada; spherestandards.org deu 403/401. Segue pendente.
+- Contagem: 5.998 → **5.996**.

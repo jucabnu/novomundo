@@ -155,7 +155,7 @@
 ## 6. Pendências
 
 **Leituras que faltam (antes da v1.0)**
-- **T1:** fonte brasileira sobre localizar cabos e canos antes de cavar; ficha de estilete e de pé de cabra; Fundacentro (1981); OpenStax para alavanca, cunha e rosca.
+- **T1:** fonte brasileira sobre localizar cabos e canos antes de cavar (2026-12-06: nenhuma achada; o texto já manda não cavar na dúvida); ficha de estilete e de pé de cabra; Fundacentro (1981); ~~fonte para alavanca, cunha e rosca~~ (feito 2026-12-06 com [NAVY-BM], domínio público, no lugar da OpenStax).
 - **T2:** *An Ax to Grind*, edição de 2020 (403 nesta rodada); acórdão do Tema 857 e embargos; Fundacentro e coleção Senar/CNA de ferramentas manuais; fonte de extensão sobre afiar faca de cozinha.
 - **T3:** TC 3-97.61 (2012); apostila de marinharia da DPC e *Arte Naval*; [CI-1401] no site do Cordage Institute; ficha de fabricante brasileiro com carga de trabalho; passo a passo escrito do caminhoneiro (decisão 4).
 - **T4:** *One Moving Part* (2020) e *An Ax to Grind* (decisão 1); FDS atuais de cola de madeira e de cola de contato; NBR 14725:2023 no original (só resumos); licença da RBEF; reler [IFRC-OXFAM-PLAST]; apostila de costura do SENAI, Senac ou extensão rural.
@@ -167,14 +167,14 @@
 - **S1:** quando entrar "dor no peito", o T1 (seção 8 e Quando PARAR) passa a remeter ao S1 (decisão 11).
 
 **Antes de imprimir**
-- `ferramentas/gerar_pdf.py` **ainda não lista a Parte T**: acrescentar o bloco `cod="T"`, nome "Ferramentas e trabalho manual", com T1 a T4, e um aviso em `FALTA` ("A Parte de Ferramentas não foi revisada por técnico de segurança do trabalho nem por instrutor. Corte que sangra muito: 192."). Não alterado neste fechamento.
+- ~~Parte T no `gerar_pdf.py`~~ (já listada, conferido 2026-12-06); ~~falta o aviso em `FALTA`~~ **feito 2026-12-06** (editor de consolidação: aviso da Parte de Ferramentas acrescentado em `FALTA`). Texto original do item: acrescentar o bloco `cod="T"`, nome "Ferramentas e trabalho manual", com T1 a T4, e um aviso em `FALTA` ("A Parte de Ferramentas não foi revisada por técnico de segurança do trabalho nem por instrutor. Corte que sangra muito: 192."). Não alterado neste fechamento.
 - Unificar chaves da mesma obra entre partes e dentro desta: [OSHA-3080] (T1, T4); [CCOHS-GERAL] (T1) = [CCOHS-HT] (T2); [CCOHS-MART] (T1) = [CCOHS-HAMMER] (T4); [IFRC-OXFAM-PS] (B2) = [IFRC-OXFAM-PLAST] (B4, T4); [NR-31] com a mesma URL em T1 e T2 (já igualada na revisão).
 - Encomendar as figuras (`T-FIGURAS.md`): **22 podem começar**; **T4.4** espera a decisão 1 e a seta da **T2.5** espera a decisão 3. Trocar as descrições da seção 10 pelas legendas finais.
 
 **Não corrigido (baixo, registrado nos capítulos)**
-- T3: a regra para lembrar o nó direito vem na ordem inversa dos passos; o nó direito alceado não combina com o arremate (v0.2: alceado só para feixe e embrulho, sem arremate); na ribeira, quem puxa fica na linha da corda.
+- T3: a regra para lembrar o nó direito vem na ordem inversa dos passos; o nó direito alceado não combina com o arremate (v0.2: alceado só para feixe e embrulho, sem arremate); ~~na ribeira, quem puxa fica na linha da corda~~ (feito 2026-12-06: aviso antes dos passos 21 e 22 diz "quem puxa fica de lado", e a Fig. T3.5 mostra isso visto de cima). Passo 25 do caminhoneiro corrigido para "de volta na direção de B" (2026-12-06, consolidação).
 - T4: luva de cola quente sem uso na 6.5 (decisão 10); norma da FDS só lida em resumos.
-- T1, seção 6.2: o alicate universal "segura, corta e **descasca** fio" [CCOHS-ALIC]. Descreve a ferramenta, não ensina; sugestão para a v0.2: "segura e corta arame", para não convidar a mexer em fio.
+- ~~T1, seção 6.2: alicate "segura, corta e descasca fio"~~ (feito 2026-12-06: "segura e corta arame").
 
 **Não corrigido de propósito**
 - **"Manual"** aparece só como **adjetivo** ("trabalho manual", "ferramenta manual", no subtítulo da parte e no texto) ou para **obra de terceiros**: o "manual americano" de machado (T2), o da Fundacentro (T1), os da Marinha e do Exército dos EUA (T3), os do USDA (T4), o *Manual de orientação* do SAAE e o *Manual Básico de Costura* (T4, seção 16), a chave [CBIC-MANUAL]. A cartilha nunca é chamada de manual.

@@ -335,7 +335,7 @@ Este é o **resumo**. Cada aviso aparece também **dentro do passo**, antes dele
 
 - **Alcance em quilômetros:** nenhuma fonte lida dá número para rádio comunicador, PX ou VHF. Por isso o teste do mapa de alcance (Parte 4).
 - **Canais e potência do PX:** não achamos norma em vigor com esses números. Por isso não damos canal de emergência do PX.
-- **Ouvir é livre?** A lei pede licença para quem **transmite** [LGT, art. 162], mas não achamos regra clara sobre só ouvir outros serviços. O Código Penal pune quem **divulga** conversa de rádio dirigida a outros [CP-151, § 1º, II].
+- **Ouvir é livre?** A lei pede licença para quem **transmite** [LGT, art. 162], mas não achamos regra clara sobre só ouvir outros serviços. A mesma lei põe a **recepção** na definição de telecomunicação [LGT, art. 60, § 1º], e o Código Penal pune quem **divulga** conversa de rádio dirigida a outros [CP-151, § 1º, II] e quem instala ou usa aparelho de rádio **sem cumprir a lei** [CP-151, § 1º, IV]. Por isso o passo 2 manda **não sintonizar**.
 - **O código do rádio comunicador:** a norma fala dos tons [ANATEL-14448, item 15.1.8], mas não diz se impedem outros de ouvir. Tratamos a conversa como pública.
 - **Pedido de socorro em qualquer frequência:** não lemos norma brasileira que autorize. O regulamento da UIT foi lido para o Cap. R4 e vale para navios e aeronaves (Cap. R4, seção 15.1). Por isso o socorro fica **só no canal legal**; a palavra "MAYDAY" e o jeito de pedir socorro estão no **Cap. R4, Parte 9**.
 - **Selo da Anatel:** não lemos como ele é nem como consultar o código do aparelho.
@@ -351,8 +351,8 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 
 **Lei e Anatel**
 
-- Presidência da República. *Lei nº 9.472, de 16 de julho de 1997* (Lei Geral de Telecomunicações), arts. 162, 163, 183 e 184, texto compilado. https://www.planalto.gov.br/ccivil_03/leis/l9472.htm; ato oficial — [LGT]
-- Presidência da República. *Decreto-Lei nº 2.848, de 7 de dezembro de 1940* (Código Penal), art. 151, § 1º, II (violação de comunicação radioelétrica), texto compilado. https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm; ato oficial, só paráfrase — [CP-151]
+- Presidência da República. *Lei nº 9.472, de 16 de julho de 1997* (Lei Geral de Telecomunicações), arts. 60, § 1º, 162, 163, 183 e 184, texto compilado. https://www.planalto.gov.br/ccivil_03/leis/l9472.htm; ato oficial — [LGT]
+- Presidência da República. *Decreto-Lei nº 2.848, de 7 de dezembro de 1940* (Código Penal), art. 151, § 1º, II e IV (violação de comunicação radioelétrica; estação ou aparelho radioelétrico sem observância de disposição legal), texto compilado, conferido em 2026-12-06. https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm; ato oficial, só paráfrase — [CP-151]
 - Anatel. *Resolução nº 680, de 27 de junho de 2017* (Regulamento sobre Equipamentos de Radiocomunicação de Radiação Restrita), com alterações; os artigos citados são os do **Anexo** (Regulamento); texto compilado atualizado em 12 nov. 2026. https://informacoes.anatel.gov.br/legislacao/resolucoes/2017/936-resolucao-680; ato oficial — [ANATEL-680]
 - Anatel. *Ato nº 14.448, de 4 de dezembro de 2017* (Requisitos Técnicos para Avaliação da Conformidade de Equipamentos de Radiação Restrita), item 15; texto compilado atualizado em 14 out. 2025. https://informacoes.anatel.gov.br/legislacao/atos-de-certificacao-de-produtos/2017/1139-ato-14448; ato oficial — [ANATEL-14448]
 - Anatel. *Resolução nº 777, de 28 de abril de 2025* (Regulamento Geral dos Serviços de Telecomunicações), arts. 26, 27 e 274 a 289; atualizado em 3 dez. 2026. https://informacoes.anatel.gov.br/legislacao/resolucoes/2025/2022-resolucao-777; ato oficial — [ANATEL-RGST]
@@ -444,3 +444,9 @@ Decisões da lista do `editorial/R-INDICE.md`, seção 5 (ver "DECISÕES DO AUTO
 - **Contagem:** 5.655 → **5.684**.
 
 **Ajuste do editor 2026-12-05: remissão ao E4.** Passo 33: "Cap. E4, Partes 3 e 4"; 15.1: "estão no Cap. E4". A Parte 8 (pilhas comuns do rádio) fica como está. Contagem: 5.694 → **5.678**.
+
+### Rodada de pendências 2026-12-06
+
+- **Letra do Código Penal, art. 151: CONFIRMADO, com acréscimo.** Texto compilado baixado do Planalto em 2026-12-06 (HTML, latin-1). § 1º, II: "quem indevidamente divulga, transmite a outrem ou utiliza abusivamente comunicação telegráfica ou radioelétrica dirigida a terceiro, ou conversação telefônica entre outras pessoas" (igual à paráfrase do passo 2 e da 15.2); § 1º, IV: "quem instala ou utiliza estação ou aparelho radioelétrico, sem observância de disposição legal"; sem nota de revogação na página. Pena do caput: detenção de 1 a 6 meses ou multa (não entrou). § 4º: ação depende de representação, salvo § 1º, IV e § 3º.
+- **LGT sobre só escutar: CONFIRMADO SEM REGRA EXPRESSA.** Texto compilado baixado do Planalto: art. 60, § 1º define telecomunicação como "a transmissão, emissão ou recepção" por radioeletricidade; arts. 162 e 163 tratam de estação **transmissora** e de uso de radiofrequência; art. 3º, V garante ao usuário "a inviolabilidade e o segredo de sua comunicação". Nenhum artigo diz se o leigo pode ou não **só ouvir** polícia, bombeiro ou aviação. Mudou: 15.2 cita art. 60, § 1º e CP, § 1º, IV como motivo de manter o "não sintonize" (requisito desta cartilha, passo 2, sem mudança). Seção 16: artigos acrescentados às chaves [LGT] e [CP-151].
+- Contagem: 5.678 → **5.716**.

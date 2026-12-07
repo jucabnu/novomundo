@@ -3,7 +3,7 @@
 **Parte de Ciência — Ciência prática · Capítulo N4**
 Selo: **Documentado** · Versão: **v0.1, 2026-12-06**
 
-> **O que quer dizer o selo "Documentado".** Tudo o que este capítulo afirma vem de fontes publicadas: o guia de cordas e cargas do Serviço Florestal dos Estados Unidos (USDA), a agência de segurança do trabalho dos Estados Unidos (OSHA), o centro canadense de saúde e segurança no trabalho (CCOHS), a Organização Internacional do Trabalho (OIT), a agência de segurança do trabalho do Reino Unido (HSE), a Norma Regulamentadora 17 do Ministério do Trabalho e Emprego, a Consolidação das Leis do Trabalho (CLT) e dois livros de física da OpenStax, dos quais usamos só fatos. **Ninguém da equipe testou estes passos.** Onde não achamos fonte, não inventamos: dizemos o que o passo **precisa cumprir**, marcado como **requisito desta cartilha**, ou registramos a falta na seção 15 ("Limitações"). Quando as fontes discordam, o passo a passo segue a orientação **mais cautelosa**, e a outra aparece numa nota curta. Os desenhos deste capítulo são **nossos**. A lista de fontes está na seção 16.
+> **O que quer dizer o selo "Documentado".** Tudo o que este capítulo afirma vem de fontes publicadas: o guia de cordas e cargas do Serviço Florestal dos Estados Unidos (USDA), a agência de segurança do trabalho dos Estados Unidos (OSHA), o centro canadense de saúde e segurança no trabalho (CCOHS), a Organização Internacional do Trabalho (OIT), a agência de segurança do trabalho do Reino Unido (HSE), a Norma Regulamentadora 17 do Ministério do Trabalho e Emprego, a Consolidação das Leis do Trabalho (CLT) e um curso de física da Marinha dos EUA, de domínio público. **Ninguém da equipe testou estes passos.** Onde não achamos fonte, não inventamos: dizemos o que o passo **precisa cumprir**, marcado como **requisito desta cartilha**, ou registramos a falta na seção 15 ("Limitações"). Quando as fontes discordam, o passo a passo segue a orientação **mais cautelosa**, e a outra aparece numa nota curta. Os desenhos deste capítulo são **nossos**. A lista de fontes está na seção 16.
 >
 > **Peso no chão, gente fora do caminho.** Este capítulo não ensina içar pessoa, subir em telhado, escada ou árvore, pendurar carga no alto, usar guincho, talha a motor ou macaco para segurar algo com gente embaixo, mexer em poço, cavar vala ou demolir (seção 15.1). **Ninguém põe mão, pé ou corpo embaixo de carga levantada.**
 >
@@ -33,9 +33,9 @@ O que **não** cabe está na seção 15.1. Carga grande demais para a família, 
 
 ### 3.1 Ninguém ganha trabalho: troca-se força por caminho
 
-**Trabalho**, na física, é **força vezes distância**. Uma máquina simples **não muda o trabalho**; o que ela muda é **quanta força** você faz e **por quanto caminho**. Para fazer menos força, você precisa empurrar ou puxar **por uma distância maior** [USFS-RIG; OSX-PHYS]. Uma máquina não devolve mais energia do que você põe nela [OSX-PHYS].
+**Trabalho**, na física, é **força vezes distância**. Uma máquina simples **não muda o trabalho**; o que ela muda é **quanta força** você faz e **por quanto caminho**. Para fazer menos força, você precisa empurrar ou puxar **por uma distância maior** [USFS-RIG; NAVY-BM]. Uma máquina não devolve mais trabalho do que você põe nela [NAVY-BM].
 
-Na vida real ainda se perde um pouco: parte do esforço vira **calor** no **atrito**, e nenhuma máquina entrega tudo o que a conta promete [OSX-PHYS]. Rampa e cunha são as que mais perdem por atrito [OSX-PHYS].
+Na vida real sempre se perde: parte do esforço se gasta no **atrito**, e nenhuma máquina entrega tudo o que a conta promete [NAVY-BM]. O macaco de rosca perde a maior parte assim [NAVY-BM].
 
 ### 3.2 Alavanca
 
@@ -45,35 +45,35 @@ Alavanca é **qualquer barra ou vara rígida** que passa por cima de um **ponto 
 - **Braço de força:** a distância do apoio até a sua mão.
 - **Braço de carga:** a distância do apoio até o peso.
 
-**A regra da alavanca:** força da mão vezes braço de força é igual a força na carga vezes braço de carga, com as distâncias medidas em ângulo reto com a força [OSX-CP2E]. Em palavras simples: **quanto mais comprido o braço de força, menos força na mão**. O Serviço Florestal americano resume: "**quanto mais comprida, melhor**" [USFS-RIG]. No pé de cabra, cabo mais longo dá mais força na ponta [OSX-CP2E]. A balança de braços iguais usa esta mesma regra (**Cap. N1, seção 3.4 e Parte 5**).
+**A regra da alavanca:** força da mão vezes braço de força é igual a força na carga vezes braço de carga, com as distâncias medidas em ângulo reto com a força [NAVY-BM]. Em palavras simples: **quanto mais comprido o braço de força, menos força na mão**. O Serviço Florestal americano resume: "**quanto mais comprida, melhor**" [USFS-RIG]. No pé de cabra, cabo mais longo dá mais força na ponta [NAVY-BM]. A balança de braços iguais usa esta mesma regra (**Cap. N1, seção 3.4 e Parte 5**).
 
 *Exemplo nosso, feito com essa regra e sem contar o atrito:* se o braço de força for **4 vezes** o braço de carga, a mão faz **um quarto** da força, mas anda **4 vezes** mais. A conta não diz se a barra aguenta: barra fina **entorta ou quebra** (seção 8).
 
 ### 3.3 Três jeitos de montar a alavanca
 
-- **Apoio no meio:** o pé de cabra e a unha do martelo arrancando prego. Pouca força por um caminho grande na mão; muita força por um caminho pequeno no prego [OSX-PHYS; OSX-CP2E].
-- **Carga no meio:** o **carrinho de mão**. O apoio é a **roda**, a carga fica entre a roda e as mãos, e a força que sai é maior que a que entra [OSX-PHYS; OSX-CP2E].
-- **Força no meio:** a **pá**. A mão que faz força fica entre o apoio e a carga: você **perde força** e ganha **velocidade e alcance** na ponta [OSX-CP2E]. A **pinça** de cozinha funciona do mesmo jeito (*explicação nossa; nenhuma fonte lida cita a pinça*).
+- **Apoio no meio:** o pé de cabra e a unha do martelo arrancando prego. Pouca força por um caminho grande na mão; muita força por um caminho pequeno no prego [NAVY-BM].
+- **Carga no meio:** o **carrinho de mão**. O apoio é a **roda**, a carga fica entre a roda e as mãos, e a força que sai é maior que a que entra [NAVY-BM].
+- **Força no meio:** a **pá**. A mão que faz força fica entre o apoio e a carga: você **perde força** e ganha **velocidade e alcance** na ponta [NAVY-BM]. A **pinça** de cozinha funciona do mesmo jeito (*pá e pinça como exemplos são nossos*).
 
 Os livros de física chamam esses três jeitos de primeira, segunda e terceira **classe** de alavanca.
 
 ### 3.4 Rampa, cunha e parafuso
 
-**Rampa** (plano inclinado): empurrar ou arrastar uma carga rampa acima pede **menos força** que levantá-la reto. **Quanto mais suave a rampa**, menos força, mas a carga anda **mais caminho** [USFS-RIG; OSX-CP2E]. Para a mesma altura, rampa mais comprida é rampa mais suave.
+**Rampa** (plano inclinado): empurrar ou arrastar uma carga rampa acima pede **menos força** que levantá-la reto. **Quanto mais suave a rampa**, menos força, mas a carga anda **mais caminho** [USFS-RIG; NAVY-BM]. Para a mesma altura, rampa mais comprida é rampa mais suave.
 
-**Cunha:** são **duas rampas costas com costas**. Na rampa, a carga anda; na cunha, a carga fica e **a cunha anda** [OSX-PHYS]. Faca e cabeça de machado são cunhas [OSX-PHYS] (**Cap. T2, seção 3.1**).
+**Cunha:** são **duas rampas costas com costas**. Na rampa, a carga anda; na cunha, a carga fica e **a cunha anda** [NAVY-BM]. Faca e cabeça de machado são cunhas [NAVY-BM] (**Cap. T2, seção 3.1**).
 
-**Parafuso:** uma **rampa enrolada** em volta de um eixo, girada por uma alavanca. O **macaco de rosca** é um parafuso que levanta peso grande por uma distância pequena [OSX-PHYS]. Macaco de rosca e cunha também são rampas [USFS-RIG].
+**Parafuso:** uma **rampa enrolada** em volta de um eixo, girada por uma alavanca. O **macaco de rosca** é um parafuso que levanta peso grande por uma distância pequena [NAVY-BM]. Macaco de rosca e cunha também são rampas [USFS-RIG].
 
 ### 3.5 Roda e eixo
 
-A **roda e eixo** é uma alavanca que dá a volta inteira [OSX-PHYS]. Força na **borda da roda** vira força **maior na corda enrolada no eixo fino**; quanto maior a roda em relação ao eixo, maior o ganho [OSX-PHYS]. **Toda manivela** é roda e eixo [OSX-PHYS; OSX-CP2E], e o **sarilho** de poço também [OSX-PHYS]. Esta cartilha não ensina usar sarilho (seção 15.1), e **ninguém desce em poço ou cisterna** (**Cap. A3, seção 8**).
+A **roda e eixo** é uma alavanca que dá a volta inteira [NAVY-BM]. Força na **borda da roda** vira força **maior na corda enrolada no eixo fino**; quanto maior a roda em relação ao eixo, maior o ganho [NAVY-BM]. **Toda manivela** presa ao eixo é roda e eixo [NAVY-BM], e o **sarilho** de poço também (*aplicação nossa*). Esta cartilha não ensina usar sarilho (seção 15.1), e **ninguém desce em poço ou cisterna** (**Cap. A3, seção 8**).
 
 ### 3.6 Roldana
 
-A **roldana fixa**, presa num ponto, **não diminui a força**: só **muda a direção** dela [OSX-CP2E; CCOHS-HOIST]. Você puxa para um lado e a carga vai para outro.
+A **roldana fixa**, presa num ponto, **não diminui a força**: só **muda a direção** dela [NAVY-BM; CCOHS-HOIST]. Você puxa para um lado e a carga vai para outro.
 
-A **roldana que anda junto com a carga** reduz a força [USFS-RIG; CCOHS-HOIST]. Para saber quanto, **conte os trechos de corda que seguram a carga**: dois trechos, metade da força; quatro trechos, um quarto. Em troca, para a carga andar **1 metro**, você puxa **2 metros** ou **4 metros** de corda [OSX-PHYS; OSX-CP2E]. O atrito come parte do ganho [OSX-PHYS]. O **caminhoneiro** do Cap. T3 funciona assim: é uma "roldana que trava", e a corda recebe perto do **dobro** da força da mão [Cap. T3, Parte 7].
+A **roldana que anda junto com a carga** reduz a força [USFS-RIG; CCOHS-HOIST]. Para saber quanto, **conte os trechos de corda que seguram a carga**: dois trechos, metade da força; quatro trechos, um quarto. Em troca, para a carga andar **1 metro**, você puxa **2 metros** ou **4 metros** de corda [NAVY-BM]. O atrito come parte do ganho [NAVY-BM]. O **caminhoneiro** do Cap. T3 funciona assim: é uma "roldana que trava", e a corda recebe perto do **dobro** da força da mão [Cap. T3, Parte 7].
 
 ### 3.7 Rolos
 
@@ -231,7 +231,7 @@ Este é o **resumo**; cada aviso volta **antes do passo** (seção 9).
 
 > **⚠ Antes do passo 18.** **Ninguém abaixo da carga na rampa, nem na frente dela**, nunca [USFS-RIG]. Quem puxa ou segura a corda fica **acima e de lado** [USFS-RIG]. **Ninguém empurra de baixo** (requisito desta cartilha). A corda serve **só para a carga**, nunca para segurar pessoa (**Cap. T3, seção 15.1**). Ninguém fica **no seio** da corda [USFS-RIG]. Tambor cheio **não** se rola nem se arrasta por rampa nesta cartilha (seção 15.1).
 
-18. **Faça a rampa comprida e suave.** Para a mesma altura, rampa mais longa pede menos força [USFS-RIG; OSX-CP2E].
+18. **Faça a rampa comprida e suave.** Para a mesma altura, rampa mais longa pede menos força [USFS-RIG; NAVY-BM].
 
 > *Nota: para **carrinho** em local de trabalho, a OIT fala de rampa de **até 5 a 8 graus**, com piso seco e que não escorrega [ILO-CHK]. Para arrastar outra carga, nenhuma fonte lida dá ângulo: quanto mais suave, melhor.*
 
@@ -249,7 +249,7 @@ Este é o **resumo**; cada aviso volta **antes do passo** (seção 9).
 
 ### Parte 5 — Roda e eixo: carrinho de mão
 
-25. **Carregue o carrinho com o peso perto da roda**, baixo e preso (**Cap. T3, passo 29**). O carrinho é alavanca com o apoio na roda [OSX-PHYS; OSX-CP2E]: quanto mais perto da roda fica a carga, menos peso vai para as mãos (*aplicação nossa da regra da seção 3.2*).
+25. **Carregue o carrinho com o peso perto da roda**, baixo e preso (**Cap. T3, passo 29**). O carrinho é alavanca com o apoio na roda [NAVY-BM]: quanto mais perto da roda fica a carga, menos peso vai para as mãos (*aplicação nossa da regra da seção 3.2*).
 
 26. **Erga as alças com as pernas**, costas retas [ILO-CHK], e **empurre** [USFS-RIG] com o tronco **ereto, sem torcer**, as mãos entre o **quadril e o ombro** [HSE-INDG143].
 
@@ -259,9 +259,9 @@ Este é o **resumo**; cada aviso volta **antes do passo** (seção 9).
 
 > **⚠ Antes do passo 28.** Nesta cartilha, a roldana serve **só para puxar carga pelo chão ou pela rampa**. **Nunca** para levantar carga no ar, **nunca** para pessoa, **nunca** presa em árvore, viga ou telhado, **nunca** com motor ou guincho (requisito desta cartilha; **Cap. T3, seção 15.1**). Ninguém embaixo de carga suspensa [CCOHS-HOIST], longe de carga prestes a subir [OSHA-2236], ninguém **no seio** da corda nem onde a peça que soltar pode voar, área mais larga que a linha da força [USFS-RIG].
 
-28. **Roldana fixa para mudar a direção.** Presa num ponto firme **no chão** (mourão ou estaca forte), ela deixa você puxar **de lado** ou **morro acima**, longe da carga que pode rolar [USFS-RIG]. Ela não diminui a força [OSX-CP2E] (Fig. N4.5).
+28. **Roldana fixa para mudar a direção.** Presa num ponto firme **no chão** (mourão ou estaca forte), ela deixa você puxar **de lado** ou **morro acima**, longe da carga que pode rolar [USFS-RIG]. Ela não diminui a força [NAVY-BM] (Fig. N4.5).
 
-29. **Roldana que anda com a carga.** Presa à carga, com a corda voltando a um ponto fixo, ela reduz a força [USFS-RIG]. **Conte os trechos** de corda que puxam a carga para saber quanto [OSX-PHYS], e prepare-se para puxar **mais corda** (seção 3.6). Puxe **sem tranco** [OSHA-2236].
+29. **Roldana que anda com a carga.** Presa à carga, com a corda voltando a um ponto fixo, ela reduz a força [USFS-RIG]. **Conte os trechos** de corda que puxam a carga para saber quanto [NAVY-BM], e prepare-se para puxar **mais corda** (seção 3.6). Puxe **sem tranco** [OSHA-2236].
 
 30. **Para esticar** lona, varal ou amarração de carga baixa, use o **caminhoneiro** do **Cap. T3, Parte 7**.
 
@@ -339,14 +339,14 @@ Este é o **resumo**; cada aviso volta **antes do passo** (seção 9).
 | A carga vira de lado sobre os rolos | Rolos iguais e espaçados por igual; chão plano | [CCOHS-LEV] |
 | Os rolos afundam | Chão mole: rolos não servem; arraste na zorra | [CCOHS-LEV; USFS-RIG] |
 | A carga quer descer sozinha na rampa | Corda de contenção presa; rampa mais suave; ninguém abaixo | [USFS-RIG; CCOHS-LEV] |
-| A roldana não diminuiu a força | Roldana fixa só muda a direção | [OSX-CP2E; CCOHS-HOIST] |
+| A roldana não diminuiu a força | Roldana fixa só muda a direção | [NAVY-BM; CCOHS-HOIST] |
 | Dor nas costas depois de carregar | Pare e descanse; divida a carga; use carrinho; dor forte, serviço de saúde | [ILO-CHK] (requisito desta cartilha) |
 
 ---
 
 ## 13. Manutenção e armazenamento
 
-- **Barras e pé de cabra:** limpos, secos e guardados deitados, longe da passagem (Cap. T1, seção 13). Barra torta não volta ao uso (requisito desta cartilha).
+- **Barras e pé de cabra:** limpos e secos (Cap. T1, seção 13), guardados deitados e longe da passagem (requisito desta cartilha). Barra torta não volta ao uso (requisito desta cartilha).
 - **Calços e cunhas:** guarde um jogo **inteiro**, seco, perto de onde se trabalha. Calço rachado, lascado ou podre sai de uso [OSHA-2236].
 - **Rolos:** retos, iguais, guardados deitados e **calçados**, para não rolarem (requisito desta cartilha).
 - **Corda:** **Cap. T3, Parte 9**.
@@ -378,8 +378,7 @@ Nenhuma outra variação entra nesta versão.
 
 ### 15.2 Lacunas de fonte
 
-- **Física com licença aberta.** Os livros da OpenStax lidos estão hoje sob licença que **não é compatível** com a desta cartilha e vetam uso por inteligência artificial. Usamos só fatos clássicos, sem frase, exemplo ou figura deles; o Serviço Florestal americano, de domínio público, é a fonte principal [USFS-RIG].
-- **Pinça:** nenhuma fonte lida a cita como alavanca; a frase da seção 3.3 é nossa.
+- **Pá, pinça e sarilho:** nenhuma fonte lida os cita como alavanca ou roda e eixo; essas frases das seções 3.3 e 3.5 são nossas.
 - **Conta "4 vezes" da seção 3.2** e o peso mais perto da roda (passo 25): aplicações nossas da regra da alavanca.
 - **Mão e pé com barra e rolo:** nenhuma fonte lida diz "não ponha a mão entre o rolo e a carga" nem "não se apoie na barra". Ficaram como requisito.
 - **Macaco de carro:** só lemos uma norma de trabalho dos Estados Unidos [OSHA-1910.244] e o Serviço Florestal [USFS-RIG]; falta fonte para o público sobre não entrar embaixo do carro.
@@ -397,8 +396,7 @@ Formato: autor ou instituição; título; data; URL; licença; chave de citaçã
 **Física**
 
 - Michael, D. E.; Talbot, J. J.; Glenn, J. S. *Rigging for Trail Work*, 2223–2806–NTDP, p. 56–65, 84 e 106. USDA Forest Service, ago. 2024. Cópia da Appalachian Trail Conservancy: https://appalachiantrail.org/wp-content/uploads/2024/09/2223-2806_USFS-Rigging_Guide.pdf; domínio público (governo dos EUA) — [USFS-RIG]
-- OpenStax. *Physics*, seção 9.3 "Simple Machines" (adaptado de *TEA Physics*). Rice University, 2020. https://openstax.org/books/physics/pages/9-3-simple-machines; CC BY-NC-SA 4.0, com veto a uso em IA (só fatos) — [OSX-PHYS]
-- Urone, P. P.; Hinrichs, R. *College Physics 2e*, seção 9.5 "Simple Machines". OpenStax, 13 jul. 2022. https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines; CC BY-NC-SA 4.0, com veto a uso em IA (só fatos) — [OSX-CP2E]
+- U.S. Navy, Naval Education and Training Professional Development and Technology Center. *Basic Machines*, NAVEDTRA 14037, caps. 1 a 5 e 7. 1994. Lido na reprodução integral da CED Engineering (cursos M03-035 e M03-036): https://www.cedengineering.com/userfiles/M03-035%20-%20Basic%20Machines%20-%20Part%201%20-%20US.pdf e https://www.cedengineering.com/userfiles/M03-036%20-%20Basic%20Machines%20-%20Part%202%20-%20US.pdf; cap. 1 conferido em https://www.constructionknowledge.net/public_domain_documents/Div_1_General/Basic_Skills/Levers_Basic%20Machines%20NAVEDTRA%2014037%201994.pdf; domínio público (governo dos EUA) — [NAVY-BM]
 
 **Segurança com cargas**
 
@@ -470,3 +468,11 @@ Decisões da Parte de Ciência (`editorial/N-INDICE.md`, seção 5, 1 a 12): **t
 - **Renumeração:** passos 29 a 45 → **28 a 44** (45 → 44 passos). Remissões internas corrigidas: avisos antes dos passos 28, 32 e 33; Fig. N4.5 (28 e 29); Fig. N4.6 (34 a 41); seção 11 (34 e 35); 15.1 (macaco, passo 32). Grep de "N4, passo" e "Cap. N4" em `cartilha/*.md`: nenhuma remissão externa a passo do N4 (o N1 só cita seções). Registros históricos acima mantêm a numeração antiga.
 - **11 e 12:** roldana só no chão e pinça marcada como nossa, mantidas; dor nas costas fica para a próxima rodada da Parte de Saúde; OpenStax só como conferência de fato, a trocar na rodada 2.
 - **Contagem:** 5.994 → **5.927**.
+
+### Rodada de pendências 2026-12-06
+
+- **OpenStax trocada:** [OSX-PHYS] e [OSX-CP2E] saíram do texto e da seção 16. Entrou [NAVY-BM], o *Basic Machines* (NAVEDTRA 14037, U.S. Navy, 1994, domínio público), lido nos caps. 1 a 5 e 7. A fonte confere as três classes de alavanca (pé de cabra, carrinho de mão), a regra da alavanca com as distâncias medidas em ângulo reto, a rampa (comprimento ÷ altura), a cunha como duas rampas (faca e machado), o parafuso como rampa enrolada com o macaco, a roda e eixo (com a manivela presa ao eixo), a roldana fixa que só muda a direção, os trechos de corda na roldana móvel, o atrito e que nenhuma máquina dá 100%.
+- **Ajustes que a troca pediu:** "parte vira **calor**" e "rampa e cunha são as que mais perdem por atrito" não estão na fonte nova. Agora o texto diz que o esforço "se gasta no atrito" e que "o macaco de rosca perde a maior parte assim" (rendimento de 20%, [NAVY-BM]). A pá e o sarilho ficaram marcados como exemplos nossos, e a 15.2 foi reescrita. As referências em `N-FIGURAS.md` (N4.1, N4.5) e na tabela do `N-INDICE.md` também foram trocadas.
+- **Seção 13, "guardados deitados":** a atribuição foi corrigida. Do T1, seção 13, vem só "limpos e secos"; "deitados e longe da passagem" passou a requisito desta cartilha.
+- **Não resolvido:** as fontes brasileiras para leigo (Fundacentro, Senar, Embrapa), a OIT em português, o NIOSH, os artigos 390 e 405 da CLT, o sarilho e a corda de contenção. Nada disso foi lido nesta rodada.
+- **Contagem:** 5.927 → **5886**.

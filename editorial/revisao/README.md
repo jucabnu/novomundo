@@ -11,7 +11,7 @@ A cartilha só chega à v1.0 depois de lida por quem entende de cada assunto. Ca
 | Professor de ciências, física ou geografia | [roteiro-ciencias.md](roteiro-ciencias.md) | N1 a N3, N4 seção 3 |
 | Quem sabe dar nós | [roteiro-nos.md](roteiro-nos.md) | T3 (Figs. T3.2 a T3.5) |
 
-**PDF da v0.11:** https://github.com/jucabnu/novomundo/releases/download/v0.11/O-Novo-Mundo_Cartilha_v0.11.pdf
+**PDF da cartilha v0.11:** https://github.com/jucabnu/novomundo/releases/download/v0.11/O-Novo-Mundo_Cartilha_v0.11.pdf
 
 As páginas citadas nos roteiros valem para a v0.11. Em versões seguintes, procure pelo capítulo e pelo número do passo, que não mudam sem registro.
 

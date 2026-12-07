@@ -5,7 +5,7 @@ Selo: **Documentado** · Versão: **v0.3** · Data: **2026-11-25**
 
 > **O que quer dizer o selo "Documentado".** Tudo neste capítulo vem de fontes publicadas e lidas: livros didáticos, universidades, fabricantes e órgãos públicos. Ninguém da equipe construiu nem testou os geradores desta parte, e nenhum técnico revisou o texto. Por isso o capítulo só afirma o que tem fonte. O que ainda não tem fonte está listado na seção 10, "Limitações", e não aparece como instrução. Algumas fontes foram lidas por cópia arquivada; isso está indicado na lista da seção 11.
 >
-> As citações curtas entre colchetes, como [OpenStax, 2022], remetem à lista completa da seção 11.
+> As citações curtas entre colchetes, como [GREF/USP, s.d.], remetem à lista completa da seção 11.
 
 ---
 
@@ -34,13 +34,13 @@ Medindo, você descobre se o gerador está funcionando, como a tensão muda com 
 
 **Quando o campo de um ímã muda dentro de um fio enrolado, aparece uma tensão elétrica nas pontas desse fio.** Se o movimento para, a tensão some.
 
-Esse fenômeno se chama **indução eletromagnética** e foi descrito por Michael Faraday no século XIX. Faraday percebeu que um campo magnético que muda pode empurrar corrente por um fio fechado em anel; campo parado não faz isso. Essa regra leva o nome dele: **Lei de Faraday** [OpenStax, 2022; GREF/USP, s.d.].
+Esse fenômeno se chama **indução eletromagnética** e foi descrito por Michael Faraday no século XIX. Faraday percebeu que um campo magnético que muda pode empurrar corrente por um fio fechado em anel; campo parado não faz isso. Essa regra leva o nome dele: **Lei de Faraday** [GREF/USP, s.d.].
 
 O **campo magnético** é a região em volta de um ímã onde ele atrai ou empurra outras coisas. A **bobina** é um fio comprido enrolado muitas vezes, como um carretel; cada volta do fio é uma **espira**.
 
 ### 3.2 Por que a corrente vai e volta
 
-Quando um polo do ímã se aproxima da bobina, a corrente corre num sentido. Quando ele se afasta, ou quando chega o polo oposto, a corrente corre no sentido contrário [GREF/USP, s.d.]. Num gerador que gira, isso se repete a cada volta. A tensão sobe, passa por um máximo, desce, troca de sinal e volta, sem parar [OpenStax, 2022].
+Quando um polo do ímã se aproxima da bobina, a corrente corre num sentido. Quando ele se afasta, ou quando chega o polo oposto, a corrente corre no sentido contrário [GREF/USP, s.d.]. Num gerador que gira, isso se repete a cada volta. A tensão sobe, passa por um máximo, desce, troca de sinal e volta, sem parar [NEETS 2, 1998; NEETS 5, 1998].
 
 Uma corrente que vai e volta assim se chama **corrente alternada**, ou **CA** [Cornell, 2015]. O contrário é a **corrente contínua**, ou **CC**: sempre no mesmo sentido, como a de uma pilha. Para passar de CA a CC usa-se o **diodo**, peça que deixa a corrente passar num sentido e quase nada no outro. O Cap. E3 usa diodos; o E2 não.
 
@@ -50,32 +50,24 @@ Quantas vezes por segundo a corrente vai e volta é a **frequência**, em **hert
 
 Num gerador girado à mão, ligar uma carga (um LED, um resistor) deixa o giro **mais difícil**. A prova com as mãos está na seção 6.5.
 
-Isso é a **Lei de Lenz**: a corrente que nasce na bobina cria o seu próprio campo magnético, e esse campo **se opõe** ao movimento que a produziu [OpenStax, 2022; GREF/USP, s.d.].
+Isso é a **Lei de Lenz**: a corrente que nasce na bobina cria o seu próprio campo magnético, e esse campo **se opõe** ao movimento que a produziu [GREF/USP, s.d.]. Quanto mais corrente sai do gerador, mais força é preciso para manter o giro [NEETS 5, 1998].
 
 Em linguagem de casa: **a eletricidade que sai do fio é paga pelo seu braço.** Com os fios soltos quase não passa corrente, e o giro fica leve; quanto mais corrente a carga puxa, mais pesado fica.
 
 ### 3.4 Os quatro botões do gerador
 
-Os livros de física descrevem a tensão máxima de uma bobina girando num campo magnético com uma fórmula curta [OpenStax, 2022, eq. 23.20]:
+A tensão criada pelo próprio gerador tem um nome técnico: **força eletromotriz**, ou **fem** [NEETS 1, 1998]. O ponto mais alto de cada ida e volta da tensão é o **pico** [NEETS 2, 1998].
 
-> **fem₀ = N · A · B · ω**
+Um curso de eletricidade da Marinha dos EUA diz de que depende a tensão gerada num fio que corta o campo de um ímã: da **força do campo**, da **velocidade** do movimento, do **comprimento de fio** dentro do campo e do **ângulo** em que o fio corta o campo [NEETS 5, 1998]. Num gerador, o ângulo vem da montagem e muda sozinho a cada volta (seção 3.2). Sobram quatro coisas que você pode mudar. Pense nelas como **quatro botões**: girar qualquer um deles para cima dá mais tensão.
 
-- **fem₀** é a tensão máxima, o **pico**, que o gerador produz. "Fem" quer dizer **força eletromotriz**, o nome técnico da tensão criada pelo próprio gerador.
-- **N** é o número de espiras da bobina.
-- **A** é a área de cada espira (o tamanho da "boca" do carretel).
-- **B** é a força do campo magnético que passa pela bobina.
-- **ω** (a letra grega "ômega") é a velocidade do giro.
-
-Você não precisa fazer contas com ela. Pense nela como **quatro botões**. No caso ideal do livro, dobrar qualquer um deles dobra a tensão de pico [OpenStax, 2022]:
-
-| Botão | Como girar o botão para cima | No caso ideal |
+| Botão | Como girar o botão para cima | Por que dá mais tensão |
 |---|---|---|
-| **N — espiras** | Mais voltas de fio | Dobro de espiras, dobro da tensão |
-| **A — área** | Bobina mais larga | Dobro da área, dobro da tensão |
-| **B — ímã** | Ímã mais forte, mais ímãs, ou ímã mais perto do fio | Dobro do campo, dobro da tensão |
-| **ω — giro** | Girar mais rápido | Dobro da velocidade, dobro da tensão |
+| **N — espiras** | Mais voltas de fio | Mais fio dentro do campo; a tensão de cada volta se soma à das outras [NEETS 5, 1998] |
+| **A — área** | Bobina mais larga | Cada volta fica mais comprida. Só ajuda se esse fio a mais também ficar no campo do ímã (raciocínio desta cartilha, a partir da fonte) |
+| **B — ímã** | Ímã mais forte, mais ímãs, ou ímã mais perto do fio | Campo mais forte [NEETS 5, 1998] |
+| **ω — giro** | Girar mais rápido | O fio corta o campo mais depressa [NEETS 5, 1998]. A letra grega ω ("ômega") é o símbolo da velocidade do giro |
 
-**O caso ideal não é o seu gerador.** A fórmula vale para velocidade constante num campo igual em todo lugar. Use os botões para **raciocinar**, não para prever números. Os dados da Cornell University no gerador de bancada mostram os botões funcionando, sem a proporção exata do livro [Cornell, 2015]:
+**Os botões não dizem quanto.** A fonte diz de que a tensão depende, não quanto ela cresce. Use os botões para **raciocinar**, não para prever números. Os dados da Cornell University no gerador de bancada mostram os botões funcionando [Cornell, 2015]:
 
 - **Botão B (ímãs):** a fonte dá dois exemplos, 1,82 V e 3,48 V de pico, e conclui que mais ímãs deram mais tensão.
 - **Botão ω (giro):** soprando devagar, médio e rápido, o gerador deu 0,97 V, 1,55 V e 2,14 V (valores "RMS", explicados na seção 5.4).
@@ -267,20 +259,20 @@ Em vazio a tensão é a **maior** que o gerador dá naquele giro (seção 6.2). 
 5. Ligue as pontas do multímetro nas duas pontas da carga.
 6. Gire num ritmo parecido com o da medição em vazio e anote a tensão.
 
-**Por que as duas leituras diferem.** Todo gerador de tensão tem uma **resistência interna**, que fica dentro dele, em série com a carga. A tensão nas pontas é a fem menos a corrente vezes essa resistência: **V = fem − I × r**. Sem corrente, as duas são iguais; quanto mais corrente, menor a tensão nas pontas [OpenStax, 2022, seção 21.2]. Por isso a tensão com carga sai **menor** que a em vazio.
+**Por que as duas leituras diferem.** Todo gerador de tensão tem uma **resistência interna**, que fica dentro dele, em série com a carga. A tensão nas pontas é a fem menos a corrente vezes essa resistência: **V = fem − I × r**. Sem corrente, as duas são iguais; quanto mais corrente, menor a tensão nas pontas [NEETS 1, 1998, p. 3-45]. Por isso a tensão com carga sai **menor** que a em vazio.
 
 ### 6.3 Calcular a potência
 
-**Potência** é quanta energia é entregue por segundo. Para qualquer peça, ela é a tensão vezes a corrente [OpenStax, 2022, eq. 20.28]:
+**Potência** é quanta energia é entregue por segundo. Para qualquer peça, ela é a tensão vezes a corrente [NEETS 1, 1998, p. 3-12]:
 
 > **P = V × I**
 
-Para um **resistor**, dá para calcular só com a tensão medida e a resistência medida [OpenStax, 2022, eq. 20.29]:
+Para um **resistor**, dá para calcular só com a tensão medida e a resistência medida [NEETS 1, 1998, p. 3-14]:
 
 > **P = V² ÷ R**
 > P em watts (W); V em volts (V); R em ohms (Ω). V² quer dizer V × V.
 
-Essa forma só vale para resistores [OpenStax, 2022]. Ela mostra que **a potência cresce com o quadrado da tensão**: tensão dupla no mesmo resistor dá quatro vezes a potência.
+Ela mostra que **a potência cresce com o quadrado da tensão**: tensão dupla no mesmo resistor dá quatro vezes a potência [NEETS 1, 1998, p. 3-13].
 
 **Exemplo com números de fabricante.** Numa nota de aplicação, a Broadcom tem um resistor de 70 Ω com 42 mA passando por ele. A tensão nele é V = I × R = 0,042 × 70 ≈ 2,94 V, e P = 2,94 × 2,94 ÷ 70 ≈ **0,123 W**. O fabricante escolheu um resistor de **1/4 W** (0,25 W): a regra dele é usar potência escrita igual a **2 vezes** a calculada [Broadcom, 2010].
 
@@ -464,7 +456,10 @@ Formato: autor; instituição; título; data; endereço. Entre parênteses, como
 
 **Princípio físico**
 
-- Urone, P. P.; Hinrichs, R. OpenStax (Rice University). *College Physics 2e*, seções 20.4, 21.2, 23.2 e 23.5. 13 jul. 2022. https://openstax.org/books/college-physics-2e/pages/23-5-electric-generators e https://openstax.org/books/college-physics-2e/pages/21-2-electromotive-force-terminal-voltage (e páginas das demais seções). Licença CC BY-NC-SA 4.0: citado só como fato. (verificada) — **[OpenStax, 2022]**
+- U.S. Navy, Naval Education and Training Professional Development and Technology Center. *Navy Electricity and Electronics Training Series* (NEETS), set. 1998. Domínio público (obra do governo dos EUA; "Distribution Statement A: approved for public release"). Lidas as cópias do Internet Archive, https://archive.org/details/NEETSModule01 , https://archive.org/details/NEETSModule02 e https://archive.org/details/NEETSModule05 (verificada):
+    - Módulo 1, *Introduction to Matter, Energy, and Direct Current* (NAVEDTRA 14173), cap. 3: potência (p. 3-12 a 3-14) e resistência interna da fonte (p. 3-45). — **[NEETS 1, 1998]**
+    - Módulo 2, *Introduction to Alternating Current and Transformers* (NAVEDTRA 14174), cap. 1: tensão alternada gerada por giro contínuo; valor de pico. — **[NEETS 2, 1998]**
+    - Módulo 5, *Introduction to Generators and Motors* (NAVEDTRA 14177), cap. 1: de que depende a tensão gerada; tensões das espiras que se somam; reação do gerador à corrente. — **[NEETS 5, 1998]**
 - GREF — Grupo de Reelaboração do Ensino de Física, Universidade de São Paulo. *Leituras de Física — Eletromagnetismo*, leitura 21, "Dínamo de bicicleta". s.d. https://fep.if.usp.br/~profis/arquivo/gref/eletro21-4.pdf (verificada) — **[GREF/USP, s.d.]**
 - Bowers, B.; Dwyer, R. Cornell University, Grass Roots GK-12 (NSF, bolsa 1045513). *Turning on the Lights!* Versão de 25 jul. 2013, revisada em 15 jul. 2015. https://confluence.cornell.edu/download/attachments/172918600/Turning%20on%20the%20Lights.pdf?api=v2 . Sem licença declarada: citado só como fato. (verificada) — **[Cornell, 2015]**
 - Hein, M. Texas Instruments. *How to Spin Your Stepper Motor More Efficiently*, partes 1 (SSZTCR0) e 2 (SSZTCP1). maio 2015. https://www.ti.com/lit/pdf/ssztcr0 e https://www.ti.com/lit/pdf/ssztcp1 (verificada) — **[Hein/Texas Instruments, 2015]**
@@ -620,3 +615,12 @@ Parte de Comunicação (`editorial/R-INDICE.md`, decisão 4 e remissões inversa
 - **193 com fonte federal: RESOLVIDO.** Ato Anatel nº 43.151/2004, Anexo, "Serviços Públicos de Emergência": 193 = Corpo de Bombeiros (lido na reprodução NormasBrasil em 2026-12-06; é a mesma reprodução LegisWeb usada no R1 como [ANATEL-43151]; DOU de 17/3/2004 não conferido, in.gov.br barra robô). O ato não fala de gratuidade: "gratuito" segue com PR e SAMU-SP, e a seção 10 remete ao R1, seção 8 (RGST, arts. 125 e 143). Tabela 9.1, seção 10 e Fontes ajustadas; nova chave **[Anatel, 2004]** (no estilo autor-ano deste capítulo).
 - **CPSC 2022 (26 600): RESOLVIDO.** Comunicado 22-219 (7/9/2022) aberto no site da CPSC em 2026-12-06: "CPSC estimates 26,600 magnet ingestions were treated in hospital ERs from 2010 through 2021"; "CPSC is aware of seven deaths", das quais duas fora dos EUA. Seção 4: "registra 7 mortes" virou "sabe de 7 mortes, duas fora dos EUA".
 - Contagem: 5.328 → **5.366**.
+
+### Troca da OpenStax, 2026-12-07
+
+A *College Physics 2e* da OpenStax (CC BY-NC-SA, com veto a uso em IA) saiu do texto e da seção 11. Entrou a série NEETS da Marinha dos EUA (1998, domínio público), módulos 1, 2 e 5, lida no Internet Archive. Faraday e Lenz ficam só com o GREF/USP, que já os trazia.
+
+- **3.4 reescrita.** A NEETS não traz a fórmula fem₀ = N · A · B · ω nem a regra "dobrar o botão dobra a tensão". Saíram a fórmula e a coluna "No caso ideal". Os quatro botões ficaram, com os fatores da NEETS 5 (campo, velocidade, comprimento de fio, ângulo). O botão A ficou marcado como raciocínio desta cartilha. "Fem" e "pico" passaram a ser definidos no início da 3.4.
+- **3.3:** acrescentado que mais corrente pede mais força no giro (NEETS 5, reação do gerador).
+- **6.2 e 6.3:** V = fem − I × r, P = V × I e P = V² ÷ R conferidos na NEETS 1, p. 3-12 a 3-14 e 3-45. Saiu "essa forma só vale para resistores", que a nova fonte não diz.
+- E2, seção 3.3, e E3, seções 11.2, 11.3 e 15, ajustados junto.

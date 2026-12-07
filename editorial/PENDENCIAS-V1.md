@@ -43,7 +43,7 @@ Roteiros para cada revisor: [`revisao/`](revisao/README.md).
 
 ## Coerência e diagramação
 
-- Trocar a OpenStax (CC BY-NC-SA com veto a uso em IA) por fonte de eletricidade com licença compatível; o [NAVY-BM] não cobre eletricidade (E1, E3).
+- ~~Trocar a OpenStax (CC BY-NC-SA com veto a uso em IA) por fonte de eletricidade com licença compatível (E1, E3).~~ Feito em 2026-12-07 com a NEETS da Marinha dos EUA (1998, domínio público); ainda não está em PDF publicado.
 - Citar [INMET-API] nos avisos de chuva (B1, passo 20; R2, passo 6).
 - Unificar chaves da mesma obra: [OSHA-3080]; [CCOHS-GERAL] = [CCOHS-HT]; [CCOHS-MART] = [CCOHS-HAMMER]; [IFRC-OXFAM-PS] = [IFRC-OXFAM-PLAST] (T1, T2, T4, B2, B4).
 - Estilo das chaves: E1 usa autor-ano ([Anatel, 2004]) e R1 usa sigla ([ANATEL-43151]) para a mesma obra (E1, R1).

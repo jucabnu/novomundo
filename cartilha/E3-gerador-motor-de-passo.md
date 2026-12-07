@@ -303,7 +303,7 @@ Repita a medida do passo 16 em três ritmos (devagar, médio, rápido) e conte a
 
 > **⚠ Antes de 11.2 e 11.3.** O resistor vira calor: não encoste nele durante o teste nem logo depois. **Se esquentar a ponto de não dar para encostar o dedo, pare** [Vishay, s.d.] (seção 8). A leitura do passo 16 pode estar abaixo do pico (seção 15.2), e então a conta abaixo sai menor que a real: ela não garante que o resistor aguenta (ver Cap. E1, seção 6.3).
 
-**Critério:** serve um resistor cuja **potência escrita seja pelo menos o dobro** de V² ÷ R, calculado com a **maior tensão em vazio** do passo 16 [OpenStax, 2022; Broadcom, 2010]. Se o que você tem não passa, use um de mais ohms ou de mais watts.
+**Critério:** serve um resistor cuja **potência escrita seja pelo menos o dobro** de V² ÷ R, calculado com a **maior tensão em vazio** do passo 16 [NEETS 1, 1998; Broadcom, 2010]. Se o que você tem não passa, use um de mais ohms ou de mais watts.
 
 Exemplo (só a conta, não é o seu resultado): 5 V em 100 Ω → 5 × 5 ÷ 100 = **0,25 W**; o dobro é 0,5 W → resistor de **1/2 W ou mais**.
 
@@ -314,7 +314,7 @@ Antes de ligar, meça o valor real do resistor em Ω, **fora do circuito** [Fluk
 1. Ligue o resistor na saída da ponte, no lugar do LED, com o gerador parado.
 2. Multímetro em tensão contínua nas pontas do resistor.
 3. Gire num ritmo constante e anote a tensão. Ela sai **menor** que a em vazio (ver Cap. E1, seção 6.2).
-4. Calcule a potência real: P = V² ÷ R, com a tensão **com carga** e o valor **medido** do resistor [OpenStax, 2022].
+4. Calcule a potência real: P = V² ÷ R, com a tensão **com carga** e o valor **medido** do resistor [NEETS 1, 1998].
 5. Compare o esforço com e sem o resistor (teste de Lenz, Cap. E1, seção 6.5).
 
 ### 11.4 O LED
@@ -440,7 +440,7 @@ Formato: autor ou instituição; título; data; URL; chave de citação. Todas f
 **Medição e potência**
 - Fluke Corporation. *How to Measure DC Voltage with a Digital Multimeter* (14 out. 2020), https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-dc-voltage-with-a-digital-multimeter ; *How to Measure Resistance with a Digital Multimeter* (14 out. 2020), https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-resistance — [Fluke, 2020]
 - Fluke Corporation. *Guide to Digital Multimeter Safety* (13 dez. 2019; relido em 25 nov. 2026). https://www.fluke.com/en-us/learn/blog/safety/multimeter-guide — [Fluke, 2019]
-- Urone, P. P.; Hinrichs, R. OpenStax. *College Physics 2e*, seção 20.4. 13 jul. 2022. https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy (CC BY-NC-SA 4.0; citado só como fato) — [OpenStax, 2022]
+- U.S. Navy. *Navy Electricity and Electronics Training Series* (NEETS), Módulo 1, *Introduction to Matter, Energy, and Direct Current* (NAVEDTRA 14173), cap. 3, p. 3-12 a 3-14. Set. 1998. Domínio público. https://archive.org/details/NEETSModule01 — [NEETS 1, 1998]
 - Jansen, A.; Slob, P. Delft University of Technology. *Human Power; Comfortable One-Hand Cranking*. ICED 03, Estocolmo, ago. 2003. https://www.designsociety.org/download-publication/23972/human_power_comfortable_one-hand_cranking — [Jansen & Slob, 2003]
 
 **Segurança e primeiros socorros**
@@ -548,3 +548,7 @@ Parte de Comunicação (`editorial/R-INDICE.md`, decisão 4):
 - **Contagem:** 5.199 → **5.201**.
 
 **Ajuste do editor 2026-12-05: remissão ao E4.** Seção 2: recarga de baterias no "Cap. E4, Partes 3 e 4", e ligar este gerador nelas é proibido (Cap. E4, seção 8.1); seção 15: "Ver Cap. E4, seção 8.1". Contagem: 5.201 → **5.205**.
+
+### Troca da OpenStax, 2026-12-07
+
+Seções 11.2, 11.3 e 15: a *College Physics 2e* da OpenStax (CC BY-NC-SA, com veto a uso em IA) saiu. P = V² ÷ R passou a citar a NEETS da Marinha dos EUA, Módulo 1, p. 3-14 (1998, domínio público). O texto ao leitor não mudou.

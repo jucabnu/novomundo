@@ -8,7 +8,7 @@ Selo dos três capítulos: **Documentado**. Ninguém construiu nem testou; não 
 
 ### Cap. E1 — Princípios e medição (`E1-principios-e-medicao-v0.3.md`)
 Capítulo de fundamentos, padrão de 16 seções adaptado para 11.
-1. Objetivo · 2. Para que serve medir · 3. Princípio de funcionamento (3.1 Faraday; 3.2 CA, CC, diodo, frequência; 3.3 Lenz; 3.4 os quatro botões, fem₀ = N·A·B·ω; 3.5 motor como gerador; 3.6 glossário) · 4. Segurança para toda esta parte (4.1 rede elétrica; 4.2 ímãs e crianças; 4.3 marca-passo; 4.4 dedos, olhos, peças girando; 4.5 quando parar) · 5. O multímetro (5.1 peças; 5.2 resistência; 5.3 CC; 5.4 CA e limites) · 6. Como medir um gerador (6.1 em vazio; 6.2 com carga; 6.3 potência; 6.4 rpm; 6.5 teste de Lenz) · 7. Quanto uma pessoa produz · 8. Ficha de registro · 9. Quando procurar ajuda (9.1 números; 9.2 primeiros socorros) · 10. Limitações · 11. Fontes.
+1. Objetivo · 2. Para que serve medir · 3. Princípio de funcionamento (3.1 Faraday; 3.2 CA, CC, diodo, frequência; 3.3 Lenz; 3.4 os quatro botões (fatores da NEETS 5, sem fórmula); 3.5 motor como gerador; 3.6 glossário) · 4. Segurança para toda esta parte (4.1 rede elétrica; 4.2 ímãs e crianças; 4.3 marca-passo; 4.4 dedos, olhos, peças girando; 4.5 quando parar) · 5. O multímetro (5.1 peças; 5.2 resistência; 5.3 CC; 5.4 CA e limites) · 6. Como medir um gerador (6.1 em vazio; 6.2 com carga; 6.3 potência; 6.4 rpm; 6.5 teste de Lenz) · 7. Quanto uma pessoa produz · 8. Ficha de registro · 9. Quando procurar ajuda (9.1 números; 9.2 primeiros socorros) · 10. Limitações · 11. Fontes.
 Sem figuras nesta versão.
 
 ### Cap. E2 — Gerador de bancada (`E2-gerador-de-bancada-v0.3.md`)
@@ -206,3 +206,7 @@ Aplicadas em `cartilha/E4-baterias-e-pilhas.md` e `cartilha/R1-plano-de-comunica
 - FISPQ brasileira de bateria automotiva: **segue pendente** (3ª busca sem resultado; pedir ao SAC do fabricante).
 - CONAMA 401/2008: confirmada vigente (2026-12-05), sem mudança.
 - Contagens: E1 **5.366**; E4 **5.994**.
+
+## Troca da OpenStax (2026-12-07)
+
+E1, E2 e E3 deixaram de citar a *College Physics 2e* (CC BY-NC-SA, veto a uso em IA). No lugar: NEETS, Marinha dos EUA, 1998, módulos 1, 2 e 5 (domínio público). Faraday e Lenz só com o GREF/USP. A fórmula fem₀ = N·A·B·ω e a regra "dobrar o botão dobra a tensão" saíram, porque a nova fonte não as traz. Detalhes no Registro editorial de cada capítulo.

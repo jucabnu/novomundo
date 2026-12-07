@@ -53,7 +53,7 @@ A Cornell explica a troca de sinal pela **Lei de Lenz**: a corrente que nasce na
 
 ### 3.3 Os quatro botões, medidos pela fonte
 
-A fórmula **fem₀ = N · A · B · ω** do Cap. E1 tem quatro botões: espiras (N), área (A), ímã (B) e giro (ω). A Cornell mediu três deles neste gerador [Cornell, 2015]:
+O Cap. E1 descreve quatro botões do gerador: espiras (N), área (A), ímã (B) e giro (ω). A Cornell mediu três deles neste gerador [Cornell, 2015]:
 
 | Botão | O que a fonte mudou | O que ela mediu |
 |---|---|---|
@@ -534,3 +534,7 @@ Parte de Comunicação (`editorial/R-INDICE.md`, decisão 4):
 - **Contagem:** 4.620 → **4.622**.
 
 **Ajuste do editor 2026-12-05: remissão ao E4.** Seções 2 e 15: "capítulo de baterias, previsto" virou "Cap. E4, seção 8.1" (o E4 proíbe ligar gerador caseiro em bateria). Contagem: 4.622 → **4.621**.
+
+### Troca da OpenStax, 2026-12-07
+
+Seção 3.3: saiu a fórmula fem₀ = N · A · B · ω, que deixou de estar no Cap. E1 (a nova fonte, NEETS da Marinha dos EUA, não a traz). Os quatro botões continuam.
